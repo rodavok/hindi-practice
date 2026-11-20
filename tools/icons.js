@@ -59,8 +59,8 @@ async function main(){
       // glass highlight over the top: a band that curves down at the middle
       `<path d="M0 0H${S}V${S * 0.36}C${S * 0.7} ${S * 0.47} ${S * 0.3} ${S * 0.47} 0 ${S * 0.36}Z" fill="url(#gloss)"/>` +
       // sparkles, each with a blurred halo
-      `<path d="${star(392, 128, 40)}" fill="#fff" filter="url(#glow)" opacity=".9"/><path d="${star(392, 128, 34)}" fill="#fff"/>` +
-      `<path d="${star(124, 388, 22)}" fill="#fff" filter="url(#glow)" opacity=".8"/><path d="${star(124, 388, 18)}" fill="#fff" opacity=".95"/>` +
+      `<path d="${star(372, 146, 40)}" fill="#fff" filter="url(#glow)" opacity=".9"/><path d="${star(372, 146, 34)}" fill="#fff"/>` +
+      `<path d="${star(134, 378, 22)}" fill="#fff" filter="url(#glow)" opacity=".8"/><path d="${star(134, 378, 18)}" fill="#fff" opacity=".95"/>` +
       (rounded ? `<rect x="3" y="3" width="${S - 6}" height="${S - 6}" rx="${R - 3}" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="6"/>` : "") +
       `</g></svg>\n`;
   };
@@ -84,7 +84,7 @@ async function main(){
     `  <path android:pathData="M0,0H${V}V${0.4 * V}C${0.68 * V},${0.5 * V} ${0.32 * V},${0.5 * V} 0,${0.4 * V}Z">\n` + grad(`android:type="linear" android:startX="0" android:startY="0" android:endX="0" android:endY="${0.5 * V}"`, [[0, "#5CFFFFFF"], [1, "#0AFFFFFF"]]) + `  </path>\n`,
     "the gradient and glass highlight behind हि.");
   const vStar = (cx, cy, r, a) => `  <path android:fillColor="#FFFFFF" android:fillAlpha="${a}" android:pathData="${star(cx, cy, r)}"/>\n`;
-  const fg = vector(vGlyph(SHADOW, 0.35, 1.6) + vGlyph("#FFFFFF", 1, 0) + vStar(75, 33, 6.5, 1) + vStar(34, 76, 3.6, 0.9), "हि from Noto Sans Devanagari, with a shadow and sparkles.");
+  const fg = vector(vGlyph(SHADOW, 0.35, 1.6) + vGlyph("#FFFFFF", 1, 0) + vStar(72, 36, 6, 1) + vStar(36, 74, 3.4, 0.9), "हि from Noto Sans Devanagari, with a shadow and sparkles.");
   const mono = vector(vGlyph("#FFFFFF", 1, 0), "हि alone, for themed icons.");
   const vdir = path.join(ROOT, "android/res/drawable");
   fs.mkdirSync(vdir, {recursive: true});

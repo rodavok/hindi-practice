@@ -13,8 +13,9 @@ function mergeFun(out, other){
   const xa = out.xpDays || {}, xb = other.xpDays || {}, ba = out.badges || {}, bb = other.badges || {};
   out.xpDays = Object.assign({}, xb, xa);
   for (const d in xb) out.xpDays[d] = Math.max(xa[d] || 0, xb[d] || 0);
-  out.badges = Object.assign({}, bb, ba);
-  for (const id in bb) out.badges[id] = Math.min(ba[id] || Infinity, bb[id]);
+  // keys in a fixed order, so two devices that earned badges in different orders store the same text
+  const ids = [...new Set([...Object.keys(ba), ...Object.keys(bb)])].sort();
+  out.badges = Object.fromEntries(ids.map(id => [id, Math.min(ba[id] || Infinity, bb[id] || Infinity)]));
   return out;
 }
 
@@ -61,6 +62,7 @@ function checkBadges(ctx){
     early: ctx.answered && h < 7 && h >= 4, owl: ctx.answered && (h >= 23 || h < 4)
   };
   BADGES.forEach(b => { if (cond[b.id] && !has(b.id)){ app.badges[b.id] = Date.now(); got.push(b); } });
+  if (got.length) app.badges = Object.fromEntries(Object.entries(app.badges).sort((x, y) => x[0] < y[0] ? -1 : 1)); // same order as mergeFun
   if (run) run.newBadges.push(...got);
   got.forEach((b, i) => setTimeout(() => { toast(`<span class="ti">${b.icon}</span><span><b>Badge: ${esc(b.name)}</b><small>${esc(b.desc)}</small></span>`); sfx("badge"); }, 700 + i * 900));
   return got;

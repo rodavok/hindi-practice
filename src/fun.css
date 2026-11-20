@@ -76,7 +76,7 @@
   .hero{padding:14px 12px}
 }
 @media (prefers-reduced-motion:no-preference){
-  .opt.right,.foot.good .tile{animation:fx-pop .38s ease-out}
+  .opt.right{animation:fx-pop .38s ease-out}
   .opt.wrong{animation:fx-shake .36s}
   .xpgain{animation:fx-rise .5s cubic-bezier(.2,1.6,.4,1)}
   .combo-chip.bump{animation:fx-bump .45s cubic-bezier(.2,1.8,.4,1)}
@@ -92,4 +92,4 @@
 @keyframes fx-bump{0%{transform:scale(1)}50%{transform:scale(1.35)}100%{transform:scale(1)}}
 @keyframes fx-flicker{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(1.06) rotate(-3deg)}60%{transform:scale(.97) rotate(2deg)}}
 @keyframes fx-drop{0%{transform:translateY(-30px);opacity:0}100%{transform:none;opacity:1}}
-@keyframes fx-up{0%{transform:translateY(30%);opacity:.6}100%{transform:none;opacity:1}}
+@keyframes fx-up{0%{transform:translateY(30%)}100%{transform:none}}
