@@ -59,3 +59,19 @@ body.wopen{overflow:hidden}
 .wexen{font-size:15px;margin-left:48px}
 .wordlist .wchips{margin-top:10px}
 @media (pointer:coarse){.wchip,.wform{min-height:48px}}
+.wrules{display:flex;flex-direction:column;gap:8px}
+.wordlist .wrules{margin-top:10px}
+.wrule{display:flex;align-items:center;gap:10px;text-align:left;background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:8px 12px;min-height:48px;width:100%}
+.wrule:hover{border-color:var(--accent)}
+.wrule-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.wrule-t b{font-weight:600}
+.wrule-t small{color:var(--muted);font-size:14px}
+.wrule-t .hi{font-size:19px}
+.wrule-go{color:var(--accent);font-size:22px;font-weight:600}
+.rhero h2{margin:0;font-size:24px;text-transform:none;letter-spacing:0;color:var(--ink)}
+.rhero small{color:var(--muted);font-size:14px}
+.wbody h3 small{text-transform:none;letter-spacing:0;font-weight:400;margin-left:4px}
+.rword{display:flex;flex-direction:column;gap:6px}
+.rword+.rword{border-top:1px solid var(--line);padding-top:10px}
+.rword>.wchip{align-self:flex-start}
+#wpback{min-width:0;max-width:62%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}

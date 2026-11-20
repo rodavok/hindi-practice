@@ -544,7 +544,8 @@ function unitView(u){
       return `<button class="lesson${l.test ? " test" : ""}" data-l="${l.id}" ${off ? "disabled" : ""}><span class="n">${l.test ? "★" : i + 1}</span><span><b>${l.title.split(/\s+/).some(isHi) ? `<span class="hi" lang="hi">${esc(l.title)}</span>` : esc(l.title)}</b><small>${esc(l.desc)} · ${l.n} ${l.unit || "questions"}</small></span>${b == null ? `<span class="score">New</span>` : b === 100 ? `<span class="score gold">★ 100%</span>` : `<span class="score${b >= PASS ? " ok" : ""}">Best ${b}%</span>`}</button>`; }).join("")}
     ${missed.length ? `<button class="lesson" data-l="mistakes"><span class="n">↺</span><span><b>Practise your mistakes</b><small>Questions you got wrong last time</small></span><span class="score">${missed.length} left</span></button>` : ""}
   </div>
-  ${wordListHTML(u)}`;
+  ${wordListHTML(u)}
+  ${ruleListHTML(u)}`;
   wireTools();
   document.getElementById("back").onclick = home;
   root.querySelectorAll("[data-l]").forEach(b => b.onclick = () => start(u, b.dataset.l));

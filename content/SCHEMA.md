@@ -61,21 +61,23 @@ Fails when: a Hindi token has no romanisation; an answer is missing from its cho
 
 ## words.json
 
-Written by `node tools/words.js` from the units, the ledger and `content/authoring/words.js`. Do not edit by hand.
+Written by `node tools/words.js` from the units, the ledger, `content/authoring/words.js` and `content/authoring/rules.js`. Do not edit by hand.
 
 ```json
 { "kinds": { "imp-ap": ["Commands", "आप command", 5] },
   "heads": { "लेना": { "s": [[5, "v", "", "to take, receive"]],
                       "f": [["लीजिए", "imp-ap", 1]],
                       "r": [["देना", "opp"], ["खींचना", "syn", "take"]],
-                      "n": [[11, "Its perfective is irregular: …"]],
-                      "w": [[5, "ir:5"]], "x": [[5, "ir:0"]] } } }
+                      "w": [[5, "ir:5"]], "x": [[5, "ir:0"]], "rl": ["irregular-commands"] } },
+  "rules": { "irregular-commands": { "u": 5, "t": "Irregular commands", "b": [[5, "करना, लेना … have irregular आप commands …"]],
+                                     "y": [[5, "The verbs used most often …"]], "k": ["imp-tum", "imp-ap"], "m": [["करना", 5], ["पीना", 5]] } } }
 ```
 
 - `kinds`: what a form is: `[group, label, unit the grammar is taught]`. A label is shown only from that unit.
 - `heads`: one entry per vocabulary headword, plus a plain entry (`s` empty) for every other ledger form that belongs to no headword (names, -वाला compounds…).
   - `s` meanings `[unit, c, g, en]`; `f` forms `[form, kinds (space-separated), irregular]`, ledger forms only;
   - `r` related `[headword, kind, shared English?]`, kind one of `opp`, `syn` (same English sense), `pair` (masculine/feminine), `root` (verbs of one root), `part` (made of), `in` (used in);
-  - `n` notes `[unit, text]`; `w` items whose `why` names the word or a form of it; `x` items that use it in a sentence, `[unit, item id]`.
-- The app shows a page only for taught forms of open units, and an example sentence only once its item has been answered or its unit passed.
+  - `n` notes `[unit, text]`; `w` items whose `why` names the word or a form of it; `x` items that use it in a sentence, `[unit, item id]`; `rl` ids of the rules that list it.
+- `rules`: rule pages, from `content/authoring/rules.js`. `u` the unit the rule opens (from its ledger grammar id), `t` title, `b` the rule and `y` why it is so (`[unit, sentence]`, each shown from its unit), `k` the kinds of form shown for each word (optional), `m` the words `[headword, unit listed from, note?]`.
+- The app shows a page only for taught forms of open units, and an example sentence only once its item has been answered or its unit passed. A rule page opens from its unit; its sentences and words appear as their units open.
 

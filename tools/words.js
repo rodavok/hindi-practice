@@ -1,7 +1,8 @@
 "use strict";
 // Writes content/words.json, the index behind the word pages: for every headword in the units' vocabulary,
-// its meanings, the ledger forms that belong to it (with what each form is), related words, notes, and
-// the items that show it in a sentence. The app hides whatever belongs to a unit that isn't open yet.
+// its meanings, the ledger forms that belong to it (with what each form is), related words, notes, the rules
+// that list it, and the items that show it in a sentence. Also the rule pages (content/authoring/rules.js).
+// The app hides whatever belongs to a unit that isn't open yet.
 //
 // Forms are generated forward from each headword's part of speech and gender (and content/authoring/words.js
 // for irregular verbs and pronouns), then kept only if the ledger has them. So a form can only ever be a
@@ -133,9 +134,10 @@ function build(){
   const claim = (head, form, kinds, irr) => {
     if (form === head || FU[form] == null) return;
     if (T.notForm.some(([f, hh]) => f === form && hh === head)) return;
-    const e = head && H[head].f.get(form) || {k: new Set(), irr: false};
+    const e = head && H[head].f.get(form) || {k: new Set(), irr: false, irrK: new Set()};
     kinds.split(" ").forEach(k => { if (!KINDS[k]) problems.push(`unknown kind “${k}” for ${form}`); e.k.add(k); });
     e.irr = e.irr || !!irr;
+    if (irr) kinds.split(" ").forEach(k => e.irrK.add(k)); // which readings are the irregular ones (हो is a regular stem but an irregular subjunctive)
     H[head].f.set(form, e);
   };
   for (const [hi, h] of Object.entries(H)){
@@ -148,6 +150,15 @@ function build(){
   const tab = (t, irr) => { for (const [hd, fs] of Object.entries(t)){ if (!isHead(hd)) { problems.push(`words.js: “${hd}” is not a headword`); continue; }
     for (const [f, k] of Object.entries(fs)) claim(hd, f, k, irr); } }; // forms not in the ledger yet are skipped by claim()
   tab(T.irregular, true); tab(T.alsoKinds, false); tab(T.pronouns, false);
+  // where a verb has irregular forms of a kind, the regular pattern's forms are not that kind (करे is not a perfective of करना)
+  for (const hd of Object.keys(T.irregular)){
+    if (!isHead(hd)) continue;
+    const irrKinds = new Set([...H[hd].f.values()].flatMap(e => [...e.irrK]));
+    for (const [f, e] of H[hd].f){
+      [...e.k].forEach(k => { if (irrKinds.has(k) && !e.irrK.has(k)) e.k.delete(k); });
+      if (!e.k.size) H[hd].f.delete(f);
+    }
+  }
 
   // form → headwords
   const OF = {};
@@ -228,11 +239,50 @@ function build(){
       H[hd].n.push([u, text]);
     });
   }
-  for (const [hi, h] of Object.entries(H)) h.s.forEach(([u, c, g, en]) => {
-    if (c !== "n" || /^[A-Z]/.test(en) || /\s/.test(hi)) return;
-    if (g === "m" && /[ीई]$/.test(hi)) h.n.push([u, "Masculine, although it ends in -ī like many feminine nouns."]);
-    if (g === "f" && /ा$/.test(hi) && !/िया$/.test(hi)) h.n.push([u, "Feminine, although it ends in -ā like many masculine nouns."]);
-  });
+
+  // rule pages (content/authoring/rules.js): text checked like notes, members resolved against the word table
+  const R = require("../content/authoring/rules").rules, rulesOut = {};
+  const headU = hd => H[hd] && H[hd].s.length ? Math.min(...H[hd].s.map(s => s[0])) : null;
+  const senses = c => Object.entries(H).flatMap(([hi, h]) => h.s.filter(s => s[1] === c).map(([u, , g, en]) => ({hi, u, g, en})));
+  const ctx = {
+    heads: Object.keys(H).filter(hd => H[hd].s.length),
+    verbs: verbs,
+    nouns: senses("n").map(n => ({...n, name: /^[A-Z]/.test(n.en)})),
+    adjectives: senses("a").map(a => ({...a, invariable: /invariable/.test(a.en)})),
+    hasKind: (hd, k) => [...H[hd].f.values()].some(e => e.k.has(k)),
+    irregularIn: pre => Object.keys(H).filter(hd => [...H[hd].f.values()].some(e => [...e.irrK].some(k => k.startsWith(pre)))),
+    pronounsWith: ks => Object.keys(T.pronouns).filter(hd => isHead(hd) && ks.some(k => ctx.hasKind(hd, k))),
+    genderOf: hd => (H[hd] && H[hd].s.find(s => s[1] === "n") || [])[2] || null
+  };
+  const seen = new Set();
+  for (const r of R){
+    const where = `rules.js ${r.id}`, u0 = GU[r.grammar];
+    if (seen.has(r.id)) problems.push(`${where}: duplicate id`); seen.add(r.id);
+    if (u0 == null){ problems.push(`${where}: grammar id “${r.grammar}” is not in the ledger`); continue; }
+    const text = list => (list || []).map(x => typeof x === "string" ? [u0, x] : x).map(([u, t]) => {
+      if (u < u0) problems.push(`${where}: a sentence is set for unit ${u}, before the rule opens (unit ${u0})`);
+      if (!/[.!?]”?$/.test(t)) problems.push(`${where}: “${t}” should end with a full stop`);
+      hiTokens(t).forEach(w => { if (FU[w] == null || FU[w] > u) problems.push(`${where}: “${w}” is not taught by unit ${u}`); });
+      return [u, t];
+    });
+    (r.kinds || []).forEach(k => { if (!KINDS[k]) problems.push(`${where}: unknown kind “${k}”`); });
+    const raw = typeof r.members === "function" ? r.members(ctx) : r.members, m = [], inR = new Set();
+    raw.map(x => Array.isArray(x) ? x : [x]).forEach(([hd, u, note]) => {
+      if (!isHead(hd) || !H[hd].s.length){ problems.push(`${where}: “${hd}” is not a headword`); return; }
+      if (inR.has(hd)) return; inR.add(hd);
+      const mu = Math.max(u0, u || 0, headU(hd));
+      if (note) hiTokens(note).forEach(w => { if (FU[w] == null || FU[w] > mu) problems.push(`${where} ${hd}: “${w}” is not taught by unit ${mu}`); });
+      m.push(note ? [hd, mu, note] : [hd, mu]);
+      (H[hd].rl = H[hd].rl || []).push(r.id);
+    });
+    if (!m.length) problems.push(`${where}: no members`);
+    m.sort((a, b) => a[1] - b[1] || a[0].localeCompare(b[0], "hi"));
+    const o = {u: u0, t: r.title, b: text(r.rule)};
+    if (r.why) o.y = text(r.why);
+    if (r.kinds) o.k = r.kinds;
+    o.m = m;
+    rulesOut[r.id] = o;
+  }
 
   // rules from the items (their “why”), and example sentences
   const items = [];
@@ -269,10 +319,11 @@ function build(){
     if (h.n.length) o.n = h.n;
     if (h.w.length) o.w = h.w;
     if (h.x.length) o.x = h.x;
+    if (h.rl) o.rl = h.rl;
     heads[hi] = o;
   }
   const kinds = Object.fromEntries(Object.entries(KINDS).map(([k, [g, l, gid]]) => [k, [g, l, GU[gid] || 99]]));
-  return {data: {kinds, heads}, problems, unclaimed: plain, OF};
+  return {data: {kinds, heads, rules: rulesOut}, problems, unclaimed: plain, OF};
 }
 
 if (require.main === module){
@@ -281,7 +332,7 @@ if (require.main === module){
   const json = JSON.stringify(data);
   fs.writeFileSync(OUT, json);
   const hs = Object.values(data.heads);
-  console.log(`content/words.json: ${hs.length} headwords, ${hs.reduce((a, h) => a + (h.f || []).length, 0)} forms, ${hs.filter(h => h.r).length} with related words, ${(json.length / 1024).toFixed(0)} KB`);
+  console.log(`content/words.json: ${hs.length} headwords, ${hs.reduce((a, h) => a + (h.f || []).length, 0)} forms, ${hs.filter(h => h.r).length} with related words, ${Object.keys(data.rules).length} rules, ${(json.length / 1024).toFixed(0)} KB`);
   console.log(`${unclaimed.length} ledger forms are neither a headword nor a known form (they get a plain page)${process.argv.includes("--report") ? ":\n" + unclaimed.join(" ") : ""}`);
   if (process.argv.includes("--report")){
     console.log("\nForms claimed by more than one headword:");

@@ -59,14 +59,9 @@ const notRelated = [];
 const notForm = [["लड़के","लड़ना"], ["डरो","डर"]];
 
 // Notes on single words, in my own wording: headword → [[unit, text]]. Hindi in the text must be taught by that unit.
+// Rules that cover several words (irregular commands and perfectives, ने exceptions…) are rule pages instead: content/authoring/rules.js.
 const notes = {
-  "करना": [[5, "Its आप command is irregular: कीजिए."], [11, "Its perfective is irregular: किया, किए, की, कीं."]],
-  "लेना": [[5, "Irregular commands: लो with तुम, लीजिए with आप."], [11, "Its perfective is irregular: लिया, लिए, ली, लीं."]],
-  "देना": [[5, "Irregular commands: दो with तुम, दीजिए with आप."], [11, "Its perfective is irregular: दिया, दिए, दी, दीं."]],
-  "पीना": [[5, "Its आप command is irregular: पीजिए. With तुम it is पियो."]],
-  "जाना": [[11, "Its perfective is irregular: गया, गए, गई, गईं."]],
-  "होना": [[4, "Its past tense था, थे, थी, थीं agrees with the subject in number and gender."]],
-  "लाना": [[11, "Although लाना has an object, it never takes ने in the perfective."]]
+  "होना": [[4, "Its past tense था, थे, थी, थीं agrees with the subject in number and gender."]]
 };
 
 module.exports = {irregular, alsoKinds, pronouns, inflectLikeA, opposites, sameRoot, notRelated, notForm, notes};
