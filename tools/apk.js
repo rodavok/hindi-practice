@@ -2,21 +2,23 @@
 // Builds dist/hindi-practice.apk: the page from tools/build.js plus android/shim.js, in a one-screen
 // WebView app (android/). No Gradle: aapt2, javac, d8, zipalign and apksigner run directly.
 // Usage: node tools/apk.js
-// Needs .toolchain/ (gitignored): jdk/ (a JDK 17+), sdk/build-tools/ (build-tools 35) and sdk/platform/ (android-35).
+// Needs, shared with other projects in ~/.local/opt: jdk21/ (a JDK 17+) and android-sdk/ with build-tools/35.0.1 and
+// platforms/android-35.
 // The signing key is android/keystore/ (gitignored, made on the first run). Keep it: every later APK must be
 // signed with the same key to install over the old one and keep the app's progress.
-const fs = require("fs"), path = require("path"), crypto = require("crypto"), {execFileSync} = require("child_process");
+const fs = require("fs"), os = require("os"), path = require("path"), crypto = require("crypto"), {execFileSync} = require("child_process");
 const {ROOT} = require("./lib");
 
-const TC = path.join(ROOT, ".toolchain"), BT = path.join(TC, "sdk/build-tools"), JAR = path.join(TC, "sdk/platform/android.jar");
-const bin = n => path.join(TC, "jdk/bin", n);
+const OPT = path.join(os.homedir(), ".local/opt"), JDK = path.join(OPT, "jdk21"), SDK = path.join(OPT, "android-sdk");
+const BT = path.join(SDK, "build-tools/35.0.1"), JAR = path.join(SDK, "platforms/android-35/android.jar");
+const bin = n => path.join(JDK, "bin", n);
 const AND = path.join(ROOT, "android"), OUT = path.join(ROOT, "dist/apk-build"), APK = path.join(ROOT, "dist/hindi-practice.apk");
 const KS = path.join(AND, "keystore"), KSFILE = path.join(KS, "release.jks"), KSPASS = path.join(KS, "password.txt");
 const MIN_SDK = 26, TARGET_SDK = 34; // 34: Android 15 would force edge-to-edge drawing at 35, which the page doesn't expect
-const run = (cmd, args) => execFileSync(cmd, args, {stdio: ["ignore", "pipe", "inherit"], env: {...process.env, JAVA_HOME: path.join(TC, "jdk"), PATH: path.join(TC, "jdk/bin") + ":" + process.env.PATH}}).toString();
+const run = (cmd, args) => execFileSync(cmd, args, {stdio: ["ignore", "pipe", "inherit"], env: {...process.env, JAVA_HOME: JDK, PATH: path.join(JDK, "bin") + ":" + process.env.PATH}}).toString();
 
 for (const p of [bin("javac"), path.join(BT, "aapt2"), path.join(BT, "d8"), JAR])
-  if (!fs.existsSync(p)) { console.error(`Missing ${path.relative(ROOT, p)}. See the header of tools/apk.js.`); process.exit(1); }
+  if (!fs.existsSync(p)) { console.error(`Missing ${p}. See the header of tools/apk.js.`); process.exit(1); }
 
 // 1. The page: the normal build, plus the Android shim after the engine.
 execFileSync(process.execPath, [path.join(ROOT, "tools/build.js")], {stdio: "inherit"});
