@@ -28,8 +28,8 @@ const wordIndex = fs.existsSync(wfile) ? JSON.parse(fs.readFileSync(wfile, "utf8
 const sfile = path.join(ROOT, "content/strokes.json");
 const strokes = sounds && fs.existsSync(sfile) ? JSON.parse(fs.readFileSync(sfile, "utf8")) : null;
 const read = f => fs.readFileSync(path.join(ROOT, f), "utf8");
-const css = ["src/style.css", "src/draw.css", "src/words.css", "src/fun.css"].map(read).join("\n");
-const js = ["src/engine.js", "src/fun.js", "src/draw.js", "src/words.js", "src/start.js"].map(read).join("\n");
+const css = ["src/style.css", "src/draw.css", "src/words.css", "src/fun.css", "src/moti.css"].map(read).join("\n");
+const js = ["src/engine.js", "src/fun.js", "src/moti.js", "src/draw.js", "src/words.js", "src/start.js"].map(read).join("\n");
 const shell = read("src/shell.html");
 const data = JSON.stringify({units, ledger, audio, sounds, strokes, words: wordIndex}).replace(/</g, "\\u003c");
 const out = shell.replace("/*CSS*/", () => css).replace("/*DATA*/", () => `window.HINDI = ${data};`).replace("/*ENGINE*/", () => js);

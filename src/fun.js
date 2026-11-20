@@ -88,7 +88,7 @@ function funAnswer(it, ok){
   if (chip){ chip.outerHTML = comboChip(true); }
   const firstGoal = !app.badges.goal; // the Goal getter badge says it the first time
   checkBadges({answered:true});
-  if (!firstGoal && !goalBefore && xpOn(today()) >= goalXP()) setTimeout(() => { toast(`<span class="ti">🎯</span><span><b>Daily goal reached!</b><small>${goalXP()} XP today. Every extra answer still counts.</small></span>`); sfx("badge"); }, 450);
+  if (!firstGoal && !goalBefore && xpOn(today()) >= goalXP()) setTimeout(() => { toast(`<span class="ti">${motiSVG("wow", {h:50})}</span><span><b>Daily goal reached!</b><small>${goalXP()} XP today. Every extra answer still counts.</small></span>`); sfx("badge"); }, 450);
   return {ok, xp, bonus, combo:run.combo, milestone};
 }
 function comboChip(bump){
@@ -119,7 +119,8 @@ function funResults(pct, n){
   const a = funSnapshot(), earned = run.xp + bonus, g = goalXP(), lv = levelOf(a.total);
   const goalHit = b.today < g && a.today >= g, lvUp = a.level > b.level, stUp = a.streak > b.streak;
   const big = pct >= PASS || goalHit || lvUp;
-  const html = `<div class="funres${big ? " big" : ""}">
+  const html = `<div class="funres${big ? " fbig" : ""}">
+    <div class="m-res">${motiSVG(big ? "wow" : "hello", {h:big ? 124 : 100})}</div>
     <div class="earned"><span class="xpn" data-to="${earned}">${fxCalm() ? earned : 0}</span><span>XP earned</span></div>
     <div class="fparts">${parts.filter(p => p[1]).map(([k, v]) => `<span>${esc(k)} <b>+${v}</b></span>`).join("")}${run.bestCombo >= 3 ? `<span>Best combo <b>🔥 ${run.bestCombo}</b></span>` : ""}</div>
     <div class="frow">
@@ -158,14 +159,16 @@ function heroHTML(){
   const days = [...Array(7)].map((_, i) => d0 - 6 + i), wd = d => new Date(d * 86400000).toLocaleDateString(undefined, {weekday:"narrow", timeZone:"UTC"});
   const msg = t ? (t >= g ? "Goal done for today. Anything more is a bonus." : `${g - t} XP to today's goal.`)
     : st ? `Practise today to keep your ${st}-day streak.` : "Answer a question to start a streak.";
+  // Moti: asleep until today's first answer (awake for someone who has never practised), happy once the goal is met
+  const mood = !t && xpTotal() ? "rest" : t >= g ? "right" : "hello";
   return `<section class="hero">
+    <div class="mhead">${motiSVG(mood, {h:84})}<p class="bubble">${esc(msg)}</p></div>
     <div class="frow">
       <div class="fstat"><span class="flame${t ? " lit" : ""}">🔥</span><b>${st}</b><small>day streak</small></div>
       ${ringHTML(t, g, "XP today")}
       <div class="fstat"><b class="lv">Level ${lv.L}</b><div class="bar lvbar"><i style="width:${Math.round(100 * lv.into / lv.need)}%"></i></div><small>${lv.into} / ${lv.need} XP</small></div>
     </div>
     <div class="week">${days.map(d => { const x = xpOn(d); return `<span class="day${x ? " on" : ""}${x >= g ? " met" : ""}${d === d0 ? " now" : ""}" title="${x} XP"><i>${x >= g ? "★" : x ? "🔥" : ""}</i><small>${wd(d)}</small></span>`; }).join("")}</div>
-    <p class="note hmsg">${esc(msg)}</p>
     ${nx ? `<button class="go cta" id="cont"><span>Continue</span><small>${nx.label.split(/\s+/).some(isHi) ? `<span class="hi" lang="hi">${esc(nx.label)}</span>` : esc(nx.label)} · ${esc(nx.sub)}</small></button>` : ""}
     <div class="goalrow"><span class="note">Daily goal</span><div class="seg" role="group" aria-label="Daily goal">${GOALS.map(x => `<button data-goal="${x.xp}" aria-pressed="${x.xp === g}" title="${x.name}">${x.xp} XP</button>`).join("")}</div></div>
   </section>`;

@@ -213,7 +213,8 @@ const hasAudio = () => !!audioSource();
 /* hooks (optional, used by speakDraw in src/draw.js): start() when the sound begins, end(ms heard), fail() */
 function speak(text, hooks){
   text = text.replace(/___/g, "").replace(/[।]/g, "").trim();
-  const h = hooks || {}, call = (f, ...a) => { try { if (h[f]) h[f](...a); } catch (e) {} };
+  // Moti's beak opens for this reading (src/moti.js); end or fail closes it unless a newer reading has begun
+  const h = hooks || {}, n = motiTalk(true), call = (f, ...a) => { if (f !== "start") motiTalk(false, n); try { if (h[f]) h[f](...a); } catch (e) {} };
   try {
     if (AUDIO[text]) {
       const a = new Audio(AUDIO[text]);
@@ -649,7 +650,7 @@ function finish(ok, chosen){
   save();
   const right = it.t === "tiles" ? it.ans.join(" ") : it.a;
   foot.hidden = false; foot.className = "foot " + (ok ? "good" : "bad");
-  fb.innerHTML = `<strong>${ok ? praiseHTML(gain) : "Not quite"}${gainHTML(gain)}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}`;
+  fb.innerHTML = `${motiSVG(ok ? "right" : "wrong", {h:50, crop:true, cls:"m-fb"})}<div class="fbt"><strong>${ok ? praiseHTML(gain) : "Not quite"}${gainHTML(gain)}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}</div>`;
   const al = alignFor(it), snd = it.t !== "match" ? soundsHTML(it) : "";
   if (it.t !== "match" && (al || why.length || !ok || snd)){
     const d = document.createElement("div"); d.className = "detail";

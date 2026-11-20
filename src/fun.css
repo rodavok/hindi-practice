@@ -24,7 +24,6 @@
 .day.met i{background:var(--grad);color:#fff;border-color:transparent}
 .day.now i{outline:2px solid var(--accent);outline-offset:2px}
 .day small{font-size:12px;color:var(--muted)}
-.hmsg{text-align:center}
 .go.cta{background:var(--grad);color:#fff;display:flex;flex-direction:column;align-items:center;gap:0;padding:12px 20px;border-radius:14px;box-shadow:0 4px 0 rgba(0,0,0,.18),0 8px 22px -8px var(--glow);text-shadow:0 1px 2px rgba(0,0,0,.2)}
 .go.cta span{font-size:19px}
 .go.cta small{font-weight:500;font-size:14px;opacity:.95}
@@ -52,7 +51,7 @@
 .pgloss{font-size:14px;font-weight:400;color:var(--muted)}
 /* results */
 .funres{background:var(--hero);border:1px solid var(--line);border-radius:16px;padding:18px 16px;display:flex;flex-direction:column;gap:12px;align-items:stretch}
-.funres.big{box-shadow:0 10px 30px -12px var(--glow)}
+.funres.fbig{box-shadow:0 10px 30px -12px var(--glow)}
 .earned{display:flex;flex-direction:column;align-items:center}
 .xpn{font-size:52px;font-weight:800;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
 .earned>span:last-child{font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600}
