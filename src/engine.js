@@ -373,7 +373,7 @@ function genderWatch(){
   genderize(document.body);
   new MutationObserver(ms => ms.forEach(m => m.type === "characterData" ? genderize(m.target) : m.addedNodes.forEach(genderize))).observe(document.body, {childList: true, subtree: true, characterData: true});
 }
-const whyHTML = points => points.length ? `<ul class="why">${points.flatMap(sentences).map(s => `<li>${richText(s)}</li>`).join("")}</ul>` : "";
+const whyHTML = points => points.length ? `<ul class="why">${[...new Set(points.flatMap(sentences))].map(s => `<li>${richText(s)}</li>`).join("")}</ul>` : "";
 function explainTiles(it, got){
   const ans = it.ans, key = a => a.slice().sort().join(" ");
   if (key(ans) === key(got)) return [it.order || "You picked the right words but in the wrong order. Hindi puts the subject first and the verb last, with नहीं just before the verb. An adjective placed before a noun belongs to it (“a big room”). Placed after it, the adjective is what the sentence says about the noun (“the room is big”)."];
