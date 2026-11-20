@@ -315,20 +315,68 @@ function reviewItems(){
   return shuffle(items);
 }
 
-/* ---- why an answer was wrong ---- */
+/* ---- why: the points shown under "Why", one sentence per bullet ---- */
+const withWhy = (it, parts) => it.why && !parts.some(p => p.includes(it.why)) ? [...parts, it.why] : parts;
+function wordWhy(w){
+  return [`${w.hi} means “${w.en}”.`, ...(w.c === "n" && w.g ? [`${w.hi} is a ${w.g === "m" ? "masculine" : "feminine"} noun.`] : [])];
+}
+/* after a right answer */
+function rightWhy(it){
+  if (it.t === "match") return [];
+  if (it.kind === "vocab"){ const w = it._u._V.find(x => x.hi === it.word); return w ? wordWhy(w) : []; }
+  return it.why ? [it.why] : [];
+}
+/* after a wrong answer */
 function explain(it, chosen){
-  if (it.t === "match") return "";
-  if (it.t === "tiles") return explainTiles(it, chosen);
+  if (it.t === "match") return [];
+  if (it.t === "tiles") return withWhy(it, explainTiles(it, chosen));
   if (it.kind === "vocab"){
     const V = it._u._V, c = V.find(x => x.hi === chosen || x.en === chosen), w = V.find(x => x.hi === it.word);
-    return c && w ? `${c.hi} (${tr(c.hi)}) means “${c.en}”. ${w.hi} (${tr(w.hi)}) means “${w.en}”.` : "";
+    return c && w ? [`${c.hi} means “${c.en}”.`, ...wordWhy(w)] : [];
   }
   const e = it.wrongMap[chosen] || "";
-  return it.why && !e.includes(it.why) ? `${e} ${it.why}`.trim() : e;
+  return withWhy(it, e ? [e] : []);
 }
+/* sentences of a point: split after . ! ? (not a spaced Hindi “ ?” or e.g.) when the next sentence starts with a capital,
+   Hindi, a digit or a quote. A short English lead-in such as “Not a word.” stays with the sentence after it. */
+const sentences = s => String(s).split(/(?<=[^\s.][.!?])(?<!\b(?:e\.g|i\.e|etc|cf|vs)\.)\s+(?=[A-Z0-9ऀ-ॿ“"(])/).map(x => x.trim()).filter(Boolean)
+  .reduce((a, x) => { const p = a[a.length - 1]; if (p && p.split(/\s+/).length < 4 && !/[ऀ-ॿ]/.test(p)) a[a.length - 1] += " " + x; else a.push(x); return a; }, []);
+/* text with each Hindi word followed by its romanisation, both in sound colours where the glyphs are known */
+function richText(s){
+  return esc(s).replace(/[ऀ-ॣ०-ॿ][ऀ-ॣ०-ॿ‌‍]*(?:-[ऀ-ॣ०-ॿ]+)*/g, m => {
+    const r = romHTML(m);
+    return `<span class="hw">${hiColHTML(m)}${r ? `<span class="tr"> ${r}</span>` : ""}</span>`;
+  });
+}
+/* "masculine" and "feminine" are coloured wherever they appear on screen: every text node added is checked */
+const GENDER = /\b(?:feminine|masculine)s?\b/i;
+function genderize(node){
+  if (!node || !document.body.contains(node)) return;
+  const skip = ".gf,.gm,textarea,script,style,svg,.dw-sr";
+  const texts = [];
+  if (node.nodeType === 3){ if (GENDER.test(node.data) && !node.parentElement.closest(skip)) texts.push(node); }
+  else if (node.nodeType === 1 && !node.closest(skip)){
+    const w = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, {acceptNode: t => GENDER.test(t.data) && !t.parentElement.closest(skip) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT});
+    while (w.nextNode()) texts.push(w.currentNode);
+  }
+  texts.forEach(t => {
+    const frag = document.createDocumentFragment();
+    t.data.split(/(\b(?:feminine|masculine)s?\b)/i).forEach((part, i) => {
+      if (!part) return;
+      if (i % 2){ const s = document.createElement("span"); s.className = /^f/i.test(part) ? "gf" : "gm"; s.textContent = part; frag.appendChild(s); }
+      else frag.appendChild(document.createTextNode(part));
+    });
+    t.replaceWith(frag);
+  });
+}
+function genderWatch(){
+  genderize(document.body);
+  new MutationObserver(ms => ms.forEach(m => m.type === "characterData" ? genderize(m.target) : m.addedNodes.forEach(genderize))).observe(document.body, {childList: true, subtree: true, characterData: true});
+}
+const whyHTML = points => points.length ? `<ul class="why">${points.flatMap(sentences).map(s => `<li>${richText(s)}</li>`).join("")}</ul>` : "";
 function explainTiles(it, got){
   const ans = it.ans, key = a => a.slice().sort().join(" ");
-  if (key(ans) === key(got)) return it.order || "You picked the right words but in the wrong order. Hindi puts the subject first and the verb last, with नहीं just before the verb. An adjective placed before a noun belongs to it (“a big room”); placed after it, the adjective is what the sentence says about the noun (“the room is big”).";
+  if (key(ans) === key(got)) return [it.order || "You picked the right words but in the wrong order. Hindi puts the subject first and the verb last, with नहीं just before the verb. An adjective placed before a noun belongs to it (“a big room”). Placed after it, the adjective is what the sentence says about the noun (“the room is big”)."];
   const parts = [];
   const extraUsed = got.filter(w => !ans.includes(w));
   extraUsed.forEach(w => {
@@ -340,14 +388,14 @@ function explainTiles(it, got){
   if (missing.length) parts.push(`You left out ${missing.join(", ")}.`);
   if (got.length !== ans.length && !parts.length) parts.push("The sentence has the wrong number of words.");
   if (!parts.length) parts.push("A word is repeated or in the wrong place.");
-  return parts.join(" ");
+  return parts;
 }
 
 /* ---- colour-matched translation ---- */
 function alignHTML(en, toks){
   const col = {}; let n = 0;
   const enH = esc(en).replace(/(\{[^}]+\}|[^\s\[\]{}]+)\[([\d+]+)\]/g, (m, w, ix) => { const c = n++ % 7; ix.split("+").forEach(i => col[+i] = c); return `<span class="al al${c}">${w.replace(/[{}]/g, "")}</span>`; });
-  const hiH = toks.map((w, i) => { const c = w.replace(/[।?!,.…]/g, ""); return `<span class="tok${i in col ? ` al al${col[i]}` : ""}"${wpAttr(c)}><span class="hi" lang="hi">${esc(w)}</span><span class="tr">${esc(TR[c] || "")}</span></span>`; }).join("");
+  const hiH = toks.map((w, i) => { const c = w.replace(/[।?!,.…]/g, ""); return `<span class="tok${i in col ? ` al al${col[i]}` : ""}"${wpAttr(c)}><span class="hi" lang="hi">${esc(w)}</span><span class="tr">${romHTML(c)}</span></span>`; }).join("");
   const notes = [...new Set(toks.map(w => w.replace(/[।?!,.…]/g, "")).filter((w, i) => !(i in col) && GLOSS[w]))].map(w => `${w} ${GLOSS[w]}.`).join(" ");
   return `<div class="align"><div class="line">${hiH}</div><div class="enline">${enH}</div>${notes ? `<p class="note">${esc(notes)}</p>` : ""}</div>`;
 }
@@ -367,8 +415,21 @@ function soundHTML(form){
   const e = SND && SND.words[form]; if (!e) return "";
   const H = 52, use = (n, x, y, c) => `<use href="#${sid(n)}" transform="translate(${x} ${y})" class="sc${c}"/>`;
   const svgs = e.t.map((t, i) => `<svg class="snd" viewBox="${t.vb[0]} -980 ${t.vb[1]} 1400" width="${Math.round(t.vb[1] * H / 1400)}" height="${H}" role="img" aria-label="${esc(form)}" style="display:inline-block"><g transform="scale(1,-1)">${t.p.map(([n, x, y, c, plain, c2]) => plain ? use(n, x, y, c) + `<use href="#${sid(plain)}" clip-path="url(#k-${sid(n)})" transform="translate(${x} ${y})" class="sc${c2}"/>` : use(n, x, y, c)).join("")}</g></svg>${e.s[i] ? esc(e.s[i]) : ""}`).join("");
-  const rom = e.r.map(([t, c, k]) => k === "-" ? esc(t) : `<span class="${c >= 0 && k !== "s" ? "sc" + c : ""}${k === "i" ? " i" : ""}${k === "s" ? " s" : ""}">${esc(t)}</span>`).join("");
-  return `<div class="sndw"${wpAttr(form)}><div>${svgs}</div><div class="sndr tr">${rom}</div></div>`;
+  return `<div class="sndw"${wpAttr(form)}><div>${svgs}</div><div class="sndr tr">${romSpans(e.r)}</div></div>`;
+}
+const romSpans = r => r.map(([t, c, k]) => k === "-" ? esc(t) : `<span class="${c >= 0 && k !== "s" ? "sc" + c : ""}${k === "i" ? " i" : ""}${k === "s" ? " s" : ""}">${esc(t)}</span>`).join("");
+/* a form's romanisation in sound colours, as printed (no silent “(a)”); plain for forms with no glyphs */
+function romHTML(form){
+  const e = SND && SND.words[form];
+  if (!e) return esc(TR[form] || "");
+  return e.r.filter(x => x[2] !== "s").map(([t, c, k]) => k === "-" || c < 0 ? esc(t) : `<span class="sc${c}">${esc(t)}</span>`).join("");
+}
+/* a form's letters in sound colours, sized to the text around it (the finished state of src/draw.js's pen) */
+function hiColHTML(form){
+  const e = SND && SND.words[form];
+  if (!e) return `<span class="hi" lang="hi">${esc(form)}</span>`;
+  const use = (n, x, y, c, clip) => `<use href="#${sid(n)}" transform="translate(${x} ${y})" class="dwf${c % 5}"${clip ? ` clip-path="url(#k-${sid(clip)})"` : ""}/>`;
+  return `<span class="hi hic" lang="hi"><span class="dw-sr">${esc(form)}</span>${e.t.map((t, i) => `<svg class="dw" viewBox="${t.vb[0]} -980 ${t.vb[1]} 1400" style="width:${(t.vb[1] / 1000).toFixed(3)}em" aria-hidden="true"><g transform="scale(1,-1)">${t.p.map(([n, x, y, c, plain, c2]) => use(n, x, y, c) + (plain ? use(plain, x, y, c2, n) : "")).join("")}</g></svg>${e.s && e.s[i] ? esc(e.s[i]) : ""}`).join("")}</span>`;
 }
 function soundsHTML(it){
   if (!SND) return "";
@@ -570,7 +631,7 @@ function check(){
 }
 function finish(ok, chosen){
   const it = run.items[run.i]; run.done = true;
-  const why = ok ? "" : it.t === "match" ? `${run.m.errs} wrong ${run.m.errs === 1 ? "try" : "tries"} this round.` : explain(it, chosen);
+  const why = it.t === "match" ? (ok ? "" : `${run.m.errs} wrong ${run.m.errs === 1 ? "try" : "tries"} this round.`) : ok ? rightWhy(it) : explain(it, chosen);
   if (ok) run.right++; else run.wrong.push({it, chosen, why});
   const s = ust(it._u), sk = s.skills[it.skill] || (s.skills[it.skill] = {c:0, n:0}); sk.n++; if (ok) sk.c++;
   record(it, ok);
@@ -579,10 +640,10 @@ function finish(ok, chosen){
   foot.hidden = false; foot.className = "foot " + (ok ? "good" : "bad");
   fb.innerHTML = `<strong>${ok ? "Correct" : "Not quite"}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}`;
   const al = alignFor(it), snd = it.t !== "match" ? soundsHTML(it) : "";
-  if (it.t !== "match" && (al || !ok || snd)){
+  if (it.t !== "match" && (al || why.length || !ok || snd)){
     const d = document.createElement("div"); d.className = "detail";
     const wl = it.kind === "vocab" && wpKnown(it.word) ? `<button class="wmore" data-wp="${esc(it.word)}">Open the word page for <span class="hi" lang="hi">${esc(it.word)}</span> ›</button>` : "";
-    d.innerHTML = `${!ok && why ? `<h3>Why</h3><p>${esc(why)}</p>` : ""}${al ? `<h3>Word by word</h3>${al}${WX ? `<p class="note">Tap a word to open its page.</p>` : ""}` : ""}${wl}${snd}${!ok ? askHTML() : ""}`;
+    d.innerHTML = `${why.length ? `<h3>Why</h3>${whyHTML(why)}` : ""}${al ? `<h3>Word by word</h3>${al}${WX ? `<p class="note">Tap a word to open its page.</p>` : ""}` : ""}${wl}${snd}${!ok ? askHTML() : ""}`;
     if (d.innerHTML){ root.appendChild(d); wireAsk(d, it, chosen); }
   }
   footbtns.innerHTML = `<button class="go" id="go">${run.i + 1 === run.items.length ? "See results" : "Continue"}</button>`;
@@ -606,14 +667,14 @@ function results(){
     const mine = it.t === "tiles" ? chosen.join(" ") : chosen, right = it.t === "tiles" ? it.ans.join(" ") : it.a;
     return `<li><span>${esc(it.t === "tiles" ? plainEn(it.en) : it.q)}${it.hi ? ` ${hiHTML(it.hi)}` : ""}${it.reveal ? ` ${hiHTML(it.reveal)}` : ""}</span>
       <div class="cmp"><span class="yours"><b>You chose</b>${show1(mine)}</span><span class="right"><b>Right answer</b>${showLink(right)}</span></div>
-      ${why ? `<span>${esc(why)}</span>` : ""}${askHTML()}</li>`;
+      ${whyHTML(why)}${askHTML()}</li>`;
   };
   root.innerHTML = `
   <h2>${esc(l.title)}</h2>
   <div class="result"><div class="pct">${pct}%</div><div>${run.right} of ${n} correct. ${verdict}</div>${weak ? `<div class="note">Missed by area: ${esc(weak)}</div>` : ""}</div>
   <div class="row">${run.wrong.some(w => !w.it.nosave) ? `<button class="go" id="again">Retry the ones I missed</button>` : ""}<button class="go alt" id="back">${u ? "Back to lessons" : "Back to units"}</button></div>
   ${run.wrong.length ? `<h2>Review</h2><ul class="missed">${run.wrong.map(row).join("")}</ul>` : ""}`;
-  root.querySelectorAll(".missed li").forEach((li, i) => wireAsk(li, run.wrong[i].it, run.wrong[i].chosen));
+  root.querySelectorAll(".missed > li").forEach((li, i) => wireAsk(li, run.wrong[i].it, run.wrong[i].chosen));
   document.getElementById("back").onclick = leave;
   const again = document.getElementById("again");
   if (again) again.onclick = () => begin({id:"retry", title:"Retry"}, shuffle(run.wrong.map(w => w.it).filter(it => !it.nosave)), u);

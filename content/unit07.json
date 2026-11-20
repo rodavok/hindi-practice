@@ -1667,7 +1667,8 @@
        "करती",
        "थी"
       ]
-     ]
+     ],
+     "why": "The past imperfective is the participle + था, थी, थे or थीं. Sita is one woman spoken of plainly, so the verb is करती थी."
     },
     {
      "id": "tl:1",
@@ -1690,7 +1691,8 @@
        "नया",
        "नया is masculine. मेज़ is feminine."
       ]
-     ]
+     ],
+     "why": "With चाहिए the person who needs takes को, and the thing needed is the subject. चाहिए थी agrees with मेज़, which is feminine."
     },
     {
      "id": "tl:2",
@@ -1721,7 +1723,8 @@
        "बैठा",
        "है"
       ]
-     ]
+     ],
+     "why": "As a pronoun, कोई “someone” is used for people. कोई takes a singular verb: बैठा है."
     },
     {
      "id": "tl:3",
@@ -1744,7 +1747,8 @@
        "ज़रूरी",
        "ज़रूरी is the adjective “necessary”. “Need” is the noun ज़रूरत."
       ]
-     ]
+     ],
+     "why": "X को Y की ज़रूरत है means “X needs Y”. ज़रूरत is a feminine noun, so the thing needed is linked by की."
     },
     {
      "id": "tl:4",
@@ -1766,7 +1770,8 @@
        "जाते",
        "जाते is masculine. बेटियाँ is feminine."
       ]
-     ]
+     ],
+     "why": "The aggregative चारों means “all four”. बेटियाँ is feminine plural, so the verb is जाती हैं."
     },
     {
      "id": "tl:5",
@@ -1789,7 +1794,8 @@
        "थी is feminine. A respected teacher takes the masculine plural थे."
       ]
      ],
-     "order": "मेरे अध्यापक पहले मुसलमान थे would mean “My teacher was formerly a Muslim”, with पहले as the adverb “before”. As “first”, पहले goes before the noun."
+     "order": "मेरे अध्यापक पहले मुसलमान थे would mean “My teacher was formerly a Muslim”, with पहले as the adverb “before”. As “first”, पहले goes before the noun.",
+     "why": "Ordinals agree like -ā adjectives, and पहला “first” goes before the noun. A respected teacher takes the masculine plural: मेरे पहले अध्यापक … थे."
     },
     {
      "id": "tl:6",
@@ -1824,7 +1830,8 @@
        "होती",
        "है"
       ]
-     ]
+     ],
+     "why": "The shop itself closes and nothing is acted on, so the intransitive बंद होना is used. दुकान is feminine: होती है."
     },
     {
      "id": "tl:7",
@@ -1855,7 +1862,8 @@
        "उठते",
        "थे"
       ]
-     ]
+     ],
+     "why": "In the past imperfective both the participle and the auxiliary agree with the subject. बच्चे is masculine plural, so the verb is उठते थे."
     },
     {
      "id": "tl:8",
@@ -1877,7 +1885,8 @@
        "कई",
        "कई means “several” and goes before a plural noun. Before an adjective, “a bit” is कुछ."
       ]
-     ]
+     ],
+     "why": "कुछ before an adjective means “rather, a bit”. बड़े agrees with जूते, which is masculine plural."
     },
     {
      "id": "tl:9",
@@ -1899,7 +1908,8 @@
        "का",
        "The person who needs takes को, not का, so it is सीता को."
       ]
-     ]
+     ],
+     "why": "With चाहिए the person who needs takes को. साड़ी is the subject and is feminine, so the adjective is नई."
     },
     {
      "id": "tl:10",
@@ -1934,7 +1944,8 @@
        "रहते",
        "हैं"
       ]
-     ]
+     ],
+     "why": "लाखों is the aggregative “lakhs of”. लोग is masculine plural, so the verb is रहते हैं."
     },
     {
      "id": "tl:11",
@@ -1956,7 +1967,8 @@
        "थे",
        "The verb agrees with गुजराती, which is singular: थी."
       ]
-     ]
+     ],
+     "why": "With X को (language) आना the verb agrees with the language, not with the person. गुजराती is feminine singular, so the verb is आती थी."
     }
    ]
   },
@@ -1982,7 +1994,8 @@
        "I am very frightened at night.",
        "थी puts it in the past, and बचपन में means “in childhood”."
       ]
-     ]
+     ],
+     "why": "The past imperfective, participle + था, थी, थे or थीं, tells of a past habit: “used to …”. बचपन में means “in childhood”."
     },
     {
      "id": "mn:1",
@@ -2000,7 +2013,8 @@
        "Everyone is at home in the evening.",
        "“Everyone” would be हर कोई."
       ]
-     ]
+     ],
+     "why": "कोई न कोई means “someone or other”. हमेशा means “always”."
     },
     {
      "id": "mn:2",
@@ -2018,7 +2032,8 @@
        "Some weather is cold today.",
        "कुछ before an adjective is an adverb: “rather”."
       ]
-     ]
+     ],
+     "why": "कुछ before an adjective is an adverb meaning “rather, somewhat”."
     },
     {
      "id": "mn:3",
@@ -2036,7 +2051,8 @@
        "Someone else needed it.",
        "“Someone else” would be कोई और. उसे is the person who needed."
       ]
-     ]
+     ],
+     "why": "कुछ और means “something else, some more”. चाहिए था is the past of चाहिए, and उसे is the person who needed."
     },
     {
      "id": "mn:4",
@@ -2054,7 +2070,8 @@
        "Some student was sitting at the station for five hours.",
        "कोई before a number means “about”, and बैठे थे is plural."
       ]
-     ]
+     ],
+     "why": "Before a number, कोई means “about”. बैठे थे “were sitting” is plural, agreeing with the five students."
     },
     {
      "id": "mn:5",
@@ -2072,7 +2089,8 @@
        "All three of my sisters are doctors.",
        "“All three” would be the aggregative तीनों."
       ]
-     ]
+     ],
+     "why": "तीसरी is the ordinal “third”, agreeing with बहिन, which is feminine. The aggregative “all three” would be तीनों."
     },
     {
      "id": "mn:6",
@@ -2090,7 +2108,8 @@
        "Thousands of letters come to the office.",
        "थीं puts it in the past: “used to come”."
       ]
-     ]
+     ],
+     "why": "हज़ारों is the aggregative “thousands of”. आती थीं is the past imperfective, “used to come”, agreeing with चिट्ठियाँ, which is feminine plural."
     },
     {
      "id": "mn:7",
@@ -2108,7 +2127,8 @@
        "My brother needs new shoes.",
        "थे puts it in the past: “needed”."
       ]
-     ]
+     ],
+     "why": "चाहिए means “is needed”, and the person who needs takes को. चाहिए थे is past and agrees with जूते, which is masculine plural."
     }
    ]
   },

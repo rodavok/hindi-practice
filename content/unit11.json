@@ -1568,7 +1568,8 @@
        "राज",
        "सोया"
       ]
-     ]
+     ],
+     "why": "Intransitive verbs such as सोना take no ने in the perfective and agree with the subject. सोया agrees with राज, masculine singular."
     },
     {
      "id": "tl:1",
@@ -1590,7 +1591,8 @@
        "आईं",
        "आईं is plural. Sita is one person, and before है the participle has no nasal."
       ]
-     ]
+     ],
+     "why": "Perfective + है means “has …”. आई agrees with सीता, feminine singular."
     },
     {
      "id": "tl:2",
@@ -1621,7 +1623,8 @@
        "कहानी",
        "पढ़ी"
       ]
-     ]
+     ],
+     "why": "पढ़ना is transitive, so in the perfective the doer takes ने, and मैं becomes मैंने. With ने the verb agrees with the object कहानी, feminine singular."
     },
     {
      "id": "tl:3",
@@ -1642,7 +1645,8 @@
        "मेहमान",
        "मेहमान ने would be one guest. “The guests” before ने is oblique plural: मेहमानों."
       ]
-     ]
+     ],
+     "why": "Before ने a plural noun is oblique, as in मेहमानों ने. With ने the verb agrees with the object कॉफ़ी, feminine singular."
     },
     {
      "id": "tl:4",
@@ -1663,7 +1667,8 @@
        "हम",
        "देखना is transitive: in the perfective हम takes ने, हमने."
       ]
-     ]
+     ],
+     "why": "देखना is transitive, so in the perfective हम takes ने, हमने. When the object takes को, the verb with ने is masculine singular."
     },
     {
      "id": "tl:5",
@@ -1692,7 +1697,8 @@
        "किसने",
        "तोड़ा"
       ]
-     ]
+     ],
+     "why": "Before ने, कौन becomes किस, giving किसने “who”. With ने the verb agrees with the object गिलास, masculine singular."
     },
     {
      "id": "tl:6",
@@ -1715,7 +1721,8 @@
        "वेने",
        "Not a word: before ने, वे becomes उन्होंने."
       ]
-     ]
+     ],
+     "why": "With ने both the participle and the auxiliary agree with the object घर, masculine singular. करना has an irregular participle, किया."
     },
     {
      "id": "tl:7",
@@ -1736,7 +1743,8 @@
        "लाआ",
        "Not a word: after a vowel stem the masculine singular inserts -y- — लाया."
       ]
-     ]
+     ],
+     "why": "लाना never takes ने and agrees with its subject, like आना. The stem of लाना ends in a vowel, so the masculine singular inserts -y-, लाया."
     },
     {
      "id": "tl:8",
@@ -1757,7 +1765,8 @@
        "गई",
        "गई is feminine. Mohan is a man."
       ]
-     ]
+     ],
+     "why": "Perfective + होगा means “must have …”. Both गया and होगा agree with मोहन, masculine singular."
     },
     {
      "id": "tl:9",
@@ -1779,7 +1788,8 @@
        "आई",
        "आई is feminine. आना agrees with मज़ा, masculine."
       ]
-     ]
+     ],
+     "why": "In मज़ा आना the person takes को and आना agrees with मज़ा, masculine singular. Before को, बच्चे becomes the oblique बच्चों."
     },
     {
      "id": "tl:10",
@@ -1801,7 +1811,8 @@
        "खोलीं",
        "खोलीं is plural. दुकान is singular."
       ]
-     ]
+     ],
+     "why": "With ने the verb agrees with the object दुकान, feminine singular. Perfective + है means “has …”."
     },
     {
      "id": "tl:11",
@@ -1824,7 +1835,8 @@
        "देया",
        "Not a word: देना is irregular. Its participle is दिया, दिए, दी, दीं."
       ]
-     ]
+     ],
+     "why": "With ने the verb agrees with the direct object किताब, feminine singular. देना has an irregular participle, दिया, दिए, दी, दीं."
     },
     {
      "id": "tl:12",
@@ -1846,7 +1858,8 @@
        "मिला",
        "मिला is singular. आप takes the plural: मिले."
       ]
-     ]
+     ],
+     "why": "मिलना is intransitive, so there is no ने and the verb agrees with the subject. X से मिलना means “to meet X”. आप takes the masculine plural, मिले."
     }
    ]
   },
@@ -1872,7 +1885,8 @@
        "Raj had gone there.",
        "“Had gone” would be गया था. होगा makes it “must have”."
       ]
-     ]
+     ],
+     "why": "Perfective + होगा means “must have …”, as in गया होगा “must have gone”."
     },
     {
      "id": "mn:1",
@@ -1890,7 +1904,8 @@
        "Someone used to put fruit on the table.",
        "That would be the imperfective: रखता था."
       ]
-     ]
+     ],
+     "why": "Perfective + था means “had …”, as in रखे थे “had put”. With ने the verb agrees with the object फल, masculine plural here."
     },
     {
      "id": "mn:2",
@@ -1908,7 +1923,8 @@
        "Mohan borrowed some money from his son.",
        "Borrowing would be उधार लेना with से. दिए is “gave”."
       ]
-     ]
+     ],
+     "why": "In the perfective the doer of a transitive verb takes ने, here मोहन ने. को marks the one who receives, here बेटे को."
     },
     {
      "id": "mn:3",
@@ -1926,7 +1942,8 @@
        "They don't see me.",
        "That would be the imperfective, देखते. देखा is perfective."
       ]
-     ]
+     ],
+     "why": "उन्होंने is the form वे takes before ने, which marks the doer. नहीं before the verb makes it negative, नहीं देखा “didn't see”."
     },
     {
      "id": "mn:4",
@@ -1944,7 +1961,8 @@
        "Sita may see this film.",
        "That would be the plain subjunctive, देखे. देखी हो is “may have seen”."
       ]
-     ]
+     ],
+     "why": "Perfective + हो means “may have …”, as in देखी हो “may have seen”. With ने the participle agrees with फ़िल्म, feminine."
     },
     {
      "id": "mn:5",
@@ -1962,7 +1980,8 @@
        "Grandpa came late to the film.",
        "आई goes with नींद — नींद आना “to feel sleepy”."
       ]
-     ]
+     ],
+     "why": "In नींद आना the person takes को and आना agrees with नींद, feminine, so नींद आई means “felt sleepy”."
     },
     {
      "id": "mn:6",
@@ -1980,7 +1999,8 @@
        "The gardener forgave me.",
        "“To forgive” is माफ़ करना. माफ़ी माँगना is “to apologize”."
       ]
-     ]
+     ],
+     "why": "माफ़ी माँगना means “to apologize”, with से for the person apologized to. माली ने marks the gardener as the doer."
     }
    ]
   },

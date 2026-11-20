@@ -571,7 +571,8 @@
        "रखना",
        "रखना means “to put, keep”."
       ]
-     ]
+     ],
+     "why": "लाना means “to bring”. The तुम command of लाना is लाओ."
     },
     {
      "id": "inf:4",
@@ -587,7 +588,8 @@
        "बताना",
        "बताना means “to tell”."
       ]
-     ]
+     ],
+     "why": "बुलाना means “to call, invite”. The तुम command of बुलाना is बुलाओ."
     },
     {
      "id": "inf:5",
@@ -1597,7 +1599,8 @@
        "बग़ीचा",
        "बग़ीचा is direct. Before में it is oblique: बग़ीचे."
       ]
-     ]
+     ],
+     "why": "आप takes stem + -ie, so बैठना gives बैठिए. Before में the noun is oblique, so बग़ीचा becomes बग़ीचे."
     },
     {
      "id": "tl:1",
@@ -1628,7 +1631,8 @@
        "को",
        "दो"
       ]
-     ]
+     ],
+     "why": "With देना the person given to takes को. तुम takes the irregular command दो."
     },
     {
      "id": "tl:2",
@@ -1650,7 +1654,8 @@
        "नहीं",
        "The book makes commands negative with न or मत, not नहीं."
       ]
-     ]
+     ],
+     "why": "तू takes the bare stem, so लेना gives ले. मत before the verb makes a forceful negative command."
     },
     {
      "id": "tl:3",
@@ -1672,7 +1677,8 @@
        "के",
        "के is plural or oblique. बहिन is feminine singular."
       ]
-     ]
+     ],
+     "why": "The owner comes first, then का, की or के. की agrees with बहिन, which is feminine singular."
     },
     {
      "id": "tl:4",
@@ -1695,7 +1701,8 @@
        "का",
        "कुत्ते is plural, so का becomes के."
       ]
-     ]
+     ],
+     "why": "The owner is oblique before का, so “those boys” becomes उन लड़कों. के agrees with कुत्ते, which is masculine plural."
     },
     {
      "id": "tl:5",
@@ -1726,7 +1733,8 @@
        "मुझे",
        "दीजिए"
       ]
-     ]
+     ],
+     "why": "मुझे is the short form of मुझ को, “to me”. आप takes the irregular command दीजिए."
     },
     {
      "id": "tl:6",
@@ -1752,7 +1760,8 @@
        "कौन asks “who?”. “Where” is कहाँ."
       ]
      ],
-     "order": "After कि the question keeps its own order: दूध कहाँ है ?"
+     "order": "After कि the question keeps its own order: दूध कहाँ है ?",
+     "why": "With पूछना the person asked takes से. After कि the question keeps its own order, दूध कहाँ है."
     },
     {
      "id": "tl:7",
@@ -1773,7 +1782,8 @@
        "जगाइए",
        "जगाइए is the आप command. तुम takes जगाओ."
       ]
-     ]
+     ],
+     "why": "A person as direct object nearly always takes को, and the plural before it is oblique, बच्चों. तुम takes stem + -o, so जगाना gives जगाओ."
     },
     {
      "id": "tl:8",
@@ -1802,7 +1812,8 @@
        "किसका",
        "है"
       ]
-     ]
+     ],
+     "why": "“Whose” is किसका, from किस plus का. किसका agrees with थैला, which is masculine singular."
     },
     {
      "id": "tl:9",
@@ -1827,7 +1838,8 @@
        "हैं",
        "चाय is singular, so the verb is है."
       ]
-     ]
+     ],
+     "why": "With बताना the person told takes को. कि introduces what is told, चाय तैयार है."
     },
     {
      "id": "tl:10",
@@ -1849,7 +1861,8 @@
        "काली",
        "काली is feminine. कुत्ता is masculine."
       ]
-     ]
+     ],
+     "why": "का and काला both agree with कुत्ता, which is masculine singular. The owner, ऋषि, comes first."
     }
    ]
   },
@@ -1875,7 +1888,8 @@
        "We really like coffee.",
        "उन्हें is उन को, “to them”. “We” would be हमें."
       ]
-     ]
+     ],
+     "why": "उन्हें is the short form of उन को. With पसंद the person takes को and the thing liked, कॉफ़ी, is the subject."
     },
     {
      "id": "mn:1",
@@ -1893,7 +1907,8 @@
        "Raj, don't come here.",
        "There is no मत or न, so the command is positive."
       ]
-     ]
+     ],
+     "why": "आओ is the तुम command of आना. ज़रा means “just, a little”."
     },
     {
      "id": "mn:2",
@@ -1911,7 +1926,8 @@
        "Please tell the servant that he is ill.",
        "उसे is the person told. नौकर is the one who is ill."
       ]
-     ]
+     ],
+     "why": "With बताना the person told takes को, and उसे is the short form of उस को. कि introduces what is told."
     },
     {
      "id": "mn:3",
@@ -1929,7 +1945,8 @@
        "Brother, don't feed the dog.",
        "There is no मत or न, so the command is positive."
       ]
-     ]
+     ],
+     "why": "खिलाना means “to feed, give to eat”, and खिलाओ is its तुम command. The one fed takes को."
     },
     {
      "id": "mn:4",
@@ -1947,7 +1964,8 @@
        "Please eat these fruits in the kitchen.",
        "“Eat” would be खाइए. रखिए is “please put”."
       ]
-     ]
+     ],
+     "why": "रखिए is the आप command of रखना, “to put, keep”. रसोईघर में means “in the kitchen”."
     },
     {
      "id": "mn:5",
@@ -1965,7 +1983,8 @@
        "Who is outside?",
        "That would be बाहर कौन है ? किसका asks about the owner."
       ]
-     ]
+     ],
+     "why": "किसका means “whose” and agrees with the thing owned, कुत्ता, which is masculine singular."
     },
     {
      "id": "mn:6",
@@ -1983,7 +2002,8 @@
        "Is this your kurta?",
        "That would be क्या यह आपका कुरता है ?"
       ]
-     ]
+     ],
+     "why": "कौनसा means “which” and agrees like an -ā adjective, here with कुरता, which is masculine singular."
     },
     {
      "id": "mn:7",
@@ -2001,7 +2021,8 @@
        "Come early this morning.",
        "कल means “yesterday” or “tomorrow”. A command can only look ahead, so it is “tomorrow”."
       ]
-     ]
+     ],
+     "why": "The infinitive आना is used here as a command, mostly in तुम contexts and often for something later. कल with a command means “tomorrow”."
     }
    ]
   },

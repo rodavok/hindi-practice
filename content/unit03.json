@@ -1428,7 +1428,8 @@
        "है is singular, but कपड़े is plural."
       ]
      ],
-     "order": "For “there is/are …”, the place comes first and the thing after it: अलमारी में कपड़े हैं."
+     "order": "For “there is/are …”, the place comes first and the thing after it: अलमारी में कपड़े हैं.",
+     "why": "For “there is” or “there are”, the place phrase comes first and the thing after it. कपड़े is plural, so the verb is हैं."
     },
     {
      "id": "tl:1",
@@ -1450,7 +1451,8 @@
        "कपड़ा is singular, but the English says clothes."
       ]
      ],
-     "order": "To say where known things are (“the clothes”), they come first and the place follows. Place-first would mean “there are clothes…”."
+     "order": "To say where known things are (“the clothes”), they come first and the place follows. Place-first would mean “there are clothes…”.",
+     "why": "To say where known things are, they come first and the place phrase follows. अलमारी looks the same before में, because feminine nouns do not change in the oblique singular."
     },
     {
      "id": "tl:2",
@@ -1471,7 +1473,8 @@
        "हो",
        "हो goes with the subject तुम. The subject here is कमरा."
       ]
-     ]
+     ],
+     "why": "The possessive agrees with the thing possessed, so masculine singular कमरा takes तुम्हारा. The subject is कमरा, so the verb is है."
     },
     {
      "id": "tl:3",
@@ -1494,7 +1497,8 @@
        "कमरा",
        "कमरा is direct. Before में it is oblique: कमरे."
       ]
-     ]
+     ],
+     "why": "यह becomes इस before a noun with a postposition. कमरा is masculine and ends in -ā, so before में it becomes कमरे."
     },
     {
      "id": "tl:4",
@@ -1516,7 +1520,8 @@
        "हैं",
        "हैं is plural or honorific. Kamala spoken of plainly takes है."
       ]
-     ]
+     ],
+     "why": "रसोईघर is masculine and oblique before में, so the -ā adjective takes -e: छोटे. One person spoken of plainly, like कमला, takes है."
     },
     {
      "id": "tl:5",
@@ -1538,7 +1543,8 @@
        "में",
        "में means “in”. “From” is से."
       ]
-     ]
+     ],
+     "why": "पत्नी is feminine, so the possessive is मेरी. “From” is से, placed after लंदन."
     },
     {
      "id": "tl:6",
@@ -1560,7 +1566,8 @@
        "दराज़ें",
        "दराज़ें is the direct plural. Before में the oblique plural is needed."
       ]
-     ]
+     ],
+     "why": "वे becomes उन in the oblique. Every noun takes -õ in the oblique plural, so before में the noun is दराज़ों."
     },
     {
      "id": "tl:7",
@@ -1582,7 +1589,8 @@
        "से",
        "से means “from”. “At home” is घर पर."
       ]
-     ]
+     ],
+     "why": "दादी जी is spoken of with respect, so the verb is the plural हैं. घर पर means “at home”."
     },
     {
      "id": "tl:8",
@@ -1605,7 +1613,8 @@
        "बहुत-सारे",
        "बहुत-सारा agrees with किताबें, which is feminine."
       ]
-     ]
+     ],
+     "why": "मेज़ is feminine, and before पर its plural takes -õ: मेज़ों. बहुत-सारा agrees with the feminine noun किताबें, so it takes -ī: बहुत-सारी."
     },
     {
      "id": "tl:9",
@@ -1629,7 +1638,8 @@
        "पर",
        "पर means “on” a surface, or “at” a place or time (घर पर “at home”, समय पर “on time”). “As far as” is तक."
       ]
-     ]
+     ],
+     "why": "से means “from” and तक means “up to, as far as”, each placed after its word: यहाँ से, दिल्ली तक. क्या at the start marks a yes/no question."
     },
     {
      "id": "tl:10",
@@ -1651,7 +1661,8 @@
        "गाड़ियों",
        "गाड़ियों is the oblique plural, “cars”."
       ]
-     ]
+     ],
+     "why": "वह becomes उस before a noun with a postposition. कौन asks “who?”, about a person."
     },
     {
      "id": "tl:11",
@@ -1684,7 +1695,8 @@
        "में",
        "हैं"
       ]
-     ]
+     ],
+     "why": "पिता जी is spoken of with respect, so the verb is the plural हैं. बग़ीचा is masculine and ends in -ā, so before में it becomes बग़ीचे."
     }
    ]
   },
@@ -1710,7 +1722,8 @@
        "There are two birds at the window.",
        "एक means “one”. Two would be दो चिड़ियाँ."
       ]
-     ]
+     ],
+     "why": "With the place phrase first, the sentence means “there is …”. एक means “one” or “a”."
     },
     {
      "id": "mn:1",
@@ -1728,7 +1741,8 @@
        "Where is the bird?",
        "There is no कहाँ and no question mark. This is the answer to that question."
       ]
-     ]
+     ],
+     "why": "With the thing first and the place phrase after, the sentence says where that known thing is."
     },
     {
      "id": "mn:2",
@@ -1746,7 +1760,8 @@
        "Those people are from here.",
        "That would be वे लोग यहाँ से हैं. Here से follows सुबह, “since the morning”."
       ]
-     ]
+     ],
+     "why": "से after a time word means “since”, so सुबह से is “since the morning”. English says “have been” here, where Hindi uses the present हैं."
     },
     {
      "id": "mn:3",
@@ -1764,7 +1779,8 @@
        "My sister is in London and my brother is in India.",
        "भाई (brother) goes with लंदन, बहिन (sister) with भारत."
       ]
-     ]
+     ],
+     "why": "मेरा agrees with masculine भाई and मेरी with feminine बहिन. में after a place means “in”."
     },
     {
      "id": "mn:4",
@@ -1782,7 +1798,8 @@
        "All the furniture in this house is new.",
        "उस means “that”, and पुराना means “old”."
       ]
-     ]
+     ],
+     "why": "उस is the oblique singular of वह, used before घर में. पुराना agrees with सामान, which is masculine singular."
     },
     {
      "id": "mn:5",
@@ -1800,7 +1817,8 @@
        "Who are you angry with?",
        "There is no नाराज़ here. किस शहर means “which city”."
       ]
-     ]
+     ],
+     "why": "किस is the oblique form of क्या and कौन, so किस शहर से means “from which city”. से after a place means “from”."
     },
     {
      "id": "mn:6",
@@ -1818,7 +1836,8 @@
        "This village is very beautiful in the morning.",
        "“Morning” is सुबह. रात means “night”."
       ]
-     ]
+     ],
+     "why": "रात को is the set phrase for “at night”. यह गाँव means “this village”."
     },
     {
      "id": "mn:7",
@@ -1836,7 +1855,8 @@
        "Well, perhaps he is happy today.",
        "बीमार means “ill”. “Happy” is ख़ुश."
       ]
-     ]
+     ],
+     "why": "शायद means “perhaps”. ख़ैर at the start means “well” or “anyway”."
     }
    ]
   },

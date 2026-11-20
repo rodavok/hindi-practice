@@ -1529,7 +1529,8 @@
        "बंद",
        "थी"
       ]
-     ]
+     ],
+     "why": "दुकान is feminine singular, so “was” is थी."
     },
     {
      "id": "tl:1",
@@ -1552,7 +1553,8 @@
        "को means “to”. “Than” is से."
       ]
      ],
-     "order": "The one compared against comes just before से — सीता मोहन से होशियार है means Sita is cleverer than Mohan."
+     "order": "The one compared against comes just before से — सीता मोहन से होशियार है means Sita is cleverer than Mohan.",
+     "why": "“Than” is से, placed after the one compared against, and the adjective and है follow it."
     },
     {
      "id": "tl:2",
@@ -1574,7 +1576,8 @@
        "हैं",
        "The verb agrees with ज़ुकाम, masculine singular."
       ]
-     ]
+     ],
+     "why": "With को the person is oblique, so the possessive before पड़ोसी is मेरे. The thing, ज़ुकाम, is the subject, and है agrees with it."
     },
     {
      "id": "tl:3",
@@ -1597,7 +1600,8 @@
        "दोस्तों",
        "दोस्तों is the oblique plural, “friends”. The English says one friend."
       ]
-     ]
+     ],
+     "why": "With पसंद the thing liked is the subject, so the verb agrees with समोसे, which is masculine plural. The person takes को, and the possessive before दोस्त is oblique, मेरे."
     },
     {
      "id": "tl:4",
@@ -1619,7 +1623,8 @@
        "है",
        "है is singular, but समोसे is plural."
       ]
-     ]
+     ],
+     "why": "Calling out to people uses the vocative, and the plural vocative बच्चो has no nasal. समोसे is masculine plural, so the verb is हैं."
     },
     {
      "id": "tl:5",
@@ -1642,7 +1647,8 @@
        "में",
        "में means “in”. The superlative is सब से."
       ]
-     ]
+     ],
+     "why": "The superlative is सब से before the adjective. पुराना agrees with महल, which is masculine singular."
     },
     {
      "id": "tl:6",
@@ -1669,7 +1675,8 @@
        "कौन asks “who?”. “Where” is कहाँ."
       ]
      ],
-     "order": "After कि the core question keeps its own order: गोलियाँ कहाँ हैं ?"
+     "order": "After कि the core question keeps its own order: गोलियाँ कहाँ हैं ?",
+     "why": "The person who knows takes को, as in पिंकी को मालूम है. After कि the inner question keeps its own order, and हैं agrees with the plural गोलियाँ."
     },
     {
      "id": "tl:7",
@@ -1702,7 +1709,8 @@
        "में",
        "थे"
       ]
-     ]
+     ],
+     "why": "Respected people take the plural in the past as in the present, so प्रकाश जी takes थे. The verb comes last, after बाज़ार में."
     },
     {
      "id": "tl:8",
@@ -1724,7 +1732,8 @@
        "थे",
        "थे is masculine. लड़की is feminine."
       ]
-     ]
+     ],
+     "why": "लड़कियाँ is feminine plural, so “were” is थीं."
     },
     {
      "id": "tl:9",
@@ -1747,7 +1756,8 @@
        "बड़ा",
        "बड़ा is masculine. The adjective agrees with the subject, Pinki."
       ]
-     ]
+     ],
+     "why": "The adjective agrees with the subject, पिंकी, so it is the feminine बड़ी. तुम does not change before से."
     },
     {
      "id": "tl:10",
@@ -1772,7 +1782,8 @@
        "कमरों",
        "कमरों is the oblique plural, “rooms”. The English compares with one room."
       ]
-     ]
+     ],
+     "why": "Before से both words are oblique, so वह कमरा becomes उस कमरे. कम before an adjective means “less”."
     }
    ]
   },
@@ -1798,7 +1809,8 @@
        "My friend is very clever, like me.",
        "मुझ से ज़्यादा means “more than me”."
       ]
-     ]
+     ],
+     "why": "In a comparison the one compared against is followed by से. मुझ से ज़्यादा होशियार means “cleverer than me”."
     },
     {
      "id": "mn:1",
@@ -1816,7 +1828,8 @@
        "It was very hot outside.",
        "ठंडा means “cold”. “Hot” is गरम."
       ]
-     ]
+     ],
+     "why": "था means “was” and is masculine singular. बाहर means “outside”."
     },
     {
      "id": "mn:2",
@@ -1834,7 +1847,8 @@
        "Several of my friends were in Varanasi before.",
        "रिश्तेदार means “relative”. “Friend” is दोस्त."
       ]
-     ]
+     ],
+     "why": "पहले means “before”, and थे puts the sentence in the past. मेरे कई रिश्तेदार थे means “I had several relatives”."
     },
     {
      "id": "mn:3",
@@ -1852,7 +1866,8 @@
        "Sita had a cold yesterday, but today she is fine.",
        "बुख़ार is “fever”. “A cold” is ज़ुकाम."
       ]
-     ]
+     ],
+     "why": "In a को construction the thing is the subject, so था agrees with बुख़ार, which is masculine singular. कल with a past verb means “yesterday”."
     },
     {
      "id": "mn:4",
@@ -1870,7 +1885,8 @@
        "Oh friend, all the markets are cheap!",
        "दोस्तो is plural, and यह बाज़ार is one market. सब से सस्ता means “cheapest of all”."
       ]
-     ]
+     ],
+     "why": "सब से before an adjective makes the superlative, so सब से सस्ता is “the cheapest”. दोस्तो is the plural vocative, used for calling out."
     },
     {
      "id": "mn:5",
@@ -1888,7 +1904,8 @@
        "Don't you know this food?",
        "मालूम means “known”. पसंद means “liked”."
       ]
-     ]
+     ],
+     "why": "With पसंद the person takes को and the thing liked is the subject. नहीं before the verb makes the question negative."
     },
     {
      "id": "mn:6",
@@ -1906,7 +1923,8 @@
        "This mountain is a hundred years old.",
        "महल is “palace”. “Mountain” is पहाड़."
       ]
-     ]
+     ],
+     "why": "सौ साल पुराना means “a hundred years old”. पुराना agrees with महल, which is masculine singular."
     },
     {
      "id": "mn:7",
@@ -1924,7 +1942,8 @@
        "Do you know why the shop was closed yesterday?",
        "There is no क्यों “why” here. कि just means “that”."
       ]
-     ]
+     ],
+     "why": "कि means “that” and joins the two parts of the sentence. थी agrees with दुकान, which is feminine, and the past tense makes कल “yesterday”."
     }
    ]
   },

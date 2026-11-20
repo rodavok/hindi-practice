@@ -42,6 +42,7 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 - `say`: the full Hindi sentence, read aloud after answering and used for the word-by-word panel.
 - `en`: English with alignment marks for `say`. `word[i]` ties a word to Hindi word `i` (0-based, punctuation not counted), `{two words}[i]` ties a phrase, `word[i+j]` ties one English word to two Hindi words. Every Hindi word in `say` must be aligned or glossed.
 - `a`: right answer. `wrong`: `[choice, explanation]` pairs, at least two. The explanation is shown when that choice is picked, followed by `why` (unless already contained in it).
+- `why` (required on every fixed item, mc and tiles): the rule that makes the right answer right. Shown alone after a right answer and after the wrong-choice explanation otherwise. The app shows each sentence as its own bullet, so every sentence must stand alone and end with a full stop (a short English lead-in such as “Not a word.” stays with the next sentence). Write “masculine”/“feminine” in full: the app colours them.
 
 ### Item: tap the tiles (`"t": "tiles"`)
 
@@ -52,7 +53,7 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
   "order": "optional explanation for right words in the wrong order" }
 ```
 
-- `ans` the tiles in order; `alt` other accepted answers: other orders, or a correct shorter sentence using only some of the tiles; `wrong` the extra tiles with the explanation shown if the learner uses one. Hard level pads the bank with the unit's `distractors` forms (single words only), explained as “not a correct form here”. Never put a real word that could fit a tile sentence into `distractors`.
+- `ans` the tiles in order; `why` as for multiple choice; `alt` other accepted answers: other orders, or a correct shorter sentence using only some of the tiles; `wrong` the extra tiles with the explanation shown if the learner uses one. Hard level pads the bank with the unit's `distractors` forms (single words only), explained as “not a correct form here”. Never put a real word that could fit a tile sentence into `distractors`.
 
 ## Validator rules
 

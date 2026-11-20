@@ -1509,7 +1509,8 @@
        "लाओ",
        "लाओ goes with तुम. मैं takes लाऊँ."
       ]
-     ]
+     ],
+     "why": "An offer or a question like “shall I?” uses the subjunctive. The मैं subjunctive ends in -ū̃, like लाऊँ and बोलूँ."
     },
     {
      "id": "tl:1",
@@ -1531,7 +1532,8 @@
        "चाहिए",
        "चाहिए is a separate construction with को. With हम as subject the verb is चाहना."
       ]
-     ]
+     ],
+     "why": "When the one who wants is the one who acts, चाहना takes the direct infinitive, जाना. हम takes चाहते हैं."
     },
     {
      "id": "tl:2",
@@ -1556,7 +1558,8 @@
        "लिखे",
        "लिखे goes with तू, यह and वह. मैं takes लिखूँ."
       ]
-     ]
+     ],
+     "why": "When the wish is for someone else to act, चाहना is followed by कि and the subjunctive. The मैं subjunctive ends in -ū̃, here लिखूँ."
     },
     {
      "id": "tl:3",
@@ -1589,7 +1592,8 @@
        "मुझे",
        "बताओ"
       ]
-     ]
+     ],
+     "why": "A condition is अगर … तो, “if … then”. The तो clause can be a command, here बताओ for तुम."
     },
     {
      "id": "tl:4",
@@ -1618,7 +1622,8 @@
        "फ़ोन",
        "करें"
       ]
-     ]
+     ],
+     "why": "The आप subjunctive, ending in -ẽ, makes a polite suggestion or mild command, here फ़ोन करें."
     },
     {
      "id": "tl:5",
@@ -1653,7 +1658,8 @@
        "न",
        "आए"
       ]
-     ]
+     ],
+     "why": "संभव है कि “it is possible that” is followed by the subjunctive. The book teaches न as the negative of the subjunctive, just before the verb."
     },
     {
      "id": "tl:6",
@@ -1675,7 +1681,8 @@
        "ऊपरवाले",
        "ऊपरवाले is plural or oblique. With है the neighbour is one man: ऊपरवाला."
       ]
-     ]
+     ],
+     "why": "After an adverb such as ऊपर, वाला makes an adjective, here ऊपरवाला “upstairs”. वाला agrees like an -ā adjective, here with पड़ोसी, masculine singular."
     },
     {
      "id": "tl:7",
@@ -1696,7 +1703,8 @@
        "आनावाले",
        "Not a word: before वाला the infinitive is oblique, आने."
       ]
-     ]
+     ],
+     "why": "Oblique infinitive + वाला + होना means “about to …”. आनेवाले agrees with मेहमान, masculine plural."
     },
     {
      "id": "tl:8",
@@ -1721,7 +1729,8 @@
        "रहता",
        "रहता is the imperfective participle. “Who lives” before a noun is रहनेवाला."
       ]
-     ]
+     ],
+     "why": "Oblique infinitive + वाला before a noun means “who …s”, as in रहनेवाला आदमी “the man who lives”. Before को the whole phrase is oblique, so वाला becomes वाले."
     },
     {
      "id": "tl:9",
@@ -1758,7 +1767,8 @@
        "साथ",
        "चलूँगा"
       ]
-     ]
+     ],
+     "why": "The अगर clause may have the subjunctive, here चाहें for आप. The तो clause is usually future, here चलूँगा."
     },
     {
      "id": "tl:10",
@@ -1797,7 +1807,8 @@
        "पर",
        "पहुँचें"
       ]
-     ]
+     ],
+     "why": "Expressions of necessity such as ज़रूरी है कि are followed by the subjunctive. हम takes the -ẽ form, like आप, ये and वे."
     },
     {
      "id": "tl:12",
@@ -1818,7 +1829,8 @@
        "ले",
        "ले is singular. आप takes लें."
       ]
-     ]
+     ],
+     "why": "लेना has an irregular subjunctive, लूँ, ले, लें, following its future. आप takes लें."
     },
     {
      "id": "tl:11",
@@ -1842,7 +1854,8 @@
        "रिक्शा",
        "Before से the noun is oblique: रिक्शे से."
       ]
-     ]
+     ],
+     "why": "Between two choices in a question, कि can mean “or”. A “should we?” question uses the subjunctive, here हम जाएँ. Before से the noun रिक्शा is oblique, रिक्शे."
     }
    ]
   },
@@ -1868,7 +1881,8 @@
        "Prakash doesn't know about this.",
        "Nothing here is negative. शायद … हो is “may”."
       ]
-     ]
+     ],
+     "why": "शायद with the subjunctive expresses uncertainty, so मालूम हो means “may know”."
     },
     {
      "id": "mn:1",
@@ -1886,7 +1900,8 @@
        "You want me to meet your brother.",
        "मैं is the one who wants; तुम मिलो is the wish."
       ]
-     ]
+     ],
+     "why": "When the subject changes, चाहना is followed by कि and the subjunctive. The one who wants is मैं, and the one who is to meet is तुम."
     },
     {
      "id": "mn:2",
@@ -1904,7 +1919,8 @@
        "His little sister is very fond of Mohan.",
        "Mohan is the subject (चाहता है). को marks the one he is fond of."
       ]
-     ]
+     ],
+     "why": "With a person as its object, marked by को, चाहना means “to be fond of”."
     },
     {
      "id": "mn:3",
@@ -1922,7 +1938,8 @@
        "Mohan has come back and given me his address.",
        "अगर … तो is “if … then”, and दीजिए is a request."
       ]
-     ]
+     ],
+     "why": "अगर … तो means “if … then”, and the अगर clause here has the subjunctive आए. दीजिए is a polite request, “please give”."
     },
     {
      "id": "mn:4",
@@ -1940,7 +1957,8 @@
        "My brother drives the car every day.",
        "Nothing here says “every day”. गाड़ी चलानेवाला आदमी is “the man driving the car”."
       ]
-     ]
+     ],
+     "why": "Oblique infinitive + वाला before a noun works like an adjective, “who …s” or “…ing”."
     },
     {
      "id": "mn:5",
@@ -1958,7 +1976,8 @@
        "Pratap was on his way to Delhi.",
        "That would be जा रहा था, the continuous. जानेवाला था is “was about to go”."
       ]
-     ]
+     ],
+     "why": "Oblique infinitive + वाला with था means “was about to …”."
     },
     {
      "id": "mn:6",
@@ -1976,7 +1995,8 @@
        "His house isn't far away, as far as I know.",
        "नहीं goes with पता था — “I didn't know”. दूर “far” is not negated."
       ]
-     ]
+     ],
+     "why": "पता होना means “to know”, and the one who knows takes को, as in मुझे पता था “I knew”. नहीं before था makes it “I didn't know”."
     }
    ]
   },

@@ -1199,7 +1199,8 @@
        "हैं",
        "हैं goes with plural or respected subjects. One man spoken of plainly takes है."
       ]
-     ]
+     ],
+     "why": "कौन asks “who?”, about a person. One man spoken of plainly takes है."
     },
     {
      "id": "tl:1",
@@ -1219,7 +1220,8 @@
        "हो",
        "हो goes only with तुम. आप takes हैं."
       ]
-     ]
+     ],
+     "why": "आप is grammatically plural, so कैसा takes its -e form, कैसे. आप takes हैं."
     },
     {
      "id": "tl:2",
@@ -1241,7 +1243,8 @@
        "हैं",
        "हैं is plural. One newspaper takes है."
       ]
-     ]
+     ],
+     "why": "अख़बार is masculine singular, so सस्ता keeps its -ā form. One newspaper takes है."
     },
     {
      "id": "tl:3",
@@ -1263,7 +1266,8 @@
        "है",
        "है is singular. Several sandals take हैं."
       ]
-     ]
+     ],
+     "why": "चप्पलें is feminine plural, and feminine adjectives stay -ī in the plural: गंदी. A plural subject takes हैं."
     },
     {
      "id": "tl:4",
@@ -1285,7 +1289,8 @@
        "क्यों means “why”, which is not in the sentence."
       ]
      ],
-     "order": "भी follows the word it qualifies. “The student too” is विद्यार्थी भी, and the verb comes last."
+     "order": "भी follows the word it qualifies. “The student too” is विद्यार्थी भी, and the verb comes last.",
+     "why": "भी follows the word it qualifies, so “the student too” is विद्यार्थी भी. One student spoken of plainly takes है."
     },
     {
      "id": "tl:5",
@@ -1314,7 +1319,8 @@
        "नाराज़",
        "है"
       ]
-     ]
+     ],
+     "why": "क्यों asks “why?”. One person spoken of plainly, like कमला, takes है."
     },
     {
      "id": "tl:6",
@@ -1334,7 +1340,8 @@
        "है",
        "है is singular. Several girls take हैं."
       ]
-     ]
+     ],
+     "why": "लड़कियाँ is feminine, so कितना takes its -ī form, कितनी. A plural subject takes हैं."
     },
     {
      "id": "tl:7",
@@ -1363,7 +1370,8 @@
        "ख़राब",
        "है"
       ]
-     ]
+     ],
+     "why": "मौसम is masculine singular, so it takes है. ख़राब does not end in -ā, so it never changes."
     },
     {
      "id": "tl:8",
@@ -1385,7 +1393,8 @@
        "है",
        "है is singular. Two people take हैं."
       ]
-     ]
+     ],
+     "why": "A group of people of mixed gender takes the masculine plural, so the adjective is लंबे. Two people take हैं."
     },
     {
      "id": "tl:9",
@@ -1408,7 +1417,8 @@
        "हैं",
        "हैं is plural. One book takes है."
       ]
-     ]
+     ],
+     "why": "किताब is feminine, so both adjectives take -ī: नई and पुरानी. या means “or”."
     },
     {
      "id": "tl:10",
@@ -1430,7 +1440,8 @@
        "हो",
        "हो goes only with तुम."
       ]
-     ]
+     ],
+     "why": "हम takes हैं, and adding लोग makes clear that several people are meant. नहीं comes just before the verb."
     },
     {
      "id": "tl:11",
@@ -1452,7 +1463,8 @@
        "बुरे",
        "बुरे is masculine plural, but बात is feminine singular."
       ]
-     ]
+     ],
+     "why": "बात is feminine, so the adjective takes -ī: बुरी बात. नहीं comes just before the verb."
     }
    ]
   },
@@ -1478,7 +1490,8 @@
        "The dictionary and the book are both cheap.",
        "लेकिन means “but”, and महँगी means “expensive”."
       ]
-     ]
+     ],
+     "why": "सस्ता agrees with the masculine noun शब्दकोश, and महँगी with the feminine noun किताब. लेकिन means “but”."
     },
     {
      "id": "mn:1",
@@ -1496,7 +1509,8 @@
        "Are the boys ill?",
        "A plain yes/no question would start with क्या. कितने asks for a number."
       ]
-     ]
+     ],
+     "why": "कितने asks “how many?” and agrees with the masculine plural लड़के."
     },
     {
      "id": "mn:2",
@@ -1514,7 +1528,8 @@
        "Is everything fine now?",
        "There is no क्या or question mark, so this is a statement."
       ]
-     ]
+     ],
+     "why": "अभी means “right now, at the moment”. सब ठीक है means “everything is fine”."
     },
     {
      "id": "mn:3",
@@ -1532,7 +1547,8 @@
        "Is the brother ill too?",
        "This is a statement, and भी follows बहिन, not भाई."
       ]
-     ]
+     ],
+     "why": "भी follows the word it qualifies, so बहिन भी means “the sister too”. और means “and”."
     },
     {
      "id": "mn:4",
@@ -1550,7 +1566,8 @@
        "This answer is not right at all.",
        "बिलकुल नहीं would mean “not at all”. Here बिलकुल means “completely”."
       ]
-     ]
+     ],
+     "why": "बिलकुल before ठीक means “completely”. जवाब means “answer” and सवाल means “question”."
     },
     {
      "id": "mn:5",
@@ -1568,7 +1585,8 @@
        "Most of the boys are Japanese.",
        "छात्राएँ are female students."
       ]
-     ]
+     ],
+     "why": "ज़्यादातर means “mostly, most”. छात्राएँ is the plural of छात्रा, “female student”."
     },
     {
      "id": "mn:6",
@@ -1586,7 +1604,8 @@
        "Is the pollution bad today?",
        "This is a statement, not a question."
       ]
-     ]
+     ],
+     "why": "पर, like लेकिन, means “but”. ख़राब means “bad” and साफ़ means “clean”."
     },
     {
      "id": "mn:7",
@@ -1604,7 +1623,8 @@
        "What is this, sir?",
        "That would be यह क्या है ? आप means “you”."
       ]
-     ]
+     ],
+     "why": "कौन asks “who?”, about a person. साहब at the end politely addresses the listener as “sir”."
     }
    ]
   },
@@ -1704,7 +1724,8 @@
        "शुक्रिया",
        "शुक्रिया is a colloquial “thanks”."
       ]
-     ]
+     ],
+     "why": "कृपया is the formal word for “please”."
     },
     {
      "id": "us:5",

@@ -83,6 +83,7 @@ for (const u of units){
         checkTr(w + " wrong", c); checkWrongForm(w + " wrong", c); checkTr(w + " explanation", e);
       });
       [it.q, it.why].forEach(s => checkTr(w, s));
+      if (!it.why || !String(it.why).trim()) err(u, w, "no why (the rule shown after any answer)");
       if (it.t === "mc"){
         if (it.a == null) err(u, w, "no answer");
         const opts = [it.a, ...wrong.map(x => x[0])];

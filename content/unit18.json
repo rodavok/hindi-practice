@@ -1714,7 +1714,8 @@
        "कुरसी",
        "है"
       ]
-     ]
+     ],
+     "why": "Used as an adjective, the perfective participle टूटी agrees with कुरसी, which is feminine. हुई can be added to stress the resulting state."
     },
     {
      "id": "tl:1",
@@ -1745,7 +1746,8 @@
        "हुए",
        "आए"
       ]
-     ]
+     ],
+     "why": "Used as an adverb, the participle has the invariable -e ending, as in हँसते हुए. आए agrees with बच्चे, which is masculine plural."
     },
     {
      "id": "tl:2",
@@ -1783,7 +1785,8 @@
        "होने",
        "लगी"
       ]
-     ]
+     ],
+     "why": "The imperfective participle in -e + ही means “as soon as”, as in पहुँचते ही. When the two clauses have different subjects, the subject of the participle can be possessed, as in मेरे घर पहुँचते ही. बारिश is feminine, so the verb is होने लगी."
     },
     {
      "id": "tl:3",
@@ -1814,7 +1817,8 @@
        "मत",
        "जाओ"
       ]
-     ]
+     ],
+     "why": "बिना + perfective participle in -e means “without doing”, as in बिना खाए. The order खाए बिना is also used. मत before the verb makes a command negative."
     },
     {
      "id": "tl:4",
@@ -1848,7 +1852,8 @@
        "हो",
        "गए"
       ]
-     ]
+     ],
+     "why": "Time since a completed event uses the perfective participle, मिले, and हुए can be added. The time, छह महीने, is the subject, so the verb is plural — हो गए."
     },
     {
      "id": "tl:5",
@@ -1883,7 +1888,8 @@
        "गाती",
        "हैं"
       ]
-     ]
+     ],
+     "why": "The imperfective participle in -e + समय means “while doing”, as in खाना बनाते समय. माँ takes the respectful plural, so the verb is गाती हैं."
     },
     {
      "id": "tl:6",
@@ -1934,7 +1940,8 @@
        "से",
        "लिखवाई"
       ]
-     ]
+     ],
+     "why": "A causative in -vā-, such as लिखवाना, means “to get something done”, and the person who does the work takes से. With ने the verb agrees with चिट्ठी, which is feminine — लिखवाई."
     },
     {
      "id": "tl:7",
@@ -1973,7 +1980,8 @@
        "लिटा",
        "दिया"
       ]
-     ]
+     ],
+     "why": "लिटाना “to lay down” is the transitive partner of लेटना “to lie down”. The object बच्चे has को, so there is nothing for the verb to agree with and it is masculine singular — दिया."
     },
     {
      "id": "tl:8",
@@ -2008,7 +2016,8 @@
        "थक",
        "गए"
       ]
-     ]
+     ],
+     "why": "A repeated imperfective participle in -e shows an action going on over time, as in चलते चलते. थक गए agrees with हम, which is plural."
     },
     {
      "id": "tl:9",
@@ -2042,7 +2051,8 @@
        "दर्ज़ी",
        "है"
       ]
-     ]
+     ],
+     "why": "खड़ा “standing” agrees with आदमी, which is masculine singular. हुआ can be added, and agrees with आदमी too."
     },
     {
      "id": "tl:10",
@@ -2075,7 +2085,8 @@
        "मुझे",
        "दिखाई"
       ]
-     ]
+     ],
+     "why": "दिखाना “to show” is the transitive partner of दिखना “to appear”. With ने the verb agrees with तस्वीर, which is feminine, so it is दिखाई. The person shown takes को, as in मुझे."
     },
     {
      "id": "tl:11",
@@ -2108,7 +2119,8 @@
        "मुझे",
        "समझाई"
       ]
-     ]
+     ],
+     "why": "समझाना “to explain” is the transitive partner of समझना “to understand”. With ने the verb agrees with बात, which is feminine — समझाई."
     }
    ]
   },
@@ -2134,7 +2146,8 @@
        "The people stood the bridge over the river.",
        "खड़े हुए लोग is “people (who were) standing”."
       ]
-     ]
+     ],
+     "why": "खड़े हुए “standing” describes लोग and agrees with it, masculine plural. लोग takes the plural verb देख रहे थे."
     },
     {
      "id": "mn:1",
@@ -2152,7 +2165,8 @@
        "I came here a week ago and then left.",
        "The time is counted up to now: I'm still here."
       ]
-     ]
+     ],
+     "why": "Time since a completed event uses the perfective participle, आए हुए, with the time as subject. एक ही हफ़्ता is the subject, so the verb is singular हुआ है."
     },
     {
      "id": "mn:2",
@@ -2170,7 +2184,8 @@
        "He left home to tell someone.",
        "बिना is “without”."
       ]
-     ]
+     ],
+     "why": "बिना + perfective participle in -e means “without doing”, as in बिना बताए. चला गया is “went away, left”."
     },
     {
      "id": "mn:3",
@@ -2188,7 +2203,8 @@
        "He did all his work with others.",
        "करवाया is “had done”: he did none of it himself."
       ]
-     ]
+     ],
+     "why": "करवाना is a causative, “to get done”, and the people who do the work take से, as in दूसरों से. With ने the verb agrees with काम, which is masculine — करवाया."
     },
     {
      "id": "mn:4",
@@ -2206,7 +2222,8 @@
        "The child stopped crying and went to sleep.",
        "रोते रोते is “while crying”: he was still crying."
       ]
-     ]
+     ],
+     "why": "A repeated imperfective participle in -e shows an action running alongside the main verb, as in रोते रोते “crying all the while”. सोना takes no ने, so सो गया agrees with बच्चा."
     },
     {
      "id": "mn:5",
@@ -2224,7 +2241,8 @@
        "The door was shut.",
        "खुला is “open”."
       ]
-     ]
+     ],
+     "why": "हुआ after खुला stresses a state, so खुला हुआ था is “was open” rather than the act of opening. खुला agrees with दरवाज़ा, which is masculine."
     },
     {
      "id": "mn:6",
@@ -2242,7 +2260,8 @@
        "Mother sold vegetables at the market.",
        "मँगवाना is “to order, have fetched”."
       ]
-     ]
+     ],
+     "why": "मँगवाना is a causative, “to have something fetched or ordered”. With ने the verb agrees with सब्ज़ी, which is feminine — मँगवाई."
     }
    ]
   },

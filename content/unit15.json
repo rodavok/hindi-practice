@@ -1607,6 +1607,7 @@
        "रहा is masculine. सीता takes रही."
       ]
      ],
+     "why": "Imperfective participle + रहना means “to keep on doing”. पढ़ती and रही both agree with सीता, feminine.",
      "alt": [
       [
        "देर",
@@ -1636,7 +1637,8 @@
        "लिखने",
        "The oblique infinitive goes with लगना or देना. “Keep on” takes the imperfective participle: लिखते."
       ]
-     ]
+     ],
+     "why": "Imperfective participle + रहना means “to keep on doing”, so लिखते रहना is used. The infinitive रहना works as an instruction, as in मत भूलना."
     },
     {
      "id": "tl:2",
@@ -1661,6 +1663,7 @@
        "Not a word. खेलना has a consonant stem: its perfective participle is खेला, with no -y-."
       ]
      ],
+     "why": "Perfective participle + करना means “to do habitually”. The participle खेला stays in -ā, and only करना agrees with the subject, here करते थे.",
      "alt": [
       [
        "इस",
@@ -1698,6 +1701,7 @@
        "करता is masculine. करना agrees with दादी — करती थीं."
       ]
      ],
+     "why": "In the habitual with करना the participle stays in -ā, आया, and only करना agrees. दादी takes the plural करती थीं for respect, with feminine agreement.",
      "alt": [
       [
        "हर",
@@ -1737,6 +1741,7 @@
        "Not a word. डरना has a consonant stem, so its perfective is डरा. Here the present डरती है is needed anyway."
       ]
      ],
+     "why": "डरना takes से for what is feared, here बिल्लियों से. बिल्लियों is the oblique plural, used before से.",
      "alt": [
       [
        "बिल्लियों",
@@ -1769,6 +1774,7 @@
        "चाहना takes the direct infinitive: पूछना चाहता हूँ."
       ]
      ],
+     "why": "पूछना takes से for the person asked, here आपसे. चाहना takes the direct infinitive, पूछना चाहता हूँ.",
      "alt": [
       [
        "मैं",
@@ -1801,6 +1807,7 @@
        "Before जैसा the possessive is oblique: तुम्हारे जैसा."
       ]
      ],
+     "why": "Before जैसा “like” a possessive is oblique, तुम्हारे जैसा. जैसा agrees like an adjective with what it describes, here कोई.",
      "alt": [
       [
        "कोई",
@@ -1848,6 +1855,7 @@
        "Not a word. Both parts agree: छोटी-सी."
       ]
      ],
+     "why": "-sā after an adjective moderates or stresses it, and both parts agree. दुकान is feminine, so छोटी-सी is used.",
      "alt": [
       [
        "वहाँ",
@@ -1885,6 +1893,7 @@
        "करेगी is feminine. राज is a man."
       ]
      ],
+     "why": "ख़ुद “myself, himself …” refers back to the subject, here राज. करेगा is masculine, agreeing with राज.",
      "alt": [
       [
        "यह",
@@ -1925,6 +1934,7 @@
        "With ने the noun is oblique: दोस्तों ने."
       ]
      ],
+     "why": "आपस में means “among themselves”. With ने the verb agrees with the object पैसे, masculine plural, so लिए is used.",
      "alt": [
       [
        "दोस्तों",
@@ -1963,6 +1973,7 @@
        "Not a word. बिना never changes."
       ]
      ],
+     "why": "बिना … के is the inverted form of के बिना “without”, and both orders are used. Before के the noun is oblique, छाते.",
      "alt": [
       [
        "छाते",
@@ -1998,6 +2009,7 @@
        "रहा is masculine. सीता takes रही."
       ]
      ],
+     "why": "से with a point in time means “since”. For a situation that still goes on, Hindi uses a present-tense verb, here कर रही है.",
      "alt": [
       [
        "सीता",
@@ -2045,7 +2057,8 @@
        "He talked to us while we lived there.",
        "सुनते रहे is “kept on listening”."
       ]
-     ]
+     ],
+     "why": "Imperfective participle + जाना means “to go on doing”, with a sense of progress. Imperfective participle + रहना means “to keep on doing”."
     },
     {
      "id": "mn:1",
@@ -2063,7 +2076,8 @@
        "A school is going to be built in our village.",
        "हुआ करता था describes a past state."
       ]
-     ]
+     ],
+     "why": "Perfective participle + करना is the habitual, “used to”. हुआ करता था is the habitual of होना, “used to be”."
     },
     {
      "id": "mn:2",
@@ -2081,7 +2095,8 @@
        "The light slowly went out and it became cold all around.",
        "अचानक is “suddenly”, and घना अँधेरा is “thick darkness”."
       ]
-     ]
+     ],
+     "why": "चली गई agrees with बत्ती, feminine, and हो गया with अँधेरा, masculine. चारों तरफ़ means “on all sides, all around”."
     },
     {
      "id": "mn:3",
@@ -2099,7 +2114,8 @@
        "He has never come across a hardworking man like me.",
        "मुझे is the receiver: it is I who haven't found one."
       ]
-     ]
+     ],
+     "why": "Before जैसा “like” a pronoun is oblique, उस जैसा. With मिलना the one who finds takes को, here मुझे, and the verb agrees with आदमी."
     },
     {
      "id": "mn:4",
@@ -2117,7 +2133,8 @@
        "Sita's brother fights with her a lot.",
        "सीता is the subject: she does the fighting."
       ]
-     ]
+     ],
+     "why": "लड़ना takes से for the person fought with. अपने refers back to the subject सीता, and is oblique because भाई is followed by से."
     },
     {
      "id": "mn:5",
@@ -2135,7 +2152,8 @@
        "The hill shows the whole town to visitors.",
        "दिखाई देना is intransitive, “to be visible”, not “to show”."
       ]
-     ]
+     ],
+     "why": "दिखाई देना means “to be visible”, and the thing seen is the subject. देता agrees with शहर, masculine."
     },
     {
      "id": "mn:6",
@@ -2153,7 +2171,8 @@
        "He keeps giving me money.",
        "माँगना is “to ask for”, and the person asked takes से."
       ]
-     ]
+     ],
+     "why": "माँगना takes से for the person asked, here मुझसे. Imperfective participle + रहना means “to keep on doing”, here माँगता रहता है."
     }
    ]
   },

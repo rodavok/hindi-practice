@@ -1681,7 +1681,8 @@
        "को",
        "जाएँगी"
       ]
-     ]
+     ],
+     "why": "The future agrees with the subject in person, gender and number. लड़कियाँ is feminine plural, so the verb is जाएँगी."
     },
     {
      "id": "tl:2",
@@ -1712,7 +1713,8 @@
        "तुम्हें",
        "दूँगी"
       ]
-     ]
+     ],
+     "why": "देना is irregular in the future, giving दूँगा and दूँगी with मैं. The speaker is a woman, so the verb is दूँगी."
     },
     {
      "id": "tl:3",
@@ -1753,7 +1755,8 @@
        "रही",
        "होगी"
       ]
-     ]
+     ],
+     "why": "The future continuous is the stem + रहा, रही or रहे + the future of होना. Sita is a woman, so the verb is कर रही होगी."
     },
     {
      "id": "tl:4",
@@ -1784,7 +1787,8 @@
        "पर",
        "होगा"
       ]
-     ]
+     ],
+     "why": "The future of होना can make an assumption about the present: होगा “must be”. Mohan is a man, so होगा is masculine."
     },
     {
      "id": "tl:5",
@@ -1813,7 +1817,8 @@
        "यहीं",
        "मिलेंगे"
       ]
-     ]
+     ],
+     "why": "यहाँ + ही gives यहीं “right here”. हम takes the future ending -ẽge, as in मिलेंगे."
     },
     {
      "id": "tl:6",
@@ -1850,7 +1855,8 @@
        "रहते",
        "हैं"
       ]
-     ]
+     ],
+     "why": "इस + ही gives इसी “this very”, oblique before में. A respected uncle takes plural agreement, so the verb is रहते हैं."
     },
     {
      "id": "tl:7",
@@ -1885,7 +1891,8 @@
        "में",
        "हैं"
       ]
-     ]
+     ],
+     "why": "बहुत-सा “many, a lot of” agrees with its noun like an -ā adjective. दुकानें is feminine plural, so the phrase is बहुत-सी नई दुकानें."
     },
     {
      "id": "tl:8",
@@ -1906,7 +1913,8 @@
        "अच्छी",
        "अच्छी is feminine. The infinitive is a masculine noun: अच्छा."
       ]
-     ]
+     ],
+     "why": "The infinitive can be used as a masculine noun. As the subject, उठना stays direct, and अच्छा agrees with it."
     },
     {
      "id": "tl:9",
@@ -1943,7 +1951,8 @@
        "घर",
        "जाएँगे"
       ]
-     ]
+     ],
+     "why": "Before a postposition such as के बाद the infinitive is oblique: करने. करने के बाद means “after doing”."
     },
     {
      "id": "tl:10",
@@ -1982,7 +1991,8 @@
        "रही",
        "है"
       ]
-     ]
+     ],
+     "why": "The oblique infinitive on its own can express purpose, as in लेने “to fetch”. अपने refers to the subject's own brother."
     },
     {
      "id": "tl:11",
@@ -2004,7 +2014,8 @@
        "आती",
        "The verb agrees with the infinitive गाना, which is masculine: आता."
       ]
-     ]
+     ],
+     "why": "X को + infinitive + आना means “X knows how to …”. The infinitive is the subject, so गाना stays direct and आता agrees with it as masculine."
     },
     {
      "id": "tl:12",
@@ -2035,7 +2046,8 @@
        "कॉफ़ी",
        "लेंगी"
       ]
-     ]
+     ],
+     "why": "लेना has irregular future forms such as लूँगी, लेगी and लेंगी. आप said to a woman takes the feminine plural, लेंगी."
     }
    ]
   },
@@ -2061,7 +2073,8 @@
        "Raj is on the train at the moment, I know.",
        "है would state it as a fact. होगा is an assumption: “must be”."
       ]
-     ]
+     ],
+     "why": "The future of होना can make an assumption about the present: होगा “must be”. इस समय means “at the moment”."
     },
     {
      "id": "mn:1",
@@ -2079,7 +2092,8 @@
        "We returned last month.",
        "अगले महीने is “next month”, and लौटेंगे is future."
       ]
-     ]
+     ],
+     "why": "ही after अगले महीने limits it, giving “only next month, not before”. लौटेंगे is the future of लौटना, “will return”."
     },
     {
      "id": "mn:2",
@@ -2097,7 +2111,8 @@
        "I have quite expensive clothes.",
        "-se after an adjective like महँगे would give “quite expensive”. बहुत-से is “many”."
       ]
-     ]
+     ],
+     "why": "बहुत-से means “many, a lot of” and agrees with कपड़े, which is masculine plural. मेरे पास … हैं means “I have”."
     },
     {
      "id": "mn:3",
@@ -2115,7 +2130,8 @@
        "Nobody drinks the water of this village.",
        "Nothing here says “nobody”. पीने लायक़ is “worth drinking, fit to drink”."
       ]
-     ]
+     ],
+     "why": "The oblique infinitive + लायक़ means “worth …ing, fit to …”. पीने is the oblique of पीना."
     },
     {
      "id": "mn:4",
@@ -2133,7 +2149,8 @@
        "My little brother doesn't like riding a bicycle.",
        "“Like” would be पसंद."
       ]
-     ]
+     ],
+     "why": "X को + infinitive + आना means “X knows how to …”. साइकिल चलाना means “to ride a bicycle”."
     },
     {
      "id": "mn:5",
@@ -2151,7 +2168,8 @@
        "This room is very small.",
        "बड़ा is “big”, and काफ़ी is “quite”, not “very”."
       ]
-     ]
+     ],
+     "why": "Before an adjective, काफ़ी means “quite”."
     },
     {
      "id": "mn:6",
@@ -2169,7 +2187,8 @@
        "There is no food in this room.",
        "मना “prohibited” is not “there is no”."
       ]
-     ]
+     ],
+     "why": "The infinitive can be used as a verbal noun, as in खाना खाना “eating food”. मना means “prohibited, not allowed”."
     }
    ]
   },

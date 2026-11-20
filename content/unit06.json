@@ -1728,7 +1728,8 @@
        "पीते",
        "हैं"
       ]
-     ]
+     ],
+     "why": "The imperfective present is stem + -tā, -tī or -te, agreeing with the subject, followed by हूँ, है, हो or हैं. मेहमान is masculine plural here, so the verb is पीते हैं."
     },
     {
      "id": "tl:1",
@@ -1750,7 +1751,8 @@
        "बच्चे",
        "Before को the oblique plural is needed: बच्चों."
       ]
-     ]
+     ],
+     "why": "हँसाना means “to make laugh”, and the person made to laugh takes को. पिंकी is feminine singular, so the verb is हँसाती है."
     },
     {
      "id": "tl:2",
@@ -1773,7 +1775,8 @@
        "सालों",
        "The sixteen years form one block of time, so साल is not made oblique plural."
       ]
-     ]
+     ],
+     "why": "Age is X साल का, with का agreeing with the person. बहिन is feminine, so “sixteen years old” is सोलह साल की."
     },
     {
      "id": "tl:3",
@@ -1797,7 +1800,8 @@
        "अपना",
        "Before के पास the possessive is oblique: अपने."
       ]
-     ]
+     ],
+     "why": "अपना refers back to the subject, so Raj's own father is अपने पिता. के पास takes the oblique, so अपना becomes अपने."
     },
     {
      "id": "tl:4",
@@ -1830,7 +1834,8 @@
        "है",
        "क्या"
       ]
-     ]
+     ],
+     "why": "Knowing a language is X को plus the language plus आना. आती है agrees with संस्कृत, which is feminine singular."
     },
     {
      "id": "tl:5",
@@ -1852,7 +1857,8 @@
        "है",
        "किताबें is plural, so the verb is हैं."
       ]
-     ]
+     ],
+     "why": "ऊपर takes के before it, as in अलमारी के ऊपर. हैं agrees with किताबें, which is feminine plural."
     },
     {
      "id": "tl:6",
@@ -1874,7 +1880,8 @@
        "की",
        "Only तरफ़ and तरह take की. नीचे takes के."
       ]
-     ]
+     ],
+     "why": "नीचे takes के before it, as in पेड़ के नीचे. आप takes stem + -ie, so बैठना gives बैठिए."
     },
     {
      "id": "tl:7",
@@ -1905,7 +1912,8 @@
        "सोते",
        "हैं"
       ]
-     ]
+     ],
+     "why": "बच्चे is masculine plural, so the verb is सोते हैं. दस बजे means “at ten o'clock”, with no postposition."
     },
     {
      "id": "tl:8",
@@ -1928,7 +1936,8 @@
        "बोलते",
        "बोलना is “to speak”. “To call” is कहना."
       ]
-     ]
+     ],
+     "why": "X को क्या कहते हैं asks what X is called, with an unstated “they” as the subject. Before को, यह becomes इस."
     },
     {
      "id": "tl:9",
@@ -1950,7 +1959,8 @@
        "हमारे is plural or oblique. कमरा here is singular and direct."
       ]
      ],
-     "order": "यह हमारा कमरा है would mean “This is our room”. To say the room is ours, the possessive comes after the noun."
+     "order": "यह हमारा कमरा है would mean “This is our room”. To say the room is ours, the possessive comes after the noun.",
+     "why": "A possessive after the noun is the predicate, “ours”, and one before it describes the noun, “our”. हमारा agrees with कमरा, which is masculine singular."
     },
     {
      "id": "tl:10",
@@ -1974,7 +1984,8 @@
        "रहता",
        "रहता is singular. The friends are several."
       ]
-     ]
+     ],
+     "why": "उनके agrees with दोस्त, which is masculine plural here. के पास means “near” and takes the oblique."
     },
     {
      "id": "tl:11",
@@ -1996,7 +2007,8 @@
        "कुत्ते",
        "Before से the oblique plural is needed: कुत्तों."
       ]
-     ]
+     ],
+     "why": "डरना “to be afraid” marks what is feared with से, as in कुत्तों से. डरता है agrees with प्रताप, who is masculine singular."
     }
    ]
   },
@@ -2022,7 +2034,8 @@
        "My uncle sometimes laughs.",
        "“Sometimes” would be कभी कभी."
       ]
-     ]
+     ],
+     "why": "कभी नहीं means “never”. In the negative the auxiliary can be dropped, leaving हँसते."
     },
     {
      "id": "mn:1",
@@ -2040,7 +2053,8 @@
        "My husband doesn't learn Sanskrit.",
        "Learning is सीखना, as in मेरे पति संस्कृत नहीं सीखते."
       ]
-     ]
+     ],
+     "why": "Knowing a language is X को plus the language plus आना. आती agrees with संस्कृत, which is feminine, and है can be left out in the negative, as here."
     },
     {
      "id": "mn:2",
@@ -2058,7 +2072,8 @@
        "Sita goes to her friend's school.",
        "के साथ means “with”, not “of”."
       ]
-     ]
+     ],
+     "why": "अपनी refers back to the subject, सीता, so अपनी सहेली is her own friend. के साथ means “with”."
     },
     {
      "id": "mn:3",
@@ -2076,7 +2091,8 @@
        "Mohan goes to his office by bus.",
        "गाड़ी is a car; a bus would be बस."
       ]
-     ]
+     ],
+     "why": "उसकी agrees with गाड़ी, which is feminine, and refers to someone other than the subject. The subject's own car would be अपनी गाड़ी."
     },
     {
      "id": "mn:4",
@@ -2094,7 +2110,8 @@
        "In villages people go to bed early.",
        "उठना is “to get up”. Going to bed would be सोना."
       ]
-     ]
+     ],
+     "why": "The imperfective present describes habits, so उठते हैं is “get up” as a regular thing. गाँवों में is oblique plural, “in villages”."
     },
     {
      "id": "mn:5",
@@ -2112,7 +2129,8 @@
        "The boss knows he is ill today.",
        "मालिक is the subject of the second clause only. मालूम होता है means “it seems”."
       ]
-     ]
+     ],
+     "why": "मालूम होता है means “it seems”. मुझे मालूम है means “I know”."
     },
     {
      "id": "mn:6",
@@ -2130,7 +2148,8 @@
        "There is a big tree inside our office.",
        "“Inside” is के अंदर."
       ]
-     ]
+     ],
+     "why": "के पीछे means “behind” and takes the oblique. The possessive before दफ़्तर is oblique too, so हमारा becomes हमारे."
     },
     {
      "id": "mn:7",
@@ -2148,7 +2167,8 @@
        "Pinki never makes anyone laugh.",
        "हमेशा means “always”. “Never” is कभी नहीं."
       ]
-     ]
+     ],
+     "why": "हँसाना means “to make laugh”, and हमेशा means “always”. हँसाती है agrees with पिंकी, who is feminine."
     }
    ]
   },

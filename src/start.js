@@ -2,6 +2,7 @@
 /* Start-up, run last so every script above (engine, drawing, word pages) is fully defined first. */
 if ("speechSynthesis" in window){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 soundDefs();
+genderWatch();
 home();
 sync.start();
 /* Keep the last question clear of the fixed check bar, whose height varies on a phone. */

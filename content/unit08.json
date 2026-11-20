@@ -1623,7 +1623,8 @@
        "धोता",
        "धोता है is the imperfective, “washes” as a habit. “Is washing” needs the stem धो + रहा."
       ]
-     ]
+     ],
+     "why": "The continuous is the verb stem + रहा, रही or रहे + the auxiliary. भाई is masculine singular, so the verb is धो रहा है."
     },
     {
      "id": "tl:1",
@@ -1645,7 +1646,8 @@
        "था",
        "था is singular. बच्चे is plural: रहे थे."
       ]
-     ]
+     ],
+     "why": "The past continuous is the stem + रहा, रही or रहे + था, थी, थे or थीं. बच्चे is masculine plural, so the verb is खेल रहे थे."
     },
     {
      "id": "tl:2",
@@ -1672,6 +1674,7 @@
        "Before में the noun is oblique: कमरे."
       ]
      ],
+     "why": "अपने refers to the subject's own room, and both words are oblique before में. Pinki is a girl, so the verb is लिख रही है.",
      "alt": [
       [
        "अपने",
@@ -1718,7 +1721,8 @@
        "को",
        "को is for ailments. For relatives, use का, की, के."
       ]
-     ]
+     ],
+     "why": "For relatives, X का, की, के … है means “X has …”. The possessive agrees with what is possessed, and बेटियाँ is feminine: की."
     },
     {
      "id": "tl:4",
@@ -1742,7 +1746,8 @@
        "को",
        "को is for ailments. A bicycle is a portable thing: के पास."
       ]
-     ]
+     ],
+     "why": "Portable things, money and time are possessed with के पास, as in X के पास … है. नई agrees with साइकिल, which is feminine."
     },
     {
      "id": "tl:5",
@@ -1768,6 +1773,7 @@
        "The verb agrees with ज़ुकाम, which is singular: है. Respect for दादी जी does not affect it."
       ]
      ],
+     "why": "Ailments take को, as in X को ज़ुकाम है. The verb agrees with the ailment, not with the person who has it.",
      "alt": [
       [
        "सोमवार",
@@ -1806,6 +1812,7 @@
        "Not a word. The destination is oblique singular: कलकत्ते."
       ]
      ],
+     "why": "Time phrases such as अगले महीने are oblique even though no postposition follows. The destination of a verb of motion is usually oblique too: कलकत्ते.",
      "alt": [
       [
        "मेरे",
@@ -1841,6 +1848,7 @@
        "सुनिए is the आप command. This is said to तुम — सुनो."
       ]
      ],
+     "why": "यह कहानी is the object, with no postposition, so यह stays direct. ध्यान से means “carefully, attentively”, and सुनो is the तुम command.",
      "alt": [
       [
        "ध्यान",
@@ -1871,6 +1879,7 @@
        "उठता is singular. बच्चे is plural."
       ]
      ],
+     "why": "सवेरे “early in the morning” is the oblique of the noun सवेरा, used as an adverb. बच्चे is masculine plural, so the verb is उठते हैं.",
      "alt": [
       [
        "सवेरे",
@@ -1905,6 +1914,7 @@
        "Not a word. The first of the month is पहली."
       ]
      ],
+     "why": "A date agrees with the understood feminine noun तारीख़, so the first of the month is पहली. The programme itself starts, so the intransitive शुरू होना is used.",
      "alt": [
       [
        "पहली",
@@ -1944,6 +1954,7 @@
        "ख़ास तौर पर means “specially”. “Usually” is आम तौर पर."
       ]
      ],
+     "why": "आम तौर पर means “usually”, and देर से means “late”. वह here is “he”, so the verb is masculine: आता है.",
      "alt": [
       [
        "आम",
@@ -2004,6 +2015,7 @@
        "The phrase is oblique plural: उन दिनों."
       ]
      ],
+     "why": "उन दिनों “in those days” is oblique plural even though no postposition follows. रहते थे is the past imperfective, “used to live”.",
      "alt": [
       [
        "हम",
@@ -2035,7 +2047,8 @@
        "बैठो",
        "बैठो is the तुम command. With आप, बैठिए."
       ]
-     ]
+     ],
+     "why": "On its own, अंदर is an adverb, “inside”. The आप command ends in -ie: बैठिए."
     }
    ]
   },
@@ -2061,7 +2074,8 @@
        "My sister comes to India every month.",
        "A habit would be the imperfective, आती है. Here the continuous tells of a planned event."
       ]
-     ]
+     ],
+     "why": "आ रही है is the continuous, used here for a planned event. अगले महीने means “next month”, oblique as a time phrase."
     },
     {
      "id": "mn:1",
@@ -2079,7 +2093,8 @@
        "I have a lot of time.",
        "“A lot” would be बहुत. थोड़ा-सा is “a little”."
       ]
-     ]
+     ],
+     "why": "मेरे पास … है means “I have”, for portable things, money and time. थोड़ा-सा means “a little”."
     },
     {
      "id": "mn:2",
@@ -2097,7 +2112,8 @@
        "Father is reading the newspaper now.",
        "थे puts it in the past, and उस समय is “at that time”."
       ]
-     ]
+     ],
+     "why": "पढ़ रहे थे is the past continuous, “was reading”. उस समय means “at that time”."
     },
     {
      "id": "mn:3",
@@ -2115,7 +2131,8 @@
        "Mr Sharma has two sons.",
        "बेटियाँ are daughters. Sons would be बेटे, with के."
       ]
-     ]
+     ],
+     "why": "With relatives, X की … हैं means “X has …”. की agrees with बेटियाँ, which is feminine."
     },
     {
      "id": "mn:4",
@@ -2133,7 +2150,8 @@
        "My little brother always hurts my head.",
        "सिर खाना is an idiom meaning “to pester”."
       ]
-     ]
+     ],
+     "why": "सिर खाना, literally “to eat the head”, is an idiom meaning “to pester”."
     },
     {
      "id": "mn:5",
@@ -2151,7 +2169,8 @@
        "Mother was ill today.",
        "दिख रही हैं is present, and it says how she seems."
       ]
-     ]
+     ],
+     "why": "दिखना means “to appear, seem”. दिख रही हैं is the present continuous, with the auxiliary plural for respect."
     },
     {
      "id": "mn:6",
@@ -2169,7 +2188,8 @@
        "My husband is driving carefully.",
        "चलाते हैं is the imperfective, a habit. “Is driving” would be चला रहे हैं."
       ]
-     ]
+     ],
+     "why": "सावधानी से “with care” means “carefully”. चलाते हैं is the imperfective, for what someone usually does."
     },
     {
      "id": "mn:7",
@@ -2187,7 +2207,8 @@
        "For two days we were in Kathmandu.",
        "“Two days” would be दो दिन. दूसरे दिन is “the next day”."
       ]
-     ]
+     ],
+     "why": "दूसरे दिन is an oblique time phrase meaning “the next day”. थे “were” agrees with हम."
     }
    ]
   },

@@ -1610,7 +1610,8 @@
        "मैं",
        "आऊँगा"
       ]
-     ]
+     ],
+     "why": "The conjunctive participle, stem + कर, gives the first action, as in नहाकर “after bathing”. The main verb आऊँगा is future and agrees with मैं, a man speaking."
     },
     {
      "id": "tl:1",
@@ -1649,7 +1650,8 @@
        "अख़बार",
        "पढ़ा"
       ]
-     ]
+     ],
+     "why": "Whether the doer takes ने depends only on the main verb, पढ़ा, not on बैठकर. With ने the verb agrees with the object अख़बार, masculine."
     },
     {
      "id": "tl:2",
@@ -1698,7 +1700,8 @@
        "नहीं",
        "सकते"
       ]
-     ]
+     ],
+     "why": "सकना “can” follows the bare stem of the other verb, as in आ सकते. सकना agrees with the subject and never takes ने, so हम takes सकते."
     },
     {
      "id": "tl:3",
@@ -1733,7 +1736,8 @@
        "नहीं",
        "पाया"
       ]
-     ]
+     ],
+     "why": "पाना after a verb stem means “manage to”, and with नहीं “couldn't”. पाना agrees with the subject राज, masculine singular, and never takes ने."
     },
     {
      "id": "tl:4",
@@ -1759,7 +1763,8 @@
        "चुकया",
        "Not a word. The perfective of चुकना is चुका, चुके, चुकी."
       ]
-     ]
+     ],
+     "why": "चुकना after a verb stem means “have already …”. चुके agrees with मेहमान, masculine plural."
     },
     {
      "id": "tl:5",
@@ -1790,7 +1795,8 @@
        "सो",
        "गई"
       ]
-     ]
+     ],
+     "why": "With जाना as the second verb there is no ने, and गई agrees with पिंकी, feminine. “At” a time is the oblique बजे, as in दस बजे."
     },
     {
      "id": "tl:6",
@@ -1841,7 +1847,8 @@
        "को",
        "दिए"
       ]
-     ]
+     ],
+     "why": "With ने the verb agrees with the direct object सेब, masculine plural here, not with दादी. बच्चों को marks the ones who receive."
     },
     {
      "id": "tl:7",
@@ -1874,7 +1881,8 @@
        "ले",
        "जाओ"
       ]
-     ]
+     ],
+     "why": "ले जाना means “to take away”, and ले आना means “to bring”. अपने साथ “with oneself” refers to the subject, here तुम."
     },
     {
      "id": "tl:8",
@@ -1906,7 +1914,8 @@
        "बाहर",
        "आई"
       ]
-     ]
+     ],
+     "why": "When the last verb is आना or जाना there is no ने, and the verb agrees with the subject. आई agrees with संगीता, feminine."
     },
     {
      "id": "tl:9",
@@ -1927,7 +1936,8 @@
        "पौने",
        "पौने पाँच is a quarter to five."
       ]
-     ]
+     ],
+     "why": "सवा means “plus a quarter”, so सवा पाँच is a quarter past five. From two o'clock upwards the time takes बजे हैं."
     },
     {
      "id": "tl:10",
@@ -1954,7 +1964,8 @@
        "Not a word. कर goes on the bare stem of बजना, बजकर."
       ]
      ],
-     "order": "The hour comes first: छह बजकर दस मिनट is ten past six, दस बजकर छह मिनट would be six minutes past ten."
+     "order": "The hour comes first: छह बजकर दस मिनट is ten past six, दस बजकर छह मिनट would be six minutes past ten.",
+     "why": "Minutes past the hour use बजकर, with the hour first and the minutes after it, as in छह बजकर दस मिनट."
     },
     {
      "id": "tl:11",
@@ -1977,7 +1988,8 @@
        "बच्चे",
        "Before ने the noun is oblique, बच्चों."
       ]
-     ]
+     ],
+     "why": "खा लेना is made of two ने verbs, so the doer takes ने. Before ने, बच्चे becomes the oblique बच्चों. With ने the verb agrees with सारे आम, masculine plural."
     }
    ]
   },
@@ -2003,7 +2015,8 @@
        "Raj knew he would come late.",
        "जान-बूझकर is one adverb, “deliberately”, not a separate verb “knew”."
       ]
-     ]
+     ],
+     "why": "जान-बूझकर is an adverb built like a conjunctive participle, meaning “deliberately, on purpose”."
     },
     {
      "id": "mn:1",
@@ -2021,7 +2034,8 @@
        "All the children went to sleep near Pinki.",
        "को छोड़कर means “except”, not “near” (के पास)."
       ]
-     ]
+     ],
+     "why": "छोड़कर means “having left”, and X को छोड़कर means “except X”."
     },
     {
      "id": "mn:2",
@@ -2039,7 +2053,8 @@
        "Did you come today or yesterday?",
        "आओगे is future, so कल here is “tomorrow”."
       ]
-     ]
+     ],
+     "why": "Between two simple alternatives in a question, कि means “or”. आओगे is the तुम future, “will you come”."
     },
     {
      "id": "mn:3",
@@ -2057,7 +2072,8 @@
        "My little brother went to sleep at three.",
        "सो जाता है is the present habitual, and “at three” would be तीन बजे."
       ]
-     ]
+     ],
+     "why": "तीसरे पहर is a fixed phrase meaning “in the afternoon”. सो जाता है is the present habitual of सो जाना “to go to sleep”."
     },
     {
      "id": "mn:4",
@@ -2075,7 +2091,8 @@
        "He understood you and left.",
        "समझ गया is one compound verb, “realized”. There is no leaving."
       ]
-     ]
+     ],
+     "why": "जाना as the second verb gives completeness or a change of state, so समझ जाना means “to realize, understand”."
     },
     {
      "id": "mn:5",
@@ -2093,7 +2110,8 @@
        "Sita left home at half past ten.",
        "That would be साढ़े दस बजे."
       ]
-     ]
+     ],
+     "why": "Minutes past the hour use बजकर, as in दस बजकर बीस मिनट “twenty past ten”. पर after the time means “at”."
     },
     {
      "id": "mn:6",
@@ -2111,7 +2129,8 @@
        "You have already gone home.",
        "That would be चुकना, जा चुके हैं."
       ]
-     ]
+     ],
+     "why": "सकना after a verb stem means “can”, as in जा सकते हैं “can go”. सकते agrees with आप, which always takes the plural."
     }
    ]
   },

@@ -117,7 +117,7 @@ function wpRender(fresh){
   // rules: hand notes, then the rule notes of items about this word
   const notes = (e.n || []).filter(([u]) => u <= max).map(([u, t]) => [u, t]);
   (e.w || []).forEach(([u, id]) => { const U = UNITS.find(x => x.n === u); const it = U && u <= max && U._items[id]; if (it && it.why && !notes.some(n => n[1] === it.why)) notes.push([u, it.why]); });
-  if (notes.length) html += `<section><h3>Rules for this word</h3><ul class="wnotes">${notes.slice(0, 6).map(([u, t]) => `<li>${wpHiText(t)} <small>Unit ${u}</small></li>`).join("")}</ul></section>`;
+  if (notes.length) html += `<section><h3>Rules for this word</h3><ul class="wnotes">${notes.slice(0, 6).map(([u, t]) => `<li>${richText(t)} <small>Unit ${u}</small></li>`).join("")}</ul></section>`;
 
   // sentences already met: items answered before, or anything from a passed unit
   const ex = [];
@@ -161,10 +161,6 @@ function wpRender(fresh){
   sh.querySelectorAll("[data-ex]").forEach(b => b.onclick = () => { const line = b.parentElement.querySelector(".wexhi"); speakDraw(ex[+b.dataset.ex].hi, [...line.querySelectorAll(".hi")]); });
   sh.querySelector("#wpback").focus({preventScroll: true});
   if (hasAudio()) requestAnimationFrame(() => { if (wpStack[wpStack.length - 1] === w) play(); });
-}
-/* a rule's text with its Hindi words romanised in brackets, as the book prints them */
-function wpHiText(t){
-  return esc(t).replace(/[ऀ-ॿ][ऀ-ॿ‌‍]*(?:-[ऀ-ॿ]+)*/g, m => { const r = TR[m]; return `<span class="hi" lang="hi">${m}</span>${r ? `<span class="tr"> ${esc(r)}</span>` : ""}`; });
 }
 /* unit page: the unit's words, each opening its page */
 function wordListHTML(u){

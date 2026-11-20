@@ -1623,6 +1623,7 @@
        "The passive uses the perfective participle of बनाना — बनाए."
       ]
      ],
+     "why": "The passive is the perfective participle + जाना, and both parts agree with the subject. जूते is masculine plural, so बनाए गए is used.",
      "alt": [
       [
        "आगरा",
@@ -1656,6 +1657,7 @@
        "जाता is masculine. Both parts agree with चाय — बनाई जाती."
       ]
      ],
+     "why": "Both parts of the passive agree with the subject चाय, feminine, so बनाई जाती है is used. The present जाती है describes something done regularly.",
      "alt": [
       [
        "चाय",
@@ -1687,7 +1689,8 @@
        "भेजे",
        "भेजे गए would be right without को (बच्चे स्कूल भेजे गए). With बच्चों को the passive is masculine singular."
       ]
-     ]
+     ],
+     "why": "When the subject of a passive takes को, the passive is masculine singular, here भेजा गया. बच्चों is oblique before को."
     },
     {
      "id": "tl:3",
@@ -1712,6 +1715,7 @@
        "लिखा is masculine. The passive agrees with कविता, feminine."
       ]
      ],
+     "why": "In the passive the doer takes के द्वारा or से, never ने. लिखी गई agrees with कविता, feminine.",
      "alt": [
       [
        "सीता",
@@ -1745,6 +1749,7 @@
        "उठी is feminine. The passive of an intransitive verb is masculine singular: उठा गया."
       ]
      ],
+     "why": "A negative passive with से often means “couldn't”, and the person takes से. The passive of an intransitive verb is masculine singular, so उठा गया is used.",
      "alt": [
       [
        "राज",
@@ -1780,6 +1785,7 @@
        "Not a word. लगना “to begin” follows the oblique infinitive हँसने."
       ]
      ],
+     "why": "Oblique infinitive + लगना means “to begin to”, so हँसने लगी is used. लगना takes no ने and agrees with its subject सीता, feminine.",
      "alt": [
       [
        "सीता",
@@ -1816,6 +1822,7 @@
        "Not a word. The future of देना is देगा. Here the past is needed — दिया."
       ]
      ],
+     "why": "Oblique infinitive + देना means “to let”, so जाने दिया is used. देना takes ने in the perfective, and with no direct object it is masculine singular, दिया.",
      "alt": [
       [
        "मुझे",
@@ -1848,7 +1855,8 @@
        "हुआ",
        "शुरू होना is intransitive and takes no ने. With मोहन ने it is शुरू किया."
       ]
-     ]
+     ],
+     "why": "शुरू करना “to begin” takes the direct infinitive, so बनाना शुरू किया is used. शुरू करना is transitive, so मोहन takes ने in the perfective."
     },
     {
      "id": "tl:8",
@@ -1875,6 +1883,7 @@
        "उतना is singular. The correlative agrees with पेड़, here plural: उतने."
       ]
      ],
+     "why": "जितना … उतना means “as much, as many … as”, and both agree like adjectives with what they describe. पेड़ is masculine plural here, so जितने and उतने are used.",
      "alt": [
       [
        "यहाँ",
@@ -1934,6 +1943,7 @@
        "कहता is masculine. माँ is a woman, and respect makes it plural: कहती हैं."
       ]
      ],
+     "why": "जैसा … वैसा means “as … so”, for kind or manner. माँ takes the plural कहती हैं for respect, with feminine agreement.",
      "alt": [
       [
        "वैसा",
@@ -1987,6 +1997,7 @@
        "मिलना takes no ने — the receiver takes को, हमें."
       ]
      ],
+     "why": "जहाँ भी means “wherever”, and वहाँ “there” can pick it up. With मिलना the receiver takes को, here हमें, and the verb agrees with खाना, masculine.",
      "alt": [
       [
        "जहाँ",
@@ -2073,7 +2084,8 @@
        "गई",
        "गई is feminine. प्याला is masculine."
       ]
-     ]
+     ],
+     "why": "टूटना is intransitive, “to break by itself”, so the thing that breaks is the subject. गया agrees with प्याला, masculine."
     }
    ]
   },
@@ -2099,7 +2111,8 @@
        "This film wasn't shown to children.",
        "जाएगी is future: “won't be shown”."
       ]
-     ]
+     ],
+     "why": "दिखाई जाएगी is the future passive of दिखाना, agreeing with फ़िल्म, feminine. बच्चों को is “to the children”."
     },
     {
      "id": "mn:1",
@@ -2117,7 +2130,8 @@
        "The children played and the grown-ups talked.",
        "लगे adds “began to”."
       ]
-     ]
+     ],
+     "why": "Oblique infinitive + लगना means “to begin to”. लगे is masculine plural, agreeing with the subjects बच्चे and बड़े."
     },
     {
      "id": "mn:2",
@@ -2135,7 +2149,8 @@
        "I'm beginning to fall asleep!",
        "“Begin to” is लगना. देना with the oblique infinitive is “let”."
       ]
-     ]
+     ],
+     "why": "Oblique infinitive + देना means “to let, allow”. The person allowed takes को, here मुझे."
     },
     {
      "id": "mn:3",
@@ -2153,7 +2168,8 @@
        "Less work got done today than in the whole week.",
        "It is the other way round: the week saw less work than today."
       ]
-     ]
+     ],
+     "why": "जितना … उतना means “as much … as”. जितना and उतना agree with काम, masculine singular."
     },
     {
      "id": "mn:4",
@@ -2171,7 +2187,8 @@
        "Where is the big hotel that used to be by the pond?",
        "जहाँ is the relative “where”, not a question."
       ]
-     ]
+     ],
+     "why": "जहाँ … वहाँ means “where … there”. जहाँ is the relative “where”, and the question word is कहाँ."
     },
     {
      "id": "mn:5",
@@ -2189,7 +2206,8 @@
        "Inferior goods will be sold in the shop.",
        "जा रहा था is past continuous: “were being sold”."
       ]
-     ]
+     ],
+     "why": "बेचा जा रहा था is the past continuous passive, “was being sold”. बेचा, रहा and था agree with सामान, masculine singular."
     },
     {
      "id": "mn:6",
@@ -2207,7 +2225,8 @@
        "The poor fellow wasn't told.",
        "“Told” would be बताया. बोला गया is from बोलना “to speak”."
       ]
-     ]
+     ],
+     "why": "A negative passive with से often means “couldn't”, and the person takes से. With no subject to agree with, the passive is masculine singular, बोला गया."
     }
    ]
   },

@@ -1410,7 +1410,8 @@
        "दुनिया",
        "घूमता"
       ]
-     ]
+     ],
+     "why": "An unfulfilled, hypothetical condition takes the imperfective participle with no auxiliary in both clauses, होता and घूमता. अगर is often left out."
     },
     {
      "id": "tl:1",
@@ -1450,7 +1451,8 @@
        "हो",
        "जाता"
       ]
-     ]
+     ],
+     "why": "For a past unfulfilled condition the अगर clause can take the perfective participle + होता, as in ली होती. With ने the participle agrees with दवा, which is feminine. The तो clause takes the imperfective participle alone, as in हो जाता."
     },
     {
      "id": "tl:2",
@@ -1502,7 +1504,8 @@
        "वह",
        "आया"
       ]
-     ]
+     ],
+     "why": "हालाँकि “although” opens the first clause, and फिर भी “even so” often follows in the second. देर is feminine, so the verb is हो गई थी."
     },
     {
      "id": "tl:3",
@@ -1544,7 +1547,8 @@
        "समाप्त",
        "किया"
       ]
-     ]
+     ],
+     "why": "Formal Hindi uses यद्यपि “although” in the first clause, often answered by तथापि “nevertheless” in the second. समाप्त करना takes ने in the perfective, so the doer is हमने."
     },
     {
      "id": "tl:4",
@@ -1567,7 +1571,8 @@
        "कट",
        "कटना is intransitive, “be cut”. With ने the transitive काटना is needed — काट."
       ]
-     ]
+     ],
+     "why": "डालना as an auxiliary adds force, as in काट डालना “cut down”. Both काटना and डालना take ने, so the compound takes ने too. The verb agrees with पेड़, here masculine plural, so it is काट डाले."
     },
     {
      "id": "tl:5",
@@ -1597,7 +1602,8 @@
        "खो",
        "बैठी"
       ]
-     ]
+     ],
+     "why": "बैठना as an auxiliary shows an action done foolishly, as in खो बैठना “go and lose”. The book teaches that a compound with बैठना takes no ने. The verb agrees with सीता, who is feminine, so it is खो बैठी."
     },
     {
      "id": "tl:6",
@@ -1632,7 +1638,8 @@
        "रो",
        "पड़ा"
       ]
-     ]
+     ],
+     "why": "पड़ना as an auxiliary shows suddenness, as in रो पड़ना “burst into tears”. रोना and पड़ना take no ने, so the verb agrees with बच्चा — रो पड़ा."
     },
     {
      "id": "tl:7",
@@ -1661,7 +1668,8 @@
        "चिल्ला",
        "उठी"
       ]
-     ]
+     ],
+     "why": "उठना as an auxiliary shows the start of an action or feeling, as in चिल्ला उठना “cry out”. Neither चिल्लाना nor उठना takes ने, so the verb agrees with भीड़, which is feminine — उठी."
     },
     {
      "id": "tl:8",
@@ -1721,7 +1729,8 @@
        "रखा",
        "है"
       ]
-     ]
+     ],
+     "why": "रखना as an auxiliary shows a result that lasts, as in बता रखा है “have already told”. बताना and रखना both take ने, so the compound takes ने too. No object without को is left to agree with, so the verb is masculine singular, रखा है."
     },
     {
      "id": "tl:9",
@@ -1753,7 +1762,8 @@
        "तो",
        "गातीं"
       ]
-     ]
+     ],
+     "why": "An unfulfilled condition takes the imperfective participle alone in both clauses. लड़कियाँ is feminine plural, and the feminine plural participle is nasalized, as in होतीं and गातीं."
     },
     {
      "id": "tl:10",
@@ -1785,7 +1795,8 @@
        "उसे",
        "बिठाना"
       ]
-     ]
+     ],
+     "why": "A perfective verb in the अगर clause, आया, makes the condition a supposition, “supposing Mohan comes”. The infinitive बिठाना can be used as a command."
     },
     {
      "id": "tl:11",
@@ -1807,7 +1818,8 @@
        "हुआ",
        "हुआ is past. “Will be published” is future — होगा."
       ]
-     ]
+     ],
+     "why": "समाचार is masculine, so the future is होगा. शीघ्र “soon” is a formal word."
     }
    ]
   },
@@ -1833,7 +1845,8 @@
        "If I get the scholarship, I'll go abroad to study.",
        "That would be future: मिलेगी … जाऊँगा."
       ]
-     ]
+     ],
+     "why": "An unfulfilled condition takes the imperfective participle alone in both clauses, मिल जाती and जाता. मिलना agrees with the thing received, छात्रवृत्ति, which is feminine."
     },
     {
      "id": "mn:1",
@@ -1851,7 +1864,8 @@
        "There'll be a strike today because the buses aren't running.",
        "It's the other way round: the strike stops the buses."
       ]
-     ]
+     ],
+     "why": "के कारण is “because of”, and the noun before it, हड़ताल, gives the reason. कोई with नहीं means “no, not any”, as in कोई बस नहीं."
     },
     {
      "id": "mn:2",
@@ -1869,7 +1883,8 @@
        "This medicine has to be taken quickly.",
        "असर पड़ना is “to have an effect”."
       ]
-     ]
+     ],
+     "why": "असर पड़ना is “to have an effect”, with असर as the subject. The thing that has the effect takes का, as in इस दवा का असर."
     },
     {
      "id": "mn:3",
@@ -1887,7 +1902,8 @@
        "Several shops closed before the riot.",
        "जलना is “to burn”."
       ]
-     ]
+     ],
+     "why": "जलना is intransitive, “to burn”, and agrees with दुकानें, feminine plural — जल गईं. दंगे is the oblique of दंगा before में."
     },
     {
      "id": "mn:4",
@@ -1905,7 +1921,8 @@
        "We all made this plan together.",
        "सहमत होना is “to agree”."
       ]
-     ]
+     ],
+     "why": "सहमत होना “to agree” takes से for the thing agreed with, as in इस योजना से. हम सब “we all” takes the plural हैं."
     },
     {
      "id": "mn:5",
@@ -1923,7 +1940,8 @@
        "Someone cut the loose rope.",
        "टूट गई is intransitive: it broke by itself."
       ]
-     ]
+     ],
+     "why": "टूट गई is intransitive, “broke” by itself, and agrees with रस्सी, which is feminine. ढीला “loose” agrees with रस्सी too — ढीली."
     },
     {
      "id": "mn:6",
@@ -1941,7 +1959,8 @@
        "This watch was very cheap.",
        "क़ीमती is “costly, valuable”."
       ]
-     ]
+     ],
+     "why": "निहायत “extremely” intensifies the adjective after it. क़ीमती “valuable” ends in -ī and does not change for gender or number."
     }
    ]
   },

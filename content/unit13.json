@@ -1641,7 +1641,8 @@
        "चाहिता",
        "Not a word. चाहिए never changes. चाहता, from चाहना, means “wants”."
       ]
-     ]
+     ],
+     "why": "With चाहिए the person takes को, here हमें. The infinitive agrees with the direct object गाड़ी, feminine singular, so बेचनी is used."
     },
     {
      "id": "tl:1",
@@ -1663,7 +1664,8 @@
        "मैंने",
        "With पड़ना the person takes को, so मुझे."
       ]
-     ]
+     ],
+     "why": "With पड़ना the person takes को, here मुझे. रुकना has no direct object, so पड़ना is masculine singular, पड़ा."
     },
     {
      "id": "tl:2",
@@ -1689,6 +1691,7 @@
        "रहता is masculine. औरत is a woman."
       ]
      ],
+     "why": "जो opens the relative clause, and वह usually picks it up in the correlative clause. रहती is feminine, agreeing with औरत.",
      "alt": [
       [
        "वह",
@@ -1751,6 +1754,7 @@
        "Not a word. Before ने the relative is oblique, जिस लड़की ने."
       ]
      ],
+     "why": "Before ने the relative is oblique, जिस. With ने the verb agrees with the object तस्वीर, feminine, so बनाई is used.",
      "alt": [
       [
        "जिस",
@@ -1816,6 +1820,7 @@
        "सोई is the perfective. The time is future, so सोएगी."
       ]
      ],
+     "why": "जब तक … नहीं means “until”, and तब तक can open the second clause. The sentence is about the future, so होगी and सोएगी are both future.",
      "alt": [
       [
        "जब",
@@ -1888,6 +1893,7 @@
        "लगना never takes ने. The person who likes takes को — तुम्हें."
       ]
      ],
+     "why": "With लगना the person who likes takes को, here तुम्हें, and never ने. अच्छी and लगी agree with फ़िल्म, feminine.",
      "alt": [
       [
        "तुम्हें",
@@ -1933,6 +1939,7 @@
        "लगना never takes ने. The person who feels takes को."
       ]
      ],
+     "why": "With लगना the person affected takes को, here दादी को. लगती agrees with ठंड, the thing felt, which is feminine.",
      "alt": [
       [
        "दादी",
@@ -1967,7 +1974,8 @@
        "लगती",
        "लगती is feminine. The verb agrees with समय, masculine."
       ]
-     ]
+     ],
+     "why": "Time taken is expressed with the oblique infinitive + में, here सीखने में. The time is the subject of लगना, so लगता agrees with समय, masculine singular."
     },
     {
      "id": "tl:8",
@@ -1990,6 +1998,7 @@
        "With पड़ना the person takes को — हमें."
       ]
      ],
+     "why": "With पड़ना the person takes को, here हमें. बेचना and पड़ा agree with the direct object घर, masculine singular.",
      "alt": [
       [
        "हमें",
@@ -2025,6 +2034,7 @@
        "बजा is masculine. घंटी is feminine: बजी."
       ]
      ],
+     "why": "जैसे ही means “as soon as”, and वैसे ही can open the second clause. बजी agrees with घंटी, feminine.",
      "alt": [
       [
        "जैसे",
@@ -2059,6 +2069,7 @@
        "मिलना never takes ने. The person who meets by chance takes को — मुझे."
       ]
      ],
+     "why": "In a chance meeting with मिलना the person who meets takes को, here मुझे. The verb agrees with the person met, संगीता, so मिली is feminine.",
      "alt": [
       [
        "स्टेशन",
@@ -2105,6 +2116,7 @@
        "अच्छा is masculine. चाय is feminine."
       ]
      ],
+     "why": "With मिलना “to be available” the thing is the subject, and the verb agrees with it. चाय is feminine, so अच्छी and मिलती are feminine too.",
      "alt": [
       [
        "अच्छी",
@@ -2148,7 +2160,8 @@
        "Since I phoned him, he hasn't been at home.",
        "“Since” would be जब से … तब से."
       ]
-     ]
+     ],
+     "why": "जब भी means “whenever”. करता हूँ and होता are habitual, for something that happens again and again."
     },
     {
      "id": "mn:1",
@@ -2166,7 +2179,8 @@
        "We stayed in Allahabad for two days.",
        "पड़ेगा is future: “will have to”."
       ]
-     ]
+     ],
+     "why": "Infinitive + पड़ना is an outside compulsion, “have to”. पड़ेगा is future, “will have to”."
     },
     {
      "id": "mn:2",
@@ -2184,7 +2198,8 @@
        "That poor dog is hungry.",
        "“Hungry” would be भूख लगी है. चोट is “injury”."
       ]
-     ]
+     ],
+     "why": "चोट लगना means “to get hurt”. The one hurt takes को, and लगी agrees with चोट, feminine."
     },
     {
      "id": "mn:3",
@@ -2202,7 +2217,8 @@
        "The day before we reached Delhi, it rained a lot.",
        "उसी दिन is “that very day”."
       ]
-     ]
+     ],
+     "why": "जिस दिन … उसी दिन means “on the very day that”. उसी is उस + ही, “that very”."
     },
     {
      "id": "mn:4",
@@ -2220,7 +2236,8 @@
        "Last night a shop in our village closed.",
        "आग is “fire”. आग लग गई is “caught fire”."
       ]
-     ]
+     ],
+     "why": "आग लगना means “to catch fire”, literally “fire strikes”. गई agrees with आग, feminine."
     },
     {
      "id": "mn:5",
@@ -2238,7 +2255,8 @@
        "Raj likes sweets, but he doesn't eat them.",
        "नहीं खानी चाहिए is “shouldn't eat”, not a plain “doesn't eat”."
       ]
-     ]
+     ],
+     "why": "अच्छा लगना is “to like”, and the person who likes takes को. Infinitive + चाहिए is “should”, and खानी agrees with मिठाई, feminine."
     },
     {
      "id": "mn:6",
@@ -2256,7 +2274,8 @@
        "I should live in the village.",
        "“Should” would be रहना चाहिए."
       ]
-     ]
+     ],
+     "why": "अच्छा लगना is “to like”, and the person who likes takes को. The infinitive रहना is the thing liked, so अच्छा and लगता are masculine singular."
     }
    ]
   },
