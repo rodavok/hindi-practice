@@ -39,9 +39,10 @@ const load = k => { try { return JSON.parse(localStorage.getItem(k)) || null; } 
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const body = v => { const {_t, ...b} = v; return JSON.stringify(b); };
 const seen = {}; // key -> body last stored, so save() writes only what changed
-let app = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null}, load(APPKEY) || {});
+/* app-wide settings and the game layer (src/fun.js): XP earned per day, badges with the time they were earned, daily goal, sound effects */
+const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, goal:100, sfx:true}, v || {}); if (!LEVELS[a.level]) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; return a; };
+let app = appDefaults(load(APPKEY));
 if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (u1.translit != null) app.translit = u1.translit; if (u1.level != null) app.level = u1.level; } }
-if (!LEVELS[app.level]) app.level = 1;
 seen[APPKEY] = body(app);
 const ustate = {};
 function ust(u){
@@ -61,7 +62,8 @@ const L = () => LEVELS[app.level];
 
 /* ---- cloud sync: one private document per unit plus one for settings, under data/users/<id>/ ----
    Merge rule: the newer copy wins, except best scores, which keep the higher of the two,
-   so a passed test (and the units it unlocks) is never lost. */
+   so a passed test (and the units it unlocks) is never lost, and XP per day and badges, which keep the
+   higher day total and every badge either side has. */
 const sync = (() => {
   let db = null, uid = null, status = "connecting", pending = new Set(), timer = null, pulling = null;
   const chain = {};
@@ -88,7 +90,8 @@ const sync = (() => {
   function merge(k, local, remote){
     const lt = local._t || 0, rt = remote._t || 0;
     const out = JSON.parse(JSON.stringify(rt > lt ? remote : local));
-    if (k !== APPKEY){
+    if (k === APPKEY) mergeFun(out, rt > lt ? local : remote);
+    else {
       out.best = Object.assign({}, local.best, remote.best);
       for (const id in local.best) out.best[id] = Math.max(local.best[id] || 0, (remote.best || {})[id] || 0);
     }
@@ -105,7 +108,7 @@ const sync = (() => {
     if (ob !== rb) out._t = Date.now(); // the merge made a version neither side had
     const changed = ob !== seen[k];
     if (changed || (local._t || 0) !== out._t){
-      if (k === APPKEY){ app = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null}, out); if (!LEVELS[app.level]) app.level = 1; }
+      if (k === APPKEY) app = appDefaults(out);
       else ustate[k.slice(PFX.length)] = Object.assign({best:{}, missed:{}, skills:{}, srs:{}}, out);
       seen[k] = ob; store(k, getKey(k));
     }
@@ -153,7 +156,7 @@ function restoreBackup(text){
   sync.allKeys().forEach(k => {
     const imp = b.data[k.slice(PFX.length)];
     if (!imp || typeof imp !== "object") return;
-    if (k === APPKEY){ app = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null}, imp); if (!LEVELS[app.level]) app.level = 1; }
+    if (k === APPKEY) app = appDefaults(mergeFun(imp, app));
     else {
       const local = ust(UNITS.find(u => PFX + u.id === k)), best = Object.assign({}, local.best, imp.best);
       for (const id in local.best) best[id] = Math.max(local.best[id] || 0, (imp.best || {})[id] || 0);
@@ -477,6 +480,7 @@ function toolsHTML(){
   const lv = L();
   return `<div class="tools">
       <button class="chip" id="trbtn" aria-pressed="${app.translit}">Romanised hints ${app.translit ? "on" : "off"}</button>
+      <button class="chip" id="sfxbtn" aria-pressed="${app.sfx}">Sound effects ${app.sfx ? "on" : "off"}</button>
       <span class="chip">${hasAudio() ? "Audio: " + audioSource() : "No audio"}</span>
     </div></header>
   <div class="levelrow">
@@ -487,6 +491,7 @@ function toolsHTML(){
 }
 function wireTools(){
   document.getElementById("trbtn").onclick = () => { app.translit = !app.translit; save(); rerender(); };
+  document.getElementById("sfxbtn").onclick = () => { app.sfx = !app.sfx; save(); if (app.sfx) sfx("right"); rerender(); };
   root.querySelectorAll("[data-lv]").forEach(b => b.onclick = () => { app.level = +b.dataset.lv; save(); rerender(); });
 }
 
@@ -498,6 +503,7 @@ function home(){
   <header class="top">
     <h1>Hindi practice<span class="hi" lang="hi">हिन्दी</span></h1>
     ${toolsHTML()}
+  ${heroHTML()}
   ${rp.done.length ? `<h2>Daily review</h2><div class="lessons"><button class="lesson test" data-review="1"><span class="n">↻</span><span><b>Review</b><small>${nrev ? `${nrev} ${nrev === 1 ? "item is" : "items are"} due from completed units` : "Nothing due. A short mixed set from completed units"}${reviewedToday ? " · done today" : ""}</small></span><span class="score${reviewedToday ? " ok" : ""}">${reviewedToday ? `${app.reviewBest}%` : nrev ? `${nrev} due` : "Extra"}</span></button></div>` : ""}
   <h2>Units</h2>
   <div class="lessons">
@@ -505,6 +511,7 @@ function home(){
       const doneL = u._lessons.filter(l => !l.test && (s.best[l.id] || 0) >= PASS).length, totL = u._lessons.filter(l => !l.test).length;
       return `<button class="lesson" data-u="${u.id}" ${open ? "" : "disabled"}><span class="n">${u.n}</span><span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; }).join("")}
   </div>
+  ${badgesHTML()}
   <label class="note" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="unlock" ${app.unlockAll ? "checked" : ""}> Unlock every unit (normally a unit opens when the previous unit's test is passed)</label>
   <p class="note" id="syncnote">${esc(sync.label())}</p>
   ${backupHTML()}
@@ -514,8 +521,10 @@ function home(){
   document.getElementById("unlock").onchange = e => { app.unlockAll = e.target.checked; save(); home(); };
   root.querySelectorAll("[data-u]").forEach(b => b.onclick = () => unitView(UNITS.find(u => u.id === b.dataset.u)));
   const rv = root.querySelector("[data-review]");
-  if (rv) rv.onclick = () => { const items = reviewItems(); if (items.length) begin({id:"review", title:"Daily review"}, items); };
+  if (rv) rv.onclick = startReview;
+  wireHero();
 }
+function startReview(){ const items = reviewItems(); if (items.length) begin({id:"review", title:"Daily review"}, items); }
 
 function unitView(u){
   view = "unit"; run = null; cur = u; foot.hidden = true;
@@ -532,7 +541,7 @@ function unitView(u){
   <h2>Lessons</h2>
   <div class="lessons">
     ${u._lessons.map((l, i) => { const b = s.best[l.id]; const off = l.needsAudio && !hasAudio();
-      return `<button class="lesson${l.test ? " test" : ""}" data-l="${l.id}" ${off ? "disabled" : ""}><span class="n">${l.test ? "★" : i + 1}</span><span><b>${l.title.split(/\s+/).some(isHi) ? `<span class="hi" lang="hi">${esc(l.title)}</span>` : esc(l.title)}</b><small>${esc(l.desc)} · ${l.n} ${l.unit || "questions"}</small></span>${b == null ? `<span class="score">New</span>` : `<span class="score${b >= PASS ? " ok" : ""}">Best ${b}%</span>`}</button>`; }).join("")}
+      return `<button class="lesson${l.test ? " test" : ""}" data-l="${l.id}" ${off ? "disabled" : ""}><span class="n">${l.test ? "★" : i + 1}</span><span><b>${l.title.split(/\s+/).some(isHi) ? `<span class="hi" lang="hi">${esc(l.title)}</span>` : esc(l.title)}</b><small>${esc(l.desc)} · ${l.n} ${l.unit || "questions"}</small></span>${b == null ? `<span class="score">New</span>` : b === 100 ? `<span class="score gold">★ 100%</span>` : `<span class="score${b >= PASS ? " ok" : ""}">Best ${b}%</span>`}</button>`; }).join("")}
     ${missed.length ? `<button class="lesson" data-l="mistakes"><span class="n">↺</span><span><b>Practise your mistakes</b><small>Questions you got wrong last time</small></span><span class="score">${missed.length} left</span></button>` : ""}
   </div>
   ${wordListHTML(u)}`;
@@ -548,14 +557,14 @@ function start(u, id){
 }
 function begin(lesson, items, u){
   if (!items.length) return rerender();
-  run = {lesson, items, i:0, right:0, wrong:[], u:u || null};
+  run = {lesson, items, i:0, right:0, wrong:[], u:u || null, combo:0, bestCombo:0, xp:0, newBadges:[], before:funSnapshot()};
   view = "run"; show();
 }
 const leave = () => run && run.u ? unitView(run.u) : home();
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false;
-  const head = `<div class="runhead"><button class="x" id="quit">Quit</button><div class="bar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span></div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${esc(it.q || "")}</p>`;
+  const head = `<div class="runhead"><button class="x" id="quit">Quit</button><div class="bar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${esc(it.q || "")}</p>`;
   let body = "";
   if (it.t === "mc" || it.t === "listen"){
     it._opts = shuffle(it.opts);
@@ -635,10 +644,11 @@ function finish(ok, chosen){
   if (ok) run.right++; else run.wrong.push({it, chosen, why});
   const s = ust(it._u), sk = s.skills[it.skill] || (s.skills[it.skill] = {c:0, n:0}); sk.n++; if (ok) sk.c++;
   record(it, ok);
+  const gain = funAnswer(it, ok);
   save();
   const right = it.t === "tiles" ? it.ans.join(" ") : it.a;
   foot.hidden = false; foot.className = "foot " + (ok ? "good" : "bad");
-  fb.innerHTML = `<strong>${ok ? "Correct" : "Not quite"}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}`;
+  fb.innerHTML = `<strong>${ok ? praiseHTML(gain) : "Not quite"}${gainHTML(gain)}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}`;
   const al = alignFor(it), snd = it.t !== "match" ? soundsHTML(it) : "";
   if (it.t !== "match" && (al || why.length || !ok || snd)){
     const d = document.createElement("div"); d.className = "detail";
@@ -656,6 +666,7 @@ function results(){
   const n = run.items.length, pct = Math.round(100 * run.right / n), l = run.lesson, u = run.u;
   if (l.id === "review"){ app.reviewDay = today(); app.reviewBest = Math.max(app.reviewDay === today() && app.reviewBest != null ? app.reviewBest : 0, pct); }
   else if (u && l.id !== "mistakes" && l.id !== "retry") ust(u).best[l.id] = Math.max(ust(u).best[l.id] || 0, pct);
+  const fun = funResults(pct, n);
   save();
   const nextU = u && l.test && pct >= PASS ? UNITS[UNITS.indexOf(u) + 1] : null;
   const verdict = l.test ? (pct >= PASS ? `Passed.${nextU ? ` Unit ${nextU.n} is open.` : ""}` : "Not yet. Work through the missed items below, then try again.") : pct === 100 ? "Clean run." : pct >= PASS ? "Solid. A few to review." : "Worth another pass.";
@@ -671,6 +682,7 @@ function results(){
   };
   root.innerHTML = `
   <h2>${esc(l.title)}</h2>
+  ${fun.html}
   <div class="result"><div class="pct">${pct}%</div><div>${run.right} of ${n} correct. ${verdict}</div>${weak ? `<div class="note">Missed by area: ${esc(weak)}</div>` : ""}</div>
   <div class="row">${run.wrong.some(w => !w.it.nosave) ? `<button class="go" id="again">Retry the ones I missed</button>` : ""}<button class="go alt" id="back">${u ? "Back to lessons" : "Back to units"}</button></div>
   ${run.wrong.length ? `<h2>Review</h2><ul class="missed">${run.wrong.map(row).join("")}</ul>` : ""}`;
@@ -679,6 +691,7 @@ function results(){
   const again = document.getElementById("again");
   if (again) again.onclick = () => begin({id:"retry", title:"Retry"}, shuffle(run.wrong.map(w => w.it).filter(it => !it.nosave)), u);
   window.scrollTo(0, 0);
+  fun.after();
 }
 
 document.addEventListener("keydown", e => {

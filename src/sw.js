@@ -4,7 +4,7 @@
    shows the new version the next time it is opened. Until then, and offline, it runs from the cache. */
 const VERSION = "/*VERSION*/";
 const CACHE = "hindi-practice-" + VERSION, FONTS = "hindi-practice-fonts";
-const CORE = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
+const CORE = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, {cache: "reload"})))).then(() => self.skipWaiting()));

@@ -28,8 +28,8 @@ const wordIndex = fs.existsSync(wfile) ? JSON.parse(fs.readFileSync(wfile, "utf8
 const sfile = path.join(ROOT, "content/strokes.json");
 const strokes = sounds && fs.existsSync(sfile) ? JSON.parse(fs.readFileSync(sfile, "utf8")) : null;
 const read = f => fs.readFileSync(path.join(ROOT, f), "utf8");
-const css = ["src/style.css", "src/draw.css", "src/words.css"].map(read).join("\n");
-const js = ["src/engine.js", "src/draw.js", "src/words.js", "src/start.js"].map(read).join("\n");
+const css = ["src/style.css", "src/draw.css", "src/words.css", "src/fun.css"].map(read).join("\n");
+const js = ["src/engine.js", "src/fun.js", "src/draw.js", "src/words.js", "src/start.js"].map(read).join("\n");
 const shell = read("src/shell.html");
 const data = JSON.stringify({units, ledger, audio, sounds, strokes, words: wordIndex}).replace(/</g, "\\u003c");
 const out = shell.replace("/*CSS*/", () => css).replace("/*DATA*/", () => `window.HINDI = ${data};`).replace("/*ENGINE*/", () => js);
@@ -71,9 +71,9 @@ fs.writeFileSync(path.join(WEB, "manifest.webmanifest"), JSON.stringify({
   icons: [
     {src: "icon-192.png", sizes: "192x192", type: "image/png", purpose: "any"},
     {src: "icon-512.png", sizes: "512x512", type: "image/png", purpose: "any"},
-    {src: "icon-512.png", sizes: "512x512", type: "image/png", purpose: "maskable"}
+    {src: "icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable"}
   ]
 }, null, 2) + "\n");
-for (const f of ["icon-192.png", "icon-512.png", "apple-touch-icon.png"]) fs.copyFileSync(path.join(ICONS, f), path.join(WEB, f));
+for (const f of ["icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"]) fs.copyFileSync(path.join(ICONS, f), path.join(WEB, f));
 console.log(`dist/index.html: ${units.length} unit(s), ${Object.keys(audio).length} clip(s), ${sounds ? Object.keys(sounds.words).length : 0} sound-coloured form(s), ${(out.length / 1024).toFixed(0)} KB`);
 console.log(`dist/web/: installable web app, version ${version}`);

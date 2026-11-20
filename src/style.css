@@ -6,6 +6,7 @@
   --al-s:78%; --al-l:87%;
   --sc0:hsl(268 62% 42%); --sc1:hsl(195 90% 31%); --sc2:hsl(150 80% 28%); --sc3:hsl(28 90% 38%); --sc4:hsl(340 70% 42%);
   --fem:hsl(330 72% 43%); --masc:hsl(205 85% 36%);
+  --grad:linear-gradient(120deg,#ff8a3d 0%,#f6407e 45%,#8e3fe0 100%); --gold:#a86a00; --gold-bg:#fff1cc; --glow:rgba(246,64,126,.28); --hero:linear-gradient(135deg,#fff 0%,#fbf2ff 60%,#fff2ea 100%);
   --display:"Tiro Devanagari Hindi","Mukta","Noto Sans Devanagari",serif;
   --body:"Mukta","Noto Sans Devanagari",system-ui,sans-serif;
 }
@@ -16,6 +17,7 @@
     --good:#58cf8c; --good-bg:#143524; --bad:#ff8585; --bad-bg:#3d1a22;
     --al-s:45%; --al-l:30%;
     --sc0:hsl(268 90% 76%); --sc1:hsl(195 85% 62%); --sc2:hsl(150 65% 60%); --sc3:hsl(32 95% 62%); --sc4:hsl(340 90% 74%); --fem:hsl(330 92% 80%); --masc:hsl(200 95% 76%);
+    --grad:linear-gradient(120deg,#ff9a52 0%,#ff5c93 45%,#a874ff 100%); --gold:#ffcf5c; --gold-bg:#3a2e12; --glow:rgba(255,92,147,.3); --hero:linear-gradient(135deg,#2a2433 0%,#2b2038 60%,#33241f 100%);
     color-scheme:dark;
   }
 }
@@ -25,6 +27,7 @@
   --good:#58cf8c; --good-bg:#143524; --bad:#ff8585; --bad-bg:#3d1a22;
   --al-s:45%; --al-l:30%;
   --sc0:hsl(268 90% 76%); --sc1:hsl(195 85% 62%); --sc2:hsl(150 65% 60%); --sc3:hsl(32 95% 62%); --sc4:hsl(340 90% 74%); --fem:hsl(330 92% 80%); --masc:hsl(200 95% 76%);
+    --grad:linear-gradient(120deg,#ff9a52 0%,#ff5c93 45%,#a874ff 100%); --gold:#ffcf5c; --gold-bg:#3a2e12; --glow:rgba(255,92,147,.3); --hero:linear-gradient(135deg,#2a2433 0%,#2b2038 60%,#33241f 100%);
   color-scheme:dark;
 }
 *{box-sizing:border-box}
