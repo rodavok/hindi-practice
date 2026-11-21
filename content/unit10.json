@@ -862,7 +862,7 @@
        "रहे is plural. Raj, spoken of plainly, takes रहा."
       ]
      ],
-     "why": "होगा “must be” becomes हो “may be”; रहा stays.",
+     "why": "होगा “must be” becomes हो “may be”, and रहा stays.",
      "hi": "राज दफ़्तर में काम कर रहा होगा ।",
      "audio": true,
      "say": "राज दफ़्तर में काम कर रहा हो ।",
@@ -1404,7 +1404,7 @@
        "Not a word: before वाला the infinitive is oblique, रहने."
       ]
      ],
-     "why": "X का रहनेवाला “a resident of X, from X”; का agrees with रहनेवाला."
+     "why": "X का रहनेवाला means “a resident of X, from X”. का agrees with रहनेवाला."
     },
     {
      "id": "va:8",
@@ -1898,7 +1898,7 @@
       ],
       [
        "You want me to meet your brother.",
-       "मैं is the one who wants; तुम मिलो is the wish."
+       "मैं is the one who wants. तुम मिलो is the wish."
       ]
      ],
      "why": "When the subject changes, चाहना is followed by कि and the subjunctive. The one who wants is मैं, and the one who is to meet is तुम."

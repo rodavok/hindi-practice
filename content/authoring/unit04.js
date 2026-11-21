@@ -20,7 +20,9 @@ const forms = {
   "मोहन":"mohan","सुहास":"suhās","पिंकी":"pinkī","प्रकाश":"prakāś","सीता":"sītā","राज":"rāj"
 };
 const fake = {
-  "लंबों":"lambõ"
+  "लंबों":"lambõ",
+  "बच्चाओ":"baccāo","लड़काओ":"laṛkāo","दोस्तें":"dostẽ","समोसें":"samosẽ","गोलियें":"goliyẽ",
+  "थें":"thẽ","पुरानें":"purānẽ","ठंडें":"ṭhaṇḍẽ","मेहनते":"mehnate","पड़ोसियें":"paṛosiyẽ"
 };
 
 const MS = "था is masculine singular.", FS = "थी is feminine singular.", MP = "थे is masculine plural (also used for आप, तुम, हम and respected people).", FP = "थीं is feminine plural (also used for आप, तुम, हम and respected women).";
@@ -128,7 +130,7 @@ const mean = [
 const usage = [
   mc("us:0", "What does से mean in यह गाड़ी उस गाड़ी से सस्ती है ?", "than", [["from","से can mean “from”, but after the thing compared against, with an adjective, it means “than”."], ["with","से can mean “with”, but in a comparison it means “than”."]], "Comparisons use से “than”. The adjective itself does not change."),
   mc("us:1", "Which word can mean “more” before the adjective in a comparison?", "either ज़्यादा or और", [["only ज़्यादा","और also means “more” before an adjective: और लंबा “taller”."], ["only बहुत","बहुत means “very”. “More” is ज़्यादा or और."]], "ज़्यादा or और before the adjective makes a comparison more specific; it is also used when “than whom” is not stated."),
-  mc("us:2", "How does the past tense of “to be” differ from the present?", "It shows gender as well as number", [["The past tense does not show number","था and थी are singular; थे and थीं are plural."], ["Both tenses show gender in the same way","है and हैं are the same for men and women. Only the past shows gender."]], "Unlike है, the past tense distinguishes masculine and feminine: था, थी, थे, थीं."),
+  mc("us:2", "How does the past tense of “to be” differ from the present?", "It shows gender as well as number", [["The past tense does not show number","था and थी are singular, and थे and थीं are plural."], ["Both tenses show gender in the same way","है and हैं are the same for men and women. Only the past shows gender."]], "Unlike है, the past tense distinguishes masculine and feminine: था, थी, थे, थीं."),
   mc("us:3", "Which phrase means “of all” in a superlative?", "सब से", [["सब को","को means “to”. The superlative uses सब से, “than all”."], ["सब तक","तक means “up to”. The superlative uses सब से."]], "सब से अच्छा, literally “better than all”, is “best”."),
   mc("us:4", "What does कल mean in कल मैं बीमार थी ?", "yesterday", [["tomorrow","कल means both “yesterday” and “tomorrow”. थी is past, so here it is “yesterday”."], ["today","“Today” is आज."]], "कल is “yesterday” or “tomorrow”; the tense of the verb shows which."),
   mc("us:5", "In casual speech, where else can the question word क्या go in a yes/no question?", "At the very end: वह घर पर है क्या ?", [["Just before the verb: वह घर पर क्या है ?","That would ask “what is at home?”. Casual speech can move the yes/no क्या to the end."], ["Nowhere else: क्या must always come first","In casual speech the yes/no क्या is often put at the very end instead."]], "क्या normally starts a yes/no question, but in casual speech it is often added at the end.")

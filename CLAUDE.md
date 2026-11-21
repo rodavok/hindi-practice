@@ -42,7 +42,7 @@ Content quality:
 - Don't overstate rules. Explain a wrong choice as "the book teaches X here" or "X is more usual", not "X is wrong", unless it really is ungrammatical.
 - Where the book's rule differs from everyday Hindi, follow the book, keep the colloquial form out of the choices, and note it in `PROGRESS.md`.
 - Tiles: add an `alt` for every other correct answer the tiles allow. This covers other word orders and correct shorter sentences, such as one that drops an optional pronoun or adverb. Otherwise a right answer gets marked wrong.
-- Declare 10 or more `fake` forms per unit so Hard level has padding. Check each against every tile sentence in the unit.
+- Declare 10 or more `fake` forms per unit so Hard level has padding. `writeUnit` puts every declared one in `distractors`, used or not. Make each a form that is not a Hindi word at all, and check it against every tile sentence in the unit.
 - Every fixed item needs a `why` (the validator checks). It is shown after right answers too, and every sentence of an explanation becomes its own bullet: make each sentence stand alone, end it with a full stop, and write “masculine”/“feminine” in full (the app colours them).
 - Explanations go through the Hindi tokenizer, which strips only `।?!,.…“”"'()`. Don't put `;` or other punctuation next to Hindi words; use a comma.
 - When a word can't be taught yet, such as टिकट, keep it out of the items rather than declaring it early.
@@ -58,7 +58,7 @@ Process:
   - run the validator
   - read a sample item from every lesson
   - click through every fixed item in the browser, answering wrongly to check the explanations, on Normal and Hard
-- If the browser pane can't open `dist/index.html`, which has been the case since Unit 10, say so and list the unit as not browser-tested in `PROGRESS.md`.
+- Click-test over the `dist` server in `.claude/launch.json` (`preview_start` with name `dist`): the browser pane refuses `dist/index.html` as a file. If the pane can't open the page, say so and list the unit as not browser-tested in `PROGRESS.md`.
 - Check that the scratchpad holds no book text before finishing.
 
 ## After each unit

@@ -50,6 +50,8 @@ function writeUnit(n, unit, {forms, fake = {}}){
   }
   Object.keys(unit.gloss || {}).forEach(g => take(g, "gloss"));
   if (problems.length){ console.error(problems.join("\n")); process.exit(1); }
+  // Declared fakes are kept even when no item uses them: Hard level pads sentence building with them.
+  Object.keys(fake).forEach(t => { if (!earlier.has(t) && forms[t] == null) distractors[t] = fake[t]; });
   unit.distractors = distractors;
   const prev = ledger[String(n)] || {};
   ledger[String(n)] = {forms: used, grammar: unit._grammar || prev.grammar || []};

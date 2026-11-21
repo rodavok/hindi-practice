@@ -1024,7 +1024,7 @@
        "होते is masculine plural. हवा is feminine singular."
       ]
      ],
-     "why": "होता है states what is generally true; है alone describes one particular case."
+     "why": "होता है states what is generally true. है alone describes one particular case."
     },
     {
      "id": "uz:4",
@@ -1041,7 +1041,7 @@
        "मालूम takes the को construction: मुझे मालूम है."
       ]
      ],
-     "why": "मुझे मालूम है “I know”; मालूम होता है “it seems”."
+     "why": "मुझे मालूम है “I know”, मालूम होता है “it seems”."
     },
     {
      "id": "uz:5",
@@ -1101,7 +1101,7 @@
        "दिन means “day”. Clock time is बजे."
       ]
      ],
-     "why": "कितने बजे ? “at what time?”; सात बजे “at seven o'clock”."
+     "why": "कितने बजे ? “at what time?”, सात बजे “at seven o'clock”."
     },
     {
      "id": "uz:8",
@@ -2210,7 +2210,7 @@
        "The past of होना is था. This tense is present."
       ]
      ],
-     "why": "बोलता है “speaks” (habitually); सोचता है “thinks”."
+     "why": "बोलता है “speaks” (habitually), सोचता है “thinks”."
     },
     {
      "id": "ru:2",
@@ -2280,6 +2280,14 @@
  },
  "distractors": {
   "हँसतें": "hãstẽ",
-  "सालों": "sālõ"
+  "सालों": "sālõ",
+  "पीतें": "pītẽ",
+  "सोतें": "sotẽ",
+  "रहतें": "rahtẽ",
+  "डरतें": "ḍartẽ",
+  "अपनें": "apnẽ",
+  "हमारें": "hamārẽ",
+  "बग़ीचें": "bagīcẽ",
+  "पेड़ें": "peṛẽ"
  }
 }

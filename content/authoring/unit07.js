@@ -21,7 +21,8 @@ const forms = {
   "लाती":"lātī","पढ़ती":"paṛhtī","रहती":"rahtī","तीसरे":"tīsre","उठता":"uṭhtā"
 };
 const fake = {
-  "तीनवाँ":"tīnvā̃","चारवाँ":"cārvā̃","छहवाँ":"chahvā̃","दोओं":"doõ","बारहवा":"bārahvā","बारहों":"bārahõ","पाँचवी":"pā̃cvī","पाँचवे":"pā̃cve"
+  "तीनवाँ":"tīnvā̃","चारवाँ":"cārvā̃","छहवाँ":"chahvā̃","दोओं":"doõ","बारहवा":"bārahvā","बारहों":"bārahõ","पाँचवी":"pā̃cvī","पाँचवे":"pā̃cve",
+  "उठतें":"uṭhtẽ","जातें":"jātẽ","बेटियें":"beṭiyẽ","पहलें":"pahlẽ"
 };
 
 const AUX = "The auxiliary agrees with the participle: -tā था, -tī थी, -te थे, and -tī थीं for feminine plural.";

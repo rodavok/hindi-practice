@@ -1995,7 +1995,7 @@
      "wrong": [
       [
        "The past tense does not show number",
-       "था and थी are singular; थे and थीं are plural."
+       "था and थी are singular, and थे and थीं are plural."
       ],
       [
        "Both tenses show gender in the same way",
@@ -2071,6 +2071,16 @@
   "usage": 1
  },
  "distractors": {
-  "लंबों": "lambõ"
+  "लंबों": "lambõ",
+  "बच्चाओ": "baccāo",
+  "लड़काओ": "laṛkāo",
+  "दोस्तें": "dostẽ",
+  "समोसें": "samosẽ",
+  "गोलियें": "goliyẽ",
+  "थें": "thẽ",
+  "पुरानें": "purānẽ",
+  "ठंडें": "ṭhaṇḍẽ",
+  "मेहनते": "mehnate",
+  "पड़ोसियें": "paṛosiyẽ"
  }
 }

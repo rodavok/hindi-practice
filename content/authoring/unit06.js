@@ -25,7 +25,8 @@ const forms = {
   "समझती":"samajhtī","समझतीं":"samajhtī̃","आता":"ātā","आती":"ātī","कहता":"kahtā","कहते":"kahte","होता":"hotā","होती":"hotī","होते":"hote",
   "धोता":"dhotā","डरता":"ḍartā","सोचता":"soctā","बैठता":"baiṭhtā","रहता":"rahtā","रहते":"rahte","चलता":"caltā"
 };
-const fake = {"हँसतें":"hãstẽ","सालों":"sālõ"};
+const fake = {"हँसतें":"hãstẽ","सालों":"sālõ",
+  "पीतें":"pītẽ","सोतें":"sotẽ","रहतें":"rahtẽ","डरतें":"ḍartẽ","अपनें":"apnẽ","हमारें":"hamārẽ","बग़ीचें":"bagīcẽ","पेड़ें":"peṛẽ"};
 
 const NASAL = "The nasal -tī̃ appears only when हैं is dropped after नहीं. With हैं present, the feminine participle is -tī.";
 
@@ -57,11 +58,11 @@ const uses = [
   gap("uz:0", "मेरी पत्नी को गुजराती ___ है ।", "My[0] wife[1] knows[2+4+5] Gujarati[3].", "आती", [["आता","The verb agrees with the language, गुजराती, which is feminine."], ["जानती","जानना needs the knower as subject (मेरी पत्नी गुजराती जानती है). With को the verb is आना."]], "Knowing a language: X को (language) आना, literally “Gujarati comes to my wife”."),
   gap("uz:1", "___ हिन्दी बिलकुल नहीं आती ।", "He[0] doesn't[3] know[4] Hindi[1] {at all}[2].", "उसे", [["वह","With आना the person who knows takes को, giving उस को or उसे."], ["उसका","उसका means “his”. The knower takes को."]], "उसे (= उस को) … आती. Hindi “comes to” him."),
   gap("uz:2", "लोग उसे शैतान ___ हैं ।", "People[0] call[3+4] him[1] a devil[2].", "कहते", [["कहता","कहता is singular. लोग is plural."], ["बोलते","बोलना is “to speak”. To call someone something is कहना."]], "X को Y कहना “to call X Y”; X को क्या कहते हैं ? asks what X is called."),
-  gap("uz:3", "पहाड़ों पर हवा ठंडी ___ है ।", "{In the mountains}[0+1] the air[2] is[4+5] cold[3].", "होती", [["होता","होता is masculine. हवा is feminine."], ["होते","होते is masculine plural. हवा is feminine singular."]], "होता है states what is generally true; है alone describes one particular case."),
-  mc("uz:4", "Which means “I know that the shop is closed today”?", "मुझे मालूम है कि आज दुकान बंद है ।", [["मालूम होता है कि आज दुकान बंद है ।","मालूम होता है means “it seems”."], ["मैं मालूम हूँ कि आज दुकान बंद है ।","मालूम takes the को construction: मुझे मालूम है."]], "मुझे मालूम है “I know”; मालूम होता है “it seems”."),
+  gap("uz:3", "पहाड़ों पर हवा ठंडी ___ है ।", "{In the mountains}[0+1] the air[2] is[4+5] cold[3].", "होती", [["होता","होता is masculine. हवा is feminine."], ["होते","होते is masculine plural. हवा is feminine singular."]], "होता है states what is generally true. है alone describes one particular case."),
+  mc("uz:4", "Which means “I know that the shop is closed today”?", "मुझे मालूम है कि आज दुकान बंद है ।", [["मालूम होता है कि आज दुकान बंद है ।","मालूम होता है means “it seems”."], ["मैं मालूम हूँ कि आज दुकान बंद है ।","मालूम takes the को construction: मुझे मालूम है."]], "मुझे मालूम है “I know”, मालूम होता है “it seems”."),
   gap("uz:5", "मोहन और सीता हिन्दी ___ हैं ।", "Mohan[0] and[1] Sita[2] learn[4+5] Hindi[3].", "सीखते", [["सीखती","When the subjects are people of both sexes the verb is masculine plural. The nearest-word rule is only for things."], ["सीखता","सीखता is singular. There are two people."]], "A man and a woman together take the masculine plural."),
   gap("uz:6", "इस दुकान में कुरसियाँ और पलंग ___ हैं ।", "In[2] this[0] shop[1] the chairs[3] and[4] beds[5] are[7] old[6].", "पुराने", [["पुरानी","For things of mixed gender, agreement follows the nearest one: पलंग, masculine plural."], ["पुराना","पुराना is singular. There are several things."]], "With things, the gender of the nearest item decides; the verb follows the same rule."),
-  gap("uz:7", "बस कितने ___ आती है ?", "{What time}[1+2] does[4] the bus[0] come[3]?", "बजे", [["साल","साल means “year”. Clock time is बजे."], ["दिन","दिन means “day”. Clock time is बजे."]], "कितने बजे ? “at what time?”; सात बजे “at seven o'clock”."),
+  gap("uz:7", "बस कितने ___ आती है ?", "{What time}[1+2] does[4] the bus[0] come[3]?", "बजे", [["साल","साल means “year”. Clock time is बजे."], ["दिन","दिन means “day”. Clock time is बजे."]], "कितने बजे ? “at what time?”, सात बजे “at seven o'clock”."),
   mc("uz:8", "Someone about to leave says “अच्छा, मैं चलता हूँ ।”. What does it mean?", "Well, I'm off.", [["I walk well.","अच्छा at the start is “well then”, not “proficiently”."], ["I often go for walks.","The imperfective is usually habitual, but here it is an idiom for leaving now."]], "The imperfective is used idiomatically for something about to happen: मैं चलता हूँ “I'm off”."),
   gap("uz:9", "मेरा बेटा दस साल ___ है ।", "My[0] son[1] is[5] ten[2] years[3] old[4].", "का", [["की","की is feminine. का agrees with the subject, बेटा."], ["के","के would be for a plural or respected subject. बेटा is one boy."]], "In X साल का “X years old”, का agrees with the person."),
   mc("uz:10", "In मेरा बेटा दस साल का है, why is साल not in the oblique plural?", "The ten years make one block of time, not separate years", [["The word for “year” has no plural","It does: सालों is its oblique plural, used when years are counted one by one."], ["The postposition after it does not make it oblique","It does: का is a postposition. Here the years are taken as a single block."]], "The same idea gives दस दिन में “in ten days”.")
@@ -132,7 +133,7 @@ const mean = [
 
 const usage = [
   mc("ru:0", "When can हूँ, है, हो or हैं be dropped after the participle?", "In negative sentences", [["In questions","Questions keep the auxiliary: तुम रात को क्या पढ़ते हो ?"], ["Whenever the subject is plural","Plural subjects keep हैं, as in बच्चे बग़ीचे में खेलते हैं."]], "After नहीं the auxiliary is often left out: मोहन दफ़्तर नहीं जाता."),
-  mc("ru:1", "What does the imperfective present describe?", "Habits and regular events, and ongoing states of mind", [["An action going on right now, like “he is speaking”","Continuous actions have a separate tense, taught in Unit 8."], ["A single event in the past","The past of होना is था. This tense is present."]], "बोलता है “speaks” (habitually); सोचता है “thinks”."),
+  mc("ru:1", "What does the imperfective present describe?", "Habits and regular events, and ongoing states of mind", [["An action going on right now, like “he is speaking”","Continuous actions have a separate tense, taught in Unit 8."], ["A single event in the past","The past of होना is था. This tense is present."]], "बोलता है “speaks” (habitually), सोचता है “thinks”."),
   mc("ru:2", "How are compound postpositions used with pronouns?", "With the possessive form: मेरे लिए, उसके साथ", [["With the direct pronoun: मैं के लिए","A postposition never follows a direct pronoun. " + POSS], ["With the oblique pronoun: मुझ के लिए",POSS + " मेरा gives मेरे लिए."]], "मेरा → मेरे लिए, हमारा → हमारी तरफ़, अपना → अपने बारे में."),
   mc("ru:3", "Which word is the grammatical subject of उसे ज़ुकाम है ?", "ज़ुकाम", [["उसे","उसे is उस को. A word followed by को is never the subject: the subject must be in the direct case."], ["है","है is the verb."]], "In the को construction the thing (here ज़ुकाम) is the subject, and the person takes को."),
   mc("ru:4", "Why do की तरफ़ and की तरह use की ?", "Because those two nouns are feminine", [["Because the noun before them is feminine","The noun before does not matter: बहिन के साथ, घर की तरफ़. Only तरफ़ and तरह make it की."], ["Because the postposition means “towards”","की is the feminine form of का. तरफ़ is a noun meaning “direction”."]], "Other compound postpositions begin with के."),
@@ -182,7 +183,7 @@ const unit = {
     {id: "imperfective-present", title: "Imperfective present: stem + -tā, -tī, -te (agreeing with the subject) + हूँ, है, हो, हैं, for habits, regular events and ongoing states of mind"},
     {id: "imperfective-negative", title: "In the negative the auxiliary can be dropped; a feminine plural participle is then nasalized (नहीं बोलतीं)"},
     {id: "imperfective-idiom", title: "Idiomatic imperfective for something about to happen: अच्छा, मैं चलता हूँ “I'm off”, अभी आता हूँ"},
-    {id: "kitne-baje", title: "कितने बजे ? “at what time?”; सात बजे “at seven o'clock”"},
+    {id: "kitne-baje", title: "कितने बजे ? “at what time?”, सात बजे “at seven o'clock”"},
     {id: "ana-language", title: "Knowing a language: X को (language) आना, the verb agreeing with the language"},
     {id: "kya-kahte", title: "X को क्या कहते हैं ? “what is X called?”; X को Y कहना “to call X Y”"},
     {id: "hota-hai", title: "होता है for general statements of lasting validity, है alone for a particular case"},

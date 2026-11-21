@@ -553,7 +553,7 @@
        "लिखेंगी is plural. Sita, spoken of plainly, takes the singular."
       ]
      ],
-     "why": "वह, यह and a singular noun take -egā (m) or -egī (f)."
+     "why": "वह, यह and a singular noun take -egā if masculine or -egī if feminine."
     },
     {
      "id": "fu:2",
@@ -759,7 +759,7 @@
        "होंगी is plural. गर्मी is singular."
       ]
      ],
-     "why": "होना — होगा, होगी (singular); होंगे, होंगी (plural)."
+     "why": "होना has होगा, होगी in the singular and होंगे, होंगी in the plural."
     },
     {
      "id": "ir:3",
@@ -1349,7 +1349,7 @@
        "बहुत कम is “very little”."
       ]
      ],
-     "why": "कम से कम “at least”; ज़्यादा से ज़्यादा and अधिक से अधिक “at most”."
+     "why": "कम से कम “at least”, ज़्यादा से ज़्यादा and अधिक से अधिक “at most”."
     },
     {
      "id": "qt:5",
@@ -2326,6 +2326,7 @@
   "खानें": "khānẽ",
   "खेलनें": "khelnẽ",
   "चलानें": "calānẽ",
-  "देऊँगी": "deū̃gī"
+  "देऊँगी": "deū̃gī",
+  "मुझही": "mujhhī"
  }
 }

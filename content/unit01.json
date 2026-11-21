@@ -1448,14 +1448,14 @@
      "wrong": [
       [
        "तुम",
-       "आप is the respectful default. तुम is for friends and people who expect no formality; तू is only for intimates and small children."
+       "आप is the respectful default. तुम is for friends and people who expect no formality. तू is only for intimates and small children."
       ],
       [
        "तू",
-       "आप is the respectful default. तुम is for friends and people who expect no formality; तू is only for intimates and small children."
+       "आप is the respectful default. तुम is for friends and people who expect no formality. तू is only for intimates and small children."
       ]
      ],
-     "why": "आप is the respectful default. तुम is for friends and people who expect no formality; तू is only for intimates and small children."
+     "why": "आप is the respectful default. तुम is for friends and people who expect no formality. तू is only for intimates and small children."
     },
     {
      "id": "us:1",
@@ -1598,7 +1598,7 @@
        "क्या at the start marks a yes/no question. Nothing else in the sentence changes."
       ],
       [
-       "Swap the first two words",
+       "Swap तुम and ठीक",
        "क्या at the start marks a yes/no question. Nothing else in the sentence changes."
       ],
       [
