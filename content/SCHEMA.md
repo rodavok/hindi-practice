@@ -24,7 +24,7 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 | `skills` | `{ key: label }` for the item skills used in this unit. `vocab`, `listen` and `build` exist already. |
 | `vocab` | `[{ hi, en, c, g? }]`. `c`: `n` noun, `a` adjective, `p` pronoun, `v` verb, `x` other. `g`: `m`/`f`, required for nouns. Drives the generated word, listening and matching lessons. |
 | `gloss` | `{ hindiWord: "note" }` for words with no English counterpart in alignments (क्या, जी, को…). |
-| `distractors` | `{ form: romanisation }` for wrong-choice forms that are not taught words, including deliberately wrong forms such as लड़काएँ. |
+| `distractors` | `{ form: romanisation }` for wrong-choice forms that are not taught words, including deliberately wrong forms such as लड़काएँ. `writeUnit` fills it with every `fake` form the authoring script declares, used in an item or not. |
 | `lessons` | `[{ id, title, desc, skill, items: [...] }]`. Lesson ids `words`, `listen`, `match`, `test`, `mistakes` are reserved (generated). |
 | `test` | `{ vocab: 5, lessonId: n, ... }`: how many items the unit test draws from each lesson. |
 
