@@ -1,7 +1,10 @@
 "use strict";
 // Validates every content/unitNN.json against content/ledger.json. Exit code 1 on any error.
 // Usage: node tools/validate.js [unitNumber]
-const {hiTokens, words, alignTargets, loadUnits, loadLedger, isHi} = require("./lib");
+const {hiTokens, endingTokens, endingCore, words, alignTargets, loadUnits, loadLedger, loadEndings, isHi} = require("./lib");
+const ENDINGS = loadEndings();
+// a choice counts as Hindi when it has Hindi beyond word endings such as -वा-
+const hiPart = s => isHi(String(s).split(/\s+/).filter(w => !/^-[ऀ-ॿ]+-?[:;,.]*$/.test(w)).join(" "));
 
 const ledger = loadLedger();
 const units = loadUnits();
@@ -22,7 +25,7 @@ for (const u of units) Object.assign(allTr, u.distractors || {});
   const gf = path.join(__dirname, "../content/glyphs.json");
   if (fs.existsSync(gf)){
     const g = JSON.parse(fs.readFileSync(gf, "utf8"));
-    const miss = Object.keys(allTr).filter(f => ledgerForms.has(f) && !g.words[f]);
+    const miss = [...Object.keys(allTr).filter(f => ledgerForms.has(f)), ...Object.keys(ENDINGS)].filter(f => !g.words[f]);
     if (miss.length){ errors++; console.log(`ERROR glyphs.json: ${miss.length} ledger form(s) have no sound-colour data (run node tools/glyphs.js): ${miss.slice(0, 8).join(" ")}${miss.length > 8 ? " …" : ""}`); }
   }
 }
@@ -42,7 +45,8 @@ for (const u of units){
   const dis = u.distractors || {};
   const gloss = Object.assign({}, ...units.filter(x => x.n <= u.n).map(x => x.gloss || {}));
   const hasTr = t => allTr[t] != null && allTr[t] !== "";
-  const checkTr = (where, s) => s && hiTokens(s).forEach(t => { if (!hasTr(t)) err(u, where, `no romanisation for “${t}”`); });
+  const checkTr = (where, s) => { if (!s) return; hiTokens(s).forEach(t => { if (!hasTr(t)) err(u, where, `no romanisation for “${t}”`); });
+    endingTokens(s).forEach(t => { if (ENDINGS[endingCore(t)] == null) err(u, where, `ending “${t}” is not in content/endings.json`); }); };
   const checkTaught = (where, s) => s && hiTokens(s).forEach(t => { if (!taught.has(t)) err(u, where, `“${t}” is not in the ledger for unit ${u.n} or earlier`); });
   const checkWrongForm = (where, s) => s && hiTokens(s).forEach(t => { if (!taught.has(t) && !(t in dis)) err(u, where, `wrong choice “${t}” is neither taught nor declared in distractors`); });
   const checkAlign = (where, en, hiSentence) => {
@@ -91,7 +95,7 @@ for (const u of units){
         if (wrong.length < 2) err(u, w, "needs at least two wrong choices");
         if (!opts.includes(it.a)) err(u, w, "answer missing from choices");
         [it.hi, it.say, it.a].forEach(s => { checkTr(w, s); checkTaught(w, s); });
-        if (isHi(it.a) !== wrong.every(x => isHi(x[0])) && wrong.length) warn(u, w, "answer and wrong choices mix scripts");
+        if (hiPart(it.a) !== wrong.every(x => hiPart(x[0])) && wrong.length) warn(u, w, "answer and wrong choices mix scripts");
         if (it.en){
           if (!it.say) err(u, w, "en alignment given without say");
           else checkAlign(w, it.en, it.say);

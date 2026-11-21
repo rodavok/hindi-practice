@@ -576,14 +576,14 @@
      "wrong": [
       [
        "कमरा",
-       "कमरा is the direct form. In front of में the noun is oblique, so -ā becomes -e."
+       "कमरा is the direct form. In front of में the noun is oblique, so -ा becomes -े."
       ],
       [
        "कमरों",
        "कमरों is the oblique plural, “in the rooms”, but the sentence is about one room."
       ]
      ],
-     "why": "Before a postposition a noun is oblique. Masculine nouns in -ā change it to -e in the oblique singular."
+     "why": "Before a postposition a noun is oblique. Masculine nouns in -ा change it to -े in the oblique singular."
     },
     {
      "id": "ob:1",
@@ -603,7 +603,7 @@
        "बग़ीचों is the oblique plural, “in the gardens”."
       ]
      ],
-     "why": "Before a postposition a noun is oblique. Masculine nouns in -ā change it to -e in the oblique singular."
+     "why": "Before a postposition a noun is oblique. Masculine nouns in -ा change it to -े in the oblique singular."
     },
     {
      "id": "ob:2",
@@ -620,10 +620,10 @@
       ],
       [
        "घरें",
-       "-ẽ is a feminine direct plural ending. घर is masculine, and before में it needs the oblique plural -õ."
+       "-ें is a feminine direct plural ending. घर is masculine, and before में it needs the oblique plural -ों."
       ]
      ],
-     "why": "Every noun takes -õ in the oblique plural."
+     "why": "Every noun takes -ों in the oblique plural."
     },
     {
      "id": "ob:3",
@@ -636,14 +636,14 @@
      "wrong": [
       [
        "मेज़ें",
-       "मेज़ें is the direct plural. Before पर the oblique plural -õ is needed."
+       "मेज़ें is the direct plural. Before पर the oblique plural -ों is needed."
       ],
       [
        "मेज़",
        "मेज़ is singular, but there are two tables."
       ]
      ],
-     "why": "Every noun takes -õ in the oblique plural."
+     "why": "Every noun takes -ों in the oblique plural."
     },
     {
      "id": "ob:4",
@@ -663,7 +663,7 @@
        "कमरा is the direct singular."
       ]
      ],
-     "why": "Every noun takes -õ in the oblique plural."
+     "why": "Every noun takes -ों in the oblique plural."
     },
     {
      "id": "ob:5",
@@ -680,10 +680,10 @@
       ],
       [
        "लड़कीयों",
-       "Before -õ, a final -ī shortens to -iy-: लड़कियों."
+       "Before -ों, a final -ी shortens to -िय-: लड़कियों."
       ]
      ],
-     "why": "Feminine nouns in -ī take -iyõ in the oblique plural. में here means “among”."
+     "why": "Feminine nouns in -ी take -ियों in the oblique plural. में here means “among”."
     },
     {
      "id": "ob:6",
@@ -700,10 +700,10 @@
       ],
       [
        "आदमीयों",
-       "Before -õ, a final -ī shortens to -iy-: आदमियों."
+       "Before -ों, a final -ी shortens to -िय-: आदमियों."
       ]
      ],
-     "why": "Masculine nouns in -ī change to -iy- before the oblique plural -õ."
+     "why": "Masculine nouns in -ी change to -िय- before the oblique plural -ों."
     },
     {
      "id": "ob:7",
@@ -716,14 +716,14 @@
      "wrong": [
       [
        "रसोईघरे",
-       "Only masculine nouns ending in -ā change to -e. रसोईघर does not change in the oblique singular."
+       "Only masculine nouns ending in -ा change to -े. रसोईघर does not change in the oblique singular."
       ],
       [
        "रसोईघरों",
        "रसोईघरों is the oblique plural, “in the kitchens”."
       ]
      ],
-     "why": "Masculine nouns that do not end in -ā, and all feminine nouns, look the same in the oblique singular as in the direct."
+     "why": "Masculine nouns that do not end in -ा, and all feminine nouns, look the same in the oblique singular as in the direct."
     },
     {
      "id": "ob:8",
@@ -743,7 +743,7 @@
        "दरवाज़ा is the direct singular."
       ]
      ],
-     "why": "Every noun takes -õ in the oblique plural."
+     "why": "Every noun takes -ों in the oblique plural."
     },
     {
      "id": "ob:9",
@@ -760,10 +760,10 @@
       ],
       [
        "शहरे",
-       "Only masculine nouns ending in -ā change to -e."
+       "Only masculine nouns ending in -ा change to -े."
       ]
      ],
-     "why": "Masculine nouns that do not end in -ā, and all feminine nouns, look the same in the oblique singular as in the direct."
+     "why": "Masculine nouns that do not end in -ा, and all feminine nouns, look the same in the oblique singular as in the direct."
     },
     {
      "id": "ob:10",
@@ -783,7 +783,7 @@
        "दराज़ें is the direct plural. Feminine nouns do not change in the oblique singular."
       ]
      ],
-     "why": "Masculine nouns that do not end in -ā, and all feminine nouns, look the same in the oblique singular as in the direct."
+     "why": "Masculine nouns that do not end in -ा, and all feminine nouns, look the same in the oblique singular as in the direct."
     }
    ]
   },
@@ -805,10 +805,10 @@
       ],
       [
        "कमराओं",
-       "The final -ā of a masculine noun drops before -õ."
+       "The final -ा of a masculine noun drops before -ों."
       ]
      ],
-     "why": "Masculine nouns in -ā replace it with -õ.",
+     "why": "Masculine nouns in -ा replace it with -ों.",
      "hi": "कमरा",
      "audio": true
     },
@@ -824,10 +824,10 @@
       ],
       [
        "लड़कीयों",
-       "Before -õ, a final -ī shortens to -iy-."
+       "Before -ों, a final -ी shortens to -िय-."
       ]
      ],
-     "why": "Nouns in -ī take -iyõ.",
+     "why": "Nouns in -ी take -ियों.",
      "hi": "लड़की",
      "audio": true
     },
@@ -843,10 +843,10 @@
       ],
       [
        "आदमीओं",
-       "A final -ī becomes -iy- before -õ."
+       "A final -ी becomes -िय- before -ों."
       ]
      ],
-     "why": "Nouns in -ī take -iyõ, masculine or feminine.",
+     "why": "Nouns in -ी take -ियों, masculine or feminine.",
      "hi": "आदमी",
      "audio": true
     },
@@ -858,14 +858,14 @@
      "wrong": [
       [
        "हिन्दूओं",
-       "A final -ū shortens to -u- before -õ."
+       "A final -ू shortens to -ु- before -ों."
       ],
       [
        "हिन्दुयों",
-       "-iy- is for nouns in -ī. Nouns in -ū just shorten the vowel."
+       "-िय- is for nouns in -ी. Nouns in -ू just shorten the vowel."
       ]
      ],
-     "why": "A final -ū shortens to -u- before the -õ ending.",
+     "why": "A final -ू shortens to -ु- before the -ों ending.",
      "hi": "हिन्दू",
      "audio": true
     },
@@ -881,10 +881,10 @@
       ],
       [
        "मातों",
-       "Only masculine nouns lose their -ā. Feminine माता keeps it and adds -õ."
+       "Only masculine nouns lose their -ा. Feminine माता keeps it and adds -ओं: माताओं."
       ]
      ],
-     "why": "Feminine nouns in -ā keep the -ā and add -õ.",
+     "why": "Feminine nouns in -ा keep the -ा and add -ों.",
      "hi": "माता",
      "audio": true
     },
@@ -900,10 +900,10 @@
       ],
       [
        "चिड़ियाओं",
-       "Nouns in -iyā behave like nouns in -ī and take -iyõ."
+       "Nouns in -िया behave like nouns in -ी and take -ियों."
       ]
      ],
-     "why": "Feminine nouns in -iyā take -iyõ.",
+     "why": "Feminine nouns in -िया take -ियों.",
      "hi": "चिड़िया",
      "audio": true
     },
@@ -915,14 +915,14 @@
      "wrong": [
       [
        "कपड़ा",
-       "कपड़ा is the direct form. A masculine noun in -ā does not keep it before a postposition."
+       "कपड़ा is the direct form. A masculine noun in -ा does not keep it before a postposition."
       ],
       [
        "कपड़ों",
        "कपड़ों is the oblique plural."
       ]
      ],
-     "why": "Masculine nouns in -ā change it to -e in the oblique singular.",
+     "why": "Masculine nouns in -ा change it to -े in the oblique singular.",
      "hi": "कपड़ा",
      "audio": true
     },
@@ -938,7 +938,7 @@
       ],
       [
        "दीवारे",
-       "-e belongs to masculine nouns in -ā."
+       "-े belongs to masculine nouns in -ा."
       ]
      ],
      "why": "Feminine nouns look the same in the oblique singular as in the direct.",
@@ -957,10 +957,10 @@
       ],
       [
        "पर्दा",
-       "Masculine nouns in -ā change in the oblique singular."
+       "Masculine nouns in -ा change in the oblique singular."
       ]
      ],
-     "why": "Masculine nouns in -ā change it to -e in the oblique singular.",
+     "why": "Masculine nouns in -ा change it to -े in the oblique singular.",
      "hi": "पर्दा",
      "audio": true
     }
@@ -983,7 +983,7 @@
      "wrong": [
       [
        "बड़ा",
-       "बड़ा is the direct form. When its noun is oblique, an -ā adjective changes to -e."
+       "बड़ा is the direct form. When its noun is oblique, an -ा adjective changes to -े."
       ],
       [
        "बड़ी",
@@ -1003,14 +1003,14 @@
      "wrong": [
       [
        "काले",
-       "-e is the oblique of masculine -ā adjectives. कुरसी is feminine, and -ī never changes."
+       "-े is the oblique of masculine -ा adjectives. कुरसी is feminine, and -ी never changes."
       ],
       [
        "काला",
        "काला is masculine, but कुरसी is feminine."
       ]
      ],
-     "why": "Feminine -ī adjectives stay -ī in the oblique."
+     "why": "Feminine -ी adjectives stay -ी in the oblique."
     },
     {
      "id": "aj:2",
@@ -1023,7 +1023,7 @@
      "wrong": [
       [
        "मेरे",
-       "मेरा agrees with the thing possessed, अलमारी, which is feminine. The -e form is for masculine nouns."
+       "मेरा agrees with the thing possessed, अलमारी, which is feminine. The -े form is for masculine nouns."
       ],
       [
        "मेरा",
@@ -1050,7 +1050,7 @@
        "आपकी is feminine, but घर is masculine."
       ]
      ],
-     "why": "आपका works like an -ā adjective: -e before an oblique masculine noun."
+     "why": "आपका works like an -ा adjective: -े before an oblique masculine noun."
     },
     {
      "id": "aj:4",
@@ -1083,14 +1083,14 @@
      "wrong": [
       [
        "छोटों",
-       "Adjectives never take -õ. Their -e form serves for the oblique singular and plural."
+       "Adjectives never take -ों. Their -े form serves for the oblique singular and plural."
       ],
       [
        "छोटा",
        "छोटा is the direct singular."
       ]
      ],
-     "why": "In the oblique plural, the noun takes -õ but the adjective only -e."
+     "why": "In the oblique plural, the noun takes -ों but the adjective only -े."
     },
     {
      "id": "aj:6",
@@ -1103,14 +1103,14 @@
      "wrong": [
       [
        "तुम्हारा",
-       "तुम्हारा is the direct form. कमरे is oblique, so the possessive takes -e."
+       "तुम्हारा is the direct form. कमरे is oblique, so the possessive takes -े."
       ],
       [
        "तुम्हारी",
        "तुम्हारी is feminine, but कमरा is masculine."
       ]
      ],
-     "why": "तुम्हारा works like an -ā adjective."
+     "why": "तुम्हारा works like an -ा adjective."
     },
     {
      "id": "aj:7",
@@ -1143,14 +1143,14 @@
      "wrong": [
       [
        "सफ़ेदे",
-       "सफ़ेद does not end in -ā, so it never changes."
+       "सफ़ेद does not end in -ा, so it never changes."
       ],
       [
        "सफ़ेदा",
        "सफ़ेद never changes, so this is not a real form."
       ]
      ],
-     "why": "Adjectives that do not end in -ā never change, in the oblique too."
+     "why": "Adjectives that do not end in -ा never change, in the oblique too."
     },
     {
      "id": "aj:10",
@@ -1167,7 +1167,7 @@
       ],
       [
        "तुम्हारे",
-       "-e is for masculine nouns, oblique or plural. साइकिल is feminine."
+       "-े is for masculine nouns, oblique or plural. साइकिल is feminine."
       ]
      ],
      "why": "The possessive agrees with the thing possessed, साइकिल."
@@ -1498,7 +1498,7 @@
        "कमरा is direct. Before में it is oblique: कमरे."
       ]
      ],
-     "why": "यह becomes इस before a noun with a postposition. कमरा is masculine and ends in -ā, so before में it becomes कमरे."
+     "why": "यह becomes इस before a noun with a postposition. कमरा is masculine and ends in -ा, so before में it becomes कमरे."
     },
     {
      "id": "tl:4",
@@ -1514,14 +1514,14 @@
      "wrong": [
       [
        "छोटा",
-       "An -ā adjective before an oblique noun takes -e."
+       "An -ा adjective before an oblique noun takes -े."
       ],
       [
        "हैं",
        "हैं is plural or honorific. Kamala spoken of plainly takes है."
       ]
      ],
-     "why": "रसोईघर is masculine and oblique before में, so the -ā adjective takes -e: छोटे. One person spoken of plainly, like कमला, takes है."
+     "why": "रसोईघर is masculine and oblique before में, so the -ा adjective takes -े: छोटे. One person spoken of plainly, like कमला, takes है."
     },
     {
      "id": "tl:5",
@@ -1567,7 +1567,7 @@
        "दराज़ें is the direct plural. Before में the oblique plural is needed."
       ]
      ],
-     "why": "वे becomes उन in the oblique. Every noun takes -õ in the oblique plural, so before में the noun is दराज़ों."
+     "why": "वे becomes उन in the oblique. Every noun takes -ों in the oblique plural, so before में the noun is दराज़ों."
     },
     {
      "id": "tl:7",
@@ -1614,7 +1614,7 @@
        "बहुत-सारा agrees with किताबें, which is feminine."
       ]
      ],
-     "why": "मेज़ is feminine, and before पर its plural takes -õ: मेज़ों. बहुत-सारा agrees with the feminine noun किताबें, so it takes -ī: बहुत-सारी."
+     "why": "मेज़ is feminine, and before पर its plural takes -ों: मेज़ों. बहुत-सारा agrees with the feminine noun किताबें, so it takes -ी: बहुत-सारी."
     },
     {
      "id": "tl:9",
@@ -1696,7 +1696,7 @@
        "हैं"
       ]
      ],
-     "why": "पिता जी is spoken of with respect, so the verb is the plural हैं. बग़ीचा is masculine and ends in -ā, so before में it becomes बग़ीचे."
+     "why": "पिता जी is spoken of with respect, so the verb is the plural हैं. बग़ीचा is masculine and ends in -ा, so before में it becomes बग़ीचे."
     }
    ]
   },
@@ -1995,14 +1995,14 @@
      "wrong": [
       [
        "सफ़ेद दीवारें पर",
-       "दीवारें is the direct plural. Before पर the noun takes -õ."
+       "दीवारें is the direct plural. Before पर the noun takes -ों."
       ],
       [
        "सफ़ेदे दीवारों पर",
-       "सफ़ेद does not end in -ā, so it never changes."
+       "सफ़ेद does not end in -ा, so it never changes."
       ]
      ],
-     "why": "The noun takes the oblique plural -õ; an adjective not ending in -ā stays the same."
+     "why": "The noun takes the oblique plural -ों; an adjective not ending in -ा stays the same."
     }
    ]
   }

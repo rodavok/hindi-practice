@@ -526,14 +526,14 @@
       ],
       [
        "जाएगा",
-       "जाएगा goes with तू, यह and वह. मैं takes -ū̃gā: जाऊँगा."
+       "जाएगा goes with तू, यह and वह. मैं takes -ऊँगा after a vowel: जाऊँगा."
       ],
       [
        "जाऊँगे",
-       "Not a word: मैं takes -ū̃gā or -ū̃gī, never a plural ending."
+       "Not a word: मैं takes -ूँगा or -ूँगी, never a plural ending."
       ]
      ],
-     "why": "The future adds -ū̃gā to the stem for मैं, -egā for तू, यह, वह, -oge for तुम and -ẽge for हम, आप, ये, वे. Feminine forms end in -ī: -ū̃gī, -egī, -ogī, -ẽgī."
+     "why": "The future adds -ूँगा to the stem for मैं, -ेगा for तू, यह, वह, -ोगे for तुम and -ेंगे for हम, आप, ये, वे. Feminine forms end in -ी: -ूँगी, -ेगी, -ोगी, -ेंगी."
     },
     {
      "id": "fu:1",
@@ -553,7 +553,7 @@
        "लिखेंगी is plural. Sita, spoken of plainly, takes the singular."
       ]
      ],
-     "why": "वह, यह and a singular noun take -egā if masculine or -egī if feminine."
+     "why": "वह, यह and a singular noun take -ेगा if masculine or -ेगी if feminine."
     },
     {
      "id": "fu:2",
@@ -566,11 +566,11 @@
      "wrong": [
       [
        "आएँगे",
-       "-ẽge goes with हम, आप, ये and वे. तुम takes -oge: आओगे."
+       "-ेंगे goes with हम, आप, ये and वे. तुम takes -ओगे after a vowel: आओगे."
       ],
       [
        "आओगा",
-       "Not a word: तुम always takes plural agreement, -oge (or -ogī)."
+       "Not a word: तुम always takes plural agreement, -ोगे (or -ोगी)."
       ]
      ],
      "why": "तुम — आओगे (to men or a mixed group), आओगी (to women)."
@@ -586,7 +586,7 @@
      "wrong": [
       [
        "आओगे",
-       "आओगे goes with तुम. आप takes -ẽge: आएँगे."
+       "आओगे goes with तुम. आप takes -एँगे after a vowel: आएँगे."
       ],
       [
        "आएगा",
@@ -631,10 +631,10 @@
       ],
       [
        "ख़रीदेगी",
-       "ख़रीदेगी goes with वह or यह. मैं takes -ū̃gī."
+       "ख़रीदेगी goes with वह or यह. मैं takes -ूँगी."
       ]
      ],
-     "why": "The future adds -ū̃gā to the stem for मैं, -egā for तू, यह, वह, -oge for तुम and -ẽge for हम, आप, ये, वे. Feminine forms end in -ī: -ū̃gī, -egī, -ogī, -ẽgī."
+     "why": "The future adds -ूँगा to the stem for मैं, -ेगा for तू, यह, वह, -ोगे for तुम and -ेंगे for हम, आप, ये, वे. Feminine forms end in -ी: -ूँगी, -ेगी, -ोगी, -ेंगी."
     },
     {
      "id": "fu:8",
@@ -664,7 +664,7 @@
      "wrong": [
       [
        "खाओगे",
-       "खाओगे goes with तुम. तू takes the singular, -egā."
+       "खाओगे goes with तुम. तू takes the singular, -एगा after a vowel."
       ],
       [
        "खाऊँगा",
@@ -688,10 +688,10 @@
       ],
       [
        "लौटोगे",
-       "-oge goes only with तुम."
+       "-ोगे goes only with तुम."
       ]
      ],
-     "why": "The future adds -ū̃gā to the stem for मैं, -egā for तू, यह, वह, -oge for तुम and -ẽge for हम, आप, ये, वे. Feminine forms end in -ī: -ū̃gī, -egī, -ogī, -ẽgī."
+     "why": "The future adds -ूँगा to the stem for मैं, -ेगा for तू, यह, वह, -ोगे for तुम and -ेंगे for हम, आप, ये, वे. Feminine forms end in -ी: -ूँगी, -ेगी, -ोगी, -ेंगी."
     }
    ]
   },
@@ -819,7 +819,7 @@
        "पिएगी is feminine. बच्चा is masculine."
       ]
      ],
-     "why": "Stems in -ī and -ū shorten the vowel in the future: पीना → पिएगा, छूना → छुएगा."
+     "why": "Stems in -ी and -ू shorten the vowel in the future: पीना → पिएगा, छूना → छुएगा."
     },
     {
      "id": "ir:6",
@@ -833,7 +833,7 @@
       ],
       [
        "छुऊँगा",
-       "छुऊँगा is the मैं form. वह takes -egā."
+       "छुऊँगा is the मैं form. वह takes -एगा after a vowel."
       ]
      ],
      "why": "छूना shortens ū to u in the future: छुएगा."
@@ -1262,14 +1262,14 @@
      "wrong": [
       [
        "बहुत-सा",
-       "-sā agrees like an adjective. साड़ियाँ is feminine: बहुत-सी."
+       "-सा agrees like an adjective. साड़ियाँ is feminine: बहुत-सी."
       ],
       [
        "बहुत-से",
        "बहुत-से is masculine. साड़ियाँ is feminine."
       ]
      ],
-     "why": "बहुत-सा, -sī, -se “many, a lot of” agrees with its noun."
+     "why": "बहुत-सा, -सी, -से “many, a lot of” agrees with its noun."
     },
     {
      "id": "qt:1",
@@ -1309,7 +1309,7 @@
        "लाल-से is plural. कुरता is singular."
       ]
      ],
-     "why": "-sā after an adjective gives an “-ish” sense and agrees like an -ā adjective."
+     "why": "-सा after an adjective gives an “-ish” sense and agrees like an -ा adjective."
     },
     {
      "id": "qt:3",
@@ -1386,7 +1386,7 @@
        "बहुत-सा बड़ा मकान is singular: “a lot of big house”."
       ]
      ],
-     "why": "-se after बहुत shows that it qualifies the noun, not the adjective."
+     "why": "-से after बहुत shows that it qualifies the noun, not the adjective."
     },
     {
      "id": "qt:8",
@@ -1435,10 +1435,10 @@
       ],
       [
        "रहनें",
-       "Not a word: the oblique infinitive ends in -ne, with no nasal."
+       "Not a word: the oblique infinitive ends in -ने, with no nasal."
       ]
      ],
-     "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -e before a postposition or for purpose (जाने)."
+     "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -े before a postposition or for purpose (जाने)."
     },
     {
      "id": "in:1",
@@ -1455,10 +1455,10 @@
       ],
       [
        "खानें",
-       "Not a word: the oblique infinitive ends in -ne, with no nasal."
+       "Not a word: the oblique infinitive ends in -ने, with no nasal."
       ]
      ],
-     "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -e before a postposition or for purpose (जाने)."
+     "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -े before a postposition or for purpose (जाने)."
     },
     {
      "id": "in:3",
@@ -1495,7 +1495,7 @@
       ],
       [
        "खेलनें",
-       "Not a word: the oblique infinitive ends in -ne, with no nasal."
+       "Not a word: the oblique infinitive ends in -ने, with no nasal."
       ]
      ],
      "why": "The oblique infinitive on its own can express purpose, “in order to”."
@@ -1615,10 +1615,10 @@
       ],
       [
        "चलानें",
-       "Not a word: the oblique infinitive ends in -ne, with no nasal."
+       "Not a word: the oblique infinitive ends in -ने, with no nasal."
       ]
      ],
-     "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -e before a postposition or for purpose (जाने)."
+     "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -े before a postposition or for purpose (जाने)."
     },
     {
      "id": "in:11",
@@ -1628,14 +1628,14 @@
      "wrong": [
       [
        "Because जाने is plural",
-       "There is nothing plural here. -ne is the oblique singular, as in कमरे में."
+       "There is nothing plural here. -ने is the oblique singular, as in कमरे में."
       ],
       [
        "Because जाने is the imperfective participle",
        "The participle is जाता, जाते. जाने is the oblique of the infinitive जाना."
       ]
      ],
-     "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -e before a postposition or for purpose (जाने)."
+     "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -े before a postposition or for purpose (जाने)."
     }
    ]
   },
@@ -1807,7 +1807,7 @@
       ],
       [
        "मिलेगा",
-       "मिलेगा is singular. हम takes -ẽge."
+       "मिलेगा is singular. हम takes -ेंगे."
       ]
      ],
      "alt": [
@@ -1818,7 +1818,7 @@
        "मिलेंगे"
       ]
      ],
-     "why": "यहाँ + ही gives यहीं “right here”. हम takes the future ending -ẽge, as in मिलेंगे."
+     "why": "यहाँ + ही gives यहीं “right here”. हम takes the future ending -ेंगे, as in मिलेंगे."
     },
     {
      "id": "tl:6",
@@ -1892,7 +1892,7 @@
        "हैं"
       ]
      ],
-     "why": "बहुत-सा “many, a lot of” agrees with its noun like an -ā adjective. दुकानें is feminine plural, so the phrase is बहुत-सी नई दुकानें."
+     "why": "बहुत-सा “many, a lot of” agrees with its noun like an -ा adjective. दुकानें is feminine plural, so the phrase is बहुत-सी नई दुकानें."
     },
     {
      "id": "tl:8",
@@ -2109,7 +2109,7 @@
       ],
       [
        "I have quite expensive clothes.",
-       "-se after an adjective like महँगे would give “quite expensive”. बहुत-से is “many”."
+       "-से after an adjective like महँगे would give “quite expensive”. बहुत-से is “many”."
       ]
      ],
      "why": "बहुत-से means “many, a lot of” and agrees with कपड़े, which is masculine plural. मेरे पास … हैं means “I have”."
@@ -2230,7 +2230,7 @@
        "The negative is नहीं बोलेगा, still with no auxiliary."
       ]
      ],
-     "why": "The future adds -ū̃gā to the stem for मैं, -egā for तू, यह, वह, -oge for तुम and -ẽge for हम, आप, ये, वे. Feminine forms end in -ī: -ū̃gī, -egī, -ogī, -ẽgī."
+     "why": "The future adds -ूँगा to the stem for मैं, -ेगा for तू, यह, वह, -ोगे for तुम and -ेंगे for हम, आप, ये, वे. Feminine forms end in -ी: -ूँगी, -ेगी, -ोगी, -ेंगी."
     },
     {
      "id": "us:2",
@@ -2252,7 +2252,7 @@
     {
      "id": "us:3",
      "t": "mc",
-     "q": "What does -sī add in लाल-सी?",
+     "q": "What does -सी add in लाल-सी?",
      "a": "An “-ish” sense: “reddish”",
      "wrong": [
       [
@@ -2261,10 +2261,10 @@
       ],
       [
        "“Many red (things)”",
-       "-sā after बहुत gives “many”; after an adjective it gives “-ish”."
+       "-सा after बहुत gives “many”; after an adjective it gives “-ish”."
       ]
      ],
-     "why": "-sā agrees like an -ā adjective: लाल-सा, लाल-सी, लाल-से."
+     "why": "-सा agrees like an -ा adjective: लाल-सा, लाल-सी, लाल-से."
     },
     {
      "id": "us:4",

@@ -3,7 +3,7 @@
  "n": 5,
  "title": "Please sit here",
  "titleHi": "यहाँ बैठिए",
- "scope": "The infinitive and stem; commands for तू, तुम, आप (-ie, -iegā, irregular कीजिए, लीजिए, दीजिए, पीजिए, लो, दो) and the infinitive as a command; न and मत; से with कहना and पूछना; possession with का; को with indirect and specific direct objects; मुझे, उसे, उन्हें …",
+ "scope": "The infinitive and stem; commands for तू, तुम, आप (-िए, -िएगा, irregular कीजिए, लीजिए, दीजिए, पीजिए, लो, दो) and the infinitive as a command; न and मत; से with कहना and पूछना; possession with का; को with indirect and specific direct objects; मुझे, उसे, उन्हें …",
  "pages": "book 50–62",
  "skills": {
   "verb": "Infinitive and stem",
@@ -514,14 +514,14 @@
      "wrong": [
       [
        "लिखना",
-       "लिखना is the infinitive itself. The stem is what is left when the ending -nā is removed."
+       "लिखना is the infinitive itself. The stem is what is left when the ending -ना is removed."
       ],
       [
        "लिखो",
-       "लिखो is the तुम command, stem + -o."
+       "लिखो is the तुम command, stem + -ो."
       ]
      ],
-     "why": "The infinitive is the stem plus -nā: likh + nā."
+     "why": "The infinitive is the stem plus -ना: likh + nā."
     },
     {
      "id": "inf:1",
@@ -531,14 +531,14 @@
      "wrong": [
       [
        "सु",
-       "Only the ending -nā comes off. The stem keeps its own न, so it is सुन."
+       "Only the ending -ना comes off. The stem keeps its own न, so it is सुन."
       ],
       [
        "सुनो",
-       "सुनो is the तुम command, stem + -o."
+       "सुनो is the तुम command, stem + -ो."
       ]
      ],
-     "why": "Remove -nā from सुनना and सुन is left."
+     "why": "Remove -ना from सुनना and सुन is left."
     },
     {
      "id": "inf:2",
@@ -548,14 +548,14 @@
      "wrong": [
       [
        "बैठिना",
-       "Not a word. Take -ie off बैठिए to get the stem बैठ, then add -nā."
+       "Not a word. Take -िए off बैठिए to get the stem बैठ, then add -ना."
       ],
       [
        "बैठ",
        "बैठ is the stem (and the तू command), not the infinitive."
       ]
      ],
-     "why": "Dictionaries list verbs by the infinitive, stem + -nā."
+     "why": "Dictionaries list verbs by the infinitive, stem + -ना."
     },
     {
      "id": "inf:3",
@@ -594,19 +594,19 @@
     {
      "id": "inf:5",
      "t": "mc",
-     "q": "How is the infinitive ending -nā written?",
+     "q": "How is the infinitive ending -ना written?",
      "a": "Always as a full letter, never as a conjunct",
      "wrong": [
       [
        "As a conjunct when the stem ends in a consonant",
-       "The book stresses that -nā is always written with a full न, as in सुनना."
+       "The book stresses that -ना is always written with a full न, as in सुनना."
       ],
       [
-       "As -ne in the dictionary form",
-       "Dictionaries list verbs in the -nā form: बोलना, पढ़ना."
+       "As -ने in the dictionary form",
+       "Dictionaries list verbs in the -ना form: बोलना, पढ़ना."
       ]
      ],
-     "why": "The infinitive is stem + -nā, with a full न."
+     "why": "The infinitive is stem + -ना, with a full न."
     }
    ]
   },
@@ -627,11 +627,11 @@
      "wrong": [
       [
        "पढ़िए",
-       "पढ़िए is the आप command. With तुम the command is stem + -o."
+       "पढ़िए is the आप command. With तुम the command is stem + -ो."
       ],
       [
        "पढ़",
-       "पढ़ alone is the तू command. With तुम the command is stem + -o."
+       "पढ़ alone is the तू command. With तुम the command is stem + -ो."
       ]
      ],
      "why": "Each pronoun has its own command: तू पढ़, तुम पढ़ो, आप पढ़िए."
@@ -647,14 +647,14 @@
      "wrong": [
       [
        "आओ",
-       "आओ is the तुम command. With आप the command is stem + -ie."
+       "आओ is the तुम command. With आप the command is stem + -िए."
       ],
       [
        "आ",
        "आ is the bare stem, the तू command, far too blunt with आप."
       ]
      ],
-     "why": "आप takes stem + -ie: आइए."
+     "why": "आप takes stem + -इए after a vowel: आइए."
     },
     {
      "id": "cd:2",
@@ -687,14 +687,14 @@
      "wrong": [
       [
        "खाओ",
-       "खाओ is the तुम command. With आप the command is stem + -ie."
+       "खाओ is the तुम command. With आप the command is stem + -िए."
       ],
       [
        "खा",
        "खा is the bare stem, the तू command."
       ]
      ],
-     "why": "खाना gives खाइए, the stem खा + -ie."
+     "why": "खाना gives खाइए, the stem खा + -इए."
     },
     {
      "id": "cd:4",
@@ -707,7 +707,7 @@
      "wrong": [
       [
        "कीजिए",
-       "कीजिए is the आप command of करना. With तुम the command is stem + -o."
+       "कीजिए is the आप command of करना. With तुम the command is stem + -ो."
       ],
       [
        "कर",
@@ -731,10 +731,10 @@
       ],
       [
        "आइए",
-       "आइए is the आप command. With तुम the command is stem + -o."
+       "आइए is the आप command. With तुम the command is stem + -ो."
       ]
      ],
-     "why": "तुम लोग takes the तुम command, stem + -o."
+     "why": "तुम लोग takes the तुम command, stem + -ओ after a vowel."
     },
     {
      "id": "cd:6",
@@ -744,14 +744,14 @@
      "wrong": [
       [
        "पढ़ोगा",
-       "-gā is added only to the आप command: paṛhie + gā."
+       "-गा is added only to the आप command: paṛhie + gā."
       ],
       [
        "पढ़ना",
        "The infinitive पढ़ना can be a command, but it lacks the deference of the आप form."
       ]
      ],
-     "why": "Adding -gā to the आप command makes it extra polite: “please be so kind as to read”."
+     "why": "Adding -गा to the आप command makes it extra polite: “please be so kind as to read”."
     },
     {
      "id": "cd:7",
@@ -761,14 +761,14 @@
      "wrong": [
       [
        "आप वह किताब लाओ ।",
-       "लाओ is the तुम form. With आप the command is stem + -ie."
+       "लाओ is the तुम form. With आप the command is stem + -िए."
       ],
       [
        "आप वह किताब ला ।",
        "ला is the bare stem, the तू command."
       ]
      ],
-     "why": "आप takes stem + -ie: लाइए.",
+     "why": "आप takes stem + -इए after a vowel: लाइए.",
      "hi": "तुम वह किताब लाओ ।",
      "audio": true,
      "say": "आप वह किताब लाइए ।",
@@ -1600,7 +1600,7 @@
        "बग़ीचा is direct. Before में it is oblique: बग़ीचे."
       ]
      ],
-     "why": "आप takes stem + -ie, so बैठना gives बैठिए. Before में the noun is oblique, so बग़ीचा becomes बग़ीचे."
+     "why": "आप takes stem + -िए, so बैठना gives बैठिए. Before में the noun is oblique, so बग़ीचा becomes बग़ीचे."
     },
     {
      "id": "tl:1",
@@ -1783,7 +1783,7 @@
        "जगाइए is the आप command. तुम takes जगाओ."
       ]
      ],
-     "why": "A person as direct object nearly always takes को, and the plural before it is oblique, बच्चों. तुम takes stem + -o, so जगाना gives जगाओ."
+     "why": "A person as direct object nearly always takes को, and the plural before it is oblique, बच्चों. तुम takes stem + -ओ after a vowel, so जगाना gives जगाओ."
     },
     {
      "id": "tl:8",
@@ -2003,7 +2003,7 @@
        "That would be क्या यह आपका कुरता है ?"
       ]
      ],
-     "why": "कौनसा means “which” and agrees like an -ā adjective, here with कुरता, which is masculine singular."
+     "why": "कौनसा means “which” and agrees like an -ा adjective, here with कुरता, which is masculine singular."
     },
     {
      "id": "mn:7",
@@ -2040,14 +2040,14 @@
      "wrong": [
       [
        "बैठिए",
-       "बैठिए is the ordinary polite आप command. Adding -gā makes it extra polite."
+       "बैठिए is the ordinary polite आप command. Adding -गा makes it extra polite."
       ],
       [
        "बैठो",
        "बैठो is the familiar तुम command."
       ]
      ],
-     "why": "The ending -iegā is an extra-polite variant of the आप command."
+     "why": "The ending -िएगा is an extra-polite variant of the आप command."
     },
     {
      "id": "us:1",
@@ -2074,7 +2074,7 @@
      "wrong": [
       [
        "Great respect",
-       "Respect is shown by the आप command, in -ie or -iegā."
+       "Respect is shown by the आप command, in -िए or -िएगा."
       ],
       [
        "A command for later",
@@ -2120,7 +2120,7 @@
     {
      "id": "us:5",
      "t": "mc",
-     "q": "Which word means “which?” and agrees like an -ā adjective?",
+     "q": "Which word means “which?” and agrees like an -ा adjective?",
      "a": "कौनसा",
      "wrong": [
       [

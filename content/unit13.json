@@ -764,7 +764,7 @@
        "लाया is the perfective participle. चाहिए follows the infinitive."
       ]
      ],
-     "why": "If the direct object takes को, the infinitive does not agree: it stays in -nā, and the past auxiliary is always था."
+     "why": "If the direct object takes को, the infinitive does not agree: it stays in -ना, and the past auxiliary is always था."
     },
     {
      "id": "ch:5",
@@ -784,7 +784,7 @@
        "थीं is feminine plural. With को on the object the auxiliary is always था."
       ]
      ],
-     "why": "If the direct object takes को, the infinitive does not agree: it stays in -nā, and the past auxiliary is always था."
+     "why": "If the direct object takes को, the infinitive does not agree: it stays in -ना, and the past auxiliary is always था."
     },
     {
      "id": "ch:6",
@@ -841,11 +841,11 @@
       ],
       [
        "आप को डाक्टर से मिलनी चाहिए ।",
-       "मिलना here has no direct object (डाक्टर takes से), so the infinitive stays -nā."
+       "मिलना here has no direct object (डाक्टर takes से), so the infinitive stays -ना."
       ],
       [
        "आप को डाक्टर से मिलना चाहिया ।",
-       "Not a word. चाहिए is fixed in form and does not change to -yā."
+       "Not a word. चाहिए is fixed in form and does not change to -या."
       ]
      ],
      "why": "Infinitive + चाहिए “should, ought”: the person under the obligation takes को, and the infinitive agrees with a direct object (हिन्दी सीखनी, कपड़े धोने). In the past था, थी, थे or थीं is added, agreeing in the same way.",
@@ -921,7 +921,7 @@
       ],
       [
        "पड़या",
-       "Not a word. पड़ना has a consonant stem, so its perfective is पड़ा, with no -y-."
+       "Not a word. पड़ना has a consonant stem, so its perfective is पड़ा, with no -य-."
       ]
      ],
      "why": "पड़ा is an unplanned or unwelcome compulsion in the past, पड़ता है a regular one, पड़ेगा a strong one in the future."
@@ -1242,7 +1242,7 @@
       ],
       [
        "जोओं",
-       "Not a word. जो does not take the noun ending -õ. Its plural oblique is जिन, and before ने जिन्होंने."
+       "Not a word. जो does not take the noun ending -ों. Its plural oblique is जिन, and before ने जिन्होंने."
       ]
      ],
      "why": "Before a postposition जो becomes जिस (singular) or जिन (plural): जिसने, जिसे, जिन्होंने, जिन्हें. These match उसने, उसे, उन्होंने, उन्हें."
@@ -1354,7 +1354,7 @@
       ],
       [
        "मिलया",
-       "Not a word. मिलना has a consonant stem, so its perfective is मिला, मिली, with no -y-."
+       "Not a word. मिलना has a consonant stem, so its perfective is मिला, मिली, with no -य-."
       ]
      ],
      "why": "मिलना “to be got, be available”: the thing received is the subject and the verb agrees with it. The receiver takes को, never ने."
@@ -1539,7 +1539,7 @@
        "Not a word. The future of लगना is built on the stem, लगेगा. Here the present लगते हैं is needed anyway."
       ]
      ],
-     "why": "Time taken: the oblique infinitive (-ne) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
+     "why": "Time taken: the oblique infinitive (-ने) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
     },
     {
      "id": "lg:4",
@@ -1559,7 +1559,7 @@
        "लिखनी is the agreeing form used with चाहिए and पड़ना. Before में the infinitive is the oblique लिखने."
       ]
      ],
-     "why": "Time taken: the oblique infinitive (-ne) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
+     "why": "Time taken: the oblique infinitive (-ने) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
     },
     {
      "id": "lg:5",
@@ -1599,7 +1599,7 @@
       ],
       [
        "लगया",
-       "Not a word. लगना has a consonant stem, so its perfective is लगा, लगी, with no -y-."
+       "Not a word. लगना has a consonant stem, so its perfective is लगा, लगी, with no -य-."
       ]
      ],
      "why": "With लगना the person affected takes को, and the verb agrees with the thing felt or the thing that strikes them (भूख लगी, डर लगता है, फ़िल्म अच्छी लगी)."
@@ -2385,7 +2385,7 @@
        "लिखने is the oblique infinitive before में. The time taken is the subject."
       ]
      ],
-     "why": "Time taken: the oblique infinitive (-ne) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
+     "why": "Time taken: the oblique infinitive (-ने) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
     },
     {
      "id": "us:7",

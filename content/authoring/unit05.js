@@ -26,26 +26,26 @@ const fake = {
   "सु":"su","बैठिना":"baiṭhinā","लेइए":"leie","देइए":"deie","पीइए":"pīie","देओ":"deo","लेओ":"leo","पढ़ोगा":"paṛhogā","नौकरें":"naukarẽ","उन्हे":"unhe"
 };
 
-const TUM = "With तुम the command is stem + -o.", AAP = "With आप the command is stem + -ie.", TU = "With तू the command is the bare stem.";
+const TUM = "With तुम the command is stem + -ो.", AAP = "With आप the command is stem + -िए.", TU = "With तू the command is the bare stem.";
 
 const inf = [
-  mc("inf:0", "What is the stem of लिखना ?", "लिख", [["लिखना","लिखना is the infinitive itself. The stem is what is left when the ending -nā is removed."], ["लिखो","लिखो is the तुम command, stem + -o."]], "The infinitive is the stem plus -nā: likh + nā."),
-  mc("inf:1", "What is the stem of सुनना ?", "सुन", [["सु","Only the ending -nā comes off. The stem keeps its own न, so it is सुन."], ["सुनो","सुनो is the तुम command, stem + -o."]], "Remove -nā from सुनना and सुन is left."),
-  mc("inf:2", "Which infinitive does बैठिए come from?", "बैठना", [["बैठिना","Not a word. Take -ie off बैठिए to get the stem बैठ, then add -nā."], ["बैठ","बैठ is the stem (and the तू command), not the infinitive."]], "Dictionaries list verbs by the infinitive, stem + -nā."),
+  mc("inf:0", "What is the stem of लिखना ?", "लिख", [["लिखना","लिखना is the infinitive itself. The stem is what is left when the ending -ना is removed."], ["लिखो","लिखो is the तुम command, stem + -ो."]], "The infinitive is the stem plus -ना: likh + nā."),
+  mc("inf:1", "What is the stem of सुनना ?", "सुन", [["सु","Only the ending -ना comes off. The stem keeps its own न, so it is सुन."], ["सुनो","सुनो is the तुम command, stem + -ो."]], "Remove -ना from सुनना and सुन is left."),
+  mc("inf:2", "Which infinitive does बैठिए come from?", "बैठना", [["बैठिना","Not a word. Take -िए off बैठिए to get the stem बैठ, then add -ना."], ["बैठ","बैठ is the stem (and the तू command), not the infinitive."]], "Dictionaries list verbs by the infinitive, stem + -ना."),
   mc("inf:3", "Which verb means “to bring”?", "लाना", [["लेना","लेना means “to take, receive”."], ["रखना","रखना means “to put, keep”."]], "लाना means “to bring”. The तुम command of लाना is लाओ."),
   mc("inf:4", "Which verb means “to call, invite”?", "बुलाना", [["बोलना","बोलना means “to speak”."], ["बताना","बताना means “to tell”."]], "बुलाना means “to call, invite”. The तुम command of बुलाना is बुलाओ."),
-  mc("inf:5", "How is the infinitive ending -nā written?", "Always as a full letter, never as a conjunct", [["As a conjunct when the stem ends in a consonant","The book stresses that -nā is always written with a full न, as in सुनना."], ["As -ne in the dictionary form","Dictionaries list verbs in the -nā form: बोलना, पढ़ना."]], "The infinitive is stem + -nā, with a full न.")
+  mc("inf:5", "How is the infinitive ending -ना written?", "Always as a full letter, never as a conjunct", [["As a conjunct when the stem ends in a consonant","The book stresses that -ना is always written with a full न, as in सुनना."], ["As -ने in the dictionary form","Dictionaries list verbs in the -ना form: बोलना, पढ़ना."]], "The infinitive is stem + -ना, with a full न.")
 ];
 
 const cmd = [
   gap("cd:0", "तुम यह ख़त ___ ।", "You[0] read[3] this[1] letter[2]. (to तुम)", "पढ़ो", [["पढ़िए","पढ़िए is the आप command. " + TUM], ["पढ़","पढ़ alone is the तू command. " + TUM]], "Each pronoun has its own command: तू पढ़, तुम पढ़ो, आप पढ़िए."),
-  gap("cd:1", "आप ज़रा इधर ___ ।", "{Please come}[0+3] {over here}[2] {for a moment}[1]. (to आप)", "आइए", [["आओ","आओ is the तुम command. " + AAP], ["आ","आ is the bare stem, the तू command, far too blunt with आप."]], "आप takes stem + -ie: आइए."),
+  gap("cd:1", "आप ज़रा इधर ___ ।", "{Please come}[0+3] {over here}[2] {for a moment}[1]. (to आप)", "आइए", [["आओ","आओ is the तुम command. " + AAP], ["आ","आ is the bare stem, the तू command, far too blunt with आप."]], "आप takes stem + -इए after a vowel: आइए."),
   gap("cd:2", "तू जल्दी ___ !", "You[0] go[2] quickly[1]! (to तू)", "जा", [["जाओ","जाओ is the तुम command. " + TU], ["जाइए","जाइए is the polite आप command. " + TU]], "The तू command is the stem alone. Its brevity shows intimacy or bluntness."),
-  gap("cd:3", "आप दाल ___ ।", "{Please have}[0+2] some daal[1]. (to आप)", "खाइए", [["खाओ","खाओ is the तुम command. " + AAP], ["खा","खा is the bare stem, the तू command."]], "खाना gives खाइए, the stem खा + -ie."),
+  gap("cd:3", "आप दाल ___ ।", "{Please have}[0+2] some daal[1]. (to आप)", "खाइए", [["खाओ","खाओ is the तुम command. " + AAP], ["खा","खा is the bare stem, the तू command."]], "खाना gives खाइए, the stem खा + -इए."),
   gap("cd:4", "तुम खिड़की बंद ___ ।", "You[0] close[2+3] the window[1]. (to तुम)", "करो", [["कीजिए","कीजिए is the आप command of करना. " + TUM], ["कर","कर is the bare stem, the तू command."]], "In बंद करना “to close”, only करना changes. बंद stays as it is."),
-  gap("cd:5", "बच्चो, तुम लोग जल्दी ___ !", "Children[0], you[1+2] come[4] quickly[3]!", "आओ", [["आ","आ is the तू command, for one person you are very close to. तुम लोग takes आओ."], ["आइए","आइए is the आप command. " + TUM]], "तुम लोग takes the तुम command, stem + -o."),
-  mc("cd:6", "Which is the extra-polite form of पढ़िए ?", "पढ़िएगा", [["पढ़ोगा","-gā is added only to the आप command: paṛhie + gā."], ["पढ़ना","The infinitive पढ़ना can be a command, but it lacks the deference of the आप form."]], "Adding -gā to the आप command makes it extra polite: “please be so kind as to read”."),
-  mc("cd:7", "Turn this तुम command into an आप command", "आप वह किताब लाइए ।", [["आप वह किताब लाओ ।","लाओ is the तुम form. " + AAP], ["आप वह किताब ला ।","ला is the bare stem, the तू command."]], "आप takes stem + -ie: लाइए.", {hi: "तुम वह किताब लाओ ।", audio: true, say: "आप वह किताब लाइए ।", en: "{Please bring}[0+3] that[1] book[2]. (to आप)"}),
+  gap("cd:5", "बच्चो, तुम लोग जल्दी ___ !", "Children[0], you[1+2] come[4] quickly[3]!", "आओ", [["आ","आ is the तू command, for one person you are very close to. तुम लोग takes आओ."], ["आइए","आइए is the आप command. " + TUM]], "तुम लोग takes the तुम command, stem + -ओ after a vowel."),
+  mc("cd:6", "Which is the extra-polite form of पढ़िए ?", "पढ़िएगा", [["पढ़ोगा","-गा is added only to the आप command: paṛhie + gā."], ["पढ़ना","The infinitive पढ़ना can be a command, but it lacks the deference of the आप form."]], "Adding -गा to the आप command makes it extra polite: “please be so kind as to read”."),
+  mc("cd:7", "Turn this तुम command into an आप command", "आप वह किताब लाइए ।", [["आप वह किताब लाओ ।","लाओ is the तुम form. " + AAP], ["आप वह किताब ला ।","ला is the bare stem, the तू command."]], "आप takes stem + -इए after a vowel: लाइए.", {hi: "तुम वह किताब लाओ ।", audio: true, say: "आप वह किताब लाइए ।", en: "{Please bring}[0+3] that[1] book[2]. (to आप)"}),
   mc("cd:8", "What kind of command is this?", "An infinitive used as a command, to be carried out later", [["The intimate bare-stem command","The तू command would be the bare stem पढ़. Here the infinitive पढ़ना is used."], ["The extra-polite command","That would be पढ़िएगा. The infinitive lacks the deference of the आप command."]], "The infinitive often gives a “deferred” command, and is most at home where तुम would be used.", {hi: "रात को यह किताब पढ़ना ।", audio: true, say: "रात को यह किताब पढ़ना ।", en: "Read[4] this[2] book[3] at[1] night[0]."}),
   mc("cd:9", "How do you politely attract someone's attention, like “excuse me”?", "सुनिए", [["सुन","सुन is the blunt तू command."], ["सुनो","सुनो is the familiar तुम command, not the polite one."]], "सुनिए “please listen” is the polite way to attract attention.")
 ];
@@ -100,14 +100,14 @@ const ko = [
 ];
 
 const build = [
-  tiles("tl:0", "{Please sit}[0+3] in[2] the garden[1]. (to आप)", ["आप","बग़ीचे","में","बैठिए"], [["बैठो","बैठो is the तुम command. आप takes बैठिए."], ["बग़ीचा","बग़ीचा is direct. Before में it is oblique: बग़ीचे."]], {why: "आप takes stem + -ie, so बैठना gives बैठिए. Before में the noun is oblique, so बग़ीचा becomes बग़ीचे."}),
+  tiles("tl:0", "{Please sit}[0+3] in[2] the garden[1]. (to आप)", ["आप","बग़ीचे","में","बैठिए"], [["बैठो","बैठो is the तुम command. आप takes बैठिए."], ["बग़ीचा","बग़ीचा is direct. Before में it is oblique: बग़ीचे."]], {why: "आप takes stem + -िए, so बैठना gives बैठिए. Before में the noun is oblique, so बग़ीचा becomes बग़ीचे."}),
   tiles("tl:1", "You[0] give[4] the money[3] to[2] Mohan[1]. (to तुम)", ["तुम","मोहन","को","पैसे","दो"], [["दीजिए","दीजिए is the आप command. तुम takes दो."], ["से","देना marks the person given to with को."]], {alt: [["तुम","पैसे","मोहन","को","दो"]], why: "With देना the person given to takes को. तुम takes the irregular command दो."}),
   tiles("tl:2", "Don't[3] you[0] take[4] my[1] book[2]! (to तू)", ["तू","मेरी","किताब","मत","ले"], [["लो","लो is the तुम command. तू takes the bare stem ले."], ["नहीं","The book makes commands negative with न or मत, not नहीं."]], {why: "तू takes the bare stem, so लेना gives ले. मत before the verb makes a forceful negative command."}),
   tiles("tl:3", "Mohan's[0+1] sister[2] is[4] clever[3].", ["मोहन","की","बहिन","होशियार","है"], [["का","का is masculine. बहिन is feminine."], ["के","के is plural or oblique. बहिन is feminine singular."]], {why: "The owner comes first, then का, की or के. की agrees with बहिन, which is feminine singular."}),
   tiles("tl:4", "Where[4] are[5] those[0] boys'[1+2] dogs[3]?", ["उन","लड़कों","के","कुत्ते","कहाँ","हैं"], [["लड़के","लड़के is the oblique singular. उन and “boys'” need लड़कों."], ["का","कुत्ते is plural, so का becomes के."]], {why: "The owner is oblique before का, so “those boys” becomes उन लड़कों. के agrees with कुत्ते, which is masculine plural."}),
   tiles("tl:5", "{Please give}[0+4] me[1] that[2] blanket[3]. (to आप)", ["आप","मुझे","वह","कंबल","दीजिए"], [["मैं","मैं is direct. “To me” is मुझे."], ["दो","दो is the तुम command. आप takes दीजिए."]], {alt: [["आप","वह","कंबल","मुझे","दीजिए"]], why: "मुझे is the short form of मुझ को, “to me”. आप takes the irregular command दीजिए."}),
   tiles("tl:6", "{Please ask}[0+3] the servant[1+2] where[6] the milk[5] is[7]. (to आप)", ["आप","नौकर","से","पूछिए","कि","दूध","कहाँ","है"], [["को","पूछना marks the person asked with से."], ["कौन","कौन asks “who?”. “Where” is कहाँ."]], {order: "After कि the question keeps its own order: दूध कहाँ है ?", why: "With पूछना the person asked takes से. After कि the question keeps its own order, दूध कहाँ है."}),
-  tiles("tl:7", "You[0] wake[3] the children[1+2]. (to तुम)", ["तुम","बच्चों","को","जगाओ"], [["बच्चे","Before को the oblique plural is needed: बच्चों."], ["जगाइए","जगाइए is the आप command. तुम takes जगाओ."]], {why: "A person as direct object nearly always takes को, and the plural before it is oblique, बच्चों. तुम takes stem + -o, so जगाना gives जगाओ."}),
+  tiles("tl:7", "You[0] wake[3] the children[1+2]. (to तुम)", ["तुम","बच्चों","को","जगाओ"], [["बच्चे","Before को the oblique plural is needed: बच्चों."], ["जगाइए","जगाइए is the आप command. तुम takes जगाओ."]], {why: "A person as direct object nearly always takes को, and the plural before it is oblique, बच्चों. तुम takes stem + -ओ after a vowel, so जगाना gives जगाओ."}),
   tiles("tl:8", "Whose[1] bag[2] is[3] this[0]?", ["यह","किसका","थैला","है"], [["किसकी","किसकी is feminine. थैला is masculine."], ["कौन","कौन becomes किस before का, written किसका."]], {alt: [["यह","थैला","किसका","है"]], why: "“Whose” is किसका, from किस plus का. किसका agrees with थैला, which is masculine singular."}),
   tiles("tl:9", "{Please tell}[0+3] Mother[1+2] that[4] the tea[5] is[7] ready[6]. (to आप)", ["आप","माँ","को","बताइए","कि","चाय","तैयार","है"], [["से","बताना marks the person told with को. से goes with कहना and पूछना."], ["हैं","चाय is singular, so the verb is है."]], {why: "With बताना the person told takes को. कि introduces what is told, चाय तैयार है."}),
   tiles("tl:10", "Rishi's[0+1] dog[2] is[4] black[3].", ["ऋषि","का","कुत्ता","काला","है"], [["की","की is feminine. कुत्ता is masculine."], ["काली","काली is feminine. कुत्ता is masculine."]], {why: "का and काला both agree with कुत्ता, which is masculine singular. The owner, ऋषि, comes first."})
@@ -120,22 +120,22 @@ const mean = [
   meaning("mn:3", "भैया, कुत्ते को कुछ खिलाओ ।", "Brother, give the dog something to eat.", [["Brother, eat something.","“Eat” would be खाओ. खिलाओ is “give to eat”."], ["Brother, don't feed the dog.","There is no मत or न, so the command is positive."]], "खिलाना means “to feed, give to eat”, and खिलाओ is its तुम command. The one fed takes को."),
   meaning("mn:4", "आप ये फल रसोईघर में रखिए ।", "Please put these fruits in the kitchen.", [["Please bring these fruits from the kitchen.","रखना is “to put, keep”, and में is “in”. “Bring from” would be से लाइए."], ["Please eat these fruits in the kitchen.","“Eat” would be खाइए. रखिए is “please put”."]], "रखिए is the आप command of रखना, “to put, keep”. रसोईघर में means “in the kitchen”."),
   meaning("mn:5", "किसका कुत्ता बाहर है ?", "Whose dog is outside?", [["Which dog is outside?","“Which” is कौनसा. किसका is “whose”."], ["Who is outside?","That would be बाहर कौन है ? किसका asks about the owner."]], "किसका means “whose” and agrees with the thing owned, कुत्ता, which is masculine singular."),
-  meaning("mn:6", "कौनसा कुरता आपका है ?", "Which kurta is yours?", [["Whose kurta is this?","“Whose” is किसका. कौनसा is “which”."], ["Is this your kurta?","That would be क्या यह आपका कुरता है ?"]], "कौनसा means “which” and agrees like an -ā adjective, here with कुरता, which is masculine singular."),
+  meaning("mn:6", "कौनसा कुरता आपका है ?", "Which kurta is yours?", [["Whose kurta is this?","“Whose” is किसका. कौनसा is “which”."], ["Is this your kurta?","That would be क्या यह आपका कुरता है ?"]], "कौनसा means “which” and agrees like an -ा adjective, here with कुरता, which is masculine singular."),
   meaning("mn:7", "कल सुबह जल्दी आना ।", "Come early tomorrow morning.", [["Don't come early tomorrow morning.","There is no मत or न, so the command is positive."], ["Come early this morning.","कल means “yesterday” or “tomorrow”. A command can only look ahead, so it is “tomorrow”."]], "The infinitive आना is used here as a command, mostly in तुम contexts and often for something later. कल with a command means “tomorrow”.")
 ];
 
 const usage = [
-  mc("us:0", "Which form is the most polite?", "बैठिएगा", [["बैठिए","बैठिए is the ordinary polite आप command. Adding -gā makes it extra polite."], ["बैठो","बैठो is the familiar तुम command."]], "The ending -iegā is an extra-polite variant of the आप command."),
+  mc("us:0", "Which form is the most polite?", "बैठिएगा", [["बैठिए","बैठिए is the ordinary polite आप command. Adding -गा makes it extra polite."], ["बैठो","बैठो is the familiar तुम command."]], "The ending -िएगा is an extra-polite variant of the आप command."),
   mc("us:1", "Which postposition do कहना and पूछना use for the person addressed?", "से", [["को","को goes with बताना and देना. कहना and पूछना take से."], ["का","का shows possession."]], "माँ से पूछो “ask Mother”, उस से कहो “tell him”."),
-  mc("us:2", "What does the bare-stem तू command suggest?", "Intimacy, or bluntness", [["Great respect","Respect is shown by the आप command, in -ie or -iegā."], ["A command for later","That is the infinitive used as a command."]], "The तू command is the stem alone; its brevity accentuates its lack of formality."),
+  mc("us:2", "What does the bare-stem तू command suggest?", "Intimacy, or bluntness", [["Great respect","Respect is shown by the आप command, in -िए or -िएगा."], ["A command for later","That is the infinitive used as a command."]], "The तू command is the stem alone; its brevity accentuates its lack of formality."),
   mc("us:3", "When does a direct object usually take को ?", "When it is specific, and nearly always when it is a person", [["Always","A generic object takes no को, as in फल लाओ “bring some fruit”."], ["Never: को only means “to”","को also marks a specific direct object, as in उस नौकर को बुलाओ."]], "को marks a specific direct object, often like English “the”."),
   mc("us:4", "When the thing possessed is oblique, का becomes …", "के", [["की","की is only for feminine things possessed, and does not change."], ["का","का stays only when the thing possessed is masculine singular and direct."]], "का agrees with the thing possessed in gender, number and case."),
-  mc("us:5", "Which word means “which?” and agrees like an -ā adjective?", "कौनसा", [["कौन","कौन means “who?” and does not agree."], ["किसका","किसका means “whose?”."]], "कौनसा, कौनसी, कौनसे “which?” agree with their noun.")
+  mc("us:5", "Which word means “which?” and agrees like an -ा adjective?", "कौनसा", [["कौन","कौन means “who?” and does not agree."], ["किसका","किसका means “whose?”."]], "कौनसा, कौनसी, कौनसे “which?” agree with their noun.")
 ];
 
 const unit = {
   id: "unit5", n: 5, title: "Please sit here", titleHi: "यहाँ बैठिए",
-  scope: "The infinitive and stem; commands for तू, तुम, आप (-ie, -iegā, irregular कीजिए, लीजिए, दीजिए, पीजिए, लो, दो) and the infinitive as a command; न and मत; से with कहना and पूछना; possession with का; को with indirect and specific direct objects; मुझे, उसे, उन्हें …",
+  scope: "The infinitive and stem; commands for तू, तुम, आप (-िए, -िएगा, irregular कीजिए, लीजिए, दीजिए, पीजिए, लो, दो) and the infinitive as a command; न and मत; से with कहना and पूछना; possession with का; को with indirect and specific direct objects; मुझे, उसे, उन्हें …",
   pages: "book 50–62",
   skills: {verb: "Infinitive and stem", cmd: "Commands", neg: "Negatives, से and को", ka: "Possession with का", ko: "को with objects", usage: "Rules and usage", meaning: "Reading sentences"},
   vocab: [
@@ -171,8 +171,8 @@ const unit = {
   ],
   test: {vocab: 4, verb: 1, cmd: 3, irr: 2, neg: 2, ka: 3, ko: 2, build: 3, meaning: 1, usage: 1},
   _grammar: [
-    {id: "infinitive", title: "The infinitive is stem + -nā (always a full न): बोलना, stem बोल-. The stem is the basis of many verb forms"},
-    {id: "imperative", title: "Commands: तू takes the bare stem (intimate or blunt), तुम stem + -o, आप stem + -ie; -iegā is extra polite; the infinitive can be a (deferred) command, mostly in तुम contexts"},
+    {id: "infinitive", title: "The infinitive is stem + -ना (always a full न): बोलना, stem बोल-. The stem is the basis of many verb forms"},
+    {id: "imperative", title: "Commands: तू takes the bare stem (intimate or blunt), तुम stem + -ो, आप stem + -िए; -िएगा is extra polite; the infinitive can be a (deferred) command, mostly in तुम contexts"},
     {id: "imperative-irregular", title: "Irregular आप commands कीजिए, लीजिए, दीजिए, पीजिए; irregular तुम commands लो, दो; पीना gives पियो"},
     {id: "neg-command", title: "Commands are made negative with न or, more forcefully, मत before the verb"},
     {id: "se-kahna", title: "कहना “to say” and पूछना “to ask” mark the person addressed with से (बताना and देना take को)"},
@@ -180,7 +180,7 @@ const unit = {
     {id: "possession-ka", title: "Possession with का: the owner is oblique; का, की, के agrees with the thing possessed and is के when that is oblique; pronouns: उसका, उनका, किसका …"},
     {id: "ko-objects", title: "को marks the indirect object (X को दो); a direct object takes को when it is specific, and nearly always when it is a person"},
     {id: "pronoun-ko-short", title: "Short forms of pronoun + को: मुझे, तुझे, इसे, उसे, हमें, तुम्हें, इन्हें, उन्हें, किसे, किन्हें (आप को has none)"},
-    {id: "kaunsa", title: "कौनसा “which?” agrees like an -ā adjective"}
+    {id: "kaunsa", title: "कौनसा “which?” agrees like an -ा adjective"}
   ]
 };
 

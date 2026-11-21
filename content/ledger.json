@@ -127,7 +127,7 @@
    },
    {
     "id": "adj-agree",
-    "title": "Adjective agreement (-ā, -e, -ī; invariable adjectives)"
+    "title": "Adjective agreement (-ा, -े, -ी; invariable adjectives)"
    },
    {
     "id": "honorific-plural",
@@ -241,7 +241,7 @@
   "grammar": [
    {
     "id": "interrogatives",
-    "title": "Question words क्या, कौन, क्यों; कैसा and कितना inflect like -ā adjectives"
+    "title": "Question words क्या, कौन, क्यों; कैसा and कितना inflect like -ा adjectives"
    },
    {
     "id": "mixed-gender",
@@ -261,7 +261,7 @@
    },
    {
     "id": "ap-tum-plural",
-    "title": "आप and तुम take plural adjectives; masculine -ā nouns show -e with them; feminine nouns pluralise only numerically"
+    "title": "आप and तुम take plural adjectives; masculine -ा nouns show -े with them; feminine nouns pluralise only numerically"
    },
    {
     "id": "log",
@@ -375,15 +375,15 @@
    },
    {
     "id": "oblique-nouns",
-    "title": "Oblique case before a postposition: masculine -ā nouns take -e in the singular; all nouns take -õ in the plural (-ī → -iyõ, -ū → -uõ)"
+    "title": "Oblique case before a postposition: masculine -ा nouns take -े in the singular; all nouns take -ों in the plural (-ी → -ियों, -ू → -ुओं)"
    },
    {
     "id": "oblique-adj",
-    "title": "Adjectives in the oblique: -ā becomes -e (singular and plural); -ī and invariable adjectives do not change"
+    "title": "Adjectives in the oblique: -ा becomes -े (singular and plural); -ी and invariable adjectives do not change"
    },
    {
     "id": "possessives",
-    "title": "मेरा, तुम्हारा, आपका agree like -ā adjectives with the thing possessed"
+    "title": "मेरा, तुम्हारा, आपका agree like -ा adjectives with the thing possessed"
    },
    {
     "id": "oblique-pronouns",
@@ -509,7 +509,7 @@
    },
    {
     "id": "vocative",
-    "title": "Vocative case: like the oblique, but the plural ending is -o without a nasal (बेटे ! बच्चो ! भाइयो !)"
+    "title": "Vocative case: like the oblique, but the plural ending is -ो without a nasal (बेटे ! बच्चो ! भाइयो !)"
    },
    {
     "id": "kya-final",
@@ -671,11 +671,11 @@
   "grammar": [
    {
     "id": "infinitive",
-    "title": "The infinitive is stem + -nā (always a full न): बोलना, stem बोल-. The stem is the basis of many verb forms"
+    "title": "The infinitive is stem + -ना (always a full न): बोलना, stem बोल-. The stem is the basis of many verb forms"
    },
    {
     "id": "imperative",
-    "title": "Commands: तू takes the bare stem (intimate or blunt), तुम stem + -o, आप stem + -ie; -iegā is extra polite; the infinitive can be a (deferred) command, mostly in तुम contexts"
+    "title": "Commands: तू takes the bare stem (intimate or blunt), तुम stem + -ो, आप stem + -िए; -िएगा is extra polite; the infinitive can be a (deferred) command, mostly in तुम contexts"
    },
    {
     "id": "imperative-irregular",
@@ -707,7 +707,7 @@
    },
    {
     "id": "kaunsa",
-    "title": "कौनसा “which?” agrees like an -ā adjective"
+    "title": "कौनसा “which?” agrees like an -ा adjective"
    }
   ]
  },
@@ -872,7 +872,7 @@
   "grammar": [
    {
     "id": "imperfective-present",
-    "title": "Imperfective present: stem + -tā, -tī, -te (agreeing with the subject) + हूँ, है, हो, हैं, for habits, regular events and ongoing states of mind"
+    "title": "Imperfective present: stem + -ता, -ती, -ते (agreeing with the subject) + हूँ, है, हो, हैं, for habits, regular events and ongoing states of mind"
    },
    {
     "id": "imperfective-negative",
@@ -1190,7 +1190,7 @@
    },
    {
     "id": "postposition-adverbs",
-    "title": "The second part of a compound postposition used alone as an adverb (ऊपर, नीचे, बाहर, अंदर, साथ, सामने, नज़दीक, बाद); adverbs in -e paired with adjectives: कैसे, सीधे, दाहिने, बायें"
+    "title": "The second part of a compound postposition used alone as an adverb (ऊपर, नीचे, बाहर, अंदर, साथ, सामने, नज़दीक, बाद); adverbs in -े paired with adjectives: कैसे, सीधे, दाहिने, बायें"
    },
    {
     "id": "dates",
@@ -1374,11 +1374,11 @@
   "grammar": [
    {
     "id": "future",
-    "title": "The future tense: stem + -ū̃gā/-ū̃gī (मैं), -egā/-egī (तू, यह, वह), -oge/-ogī (तुम), -ẽge/-ẽgī (हम, आप, ये, वे), one word with no auxiliary (सीता चिट्ठी लिखेगी)"
+    "title": "The future tense: stem + -ूँगा/-ूँगी (मैं), -ेगा/-ेगी (तू, यह, वह), -ोगे/-ोगी (तुम), -ेंगे/-ेंगी (हम, आप, ये, वे), one word with no auxiliary (सीता चिट्ठी लिखेगी)"
    },
    {
     "id": "future-irregular",
-    "title": "Irregular futures of होना (हूँगा, होगा, होगे, होंगे), लेना (लूँगा, लेगी, लेंगे) and देना (दूँगा, देगा, देंगे); stems in -ī and -ū shorten the vowel (पिएगा, छुएगा)"
+    "title": "Irregular futures of होना (हूँगा, होगा, होगे, होंगे), लेना (लूँगा, लेगी, लेंगे) and देना (दूँगा, देगा, देंगे); stems in -ी and -ू shorten the vowel (पिएगा, छुएगा)"
    },
    {
     "id": "future-continuous",
@@ -1580,7 +1580,7 @@
   "grammar": [
    {
     "id": "subjunctive",
-    "title": "The subjunctive: the future without -gā/-gī/-ge — मैं बोलूँ, तू/यह/वह बोले, तुम बोलो, हम/आप/ये/वे बोलें, the same for both genders; होना हूँ/हो/हों, लेना लूँ/ले/लें, देना दूँ/दे/दें; negative with न"
+    "title": "The subjunctive: the future without -गा/-गी/-गे — मैं बोलूँ, तू/यह/वह बोले, तुम बोलो, हम/आप/ये/वे बोलें, the same for both genders; होना हूँ/हो/हों, लेना लूँ/ले/लें, देना दूँ/दे/दें; negative with न"
    },
    {
     "id": "subjunctive-uses",
@@ -1804,7 +1804,7 @@
    },
    {
     "id": "perfective-participle",
-    "title": "The perfective participle: stem + -ā, -e, -ī, -ī̃ (उठा, उठे, उठी, उठीं); vowel stems insert -y- in the masculine singular (आया, लाया, रोया; optionally elsewhere: आये, आयी); irregular जाना गया, गए, गई, गईं and होना हुआ, हुए, हुई, हुईं"
+    "title": "The perfective participle: stem + -ा, -े, -ी, -ीं (उठा, उठे, उठी, उठीं); vowel stems insert -य- in the masculine singular (आया, लाया, रोया; optionally elsewhere: आये, आयी); irregular जाना गया, गए, गई, गईं and होना हुआ, हुए, हुई, हुईं"
    },
    {
     "id": "perfective-intransitive",
@@ -2117,7 +2117,7 @@
    },
    {
     "id": "chahie-infinitive",
-    "title": "Infinitive + चाहिए “should, ought”: the person takes को; the infinitive agrees with a direct object (उसे हिन्दी सीखनी चाहिए, ये कपड़े धोने चाहिए); past with था, थी, थे, थीं, also agreeing (देखनी चाहिए थी “should have seen”); if the object takes को the infinitive stays in -nā and the auxiliary is था; intransitive होना and रहना can agree with an inanimate subject without को (खिड़कियाँ बंद रहनी चाहिए). Contrast चाहिए with a noun “is needed” and चाहना “to want”"
+    "title": "Infinitive + चाहिए “should, ought”: the person takes को; the infinitive agrees with a direct object (उसे हिन्दी सीखनी चाहिए, ये कपड़े धोने चाहिए); past with था, थी, थे, थीं, also agreeing (देखनी चाहिए थी “should have seen”); if the object takes को the infinitive stays in -ना and the auxiliary is था; intransitive होना and रहना can agree with an inanimate subject without को (खिड़कियाँ बंद रहनी चाहिए). Contrast चाहिए with a noun “is needed” and चाहना “to want”"
    },
    {
     "id": "hona-padna",
@@ -2428,7 +2428,7 @@
    },
    {
     "id": "habitual-karna",
-    "title": "Perfective participle + करना “to do habitually”: the participle is invariable in -ā (देखा करती है, गालियाँ दिया करती है), in any tense and in commands (लिखा करना, आया करो); with intransitives हुआ करना, जाया करना, आया करना"
+    "title": "Perfective participle + करना “to do habitually”: the participle is invariable in -ा (देखा करती है, गालियाँ दिया करती है), in any tense and in commands (लिखा करना, आया करो); with intransitives हुआ करना, जाया करना, आया करना"
    },
    {
     "id": "se-revisited",
@@ -2879,11 +2879,11 @@
   "grammar": [
    {
     "id": "participles-adj-adv",
-    "title": "Participles: imperfective (बीतता) and perfective (बीता) as adjectives, agreeing with the noun, with optional हुआ confirming an ongoing or completed state (रोती हुई लड़की, जली हुई कार, टूटा हुआ, बैठी हुई, पड़े हुए); टूटा हुआ था (state) vs टूट गया था (event); खड़ा behaves like बैठा and पड़ा; as adverbs in invariable -e (उड़ते हुए दिखाई दी, पकड़े हुए खड़ी थीं, लिए हुए आया, पहने हुए थी); with verbs of perception (तारीफ़ करते सुना)"
+    "title": "Participles: imperfective (बीतता) and perfective (बीता) as adjectives, agreeing with the noun, with optional हुआ confirming an ongoing or completed state (रोती हुई लड़की, जली हुई कार, टूटा हुआ, बैठी हुई, पड़े हुए); टूटा हुआ था (state) vs टूट गया था (event); खड़ा behaves like बैठा and पड़ा; as adverbs in invariable -े (उड़ते हुए दिखाई दी, पकड़े हुए खड़ी थीं, लिए हुए आया, पहने हुए थी); with verbs of perception (तारीफ़ करते सुना)"
    },
    {
     "id": "participle-constructions",
-    "title": "Participle constructions: repeated participle in -e for repeated or parallel action or “just as” (खेलते खेलते थक गए, देखते देखते, पहुँचते पहुँचते); repeated -e + बचना for a narrow escape (गिरते गिरते बचा); -ते समय/वक़्त “while”; -ते ही “as soon as”, possessed with two subjects (ख़त के आते ही); time since a completed event with the perfective participle and the time as subject (मरे हुए एक महीना हुआ है); time since a current situation began with the imperfective (सीखते हुए आठ महीने हुए हैं); बिना + perfective in -e “without” (बिना बोले, बिना सोचे); possessed participles (मेरा कहा, मेरा लिखा हुआ, रवि के रहते, मेरे जीते जी); possessed transitive + intransitive for a failed attempt (हमारे बचाए वह नहीं बची)"
+    "title": "Participle constructions: repeated participle in -े for repeated or parallel action or “just as” (खेलते खेलते थक गए, देखते देखते, पहुँचते पहुँचते); repeated -े + बचना for a narrow escape (गिरते गिरते बचा); -ते समय/वक़्त “while”; -ते ही “as soon as”, possessed with two subjects (ख़त के आते ही); time since a completed event with the perfective participle and the time as subject (मरे हुए एक महीना हुआ है); time since a current situation began with the imperfective (सीखते हुए आठ महीने हुए हैं); बिना + perfective in -े “without” (बिना बोले, बिना सोचे); possessed participles (मेरा कहा, मेरा लिखा हुआ, रवि के रहते, मेरे जीते जी); possessed transitive + intransitive for a failed attempt (हमारे बचाए वह नहीं बची)"
    },
    {
     "id": "transitivity-2",
@@ -2891,7 +2891,7 @@
    },
    {
     "id": "causatives",
-    "title": "Causative verbs in -vā-: लिखवाना “cause to be written”, बनवाना, सिखवाना, सिलवाना, करवाना, बुलवाना, कहलवाना, दिलवाना; the person who does the work takes से (दर्ज़ी से कुरते सिलवाने हैं)"
+    "title": "Causative verbs in -वा-: लिखवाना “cause to be written”, बनवाना, सिखवाना, सिलवाना, करवाना, बुलवाना, कहलवाना, दिलवाना; the person who does the work takes से (दर्ज़ी से कुरते सिलवाने हैं)"
    }
   ]
  }

@@ -19,7 +19,7 @@ const rules = [
   {
     id: "gender-ending", grammar: "gender", title: "Gender against the ending",
     rule: [
-      "Many masculine nouns end in -ā and many feminine nouns end in -ī, but the ending is only a guide.",
+      "Many masculine nouns end in -ा and many feminine nouns end in -ी, but the ending is only a guide.",
       "The words here have the ending usually found with the other gender.",
       "Learn each noun with its gender, because adjectives and verbs agree with it."
     ],
@@ -29,49 +29,49 @@ const rules = [
     ],
     // विद्यार्थी and पड़ोसी are masculine or feminine in the book (recorded as m), so they are left out
     members: ctx => ctx.nouns.filter(n => !n.name && !/\s/.test(n.hi) && !["विद्यार्थी", "पड़ोसी"].includes(n.hi) && ((n.g === "m" && /[ीई]$/.test(n.hi)) || (n.g === "f" && /ा$/.test(n.hi) && !/िया$/.test(n.hi))))
-      .map(n => [n.hi, n.u, n.g === "m" ? "masculine, ending in -ī" : "feminine, ending in -ā"])
+      .map(n => [n.hi, n.u, n.g === "m" ? "masculine, ending in -ी" : "feminine, ending in -ा"])
   },
   {
-    id: "unchanging-relatives", grammar: "plural-direct", title: "Masculine relatives in -ā that never change",
+    id: "unchanging-relatives", grammar: "plural-direct", title: "Masculine relatives in -ा that never change",
     rule: [
-      "Masculine nouns ending in -ā usually change it to -e in the plural, as in लड़का, लड़के.",
-      "A few masculine words for relatives that end in -ā never change: पिता is the same in the singular and the plural.",
+      "Masculine nouns ending in -ा usually change it to -े in the plural, as in लड़का, लड़के.",
+      "A few masculine words for relatives that end in -ा never change: पिता is the same in the singular and the plural.",
       [3, "They do not change before a postposition either."]
     ],
     why: [
-      "In लड़का the -ā is an ending that can change, but in पिता it is part of the word itself, which goes back to Sanskrit.",
-      "Some other family words ending in -ā behave the same way."
+      "In लड़का the -ा is an ending that can change, but in पिता it is part of the word itself, which goes back to Sanskrit.",
+      "Some other family words ending in -ा behave the same way."
     ],
     members: ["पिता", "पापा", "चाचा", "दादा"]
   },
   {
-    id: "iya-feminine", grammar: "plural-direct", title: "Feminine nouns in -iyā",
+    id: "iya-feminine", grammar: "plural-direct", title: "Feminine nouns in -िया",
     rule: [
-      "Feminine nouns ending in -ī make their plural in -iyā̃, as in लड़कियाँ.",
-      "A feminine noun that already ends in -iyā only adds the nasal: चिड़िया, चिड़ियाँ.",
-      [3, "Before a postposition the plural ends in -iyõ, as in चिड़ियों."]
+      "Feminine nouns ending in -ी make their plural in -ियाँ, as in लड़कियाँ.",
+      "A feminine noun that already ends in -िया only adds the nasal: चिड़िया, चिड़ियाँ.",
+      [3, "Before a postposition the plural ends in -ियों, as in चिड़ियों."]
     ],
-    why: ["The -iyā̃ of the plural is already there in the word, so only the nasal is left to add."],
+    why: ["The -ियाँ of the plural is already there in the word, so only the nasal is left to add."],
     kinds: ["n-pl", "n-oblpl"],
     members: ctx => ctx.nouns.filter(n => n.g === "f" && !n.name && /िया$/.test(n.hi)).map(n => n.hi)
   },
   {
     id: "invariable-adjectives", grammar: "adj-agree", title: "Adjectives that never change",
     rule: [
-      "Adjectives ending in -ā change for gender and number: बड़ा, बड़े, बड़ी.",
+      "Adjectives ending in -ा change for gender and number: बड़ा, बड़े, बड़ी.",
       "Adjectives with any other ending, such as लाल, never change.",
-      [14, "A few adjectives end in -ā and still never change, such as बढ़िया."]
+      [14, "A few adjectives end in -ा and still never change, such as बढ़िया."]
     ],
-    why: ["The changing -ā, -e, -ī endings are the same as the endings of nouns such as लड़का and लड़की, so an adjective without them has nothing to change."],
+    why: ["The changing -ा, -े, -ी endings are the same as the endings of nouns such as लड़का and लड़की, so an adjective without them has nothing to change."],
     members: ctx => ctx.adjectives.filter(a => !/\s/.test(a.hi) && (a.invariable || !/(ा|ाँ)$/.test(a.hi)))
-      .map(a => a.invariable && /ा$/.test(a.hi) ? [a.hi, a.u, "ends in -ā but never changes"] : a.hi)
+      .map(a => a.invariable && /ा$/.test(a.hi) ? [a.hi, a.u, "ends in -ा but never changes"] : a.hi)
   },
   {
     id: "irregular-commands", grammar: "imperative-irregular", title: "Irregular commands",
     rule: [
       "करना, लेना, देना and पीना have irregular आप commands: कीजिए, लीजिए, दीजिए, पीजिए.",
       "लेना and देना also have irregular तुम commands: लो, दो.",
-      "पीना makes its तुम command with -yo: पियो."
+      "पीना makes its तुम command with -यो: पियो."
     ],
     why: ["The verbs used most often are the likeliest to keep old or shortened forms, because they are learnt by ear rather than by rule."],
     kinds: ["imp-tum", "imp-ap", "imp-apg"],
@@ -82,7 +82,7 @@ const rules = [
     rule: [
       "होना, लेना and देना have short futures: होगा, लूँगा, दूँगा, देगा.",
       "They are the regular endings with the stem's vowel and the ending's vowel run together.",
-      "Stems ending in -ī or -ū shorten the vowel before the ending."
+      "Stems ending in -ी or -ू shorten the vowel before the ending."
     ],
     why: ["Two vowels side by side tend to merge in everyday speech, and these common verbs have the merged forms as standard, as le + ū̃gā becoming lū̃gā."],
     kinds: ["fut-1m", "fut-1f", "fut-3m", "fut-3f", "fut-tumm", "fut-tumf", "fut-plm", "fut-plf"],
@@ -104,12 +104,12 @@ const rules = [
     members: ctx => [...new Set([...ctx.irregularIn("perf-"), "पीना"])]
   },
   {
-    id: "y-perfectives", grammar: "perfective-participle", title: "-y- in the perfective",
+    id: "y-perfectives", grammar: "perfective-participle", title: "-य- in the perfective",
     rule: [
-      "When a verb stem ends in a vowel, -y- comes before the masculine singular ending: आया, लाया, रोया.",
-      "In the other forms the -y- is optional, so आए and आई are also spelt with -y-."
+      "When a verb stem ends in a vowel, -य- comes before the masculine singular ending: आया, लाया, रोया.",
+      "In the other forms the -य- is optional, so आए and आई are also spelt with -य-."
     ],
-    why: ["The -y- keeps two vowels apart, so each is heard as its own syllable."],
+    why: ["The -य- keeps two vowels apart, so each is heard as its own syllable."],
     kinds: ["perf-ms", "perf-mp", "perf-f", "perf-fp"],
     members: ctx => ctx.verbs.filter(v => !/\s/.test(v) && /[ाोूीआओऊई]ना$/.test(v) && !ctx.irregularIn("perf-").includes(v) && v !== "पीना" && ctx.hasKind(v, "perf-ms"))
   },
@@ -176,9 +176,9 @@ const rules = [
     members: ctx => ctx.heads.filter(h => /^(का|की) \S+ करना$/.test(h)).map(h => { const n = ctx.genderOf(h.split(" ")[1]); return n ? [h, null, `${n === "m" ? "masculine" : "feminine"} ${h.split(" ")[1]}`] : h; })
   },
   {
-    id: "va-causatives", grammar: "causatives", title: "Causatives in -vā-",
+    id: "va-causatives", grammar: "causatives", title: "Causatives in -वा-",
     rule: [
-      "Adding -vā- to a stem makes a verb meaning “to get something done by someone”: लिखना, लिखवाना.",
+      "Adding -वा- to a stem makes a verb meaning “to get something done by someone”: लिखना, लिखवाना.",
       "The person who does the work takes से."
     ],
     why: ["Each step adds one more person to the action: the one who has it done stands behind the one who does it."],

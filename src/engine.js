@@ -5,6 +5,9 @@ const DATA = window.HINDI;
 const UNITS = DATA.units.slice().sort((a, b) => a.n - b.n);
 const TR = {};
 Object.keys(DATA.ledger).forEach(k => Object.assign(TR, DATA.ledger[k].forms));
+/* word endings named in explanations, written -े or -वा-: the core and its romanisation (content/endings.json) */
+const ENDINGS = DATA.endings || {};
+Object.entries(ENDINGS).forEach(([h, r]) => { TR["-" + h] = "-" + r; TR["-" + h + "-"] = "-" + r + "-"; });
 UNITS.forEach(u => Object.assign(TR, u.distractors || {}));
 const GLOSS = Object.assign({}, ...UNITS.map(u => u.gloss || {}));
 /* Optional pre-recorded clips: { "हिन्दी text": "data:audio/... or URL" }. Used first when present. */
@@ -346,12 +349,21 @@ function explain(it, chosen){
 const sentences = s => String(s).split(/(?<=[^\s.][.!?])(?<!\b(?:e\.g|i\.e|etc|cf|vs)\.)\s+(?=[A-Z0-9ऀ-ॿ“"(])/).map(x => x.trim()).filter(Boolean)
   .reduce((a, x) => { const p = a[a.length - 1]; if (p && p.split(/\s+/).length < 4 && !/[ऀ-ॿ]/.test(p)) a[a.length - 1] += " " + x; else a.push(x); return a; }, []);
 /* text with each Hindi word followed by its romanisation, both in sound colours where the glyphs are known */
+const ENDING_RE = /(?<![\wऀ-ॿ])-([ऀ-ॿ]+)(-?)(?![\wऀ-ॿ])/g;
 function richText(s){
-  return esc(s).replace(/[ऀ-ॣ०-ॿ][ऀ-ॣ०-ॿ‌‍]*(?:-[ऀ-ॣ०-ॿ]+)*/g, m => {
-    const r = romHTML(m);
-    return `<span class="hw">${hiColHTML(m)}${r ? `<span class="tr"> ${r}</span>` : ""}</span>`;
-  });
+  const ends = [];   // word endings are set aside first so the word pass below does not take them
+  return esc(s).replace(ENDING_RE, (m, h, t) => ENDINGS[h] != null ? `\u0001${ends.push(endingHTML(h, t)) - 1}\u0002` : m)
+    .replace(/[ऀ-ॣ०-ॿ][ऀ-ॣ०-ॿ‌‍]*(?:-[ऀ-ॣ०-ॿ]+)*/g, m => {
+      const r = romHTML(m);
+      return `<span class="hw">${hiColHTML(m)}${r ? `<span class="tr"> ${r}</span>` : ""}</span>`;
+    })
+    .replace(/\u0001(\d+)\u0002/g, (m, k) => ends[+k]);
 }
+/* a word ending: the Hindi first, then its romanisation, which stays even with romanised hints off.
+   A vowel sign is drawn on a dotted circle, which shows where it attaches, so it needs no hyphen. */
+const endingHTML = (h, t = "") => `<span class="hw he">${/^[ँंःा-ौ]/.test(h) ? "" : `<span class="hy">-</span>`}${hiColHTML(h)}${t ? `<span class="hy">${t}</span>` : ""}<span class="tr tre"> -${romHTML(h) || esc(ENDINGS[h])}${t}</span></span>`;
+/* question text: plain, except that word endings are shown as in explanations */
+const qText = s => esc(s).replace(ENDING_RE, (m, h, t) => ENDINGS[h] != null ? endingHTML(h, t) : m);
 /* "masculine" and "feminine" are coloured wherever they appear on screen: every text node added is checked */
 const GENDER = /\b(?:feminine|masculine)s?\b/i;
 function genderize(node){
@@ -537,12 +549,12 @@ function unitView(u){
   <header class="top">
     <h1>Unit ${u.n}: ${esc(u.title)}<span class="hi" lang="hi">${esc(u.titleHi)}</span></h1>
     ${toolsHTML()}
-  <p class="note">${esc(u.scope)}.</p>
+  <p class="note">${qText(u.scope)}.</p>
   ${sk.length ? `<h2>Strengths and gaps</h2><div class="skills">${sk.map(k => { const x = s.skills[k], p = Math.round(100 * x.c / x.n); return `<div class="skill"><span><b>${esc(u._skills[k])}</b><em>${p}% of ${x.n}</em></span><div class="bar"><i style="width:${p}%"></i></div></div>`; }).join("")}</div>` : ""}
   <h2>Lessons</h2>
   <div class="lessons">
     ${u._lessons.map((l, i) => { const b = s.best[l.id]; const off = l.needsAudio && !hasAudio();
-      return `<button class="lesson${l.test ? " test" : ""}" data-l="${l.id}" ${off ? "disabled" : ""}><span class="n">${l.test ? "★" : i + 1}</span><span><b>${l.title.split(/\s+/).some(isHi) ? `<span class="hi" lang="hi">${esc(l.title)}</span>` : esc(l.title)}</b><small>${esc(l.desc)} · ${l.n} ${l.unit || "questions"}</small></span>${b == null ? `<span class="score">New</span>` : b === 100 ? `<span class="score gold">★ 100%</span>` : `<span class="score${b >= PASS ? " ok" : ""}">Best ${b}%</span>`}</button>`; }).join("")}
+      return `<button class="lesson${l.test ? " test" : ""}" data-l="${l.id}" ${off ? "disabled" : ""}><span class="n">${l.test ? "★" : i + 1}</span><span><b>${l.title.split(/\s+/).some(isHi) ? `<span class="hi" lang="hi">${esc(l.title)}</span>` : esc(l.title)}</b><small>${qText(l.desc)} · ${l.n} ${l.unit || "questions"}</small></span>${b == null ? `<span class="score">New</span>` : b === 100 ? `<span class="score gold">★ 100%</span>` : `<span class="score${b >= PASS ? " ok" : ""}">Best ${b}%</span>`}</button>`; }).join("")}
     ${missed.length ? `<button class="lesson" data-l="mistakes"><span class="n">↺</span><span><b>Practise your mistakes</b><small>Questions you got wrong last time</small></span><span class="score">${missed.length} left</span></button>` : ""}
   </div>
   ${wordListHTML(u)}
@@ -566,7 +578,7 @@ const leave = () => run && run.u ? unitView(run.u) : home();
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false;
-  const head = `<div class="runhead"><button class="x" id="quit">Quit</button><div class="bar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${esc(it.q || "")}</p>`;
+  const head = `<div class="runhead"><button class="x" id="quit">Quit</button><div class="bar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>`;
   let body = "";
   if (it.t === "mc" || it.t === "listen"){
     it._opts = shuffle(it.opts);
@@ -678,7 +690,7 @@ function results(){
   const row = ({it, chosen, why}) => {
     if (it.t === "match") return `<li>Match round: ${it.pairs.map(p => `${hiHTML(p[0])} = ${esc(p[1])}`).join(", ")}<span class="note">${esc(why)}</span></li>`;
     const mine = it.t === "tiles" ? chosen.join(" ") : chosen, right = it.t === "tiles" ? it.ans.join(" ") : it.a;
-    return `<li><span>${esc(it.t === "tiles" ? plainEn(it.en) : it.q)}${it.hi ? ` ${hiHTML(it.hi)}` : ""}${it.reveal ? ` ${hiHTML(it.reveal)}` : ""}</span>
+    return `<li><span>${it.t === "tiles" ? esc(plainEn(it.en)) : qText(it.q)}${it.hi ? ` ${hiHTML(it.hi)}` : ""}${it.reveal ? ` ${hiHTML(it.reveal)}` : ""}</span>
       <div class="cmp"><span class="yours"><b>You chose</b>${show1(mine)}</span><span class="right"><b>Right answer</b>${showLink(right)}</span></div>
       ${whyHTML(why)}${askHTML()}</li>`;
   };

@@ -419,7 +419,7 @@
       ],
       [
        "कितनी",
-       "कितनी is the -ī form of कितना, for feminine words."
+       "कितनी is the -ी form of कितना, for feminine words."
       ]
      ],
      "why": "The question is about a person, so it takes कौन."
@@ -435,14 +435,14 @@
      "wrong": [
       [
        "कैसा",
-       "कैसा (“what kind of, how”) in its -ā form goes only with a masculine singular word."
+       "कैसा (“what kind of, how”) in its -ा form goes only with a masculine singular word."
       ],
       [
        "कौन",
        "कौन asks “who?”, about a person."
       ]
      ],
-     "why": "आप is grammatically plural, so कैसा takes its -e form, कैसे."
+     "why": "आप is grammatically plural, so कैसा takes its -े form, कैसे."
     },
     {
      "id": "ask:3",
@@ -455,14 +455,14 @@
      "wrong": [
       [
        "कैसी",
-       "कैसी is the -ī form of कैसा, for feminine words."
+       "कैसी is the -ी form of कैसा, for feminine words."
       ],
       [
        "कैसे",
-       "कैसे is the -e form of कैसा, for masculine plurals and for आप and तुम."
+       "कैसे is the -े form of कैसा, for masculine plurals and for आप and तुम."
       ]
      ],
-     "why": "मौसम is masculine singular, so कैसा keeps its -ā form."
+     "why": "मौसम is masculine singular, so कैसा keeps its -ा form."
     },
     {
      "id": "ask:4",
@@ -475,11 +475,11 @@
      "wrong": [
       [
        "कितने",
-       "कितने (“how many”) is the -e form of कितना, for masculine plurals."
+       "कितने (“how many”) is the -े form of कितना, for masculine plurals."
       ],
       [
        "कितना",
-       "कितना (“how much”) in its -ā form goes with a masculine singular word."
+       "कितना (“how much”) in its -ा form goes with a masculine singular word."
       ]
      ],
      "why": "छात्राएँ is feminine, so it takes कितनी."
@@ -499,7 +499,7 @@
       ],
       [
        "कैसी",
-       "कैसी is the -ī form of कैसा, for feminine words."
+       "कैसी is the -ी form of कैसा, for feminine words."
       ]
      ],
      "why": "Asking for a reason needs क्यों."
@@ -519,7 +519,7 @@
       ],
       [
        "कितनी",
-       "कितनी is the -ī form of कितना, for feminine words."
+       "कितनी is the -ी form of कितना, for feminine words."
       ]
      ],
      "why": "The question is about a thing, so it takes क्या."
@@ -535,11 +535,11 @@
      "wrong": [
       [
        "कैसी",
-       "कैसी is the -ī form of कैसा, for feminine words."
+       "कैसी is the -ी form of कैसा, for feminine words."
       ],
       [
        "कैसा",
-       "कैसा (“what kind of, how”) in its -ā form goes only with a masculine singular word."
+       "कैसा (“what kind of, how”) in its -ा form goes only with a masculine singular word."
       ]
      ],
      "why": "जूते is masculine plural, so it takes कैसे."
@@ -555,11 +555,11 @@
      "wrong": [
       [
        "कैसा",
-       "कैसा (“what kind of, how”) in its -ā form goes only with a masculine singular word."
+       "कैसा (“what kind of, how”) in its -ा form goes only with a masculine singular word."
       ],
       [
        "कैसे",
-       "कैसे is the -e form of कैसा, for masculine plurals and for आप and तुम."
+       "कैसे is the -े form of कैसा, for masculine plurals and for आप and तुम."
       ]
      ],
      "why": "चिट्ठी is feminine, so it takes कैसी."
@@ -575,11 +575,11 @@
      "wrong": [
       [
        "कितनी",
-       "कितनी is the -ī form of कितना, for feminine words."
+       "कितनी is the -ी form of कितना, for feminine words."
       ],
       [
        "कितने",
-       "कितने (“how many”) is the -e form of कितना, for masculine plurals."
+       "कितने (“how many”) is the -े form of कितना, for masculine plurals."
       ]
      ],
      "why": "शब्दकोश is masculine singular, so it takes कितना, just like महँगा."
@@ -595,11 +595,11 @@
      "wrong": [
       [
        "कितना",
-       "कितना (“how much”) in its -ā form goes with a masculine singular word."
+       "कितना (“how much”) in its -ा form goes with a masculine singular word."
       ],
       [
        "कितनी",
-       "कितनी is the -ī form of कितना, for feminine words."
+       "कितनी is the -ी form of कितना, for feminine words."
       ]
      ],
      "why": "A count of students (a group, or male students) takes the masculine plural कितने."
@@ -703,7 +703,7 @@
      "wrong": [
       [
        "लंबा",
-       "आप is grammatically plural, so even for one man the adjective takes the plural -e form."
+       "आप is grammatically plural, so even for one man the adjective takes the plural -े form."
       ],
       [
        "लंबी",
@@ -730,7 +730,7 @@
        "कैसा is masculine singular, and आप is grammatically plural in any case."
       ]
      ],
-     "why": "Feminine forms stay -ī in the plural, so a woman is asked आप कैसी हैं ?"
+     "why": "Feminine forms stay -ी in the plural, so a woman is asked आप कैसी हैं ?"
     },
     {
      "id": "ag:5",
@@ -750,7 +750,7 @@
        "अच्छा is the -ā form, which goes only with a masculine singular noun."
       ]
      ],
-     "why": "बेटी is feminine, so the adjective takes -ī."
+     "why": "बेटी is feminine, so the adjective takes -ी."
     },
     {
      "id": "ag:6",
@@ -763,7 +763,7 @@
      "wrong": [
       [
        "बेटा",
-       "With तुम, a masculine noun in -ā shows its -e plural even for one person."
+       "With तुम, a masculine noun in -ा shows its -े plural even for one person."
       ],
       [
        "बेटी",
@@ -850,7 +850,7 @@
        "गंदे is the -e form, which goes with masculine plural nouns and with आप, तुम and respected people."
       ]
      ],
-     "why": "हवा ends in -ā but is feminine, so the adjective takes -ī."
+     "why": "हवा ends in -ा but is feminine, so the adjective takes -ी."
     },
     {
      "id": "ag:11",
@@ -870,7 +870,7 @@
        "ख़ुश never changes, so this is not a real form."
       ]
      ],
-     "why": "Adjectives that do not end in -ā, like ख़ुश, never change."
+     "why": "Adjectives that do not end in -ा, like ख़ुश, never change."
     },
     {
      "id": "ag:12",
@@ -930,7 +930,7 @@
        "सख़्त never changes, so this is not a real form."
       ]
      ],
-     "why": "Adjectives that do not end in -ā, like सख़्त, never change."
+     "why": "Adjectives that do not end in -ा, like सख़्त, never change."
     }
    ]
   },
@@ -948,18 +948,18 @@
      "wrong": [
       [
        "छात्रें",
-       "-ẽ is added to the whole word, so छात्रा keeps its -ā."
+       "-ें is added to the whole word, so छात्रा keeps its -ा."
       ],
       [
        "छात्रियाँ",
-       "-iyā̃ belongs to feminine nouns ending in -ī."
+       "-ियाँ belongs to feminine nouns ending in -ी."
       ],
       [
        "छात्रा",
        "This is the singular. Feminine nouns change in the plural."
       ]
      ],
-     "why": "Feminine nouns that do not end in -ī add -ẽ, even when they end in -ā.",
+     "why": "Feminine nouns that do not end in -ी add -ें, which after -ा is written -एँ: माताएँ.",
      "hi": "छात्रा",
      "audio": true
     },
@@ -971,14 +971,14 @@
      "wrong": [
       [
        "बेटीएँ",
-       "Feminine nouns in -ī do not just add -ẽ."
+       "Feminine nouns in -ी do not just add -ें."
       ],
       [
        "बेटे",
        "बेटे is the plural of बेटा, “son”."
       ]
      ],
-     "why": "Feminine nouns ending in -ī change it to -iyā̃.",
+     "why": "Feminine nouns ending in -ी change it to -ियाँ.",
      "hi": "बेटी",
      "audio": true
     },
@@ -990,14 +990,14 @@
      "wrong": [
       [
        "चिट्ठीएँ",
-       "Feminine nouns in -ī do not just add -ẽ."
+       "Feminine nouns in -ी do not just add -ें."
       ],
       [
        "चिट्ठे",
-       "The -e plural is for masculine nouns in -ā."
+       "The -े plural is for masculine nouns in -ा."
       ]
      ],
-     "why": "Feminine nouns ending in -ī change it to -iyā̃.",
+     "why": "Feminine nouns ending in -ी change it to -ियाँ.",
      "hi": "चिट्ठी",
      "audio": true
     },
@@ -1009,14 +1009,14 @@
      "wrong": [
       [
        "चप्पलियाँ",
-       "-iyā̃ belongs to feminine nouns ending in -ī."
+       "-ियाँ belongs to feminine nouns ending in -ी."
       ],
       [
        "चप्पले",
-       "The -e plural is for masculine nouns in -ā."
+       "The -े plural is for masculine nouns in -ा."
       ]
      ],
-     "why": "Feminine nouns that do not end in -ī add -ẽ.",
+     "why": "Feminine nouns that do not end in -ी add -ें.",
      "hi": "चप्पल",
      "audio": true
     },
@@ -1028,14 +1028,14 @@
      "wrong": [
       [
        "बहिनियाँ",
-       "-iyā̃ belongs to feminine nouns ending in -ī."
+       "-ियाँ belongs to feminine nouns ending in -ी."
       ],
       [
        "बहिने",
-       "The -e plural is for masculine nouns in -ā."
+       "The -े plural is for masculine nouns in -ा."
       ]
      ],
-     "why": "Feminine nouns that do not end in -ī add -ẽ.",
+     "why": "Feminine nouns that do not end in -ी add -ें.",
      "hi": "बहिन",
      "audio": true
     },
@@ -1047,14 +1047,14 @@
      "wrong": [
       [
        "जूताएँ",
-       "-ẽ is a feminine plural ending."
+       "-ें is a feminine plural ending."
       ],
       [
        "जूता",
-       "This is the singular. Masculine nouns in -ā change."
+       "This is the singular. Masculine nouns in -ा change."
       ]
      ],
-     "why": "Masculine nouns ending in -ā change it to -e.",
+     "why": "Masculine nouns ending in -ा change it to -े.",
      "hi": "जूता",
      "audio": true
     },
@@ -1066,14 +1066,14 @@
      "wrong": [
       [
        "बेटाएँ",
-       "-ẽ is a feminine plural ending."
+       "-ें is a feminine plural ending."
       ],
       [
        "बेटियाँ",
        "बेटियाँ means “daughters”."
       ]
      ],
-     "why": "Masculine nouns ending in -ā change it to -e.",
+     "why": "Masculine nouns ending in -ा change it to -े.",
      "hi": "बेटा",
      "audio": true
     },
@@ -1085,14 +1085,14 @@
      "wrong": [
       [
        "भाईएँ",
-       "-ẽ is a feminine plural ending."
+       "-ें is a feminine plural ending."
       ],
       [
        "भाये",
-       "Only masculine nouns ending in -ā take -e."
+       "Only masculine nouns ending in -ा take -े."
       ]
      ],
-     "why": "Masculine nouns that do not end in -ā stay the same in the plural.",
+     "why": "Masculine nouns that do not end in -ा stay the same in the plural.",
      "hi": "भाई",
      "audio": true
     },
@@ -1104,14 +1104,14 @@
      "wrong": [
       [
        "अख़बारें",
-       "-ẽ is a feminine plural ending, and अख़बार is masculine."
+       "-ें is a feminine plural ending, and अख़बार is masculine."
       ],
       [
        "अख़बारे",
-       "Only masculine nouns ending in -ā take -e."
+       "Only masculine nouns ending in -ा take -े."
       ]
      ],
-     "why": "Masculine nouns that do not end in -ā stay the same in the plural.",
+     "why": "Masculine nouns that do not end in -ा stay the same in the plural.",
      "hi": "अख़बार",
      "audio": true
     },
@@ -1123,14 +1123,14 @@
      "wrong": [
       [
        "सवालें",
-       "-ẽ is a feminine plural ending, and सवाल is masculine."
+       "-ें is a feminine plural ending, and सवाल is masculine."
       ],
       [
        "सवाले",
-       "Only masculine nouns ending in -ā take -e."
+       "Only masculine nouns ending in -ा take -े."
       ]
      ],
-     "why": "Masculine nouns that do not end in -ā stay the same in the plural.",
+     "why": "Masculine nouns that do not end in -ा stay the same in the plural.",
      "hi": "सवाल",
      "audio": true
     },
@@ -1142,14 +1142,14 @@
      "wrong": [
       [
        "only “You are good sons”",
-       "With तुम, बेटा takes its -e form even for one son, so the sentence fits one son too."
+       "With तुम, बेटा takes its -े form even for one son, so the sentence fits one son too."
       ],
       [
        "only “You are a good son”",
        "बेटे is also the ordinary plural, so the sentence fits several sons too."
       ]
      ],
-     "why": "With तुम, masculine nouns in -ā show -e for one person as well as for several. लोग can be added to make a plural clear.",
+     "why": "With तुम, masculine nouns in -ा show -े for one person as well as for several. लोग can be added to make a plural clear.",
      "hi": "तुम अच्छे बेटे हो ।",
      "audio": true
     },
@@ -1221,7 +1221,7 @@
        "हो goes only with तुम. आप takes हैं."
       ]
      ],
-     "why": "आप is grammatically plural, so कैसा takes its -e form, कैसे. आप takes हैं."
+     "why": "आप is grammatically plural, so कैसा takes its -े form, कैसे. आप takes हैं."
     },
     {
      "id": "tl:2",
@@ -1244,7 +1244,7 @@
        "हैं is plural. One newspaper takes है."
       ]
      ],
-     "why": "अख़बार is masculine singular, so सस्ता keeps its -ā form. One newspaper takes है."
+     "why": "अख़बार is masculine singular, so सस्ता keeps its -ा form. One newspaper takes है."
     },
     {
      "id": "tl:3",
@@ -1267,7 +1267,7 @@
        "है is singular. Several sandals take हैं."
       ]
      ],
-     "why": "चप्पलें is feminine plural, and feminine adjectives stay -ī in the plural: गंदी. A plural subject takes हैं."
+     "why": "चप्पलें is feminine plural, and feminine adjectives stay -ी in the plural: गंदी. A plural subject takes हैं."
     },
     {
      "id": "tl:4",
@@ -1341,7 +1341,7 @@
        "है is singular. Several girls take हैं."
       ]
      ],
-     "why": "लड़कियाँ is feminine, so कितना takes its -ī form, कितनी. A plural subject takes हैं."
+     "why": "लड़कियाँ is feminine, so कितना takes its -ी form, कितनी. A plural subject takes हैं."
     },
     {
      "id": "tl:7",
@@ -1371,7 +1371,7 @@
        "है"
       ]
      ],
-     "why": "मौसम is masculine singular, so it takes है. ख़राब does not end in -ā, so it never changes."
+     "why": "मौसम is masculine singular, so it takes है. ख़राब does not end in -ा, so it never changes."
     },
     {
      "id": "tl:8",
@@ -1418,7 +1418,7 @@
        "हैं is plural. One book takes है."
       ]
      ],
-     "why": "किताब is feminine, so both adjectives take -ī: नई and पुरानी. या means “or”."
+     "why": "किताब is feminine, so both adjectives take -ी, written -ई after a vowel: नई and पुरानी. या means “or”."
     },
     {
      "id": "tl:10",
@@ -1464,7 +1464,7 @@
        "बुरे is masculine plural, but बात is feminine singular."
       ]
      ],
-     "why": "बात is feminine, so the adjective takes -ī: बुरी बात. नहीं comes just before the verb."
+     "why": "बात is feminine, so the adjective takes -ी: बुरी बात. नहीं comes just before the verb."
     }
    ]
   },

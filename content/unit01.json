@@ -667,18 +667,18 @@
      "wrong": [
       [
        "लड़काएँ",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. लड़का is masculine. Masculine nouns ending in -ā change it to -e."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. लड़का is masculine. Masculine nouns ending in -ा change it to -े."
       ],
       [
        "लड़कियाँ",
-       "The ending -iyā̃ belongs to feminine nouns that end in -ī or -iyā. लड़का is masculine. Masculine nouns ending in -ā change it to -e."
+       "The ending -ियाँ belongs to feminine nouns that end in -ी or -िया. लड़का is masculine. Masculine nouns ending in -ा change it to -े."
       ],
       [
        "लड़का",
-       "लड़का is the singular left as it is, but this noun does change in the plural. लड़का is masculine. Masculine nouns ending in -ā change it to -e."
+       "लड़का is the singular left as it is, but this noun does change in the plural. लड़का is masculine. Masculine nouns ending in -ा change it to -े."
       ]
      ],
-     "why": "लड़का is masculine. Masculine nouns ending in -ā change it to -e."
+     "why": "लड़का is masculine. Masculine nouns ending in -ा change it to -े."
     },
     {
      "id": "pl:1",
@@ -691,18 +691,18 @@
      "wrong": [
       [
        "कमरा",
-       "कमरा is the singular left as it is, but this noun does change in the plural. कमरा is masculine. Masculine nouns ending in -ā change it to -e."
+       "कमरा is the singular left as it is, but this noun does change in the plural. कमरा is masculine. Masculine nouns ending in -ा change it to -े."
       ],
       [
        "कमराएँ",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. कमरा is masculine. Masculine nouns ending in -ā change it to -e."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. कमरा is masculine. Masculine nouns ending in -ा change it to -े."
       ],
       [
        "कमरें",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. कमरा is masculine. Masculine nouns ending in -ā change it to -e."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. कमरा is masculine. Masculine nouns ending in -ा change it to -े."
       ]
      ],
-     "why": "कमरा is masculine. Masculine nouns ending in -ā change it to -e."
+     "why": "कमरा is masculine. Masculine nouns ending in -ा change it to -े."
     },
     {
      "id": "pl:2",
@@ -715,18 +715,18 @@
      "wrong": [
       [
        "मकाने",
-       "The ending -e is how masculine nouns in -ā form their plural. मकान is masculine. Masculine nouns that do not end in -ā stay the same in the plural."
+       "The ending -े is how masculine nouns in -ा form their plural. मकान is masculine. Masculine nouns that do not end in -ा stay the same in the plural."
       ],
       [
        "मकानें",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. मकान is masculine. Masculine nouns that do not end in -ā stay the same in the plural."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. मकान is masculine. Masculine nouns that do not end in -ा stay the same in the plural."
       ],
       [
        "मकानियाँ",
-       "The ending -iyā̃ belongs to feminine nouns that end in -ī or -iyā. मकान is masculine. Masculine nouns that do not end in -ā stay the same in the plural."
+       "The ending -ियाँ belongs to feminine nouns that end in -ी or -िया. मकान is masculine. Masculine nouns that do not end in -ा stay the same in the plural."
       ]
      ],
-     "why": "मकान is masculine. Masculine nouns that do not end in -ā stay the same in the plural."
+     "why": "मकान is masculine. Masculine nouns that do not end in -ा stay the same in the plural."
     },
     {
      "id": "pl:3",
@@ -739,18 +739,18 @@
      "wrong": [
       [
        "आदमियाँ",
-       "The ending -iyā̃ belongs to feminine nouns that end in -ī or -iyā. आदमी is masculine. Masculine nouns that do not end in -ā stay the same in the plural."
+       "The ending -ियाँ belongs to feminine nouns that end in -ी or -िया. आदमी is masculine. Masculine nouns that do not end in -ा stay the same in the plural."
       ],
       [
        "आदमे",
-       "The ending -e is how masculine nouns in -ā form their plural. आदमी is masculine. Masculine nouns that do not end in -ā stay the same in the plural."
+       "The ending -े is how masculine nouns in -ा form their plural. आदमी is masculine. Masculine nouns that do not end in -ा stay the same in the plural."
       ],
       [
        "आदमीएँ",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. आदमी is masculine. Masculine nouns that do not end in -ā stay the same in the plural."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. आदमी is masculine. Masculine nouns that do not end in -ा stay the same in the plural."
       ]
      ],
-     "why": "आदमी is masculine. Masculine nouns that do not end in -ā stay the same in the plural."
+     "why": "आदमी is masculine. Masculine nouns that do not end in -ा stay the same in the plural."
     },
     {
      "id": "pl:4",
@@ -763,18 +763,18 @@
      "wrong": [
       [
        "लड़कीएँ",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. लड़की is feminine. Feminine nouns ending in -ī change it to -iyā̃."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. लड़की is feminine. Feminine nouns ending in -ी change it to -ियाँ."
       ],
       [
        "लड़के",
-       "The ending -e is how masculine nouns in -ā form their plural. लड़की is feminine. Feminine nouns ending in -ī change it to -iyā̃."
+       "The ending -े is how masculine nouns in -ा form their plural. लड़की is feminine. Feminine nouns ending in -ी change it to -ियाँ."
       ],
       [
        "लड़की",
-       "लड़की is the singular left as it is, but this noun does change in the plural. लड़की is feminine. Feminine nouns ending in -ī change it to -iyā̃."
+       "लड़की is the singular left as it is, but this noun does change in the plural. लड़की is feminine. Feminine nouns ending in -ी change it to -ियाँ."
       ]
      ],
-     "why": "लड़की is feminine. Feminine nouns ending in -ī change it to -iyā̃."
+     "why": "लड़की is feminine. Feminine nouns ending in -ी change it to -ियाँ."
     },
     {
      "id": "pl:5",
@@ -787,18 +787,18 @@
      "wrong": [
       [
        "मेज़",
-       "मेज़ is the singular left as it is, but this noun does change in the plural. मेज़ is feminine. Feminine nouns that do not end in -ī add -ẽ."
+       "मेज़ is the singular left as it is, but this noun does change in the plural. मेज़ is feminine. Feminine nouns that do not end in -ी add -ें."
       ],
       [
        "मेज़े",
-       "The ending -e is how masculine nouns in -ā form their plural. मेज़ is feminine. Feminine nouns that do not end in -ī add -ẽ."
+       "The ending -े is how masculine nouns in -ा form their plural. मेज़ is feminine. Feminine nouns that do not end in -ी add -ें."
       ],
       [
        "मेज़ियाँ",
-       "The ending -iyā̃ belongs to feminine nouns that end in -ī or -iyā. मेज़ is feminine. Feminine nouns that do not end in -ī add -ẽ."
+       "The ending -ियाँ belongs to feminine nouns that end in -ी or -िया. मेज़ is feminine. Feminine nouns that do not end in -ी add -ें."
       ]
      ],
-     "why": "मेज़ is feminine. Feminine nouns that do not end in -ī add -ẽ."
+     "why": "मेज़ is feminine. Feminine nouns that do not end in -ी add -ें."
     },
     {
      "id": "pl:6",
@@ -811,18 +811,18 @@
      "wrong": [
       [
        "कुरसीएँ",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. कुरसी is feminine. Feminine nouns ending in -ī change it to -iyā̃."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. कुरसी is feminine. Feminine nouns ending in -ी change it to -ियाँ."
       ],
       [
        "कुरसे",
-       "The ending -e is how masculine nouns in -ā form their plural. कुरसी is feminine. Feminine nouns ending in -ī change it to -iyā̃."
+       "The ending -े is how masculine nouns in -ा form their plural. कुरसी is feminine. Feminine nouns ending in -ी change it to -ियाँ."
       ],
       [
        "कुरसी",
-       "कुरसी is the singular left as it is, but this noun does change in the plural. कुरसी is feminine. Feminine nouns ending in -ī change it to -iyā̃."
+       "कुरसी is the singular left as it is, but this noun does change in the plural. कुरसी is feminine. Feminine nouns ending in -ी change it to -ियाँ."
       ]
      ],
-     "why": "कुरसी is feminine. Feminine nouns ending in -ī change it to -iyā̃."
+     "why": "कुरसी is feminine. Feminine nouns ending in -ी change it to -ियाँ."
     },
     {
      "id": "pl:7",
@@ -835,18 +835,18 @@
      "wrong": [
       [
        "पंखाएँ",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. पंखा is masculine. Masculine nouns ending in -ā change it to -e."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. पंखा is masculine. Masculine nouns ending in -ा change it to -े."
       ],
       [
        "पंखियाँ",
-       "The ending -iyā̃ belongs to feminine nouns that end in -ī or -iyā. पंखा is masculine. Masculine nouns ending in -ā change it to -e."
+       "The ending -ियाँ belongs to feminine nouns that end in -ी or -िया. पंखा is masculine. Masculine nouns ending in -ा change it to -े."
       ],
       [
        "पंखा",
-       "पंखा is the singular left as it is, but this noun does change in the plural. पंखा is masculine. Masculine nouns ending in -ā change it to -e."
+       "पंखा is the singular left as it is, but this noun does change in the plural. पंखा is masculine. Masculine nouns ending in -ा change it to -े."
       ]
      ],
-     "why": "पंखा is masculine. Masculine nouns ending in -ā change it to -e."
+     "why": "पंखा is masculine. Masculine nouns ending in -ा change it to -े."
     },
     {
      "id": "pl:8",
@@ -859,18 +859,18 @@
      "wrong": [
       [
        "माते",
-       "The ending -e is how masculine nouns in -ā form their plural. माता is feminine. Feminine nouns that do not end in -ī add -ẽ, even when they end in -ā."
+       "The ending -े is how masculine nouns in -ा form their plural. माता is feminine. Feminine nouns that do not end in -ी add -ें, which after -ा is written -एँ: माताएँ."
       ],
       [
        "मातियाँ",
-       "The ending -iyā̃ belongs to feminine nouns that end in -ī or -iyā. माता is feminine. Feminine nouns that do not end in -ī add -ẽ, even when they end in -ā."
+       "The ending -ियाँ belongs to feminine nouns that end in -ी or -िया. माता is feminine. Feminine nouns that do not end in -ी add -ें, which after -ा is written -एँ: माताएँ."
       ],
       [
        "माता",
-       "माता is the singular left as it is, but this noun does change in the plural. माता is feminine. Feminine nouns that do not end in -ī add -ẽ, even when they end in -ā."
+       "माता is the singular left as it is, but this noun does change in the plural. माता is feminine. Feminine nouns that do not end in -ी add -ें, which after -ा is written -एँ: माताएँ."
       ]
      ],
-     "why": "माता is feminine. Feminine nouns that do not end in -ī add -ẽ, even when they end in -ā."
+     "why": "माता is feminine. Feminine nouns that do not end in -ी add -ें, which after -ा is written -एँ: माताएँ."
     },
     {
      "id": "pl:9",
@@ -883,18 +883,18 @@
      "wrong": [
       [
        "पिते",
-       "The ending -e is how masculine nouns in -ā form their plural. पिता is masculine. A few masculine relationship words ending in -ā never change."
+       "The ending -े is how masculine nouns in -ा form their plural. पिता is masculine. A few masculine relationship words ending in -ा never change."
       ],
       [
        "पिताएँ",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. पिता is masculine. A few masculine relationship words ending in -ā never change."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. पिता is masculine. A few masculine relationship words ending in -ा never change."
       ],
       [
        "पितियाँ",
-       "The ending -iyā̃ belongs to feminine nouns that end in -ī or -iyā. पिता is masculine. A few masculine relationship words ending in -ā never change."
+       "The ending -ियाँ belongs to feminine nouns that end in -ी or -िया. पिता is masculine. A few masculine relationship words ending in -ा never change."
       ]
      ],
-     "why": "पिता is masculine. A few masculine relationship words ending in -ā never change."
+     "why": "पिता is masculine. A few masculine relationship words ending in -ा never change."
     },
     {
      "id": "pl:10",
@@ -907,18 +907,18 @@
      "wrong": [
       [
        "चिड़ियाएँ",
-       "The ending -ẽ belongs to feminine nouns that do not end in -ī. चिड़िया is feminine. Feminine nouns ending in -iyā change it to -iyā̃."
+       "The ending -ें belongs to feminine nouns that do not end in -ी. चिड़िया is feminine. Feminine nouns ending in -िया change it to -ियाँ."
       ],
       [
        "चिड़िये",
-       "The ending -e is how masculine nouns in -ā form their plural. चिड़िया is feminine. Feminine nouns ending in -iyā change it to -iyā̃."
+       "The ending -े is how masculine nouns in -ा form their plural. चिड़िया is feminine. Feminine nouns ending in -िया change it to -ियाँ."
       ],
       [
        "चिड़िया",
-       "चिड़िया is the singular left as it is, but this noun does change in the plural. चिड़िया is feminine. Feminine nouns ending in -iyā change it to -iyā̃."
+       "चिड़िया is the singular left as it is, but this noun does change in the plural. चिड़िया is feminine. Feminine nouns ending in -िया change it to -ियाँ."
       ]
      ],
-     "why": "चिड़िया is feminine. Feminine nouns ending in -iyā change it to -iyā̃."
+     "why": "चिड़िया is feminine. Feminine nouns ending in -िया change it to -ियाँ."
     },
     {
      "id": "pl:11",
@@ -931,25 +931,25 @@
      "wrong": [
       [
        "साइकिल",
-       "साइकिल is the singular left as it is, but this noun does change in the plural. साइकिल is feminine. Feminine nouns that do not end in -ī add -ẽ."
+       "साइकिल is the singular left as it is, but this noun does change in the plural. साइकिल is feminine. Feminine nouns that do not end in -ी add -ें."
       ],
       [
        "साइकिलियाँ",
-       "The ending -iyā̃ belongs to feminine nouns that end in -ī or -iyā. साइकिल is feminine. Feminine nouns that do not end in -ī add -ẽ."
+       "The ending -ियाँ belongs to feminine nouns that end in -ी or -िया. साइकिल is feminine. Feminine nouns that do not end in -ी add -ें."
       ],
       [
        "साइकिले",
-       "The ending -e is how masculine nouns in -ā form their plural. साइकिल is feminine. Feminine nouns that do not end in -ī add -ẽ."
+       "The ending -े is how masculine nouns in -ा form their plural. साइकिल is feminine. Feminine nouns that do not end in -ी add -ें."
       ]
      ],
-     "why": "साइकिल is feminine. Feminine nouns that do not end in -ī add -ẽ."
+     "why": "साइकिल is feminine. Feminine nouns that do not end in -ी add -ें."
     }
    ]
   },
   {
    "id": "adj",
    "title": "Adjectives that agree",
-   "desc": "-ā, -e, -ī, or no change",
+   "desc": "-ा, -े, -ी, or no change",
    "skill": "adj",
    "items": [
     {
@@ -963,11 +963,11 @@
      "wrong": [
       [
        "बड़े",
-       "The -e form goes with masculine plural nouns. कमरा is masculine singular, so it needs बड़ा."
+       "The -े form goes with masculine plural nouns. कमरा is masculine singular, so it needs बड़ा."
       ],
       [
        "बड़ी",
-       "The -ī form goes with feminine nouns, singular or plural. कमरा is masculine singular, so it needs बड़ा."
+       "The -ी form goes with feminine nouns, singular or plural. कमरा is masculine singular, so it needs बड़ा."
       ]
      ],
      "why": "कमरा is masculine singular, so it needs बड़ा."
@@ -983,11 +983,11 @@
      "wrong": [
       [
        "छोटा",
-       "The -ā form goes with a masculine singular noun. लड़कियाँ is feminine plural, so it needs छोटी."
+       "The -ा form goes with a masculine singular noun. लड़कियाँ is feminine plural, so it needs छोटी."
       ],
       [
        "छोटे",
-       "The -e form goes with masculine plural nouns. लड़कियाँ is feminine plural, so it needs छोटी."
+       "The -े form goes with masculine plural nouns. लड़कियाँ is feminine plural, so it needs छोटी."
       ]
      ],
      "why": "लड़कियाँ is feminine plural, so it needs छोटी."
@@ -1003,11 +1003,11 @@
      "wrong": [
       [
        "दूसरा",
-       "The -ā form goes with a masculine singular noun. कमरे is masculine plural, so it needs दूसरे."
+       "The -ा form goes with a masculine singular noun. कमरे is masculine plural, so it needs दूसरे."
       ],
       [
        "दूसरी",
-       "The -ī form goes with feminine nouns, singular or plural. कमरे is masculine plural, so it needs दूसरे."
+       "The -ी form goes with feminine nouns, singular or plural. कमरे is masculine plural, so it needs दूसरे."
       ]
      ],
      "why": "कमरे is masculine plural, so it needs दूसरे."
@@ -1023,11 +1023,11 @@
      "wrong": [
       [
        "पुराना",
-       "The -ā form goes with a masculine singular noun. मेज़ is feminine singular, so it needs पुरानी."
+       "The -ा form goes with a masculine singular noun. मेज़ is feminine singular, so it needs पुरानी."
       ],
       [
        "पुराने",
-       "The -e form goes with masculine plural nouns. मेज़ is feminine singular, so it needs पुरानी."
+       "The -े form goes with masculine plural nouns. मेज़ is feminine singular, so it needs पुरानी."
       ]
      ],
      "why": "मेज़ is feminine singular, so it needs पुरानी."
@@ -1043,11 +1043,11 @@
      "wrong": [
       [
        "पुराने",
-       "The -e form goes with masculine plural nouns. साइकिलें is feminine plural, so it needs पुरानी."
+       "The -े form goes with masculine plural nouns. साइकिलें is feminine plural, so it needs पुरानी."
       ],
       [
        "पुराना",
-       "The -ā form goes with a masculine singular noun. साइकिलें is feminine plural, so it needs पुरानी."
+       "The -ा form goes with a masculine singular noun. साइकिलें is feminine plural, so it needs पुरानी."
       ]
      ],
      "why": "साइकिलें is feminine plural, so it needs पुरानी."
@@ -1063,11 +1063,11 @@
      "wrong": [
       [
        "अच्छा",
-       "The -ā form goes with a masculine singular noun. लड़के is masculine plural, so it needs अच्छे."
+       "The -ा form goes with a masculine singular noun. लड़के is masculine plural, so it needs अच्छे."
       ],
       [
        "अच्छी",
-       "The -ī form goes with feminine nouns, singular or plural. लड़के is masculine plural, so it needs अच्छे."
+       "The -ी form goes with feminine nouns, singular or plural. लड़के is masculine plural, so it needs अच्छे."
       ]
      ],
      "why": "लड़के is masculine plural, so it needs अच्छे."
@@ -1083,11 +1083,11 @@
      "wrong": [
       [
        "बड़ा",
-       "The -ā form goes with a masculine singular noun. मकान is masculine, and with दो it is plural, so it needs बड़े."
+       "The -ा form goes with a masculine singular noun. मकान is masculine, and with दो it is plural, so it needs बड़े."
       ],
       [
        "बड़ी",
-       "The -ī form goes with feminine nouns, singular or plural. मकान is masculine, and with दो it is plural, so it needs बड़े."
+       "The -ी form goes with feminine nouns, singular or plural. मकान is masculine, and with दो it is plural, so it needs बड़े."
       ]
      ],
      "why": "मकान is masculine, and with दो it is plural, so it needs बड़े."
@@ -1103,18 +1103,18 @@
      "wrong": [
       [
        "लाली",
-       "लाली is not a real form. लाल never changes. Only adjectives ending in -ā change to match the noun."
+       "लाली is not a real form. लाल never changes. Only adjectives ending in -ा change to match the noun."
       ],
       [
        "लाले",
-       "लाले is not a real form. लाल never changes. Only adjectives ending in -ā change to match the noun."
+       "लाले is not a real form. लाल never changes. Only adjectives ending in -ा change to match the noun."
       ],
       [
        "लाला",
-       "लाला is not a real form. लाल never changes. Only adjectives ending in -ā change to match the noun."
+       "लाला is not a real form. लाल never changes. Only adjectives ending in -ा change to match the noun."
       ]
      ],
-     "why": "लाल never changes. Only adjectives ending in -ā change to match the noun."
+     "why": "लाल never changes. Only adjectives ending in -ा change to match the noun."
     },
     {
      "id": "adj:8",
@@ -1127,14 +1127,14 @@
      "wrong": [
       [
        "ख़ाले",
-       "ख़ाले is not a real form. ख़ाली never changes. Only adjectives ending in -ā change to match the noun."
+       "ख़ाले is not a real form. ख़ाली never changes. Only adjectives ending in -ा change to match the noun."
       ],
       [
        "ख़ाला",
-       "ख़ाला is not a real form. ख़ाली never changes. Only adjectives ending in -ā change to match the noun."
+       "ख़ाला is not a real form. ख़ाली never changes. Only adjectives ending in -ा change to match the noun."
       ]
      ],
-     "why": "ख़ाली never changes. Only adjectives ending in -ā change to match the noun."
+     "why": "ख़ाली never changes. Only adjectives ending in -ा change to match the noun."
     },
     {
      "id": "adj:9",
@@ -1147,11 +1147,11 @@
      "wrong": [
       [
        "बूढ़ी",
-       "The -ī form goes with feminine nouns, singular or plural. आदमी is masculine singular here, so it needs बूढ़ा."
+       "The -ी form goes with feminine nouns, singular or plural. आदमी is masculine singular here, so it needs बूढ़ा."
       ],
       [
        "बूढ़े",
-       "The -e form goes with masculine plural nouns. आदमी is masculine singular here, so it needs बूढ़ा."
+       "The -े form goes with masculine plural nouns. आदमी is masculine singular here, so it needs बूढ़ा."
       ]
      ],
      "why": "आदमी is masculine singular here, so it needs बूढ़ा."
@@ -1167,11 +1167,11 @@
      "wrong": [
       [
        "बूढ़ा",
-       "The -ā form goes with a masculine singular noun. दादी is feminine singular, so it needs बूढ़ी."
+       "The -ा form goes with a masculine singular noun. दादी is feminine singular, so it needs बूढ़ी."
       ],
       [
        "बूढ़े",
-       "The -e form goes with masculine plural nouns. दादी is feminine singular, so it needs बूढ़ी."
+       "The -े form goes with masculine plural nouns. दादी is feminine singular, so it needs बूढ़ी."
       ]
      ],
      "why": "दादी is feminine singular, so it needs बूढ़ी."
@@ -1187,18 +1187,18 @@
      "wrong": [
       [
        "सफ़ेदी",
-       "सफ़ेदी is not a real form. सफ़ेद never changes. Only adjectives ending in -ā change to match the noun."
+       "सफ़ेदी is not a real form. सफ़ेद never changes. Only adjectives ending in -ा change to match the noun."
       ],
       [
        "सफ़ेदा",
-       "सफ़ेदा is not a real form. सफ़ेद never changes. Only adjectives ending in -ā change to match the noun."
+       "सफ़ेदा is not a real form. सफ़ेद never changes. Only adjectives ending in -ा change to match the noun."
       ],
       [
        "सफ़ेदे",
-       "सफ़ेदे is not a real form. सफ़ेद never changes. Only adjectives ending in -ā change to match the noun."
+       "सफ़ेदे is not a real form. सफ़ेद never changes. Only adjectives ending in -ा change to match the noun."
       ]
      ],
-     "why": "सफ़ेद never changes. Only adjectives ending in -ā change to match the noun."
+     "why": "सफ़ेद never changes. Only adjectives ending in -ा change to match the noun."
     }
    ]
   },
@@ -1383,7 +1383,7 @@
        "बहुत (“very”) does not belong in this sentence."
       ]
      ],
-     "why": "खिड़की is feminine, so the adjective takes -ī: बड़ी. काफ़ी before an adjective means “quite”."
+     "why": "खिड़की is feminine, so the adjective takes -ी: बड़ी. काफ़ी before an adjective means “quite”."
     },
     {
      "id": "tl:8",
@@ -1430,7 +1430,7 @@
        "काफ़ी (“quite”) does not belong in this sentence."
       ]
      ],
-     "why": "बग़ीचा is masculine singular, so it takes है. सुन्दर does not end in -ā, so it never changes."
+     "why": "बग़ीचा is masculine singular, so it takes है. सुन्दर does not end in -ा, so it never changes."
     }
    ]
   },
@@ -1637,18 +1637,18 @@
      "wrong": [
       [
        "दरवाज़ाएँ",
-       "Masculine nouns ending in -ā change it to -e."
+       "Masculine nouns ending in -ा change it to -े."
       ],
       [
        "दरवाज़ियाँ",
-       "Masculine nouns ending in -ā change it to -e."
+       "Masculine nouns ending in -ा change it to -े."
       ],
       [
        "दरवाज़ा",
-       "Masculine nouns ending in -ā change it to -e."
+       "Masculine nouns ending in -ा change it to -े."
       ]
      ],
-     "why": "Masculine nouns ending in -ā change it to -e."
+     "why": "Masculine nouns ending in -ा change it to -े."
     },
     {
      "id": "us:10",
@@ -1658,18 +1658,18 @@
      "wrong": [
       [
        "किताब",
-       "Feminine nouns ending in a consonant add -ẽ."
+       "Feminine nouns ending in a consonant add -ें."
       ],
       [
        "किताबे",
-       "Feminine nouns ending in a consonant add -ẽ."
+       "Feminine nouns ending in a consonant add -ें."
       ],
       [
        "किताबियाँ",
-       "Feminine nouns ending in a consonant add -ẽ."
+       "Feminine nouns ending in a consonant add -ें."
       ]
      ],
-     "why": "Feminine nouns ending in a consonant add -ẽ."
+     "why": "Feminine nouns ending in a consonant add -ें."
     },
     {
      "id": "us:11",

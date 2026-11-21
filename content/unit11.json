@@ -3,7 +3,7 @@
  "n": 11,
  "title": "Pratap has come back",
  "titleHi": "प्रताप वापस आया है",
- "scope": "Transitivity; perfective participles (stem + -ā, -e, -ī, -ī̃; य after vowel stems, irregular गया and हुआ, किया, लिया, दिया, पिया); perfective tenses of intransitive verbs agreeing with the subject (उठा, उठा है, उठा था); the ने construction of transitive verbs, with agreement with the object, and masculine singular with no object or an object with को; ने forms of pronouns (मैंने, उसने, उन्होंने, किसने, किसीने); लाना without ने and समझना with ने only when it has an object; perfective + होगा “will/must have” and + हो “may have”; हुआ against था; मज़ा आना, नींद आना",
+ "scope": "Transitivity; perfective participles (stem + -ा, -े, -ी, -ीं; य after vowel stems, irregular गया and हुआ, किया, लिया, दिया, पिया); perfective tenses of intransitive verbs agreeing with the subject (उठा, उठा है, उठा था); the ने construction of transitive verbs, with agreement with the object, and masculine singular with no object or an object with को; ने forms of pronouns (मैंने, उसने, उन्होंने, किसने, किसीने); लाना without ने and समझना with ने only when it has an object; perfective + होगा “will/must have” and + हो “may have”; हुआ against था; मज़ा आना, नींद आना",
  "pages": "book 130–143 (144 Test yourself, 145 blank)",
  "skills": {
   "intr": "Intransitive perfective",
@@ -476,7 +476,7 @@
        "पहुँचीं is plural. Sita, spoken of plainly, takes the singular: पहुँची."
       ]
      ],
-     "why": "Intransitive verbs agree with the subject in the perfective: stem + -ā, -e, -ī, -ī̃ (उठा, उठे, उठी, उठीं)."
+     "why": "Intransitive verbs agree with the subject in the perfective: stem + -ा, -े, -ी, -ीं (उठा, उठे, उठी, उठीं)."
     },
     {
      "id": "in:1",
@@ -496,7 +496,7 @@
        "लौटीं is feminine plural. मेरे दोस्त is masculine plural."
       ]
      ],
-     "why": "Intransitive verbs agree with the subject in the perfective: stem + -ā, -e, -ī, -ī̃ (उठा, उठे, उठी, उठीं)."
+     "why": "Intransitive verbs agree with the subject in the perfective: stem + -ा, -े, -ी, -ीं (उठा, उठे, उठी, उठीं)."
     },
     {
      "id": "in:2",
@@ -516,7 +516,7 @@
        "गईं is plural. Pinki, spoken of plainly, takes the singular: गई."
       ]
      ],
-     "why": "After a vowel stem the masculine singular inserts -y- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
+     "why": "After a vowel stem the masculine singular inserts -य- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
     },
     {
      "id": "in:3",
@@ -553,10 +553,10 @@
       ],
       [
        "आआ",
-       "Not a word: after a vowel stem the masculine singular inserts -y- (आया), and the plural is आए."
+       "Not a word: after a vowel stem the masculine singular inserts -य- (आया), and the plural is आए."
       ]
      ],
-     "why": "पिता जी takes the respectful plural. After a vowel stem the masculine singular inserts -y- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
+     "why": "पिता जी takes the respectful plural. After a vowel stem the masculine singular inserts -य- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
     },
     {
      "id": "in:5",
@@ -576,7 +576,7 @@
        "गई is feminine. The cue is to a man."
       ]
      ],
-     "why": "Perfective + हो, है, हैं — “has, have …”. तुम takes the -e form."
+     "why": "Perfective + हो, है, हैं — “has, have …”. तुम takes the -े form."
     },
     {
      "id": "in:6",
@@ -609,14 +609,14 @@
      "wrong": [
       [
        "रोआ",
-       "Not a word: after a vowel stem the masculine singular inserts -y- — रोया."
+       "Not a word: after a vowel stem the masculine singular inserts -य- — रोया."
       ],
       [
        "रोई",
        "रोई is feminine. The child is a boy (छोटा बच्चा)."
       ]
      ],
-     "why": "After a vowel stem the masculine singular inserts -y- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
+     "why": "After a vowel stem the masculine singular inserts -य- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
     },
     {
      "id": "in:8",
@@ -689,7 +689,7 @@
      "wrong": [
       [
        "लाआ",
-       "Not a word: after a vowel stem the masculine singular inserts -y- — लाया."
+       "Not a word: after a vowel stem the masculine singular inserts -य- — लाया."
       ],
       [
        "लाई",
@@ -1361,7 +1361,7 @@
        "लौटे is masculine. औरतें is feminine."
       ]
      ],
-     "why": "Intransitive verbs agree with the subject in the perfective: stem + -ā, -e, -ī, -ī̃ (उठा, उठे, उठी, उठीं).",
+     "why": "Intransitive verbs agree with the subject in the perfective: stem + -ा, -े, -ी, -ीं (उठा, उठे, उठी, उठीं).",
      "say": "औरतें कल शाम को लौटीं ।",
      "en": "{The women}[0] returned[4] {yesterday evening}[1+2+3]."
     }
@@ -1741,10 +1741,10 @@
       ],
       [
        "लाआ",
-       "Not a word: after a vowel stem the masculine singular inserts -y- — लाया."
+       "Not a word: after a vowel stem the masculine singular inserts -य- — लाया."
       ]
      ],
-     "why": "लाना never takes ने and agrees with its subject, like आना. The stem of लाना ends in a vowel, so the masculine singular inserts -y-, लाया."
+     "why": "लाना never takes ने and agrees with its subject, like आना. The stem of लाना ends in a vowel, so the masculine singular inserts -य-, लाया."
     },
     {
      "id": "tl:8",
@@ -2086,14 +2086,14 @@
      "wrong": [
       [
        "खाआ",
-       "Not a word: after a vowel stem the masculine singular inserts -y-, खाया."
+       "Not a word: after a vowel stem the masculine singular inserts -य-, खाया."
       ],
       [
        "खाता",
        "खाता is the imperfective participle, “eats, eating”."
       ]
      ],
-     "why": "After a vowel stem the masculine singular inserts -y- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
+     "why": "After a vowel stem the masculine singular inserts -य- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
     },
     {
      "id": "us:5",

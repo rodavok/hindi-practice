@@ -447,14 +447,14 @@
      "wrong": [
       [
        "बनाए",
-       "बनाए goes with तू, यह and वह. मैं takes -ū̃: बनाऊँ."
+       "बनाए goes with तू, यह and वह. मैं takes -ऊँ after a vowel: बनाऊँ."
       ],
       [
        "बनाऊँगा",
        "बनाऊँगा is the future, “will I make?”, a plain question about what will happen. An offer, “shall I?”, uses the subjunctive."
       ]
      ],
-     "why": "The subjunctive is the future without -gā/-gī/-ge: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
+     "why": "The subjunctive is the future without -गा/-गी/-गे: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
     },
     {
      "id": "su:1",
@@ -491,7 +491,7 @@
       ],
       [
        "आओ",
-       "आओ goes with तुम. आप takes -ẽ."
+       "आओ goes with तुम. आप takes -एँ after a vowel."
       ]
      ],
      "why": "The आप subjunctive is a polite suggestion or mild command."
@@ -554,7 +554,7 @@
        "बोलूँ goes only with मैं."
       ]
      ],
-     "why": "The subjunctive is the future without -gā/-gī/-ge: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
+     "why": "The subjunctive is the future without -गा/-गी/-गे: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
     },
     {
      "id": "su:6",
@@ -584,14 +584,14 @@
      "wrong": [
       [
        "हम बाज़ार जाऊँ ?",
-       "जाऊँ goes with मैं. हम takes -ẽ: जाएँ."
+       "जाऊँ goes with मैं. हम takes -एँ after a vowel: जाएँ."
       ],
       [
        "हम बाज़ार जाए ?",
        "जाए is singular. हम takes the plural: जाएँ."
       ]
      ],
-     "why": "Drop -ge from the future: जाएँगे → जाएँ.",
+     "why": "Drop -गे from the future: जाएँगे → जाएँ.",
      "hi": "हम बाज़ार जाएँगे ।",
      "audio": true,
      "say": "हम बाज़ार जाएँ ?",
@@ -609,7 +609,7 @@
       ],
       [
        "देंगे",
-       "देंगे is the future. Drop -ge for the subjunctive: दें."
+       "देंगे is the future. Drop -गे for the subjunctive: दें."
       ]
      ],
      "why": "होना, लेना and देना follow their futures: हूँ, हो, हों — लूँ, ले, लें — दूँ, दे, दें."
@@ -626,7 +626,7 @@
       ],
       [
        "होंगे",
-       "होंगे is the future, “will be” or “must be”. Drop -ge for the subjunctive: हों."
+       "होंगे is the future, “will be” or “must be”. Drop -गे for the subjunctive: हों."
       ]
      ],
      "why": "होना, लेना and देना follow their futures: हूँ, हो, हों — लूँ, ले, लें — दूँ, दे, दें."
@@ -714,7 +714,7 @@
       ],
       [
        "पियो",
-       "पियो is the तुम form. आप takes -ẽ."
+       "पियो is the तुम form. आप takes -एँ after a vowel."
       ]
      ],
      "why": "निवेदन है कि “the request is that …” is a polite formula followed by the subjunctive."
@@ -1110,7 +1110,7 @@
      "wrong": [
       [
        "आओ",
-       "आओ goes with तुम. आप लोग takes -ẽ: आएँ."
+       "आओ goes with तुम. आप लोग takes -एँ after a vowel: आएँ."
       ],
       [
        "आऊँ",
@@ -1264,7 +1264,7 @@
        "दूधवाले is plural or oblique. हमारा and आता are masculine singular."
       ]
      ],
-     "why": "वाला, वाली, वाले agree like an -ā adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
+     "why": "वाला, वाली, वाले agree like an -ा adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
     },
     {
      "id": "va:1",
@@ -1424,7 +1424,7 @@
        "गानेवाले is plural or oblique. लड़की is singular and direct here: गानेवाली."
       ]
      ],
-     "why": "वाला, वाली, वाले agree like an -ā adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
+     "why": "वाला, वाली, वाले agree like an -ा adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
     },
     {
      "id": "va:10",
@@ -1444,7 +1444,7 @@
        "करनेवाला is masculine. Pinki is a woman."
       ]
      ],
-     "why": "With था, थी, थे — “was about to …”. Before वाला the infinitive is oblique, in -ne: बोलनेवाला, आनेवाला."
+     "why": "With था, थी, थे — “was about to …”. Before वाला the infinitive is oblique, in -ने: बोलनेवाला, आनेवाला."
     },
     {
      "id": "va:11",
@@ -1481,7 +1481,7 @@
        "दिल्लीवाले is plural or oblique: “people from Delhi”."
       ]
      ],
-     "why": "वाला, वाली, वाले agree like an -ā adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
+     "why": "वाला, वाली, वाले agree like an -ा adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
     }
    ]
   },
@@ -1510,7 +1510,7 @@
        "लाओ goes with तुम. मैं takes लाऊँ."
       ]
      ],
-     "why": "An offer or a question like “shall I?” uses the subjunctive. The मैं subjunctive ends in -ū̃, like लाऊँ and बोलूँ."
+     "why": "An offer or a question like “shall I?” uses the subjunctive. The मैं subjunctive ends in -ूँ, like बोलूँ, or -ऊँ after a vowel, like लाऊँ."
     },
     {
      "id": "tl:1",
@@ -1559,7 +1559,7 @@
        "लिखे goes with तू, यह and वह. मैं takes लिखूँ."
       ]
      ],
-     "why": "When the wish is for someone else to act, चाहना is followed by कि and the subjunctive. The मैं subjunctive ends in -ū̃, here लिखूँ."
+     "why": "When the wish is for someone else to act, चाहना is followed by कि and the subjunctive. The मैं subjunctive ends in -ूँ, here लिखूँ."
     },
     {
      "id": "tl:3",
@@ -1623,7 +1623,7 @@
        "करें"
       ]
      ],
-     "why": "The आप subjunctive, ending in -ẽ, makes a polite suggestion or mild command, here फ़ोन करें."
+     "why": "The आप subjunctive, ending in -ें, makes a polite suggestion or mild command, here फ़ोन करें."
     },
     {
      "id": "tl:5",
@@ -1682,7 +1682,7 @@
        "ऊपरवाले is plural or oblique. With है the neighbour is one man: ऊपरवाला."
       ]
      ],
-     "why": "After an adverb such as ऊपर, वाला makes an adjective, here ऊपरवाला “upstairs”. वाला agrees like an -ā adjective, here with पड़ोसी, masculine singular."
+     "why": "After an adverb such as ऊपर, वाला makes an adjective, here ऊपरवाला “upstairs”. वाला agrees like an -ा adjective, here with पड़ोसी, masculine singular."
     },
     {
      "id": "tl:7",
@@ -1808,7 +1808,7 @@
        "पहुँचें"
       ]
      ],
-     "why": "Expressions of necessity such as ज़रूरी है कि are followed by the subjunctive. हम takes the -ẽ form, like आप, ये and वे."
+     "why": "Expressions of necessity such as ज़रूरी है कि are followed by the subjunctive. हम takes the -ें form, like आप, ये and वे."
     },
     {
      "id": "tl:12",
@@ -2010,10 +2010,10 @@
      "id": "us:0",
      "t": "mc",
      "q": "How is the subjunctive formed?",
-     "a": "Take the future and drop -gā, -gī or -ge",
+     "a": "Take the future and drop -गा, -गी or -गे",
      "wrong": [
       [
-       "Add -e to the infinitive",
+       "Add -े to the infinitive",
        "The infinitive is not the base. Start from the future: बोलेगा → बोले."
       ],
       [
@@ -2021,7 +2021,7 @@
        "बोलता हो is the subjunctive auxiliary, “may speak (habitually)”. The plain subjunctive is one word, बोले."
       ]
      ],
-     "why": "The subjunctive is the future without -gā/-gī/-ge: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
+     "why": "The subjunctive is the future without -गा/-गी/-गे: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
     },
     {
      "id": "us:1",
@@ -2140,7 +2140,7 @@
        "जाता is the imperfective participle, “goes, going”."
       ]
      ],
-     "why": "Before वाला the infinitive is oblique, in -ne: बोलनेवाला, आनेवाला."
+     "why": "Before वाला the infinitive is oblique, in -ने: बोलनेवाला, आनेवाला."
     },
     {
      "id": "us:7",
@@ -2157,7 +2157,7 @@
        "That would be जा रहा होगा."
       ]
      ],
-     "why": "Oblique infinitive + वाला + होना — “about to …”. Before वाला the infinitive is oblique, in -ne: बोलनेवाला, आनेवाला."
+     "why": "Oblique infinitive + वाला + होना — “about to …”. Before वाला the infinitive is oblique, in -ने: बोलनेवाला, आनेवाला."
     }
    ]
   }

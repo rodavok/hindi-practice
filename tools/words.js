@@ -13,7 +13,7 @@ const {ROOT, CONTENT, hiTokens, loadUnits, loadLedger} = require("./lib");
 const OUT = path.join(CONTENT, "words.json");
 
 // kind id → [group, label, grammar id]. The grammar id (content/ledger.json) gives the unit a label appears from.
-const G = {noun: "Plural and oblique", adj: "Agreement", imp: "Commands", inf: "Infinitive", vala: "With वाला", impf: "Imperfective participle (-tā)",
+const G = {noun: "Plural and oblique", adj: "Agreement", imp: "Commands", inf: "Infinitive", vala: "With वाला", impf: "Imperfective participle (-ता)",
   perf: "Perfective participle", cont: "Continuous (with a stem)", subj: "Subjunctive", fut: "Future", cp: "Conjunctive participle", be: "Present of होना",
   was: "Past of होना", pr: "Pronoun forms"};
 const KINDS = {
@@ -33,7 +33,7 @@ const KINDS = {
   "subj-1": [G.subj, "मैं", "subjunctive"], "subj-3": [G.subj, "तू, यह, वह", "subjunctive"], "subj-tum": [G.subj, "तुम", "subjunctive"], "subj-pl": [G.subj, "हम, आप, ये, वे", "subjunctive"],
   "fut-1m": [G.fut, "मैं, masculine", "future"], "fut-1f": [G.fut, "मैं, feminine", "future"], "fut-3m": [G.fut, "तू, यह, वह, masculine", "future"], "fut-3f": [G.fut, "तू, यह, वह, feminine", "future"],
   "fut-tumm": [G.fut, "तुम, masculine", "future"], "fut-tumf": [G.fut, "तुम, feminine", "future"], "fut-plm": [G.fut, "हम, आप, ये, वे, masculine", "future"], "fut-plf": [G.fut, "हम, आप, ये, वे, feminine", "future"],
-  "cp-kar": [G.cp, "with -kar", "conjunctive-participle"], "cp-ke": [G.cp, "with -ke", "conjunctive-participle"],
+  "cp-kar": [G.cp, "with -कर", "conjunctive-participle"], "cp-ke": [G.cp, "with -के", "conjunctive-participle"],
   "be-1": [G.be, "मैं", "be-present"], "be-3": [G.be, "तू, यह, वह", "be-present"], "be-tum": [G.be, "तुम", "be-present"], "be-pl": [G.be, "हम, आप, ये, वे", "be-present"],
   "was-ms": [G.was, "masculine", "be-past"], "was-mp": [G.was, "masculine plural", "be-past"], "was-f": [G.was, "feminine", "be-past"], "was-fp": [G.was, "feminine plural", "be-past"],
   "pr-pl": [G.pr, "plural", "pronouns"], "pr-obl": [G.pr, "oblique", "oblique-pronouns"], "pr-oblpl": [G.pr, "oblique plural", "oblique-pronouns"],

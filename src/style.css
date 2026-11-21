@@ -176,3 +176,10 @@ body.notr .tr{display:none}
 .sndr{font-style:italic;font-size:18px}
 .sndr .i{text-decoration:underline dotted;text-underline-offset:4px}
 .sndr .s{color:var(--muted)}
+/* word endings in explanations (-े -e): the romanisation stays with hints off; a lone vowel sign sits on a muted dotted circle */
+body.notr .tr.tre{display:inline}
+.he{white-space:nowrap}
+.he .hy{color:var(--muted)}
+.he .hi{font-size:1.45em}
+.he .hic .dw{vertical-align:-0.4em}
+.dwf-1{fill:var(--muted);opacity:.45}

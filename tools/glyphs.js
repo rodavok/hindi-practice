@@ -12,7 +12,7 @@
 //     one conjunct glyph. A glyph that holds two groups is split (overlay, or by outline) or, failing that, its groups
 //     are merged and the form is listed under "fallbacks".
 const fs = require("fs"), path = require("path");
-const {ROOT, CONTENT, loadLedger} = require("./lib");
+const {ROOT, CONTENT, loadLedger, loadEndings} = require("./lib");
 
 const FONT = path.join(ROOT, "tools/fonts/NotoSansDevanagari-Regular.ttf");
 const OUT = path.join(CONTENT, "glyphs.json");
@@ -29,7 +29,7 @@ const IND = {a:"अ",aa:"आ",i:"इ",ii:"ई",u:"उ",uu:"ऊ",e:"ए",ai:"ऐ"
 function parseName(name){
   let s = name.replace(/deva$/, "").replace(/\d+/g, "");
   const out = [];
-  if (s === "dummymark") return out;
+  if (s === "dummymark" || name === "uni25CC") return out;
   if (s === "virama") return [{k:"X", ch:"्"}];
   if (s in IND) return [{k:"V", ch:IND[s]}];
   const mv = s.match(/^(a|aa|i|ii|u|uu|e|ai|o|au|rvocalic)anusvara$/);
@@ -110,6 +110,8 @@ async function main(){
   const ledger = loadLedger();
   const forms = new Map();
   for (const k of Object.keys(ledger)) for (const [hi, ro] of Object.entries(ledger[k].forms)) if (!forms.has(hi)) forms.set(hi, ro);
+  // word endings named in explanations (a vowel sign alone is shaped on a dotted circle, drawn in the muted colour -1)
+  for (const [hi, ro] of Object.entries(loadEndings())) if (!forms.has(hi)) forms.set(hi, ro);
 
   const glyphs = {};                       // name -> path (only the ones used)
   const need = name => { if (!(name in glyphs)) glyphs[name] = font.glyphToPath(nameToGid(name)); };
@@ -188,6 +190,7 @@ async function main(){
         const groups = [...new Set(cs.map(c => find(c.k)))];
         const gx = x + g.ox, gy = g.oy;
         const upd = name => { need(name); const b = bbox(glyphs[name] || "M0,0"); minX = Math.min(minX, gx + b[0]); maxX = Math.max(maxX, gx + b[2]); };
+        if (g.name === "uni25CC"){ need(g.name); upd(g.name); p.push([g.name, gx, gy, -1]); x += g.ax; continue; }   // dotted circle under a lone vowel sign
         if (!cs.length){ x += g.ax; continue; }                          // zero-width placeholder
         if (g.fallback){ stat.fallback++; fallbacks.push(`${form}: ${g.name} (${g.fallback})`); }
         if (g.fused) stat.fused++;

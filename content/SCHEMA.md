@@ -55,6 +55,10 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 
 - `ans` the tiles in order; `why` as for multiple choice; `alt` other accepted answers: other orders, or a correct shorter sentence using only some of the tiles; `wrong` the extra tiles with the explanation shown if the learner uses one. Hard level pads the bank with the unit's `distractors` forms (single words only), explained as “not a correct form here”. Never put a real word that could fit a tile sentence into `distractors`.
 
+## Word endings
+
+`content/endings.json` lists the endings an explanation, question, choice, lesson description or scope may name, as Hindi with a hyphen (`-े`, `-ियाँ`, `-वा-`). The tokenizer leaves them out of the ledger checks; the validator checks each one is listed. The app draws them in sound colours (from `content/glyphs.json`) and adds the romanisation from the file, even with romanised hints off.
+
 ## Validator rules
 
 Fails when: a Hindi token has no romanisation; an answer is missing from its choices; choices or extra tiles contain duplicates; an alignment mark points outside the sentence or a Hindi word is neither aligned nor glossed; a wrong choice or extra tile has no explanation; a prompt, sentence, right answer or vocab word uses a form not in the ledger up to that unit; a wrong choice is neither in the ledger nor in the unit's `distractors`.

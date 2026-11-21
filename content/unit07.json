@@ -600,7 +600,7 @@
       ],
       [
        "थीं",
-       "थीं is feminine plural, but the participle करते is masculine. The auxiliary agrees with the participle: -tā था, -tī थी, -te थे, and -tī थीं for feminine plural."
+       "थीं is feminine plural, but the participle करते is masculine. The auxiliary agrees with the participle: -ता था, -ती थी, -ते थे, and -ती थीं for feminine plural."
       ]
      ],
      "why": "तुम … करते थे to a man; a woman would be asked तुम … करती थीं."
@@ -644,7 +644,7 @@
        "जाते is masculine. लड़कियाँ are feminine."
       ]
      ],
-     "why": "Feminine plural: -tī + थीं."
+     "why": "Feminine plural: -ती + थीं."
     },
     {
      "id": "ps:5",
@@ -681,10 +681,10 @@
       ],
       [
        "खेलना",
-       "खेलना is the infinitive. The tense uses the participle, stem + -tā, -tī, -te."
+       "खेलना is the infinitive. The tense uses the participle, stem + -ता, -ती, -ते."
       ]
      ],
-     "why": "हम takes the -te participle and थे."
+     "why": "हम takes the -ते participle and थे."
     },
     {
      "id": "ps:7",
@@ -1349,7 +1349,7 @@
        "पहले is masculine plural or oblique (and also the adverb “before”). छुट्टी is feminine."
       ]
      ],
-     "why": "पहला “first” agrees like an -ā adjective."
+     "why": "पहला “first” agrees like an -ा adjective."
     },
     {
      "id": "or:3",
@@ -1369,7 +1369,7 @@
        "Not a word: “fourth” is irregular, चौथा."
       ]
      ],
-     "why": "Ordinals take the oblique like other -ā adjectives."
+     "why": "Ordinals take the oblique like other -ा adjectives."
     },
     {
      "id": "or:4",
@@ -1396,14 +1396,14 @@
      "wrong": [
       [
        "बारहवा",
-       "The ending -vā̃ is nasal: बारहवाँ."
+       "The ending -वाँ is nasal: बारहवाँ."
       ],
       [
        "बारहों",
-       "The ending -õ makes an aggregative, बारहों “all twelve”."
+       "The ending -ों makes an aggregative, बारहों “all twelve”."
       ]
      ],
-     "why": "From “fifth” on, add the nasal ending -vā̃ to the number."
+     "why": "From “fifth” on, add the nasal ending -वाँ to the number."
     },
     {
      "id": "or:6",
@@ -1423,7 +1423,7 @@
        "तीसरे means “third”."
       ]
      ],
-     "why": "Aggregatives add -õ to the number: तीनों, चारों."
+     "why": "Aggregatives add -ों to the number: तीनों, चारों."
     },
     {
      "id": "or:7",
@@ -1795,7 +1795,7 @@
       ]
      ],
      "order": "मेरे अध्यापक पहले मुसलमान थे would mean “My teacher was formerly a Muslim”, with पहले as the adverb “before”. As “first”, पहले goes before the noun.",
-     "why": "Ordinals agree like -ā adjectives, and पहला “first” goes before the noun. A respected teacher takes the masculine plural: मेरे पहले अध्यापक … थे."
+     "why": "Ordinals agree like -ा adjectives, and पहला “first” goes before the noun. A respected teacher takes the masculine plural: मेरे पहले अध्यापक … थे."
     },
     {
      "id": "tl:6",
@@ -2244,18 +2244,18 @@
      "id": "ru:6",
      "t": "mc",
      "q": "How do ordinals such as पाँचवाँ agree?",
-     "a": "Like -ā adjectives, with nasal endings: पाँचवीं, पाँचवें",
+     "a": "Like -ा adjectives, with nasal endings: पाँचवीं, पाँचवें",
      "wrong": [
       [
        "They always stay पाँचवाँ",
        "They agree with the noun: पाँचवीं क्लास, पाँचवें दिन."
       ],
       [
-       "Like -ā adjectives, without the nasal: पाँचवी, पाँचवे",
+       "Like -ा adjectives, without the nasal: पाँचवी, पाँचवे",
        "The nasal stays in every form: पाँचवाँ, पाँचवीं, पाँचवें."
       ]
      ],
-     "why": "पहला, दूसरा, तीसरा, चौथा and छठा agree like ordinary -ā adjectives."
+     "why": "पहला, दूसरा, तीसरा, चौथा and छठा agree like ordinary -ा adjectives."
     }
    ]
   }

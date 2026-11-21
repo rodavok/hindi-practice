@@ -33,7 +33,7 @@ const pronouns = {
   "कोई": {"किसी":"pr-obl", "किसीने":"pr-ne"},
   "जो": {"जिस":"pr-obl", "जिसे":"pr-ko", "जिसका":"pr-poss", "जिन":"pr-oblpl", "जिन्हें":"pr-kopl", "जिनका":"pr-posspl", "जिसने":"pr-ne", "जिन्होंने":"pr-ne"}
 };
-// Small words that inflect like -ā adjectives but are not listed as adjectives.
+// Small words that inflect like -ा adjectives but are not listed as adjectives.
 const inflectLikeA = ["का", "वाला", "सा", "कितना", "कैसा", "जितना", "उतना", "इतना", "जैसा", "वैसा", "ऐसा"];
 
 // Opposites (both must be headwords). Shown under “Related” as “opposite”.

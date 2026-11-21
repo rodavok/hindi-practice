@@ -936,10 +936,10 @@
       ],
       [
        "लंबों",
-       "Adjectives never take -õ. Their -e form serves for the oblique plural."
+       "Adjectives never take -ों. Their -े form serves for the oblique plural."
       ]
      ],
-     "why": "An -ā adjective before an oblique noun takes -e."
+     "why": "An -ा adjective before an oblique noun takes -े."
     },
     {
      "id": "cm:8",
@@ -972,14 +972,14 @@
      "wrong": [
       [
        "तुम्हारे",
-       "-e is for masculine nouns. Feminine -ī forms never change, even before से."
+       "-े is for masculine nouns. Feminine -ी forms never change, even before से."
       ],
       [
        "तुम्हारा",
        "तुम्हारा is masculine, but किताब is feminine."
       ]
      ],
-     "why": "The possessive agrees with किताब, feminine; -ī forms stay -ī in the oblique."
+     "why": "The possessive agrees with किताब, feminine; -ी forms stay -ी in the oblique."
     },
     {
      "id": "cm:10",
@@ -1180,7 +1180,7 @@
      "wrong": [
       [
        "मेरा",
-       "मेरा is the direct form. भाई is oblique before को, so the possessive takes -e."
+       "मेरा is the direct form. भाई is oblique before को, so the possessive takes -े."
       ],
       [
        "मेरी",
@@ -1368,14 +1368,14 @@
      "wrong": [
       [
        "बच्चों",
-       "बच्चों, with a nasal, is the oblique plural, used before a postposition. Calling out to people uses -o without the nasal."
+       "बच्चों, with a nasal, is the oblique plural, used before a postposition. Calling out to people uses -ो without the nasal."
       ],
       [
        "बच्चे",
        "बच्चे is the direct plural. When you address people, the vocative is used."
       ]
      ],
-     "why": "The vocative is like the oblique, except that the plural ending -o has no nasal."
+     "why": "The vocative is like the oblique, except that the plural ending -ो has no nasal."
     },
     {
      "id": "vo:1",
@@ -1395,7 +1395,7 @@
        "बेटो is the vocative plural, for several sons."
       ]
      ],
-     "why": "A masculine noun in -ā takes -e in the vocative singular, as in the oblique."
+     "why": "A masculine noun in -ा takes -े in the vocative singular, as in the oblique."
     },
     {
      "id": "vo:2",
@@ -1415,7 +1415,7 @@
        "लड़के is the direct plural, or the vocative of one boy."
       ]
      ],
-     "why": "The vocative is like the oblique, except that the plural ending -o has no nasal."
+     "why": "The vocative is like the oblique, except that the plural ending -ो has no nasal."
     },
     {
      "id": "vo:3",
@@ -1435,7 +1435,7 @@
        "लड़कियाँ is the direct plural. When you address people, the vocative is used."
       ]
      ],
-     "why": "Nouns in -ī take -iyo in the vocative plural."
+     "why": "Nouns in -ी take -ियो in the vocative plural."
     },
     {
      "id": "vo:4",
@@ -1455,7 +1455,7 @@
        "दोस्त is singular, “friend”. The English addresses several."
       ]
      ],
-     "why": "The vocative is like the oblique, except that the plural ending -o has no nasal."
+     "why": "The vocative is like the oblique, except that the plural ending -ो has no nasal."
     },
     {
      "id": "vo:5",
@@ -1475,24 +1475,24 @@
        "भाई is the direct form. The vocative plural is भाइयो."
       ]
      ],
-     "why": "भाई takes -iyo in the vocative plural: the -ī shortens, as in the oblique."
+     "why": "In the vocative plural भाई becomes भाइयो. The -ई shortens, as in the oblique."
     },
     {
      "id": "vo:6",
      "t": "mc",
      "q": "How is the vocative (the form for calling out to someone) made?",
-     "a": "Like the oblique, but the plural ending is -o, without a nasal",
+     "a": "Like the oblique, but the plural ending is -ो, without a nasal",
      "wrong": [
       [
        "Like the direct case",
        "The direct case would give बेटा and बच्चे. The vocative gives बेटे and बच्चो."
       ],
       [
-       "Like the oblique, with the plural in -õ",
-       "-õ with a nasal is the oblique plural. The vocative plural has a plain -o: बच्चो, not बच्चों."
+       "Like the oblique, with the plural in -ों",
+       "-ों with a nasal is the oblique plural. The vocative plural has a plain -ो: बच्चो, not बच्चों."
       ]
      ],
-     "why": "The vocative is like the oblique, except that the plural ending -o has no nasal."
+     "why": "The vocative is like the oblique, except that the plural ending -ो has no nasal."
     }
    ]
   },
@@ -1570,7 +1570,7 @@
      "wrong": [
       [
        "मेरा",
-       "पड़ोसी is oblique before को, so the possessive takes -e: मेरे."
+       "पड़ोसी is oblique before को, so the possessive takes -े: मेरे."
       ],
       [
        "हैं",

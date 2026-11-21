@@ -105,7 +105,7 @@ function wpShow(html, label){
   sh.querySelector("#wpback").focus({preventScroll: true});
   return sh;
 }
-const wpChip = (hw, sub) => `<button class="wchip" data-wp="${esc(hw)}"><span class="hi" lang="hi">${esc(hw)}</span><span class="tr">${esc(wpRom(hw))}</span>${sub ? `<small>${esc(sub)}</small>` : ""}</button>`;
+const wpChip = (hw, sub) => `<button class="wchip" data-wp="${esc(hw)}"><span class="hi" lang="hi">${esc(hw)}</span><span class="tr">${esc(wpRom(hw))}</span>${sub ? `<small>${qText(sub)}</small>` : ""}</button>`;
 const wpFirstEn = (hw, max) => { const x = wpHead(hw); const s = x && x.s.filter(s => s[0] <= max)[0]; return s ? s[3] : ""; };
 /* a word's forms of the kinds a rule is about, in the rule's order */
 function wpRuleForms(r, hw, max){
@@ -137,7 +137,7 @@ function wpRender(fresh){
   html += `<section class="whero"><div class="txt">${hero}</div>${hasAudio() ? `<button class="spk big-spk" id="wpplay" aria-label="Hear ${esc(h)}">${SPK}</button>` : ""}</section>`;
   if (h !== w){
     const ks = formKinds(h, w);
-    html += `<p class="wfrom"><span class="wform" data-play="${esc(w)}" role="button" tabindex="0"><span class="hi" lang="hi" data-draw>${esc(w)}</span> <span class="tr">${esc(wpRom(w))}</span></span> is ${ks.length ? `the ${esc(kindText(ks))}` : "a form"} of <b class="hi" lang="hi">${esc(h)}</b>.</p>`;
+    html += `<p class="wfrom"><span class="wform" data-play="${esc(w)}" role="button" tabindex="0"><span class="hi" lang="hi" data-draw>${esc(w)}</span> <span class="tr">${esc(wpRom(w))}</span></span> is ${ks.length ? `the ${qText(kindText(ks))}` : "a form"} of <b class="hi" lang="hi">${esc(h)}</b>.</p>`;
   }
   // meanings
   const senses = e.s.filter(s => s[0] <= max);
@@ -161,8 +161,8 @@ function wpRender(fresh){
   forms.forEach(([f, ks, irr]) => ks.split(" ").filter(kindOK).forEach(k => { const g = kinds[k][0]; (groups[g] = groups[g] || []).push({f, k, irr, u: Math.max(kinds[k][2], WP_FU[f])}); }));
   const gU = g => Math.min(...groups[g].map(x => x.u)); // the unit a group was first met for this word
   const gk = Object.keys(groups).sort((a, b) => gU(a) - gU(b) || WP_GRP.indexOf(a) - WP_GRP.indexOf(b));
-  if (gk.length) html += `<section><h3>Forms</h3><p class="note">Tap a form to hear it.</p>${gk.map(g => `<div class="wgroup"><h4>${esc(g)} <small>Unit ${gU(g)}</small></h4><div class="wforms">${groups[g].map(({f, k, irr}) =>
-    `<button class="wform${f === w ? " here" : ""}" data-play="${esc(f)}"><span class="hi" lang="hi" data-draw>${esc(f)}</span><span class="tr">${esc(wpRom(f))}</span><small>${esc(kinds[k][1])}${irr ? ` · <em>irregular</em>` : ""}</small></button>`).join("")}</div></div>`).join("")}</section>`;
+  if (gk.length) html += `<section><h3>Forms</h3><p class="note">Tap a form to hear it.</p>${gk.map(g => `<div class="wgroup"><h4>${qText(g)} <small>Unit ${gU(g)}</small></h4><div class="wforms">${groups[g].map(({f, k, irr}) =>
+    `<button class="wform${f === w ? " here" : ""}" data-play="${esc(f)}"><span class="hi" lang="hi" data-draw>${esc(f)}</span><span class="tr">${esc(wpRom(f))}</span><small>${qText(kinds[k][1])}${irr ? ` · <em>irregular</em>` : ""}</small></button>`).join("")}</div></div>`).join("")}</section>`;
 
   // rules: rule pages that list this word, hand notes, then the rule notes of items about this word
   const rls = (e.rl || []).map(id => [id, wpRule(id)]).filter(([id, r]) => wpRuleVisible(id, max) && wpRuleMembers(r, max).some(m => m[0] === h));
@@ -218,7 +218,7 @@ function wpRenderRule(id, max){
     const rows = r.k && withForms.some(x => x.fs.length);
     html += `<section><h3>Words <small>${ms.length}</small></h3>${rows
       ? withForms.map(({hw, note, fs}) => `<div class="rword">${wpChip(hw, note || wpFirstEn(hw, max))}${fs.length ? `<div class="wforms">${fs.map(({f, k, irr}) =>
-          `<button class="wform" data-play="${esc(f)}"><span class="hi" lang="hi" data-draw>${esc(f)}</span><span class="tr">${esc(wpRom(f))}</span><small>${esc(WX.kinds[k][1])}</small></button>`).join("")}</div>` : ""}</div>`).join("")
+          `<button class="wform" data-play="${esc(f)}"><span class="hi" lang="hi" data-draw>${esc(f)}</span><span class="tr">${esc(wpRom(f))}</span><small>${qText(WX.kinds[k][1])}</small></button>`).join("")}</div>` : ""}</div>`).join("")
       : `<p class="note">Tap a word to open its page.</p><div class="wchips">${withForms.map(({hw, note}) => wpChip(hw, note || wpFirstEn(hw, max))).join("")}</div>`}</section>`;
   }
   html += `</div>`;

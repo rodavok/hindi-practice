@@ -3,7 +3,7 @@
  "n": 18,
  "title": "A love that won't be stopped",
  "titleHi": "ऐसा प्यार जो रोके भी नहीं रुकता",
- "scope": "Participles: imperfective and perfective participles as adjectives, agreeing, with optional हुआ for an ongoing or completed state (रोती हुई लड़की, टूटा हुआ प्याला); state vs event (टूटी हुई थी / टूट गई थी); adverbial participles in invariable -e (हँसते हुए, लिए हुए); repeated participles for repeated or parallel action (चलते चलते); गिरते गिरते बचना; -ते समय, -ते ही (possessed: माँ के आते ही); time since an event (गए हुए एक घंटा हुआ) and since a situation began (रहते हुए एक साल हुआ); बिना + -e; possessed participles (माँ का बनाया, आपके रहते, मेरे उठाए भी … नहीं उठा); intransitive and transitive pairs (बचना/बचाना, सोना/सुलाना, मरना/मारना, लदना/लादना, दिखना/दिखाना, खाना/खिलाना, टूटना/तोड़ना/तुड़ाना); causatives in -vā- with से for the agent",
+ "scope": "Participles: imperfective and perfective participles as adjectives, agreeing, with optional हुआ for an ongoing or completed state (रोती हुई लड़की, टूटा हुआ प्याला); state vs event (टूटी हुई थी / टूट गई थी); adverbial participles in invariable -े (हँसते हुए, लिए हुए); repeated participles for repeated or parallel action (चलते चलते); गिरते गिरते बचना; -ते समय, -ते ही (possessed: माँ के आते ही); time since an event (गए हुए एक घंटा हुआ) and since a situation began (रहते हुए एक साल हुआ); बिना + -े; possessed participles (माँ का बनाया, आपके रहते, मेरे उठाए भी … नहीं उठा); intransitive and transitive pairs (बचना/बचाना, सोना/सुलाना, मरना/मारना, लदना/लादना, दिखना/दिखाना, खाना/खिलाना, टूटना/तोड़ना/तुड़ाना); causatives in -वा- with से for the agent",
  "pages": "book 234–256",
  "skills": {
   "part": "Participles",
@@ -791,14 +791,14 @@
      "wrong": [
       [
        "लिया",
-       "Used as an adverb, the participle is invariable in -e — लिए हुए."
+       "Used as an adverb, the participle is invariable in -े, written -ए after a vowel — लिए हुए."
       ],
       [
        "लेता",
        "लेता is the imperfective. “Holding” is the state after taking: लिए हुए."
       ]
      ],
-     "why": "Used as an adverb, the participle (+ हुए) has the invariable -e ending (हँसते हुए, पकड़े हुए, लिए हुए)."
+     "why": "Used as an adverb, the participle (+ हुए) has the invariable -े ending (हँसते हुए, पकड़े हुए, लिए हुए)."
     },
     {
      "id": "pt:4",
@@ -830,7 +830,7 @@
      "wrong": [
       [
        "हुआ",
-       "गाते is the -e form, used as an adverb, so हुए follows — गाते हुए."
+       "गाते is the -े form, used as an adverb, so हुए follows — गाते हुए."
       ],
       [
        "हुई",
@@ -841,7 +841,7 @@
        "Not a word. The form is हुए."
       ]
      ],
-     "why": "Used as an adverb, the participle (+ हुए) has the invariable -e ending (हँसते हुए, पकड़े हुए, लिए हुए)."
+     "why": "Used as an adverb, the participle (+ हुए) has the invariable -े ending (हँसते हुए, पकड़े हुए, लिए हुए)."
     },
     {
      "id": "pt:6",
@@ -921,14 +921,14 @@
      "wrong": [
       [
        "लिखता",
-       "The repeated participle is invariable in -e — लिखते लिखते."
+       "The repeated participle is invariable in -े — लिखते लिखते."
       ],
       [
        "लिखना",
        "The repetition uses the participle, not the infinitive — लिखते लिखते."
       ]
      ],
-     "why": "A repeated imperfective participle in -e, without हुए, shows an action repeated over time or running alongside the main verb (चलते चलते थक गए)."
+     "why": "A repeated imperfective participle in -े, without हुए, shows an action repeated over time or running alongside the main verb (चलते चलते थक गए)."
     },
     {
      "id": "pa:1",
@@ -948,7 +948,7 @@
        "“After” would be जाने के बाद, with the oblique infinitive."
       ]
      ],
-     "why": "Imperfective participle in -e + समय or वक़्त means “at the time of doing, while doing”."
+     "why": "Imperfective participle in -े + समय or वक़्त means “at the time of doing, while doing”."
     },
     {
      "id": "pa:2",
@@ -968,7 +968,7 @@
        "भी is “also, even”. “As soon as” is उतरते ही."
       ]
      ],
-     "why": "Imperfective participle in -e + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
+     "why": "Imperfective participle in -े + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
     },
     {
      "id": "pa:3",
@@ -981,14 +981,14 @@
      "wrong": [
       [
        "का",
-       "The participle आते is in -e, so the possessive is oblique — माँ के आते ही."
+       "The participle आते is in -े, so the possessive is oblique — माँ के आते ही."
       ],
       [
        "को",
        "With two subjects the participle is “possessed” — माँ के आते ही."
       ]
      ],
-     "why": "Imperfective participle in -e + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
+     "why": "Imperfective participle in -े + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
     },
     {
      "id": "pa:4",
@@ -1008,7 +1008,7 @@
        "बचाना is transitive, “to save (something)”. The car escaped — बची."
       ]
      ],
-     "why": "A repeated imperfective participle in -e followed by बचना describes a narrow escape (गिरते गिरते बचा “nearly fell”)."
+     "why": "A repeated imperfective participle in -े followed by बचना describes a narrow escape (गिरते गिरते बचा “nearly fell”)."
     },
     {
      "id": "pa:5",
@@ -1021,14 +1021,14 @@
      "wrong": [
       [
        "पूछा",
-       "बिना takes the perfective participle in -e — बिना पूछे."
+       "बिना takes the perfective participle in -े — बिना पूछे."
       ],
       [
        "पूछना",
-       "बिना takes the perfective participle in -e, not the infinitive."
+       "बिना takes the perfective participle in -े, not the infinitive."
       ]
      ],
-     "why": "बिना + perfective participle in -e means “without doing” (बिना पूछे, बिना सोचे). The order खाए बिना is also used."
+     "why": "बिना + perfective participle in -े means “without doing” (बिना पूछे, बिना सोचे). The order खाए बिना is also used."
     },
     {
      "id": "pa:6",
@@ -1047,7 +1047,7 @@
        "सो गए is a single past event."
       ]
      ],
-     "why": "A repeated imperfective participle in -e, without हुए, shows an action repeated over time or running alongside the main verb (चलते चलते थक गए)."
+     "why": "A repeated imperfective participle in -े, without हुए, shows an action repeated over time or running alongside the main verb (चलते चलते थक गए)."
     },
     {
      "id": "pa:7",
@@ -1057,14 +1057,14 @@
      "wrong": [
       [
        "बिना सोचा",
-       "बिना takes the perfective participle in -e — सोचे."
+       "बिना takes the perfective participle in -े — सोचे."
       ],
       [
        "सोचते समय",
        "सोचते समय is “while thinking”."
       ]
      ],
-     "why": "बिना + perfective participle in -e means “without doing” (बिना पूछे, बिना सोचे). The order खाए बिना is also used."
+     "why": "बिना + perfective participle in -े means “without doing” (बिना पूछे, बिना सोचे). The order खाए बिना is also used."
     },
     {
      "id": "pa:8",
@@ -1084,7 +1084,7 @@
        "बिना takes the perfective participle — बिना खाए “without eating”."
       ]
      ],
-     "why": "Imperfective participle in -e + समय or वक़्त means “at the time of doing, while doing”."
+     "why": "Imperfective participle in -े + समय or वक़्त means “at the time of doing, while doing”."
     },
     {
      "id": "pa:9",
@@ -1103,7 +1103,7 @@
        "सुनते ही is “immediately on hearing”."
       ]
      ],
-     "why": "Imperfective participle in -e + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
+     "why": "Imperfective participle in -े + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
     }
    ]
   },
@@ -1148,7 +1148,7 @@
       ],
       [
        "करती",
-       "In this construction the participle is in -e — करते हुए."
+       "In this construction the participle is in -े — करते हुए."
       ]
      ],
      "why": "Time since a completed event: perfective participle (+ हुए) with the time as subject (उसे गए दो घंटे हो गए). Time since a current situation began: imperfective participle + हुए (यहाँ रहते हुए दो साल हुए)."
@@ -1204,7 +1204,7 @@
      "wrong": [
       [
        "उठाया",
-       "The possessed participle in this construction is in -e — मेरे उठाए."
+       "The possessed participle in this construction is in -े, written -ए after a vowel — मेरे उठाए."
       ],
       [
        "उठे",
@@ -1367,12 +1367,12 @@
      "a": "by lengthening the vowel of the first syllable",
      "wrong": [
       [
-       "by adding -ā to the stem",
+       "by adding -ा to the stem",
        "That is the pattern of बचना → बचाना."
       ],
       [
-       "by adding -vā- to the stem",
-       "-vā- makes a causative (बनवाना)."
+       "by adding -वा- to the stem",
+       "-वा- makes a causative (बनवाना)."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1483,7 +1483,7 @@
        "ठीक हो रहे हैं is intransitive, “getting better”."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "cs:1",
@@ -1507,7 +1507,7 @@
        "Not a word. The causative is लिखवाना, लिखवाई."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "cs:2",
@@ -1527,7 +1527,7 @@
        "का would make it “my friend's poem”. The person made to read takes से."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "cs:3",
@@ -1548,7 +1548,7 @@
        "Not a word. The causative is बनवाना."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "cs:4",
@@ -1567,7 +1567,7 @@
        "करवाई is a past act: the cleaning was done."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "cs:5",
@@ -1591,7 +1591,7 @@
        "Not a word. The causative of धोना is धुलवाना."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "cs:6",
@@ -1615,7 +1615,7 @@
        "Not a word. The causative is कटवाना."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "cs:7",
@@ -1632,7 +1632,7 @@
        "का makes a possessive. The person made to do the work takes से."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "cs:8",
@@ -1651,7 +1651,7 @@
        "बेच दिया is “sold”."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     }
    ]
   },
@@ -1731,11 +1731,11 @@
      "wrong": [
       [
        "हँसता",
-       "As an adverb the participle is in -e — हँसते हुए."
+       "As an adverb the participle is in -े — हँसते हुए."
       ],
       [
        "हुआ",
-       "हँसते is the -e form, so हुए follows."
+       "हँसते is the -े form, so हुए follows."
       ]
      ],
      "alt": [
@@ -1747,7 +1747,7 @@
        "आए"
       ]
      ],
-     "why": "Used as an adverb, the participle has the invariable -e ending, as in हँसते हुए. आए agrees with बच्चे, which is masculine plural."
+     "why": "Used as an adverb, the participle has the invariable -े ending, as in हँसते हुए. आए agrees with बच्चे, which is masculine plural."
     },
     {
      "id": "tl:2",
@@ -1786,7 +1786,7 @@
        "लगी"
       ]
      ],
-     "why": "The imperfective participle in -e + ही means “as soon as”, as in पहुँचते ही. When the two clauses have different subjects, the subject of the participle can be possessed, as in मेरे घर पहुँचते ही. बारिश is feminine, so the verb is होने लगी."
+     "why": "The imperfective participle in -े + ही means “as soon as”, as in पहुँचते ही. When the two clauses have different subjects, the subject of the participle can be possessed, as in मेरे घर पहुँचते ही. बारिश is feminine, so the verb is होने लगी."
     },
     {
      "id": "tl:3",
@@ -1802,7 +1802,7 @@
      "wrong": [
       [
        "खाया",
-       "बिना takes the perfective participle in -e — खाए."
+       "बिना takes the perfective participle in -े, written -ए after a vowel — खाए."
       ],
       [
        "खाते",
@@ -1818,7 +1818,7 @@
        "जाओ"
       ]
      ],
-     "why": "बिना + perfective participle in -e means “without doing”, as in बिना खाए. The order खाए बिना is also used. मत before the verb makes a command negative."
+     "why": "बिना + perfective participle in -े (-ए after a vowel) means “without doing”, as in बिना खाए. The order खाए बिना is also used. मत before the verb makes a command negative."
     },
     {
      "id": "tl:4",
@@ -1871,7 +1871,7 @@
      "wrong": [
       [
        "बनाया",
-       "बनाते समय uses the imperfective participle in -e."
+       "बनाते समय uses the imperfective participle in -े."
       ],
       [
        "गाता",
@@ -1889,7 +1889,7 @@
        "हैं"
       ]
      ],
-     "why": "The imperfective participle in -e + समय means “while doing”, as in खाना बनाते समय. माँ takes the respectful plural, so the verb is गाती हैं."
+     "why": "The imperfective participle in -े + समय means “while doing”, as in खाना बनाते समय. माँ takes the respectful plural, so the verb is गाती हैं."
     },
     {
      "id": "tl:6",
@@ -1941,7 +1941,7 @@
        "लिखवाई"
       ]
      ],
-     "why": "A causative in -vā-, such as लिखवाना, means “to get something done”, and the person who does the work takes से. With ने the verb agrees with चिट्ठी, which is feminine — लिखवाई."
+     "why": "A causative in -वा-, such as लिखवाना, means “to get something done”, and the person who does the work takes से. With ने the verb agrees with चिट्ठी, which is feminine — लिखवाई."
     },
     {
      "id": "tl:7",
@@ -1997,7 +1997,7 @@
      "wrong": [
       [
        "चलता",
-       "The repeated participle is invariable in -e — चलते चलते."
+       "The repeated participle is invariable in -े — चलते चलते."
       ],
       [
        "गया",
@@ -2017,7 +2017,7 @@
        "गए"
       ]
      ],
-     "why": "A repeated imperfective participle in -e shows an action going on over time, as in चलते चलते. थक गए agrees with हम, which is plural."
+     "why": "A repeated imperfective participle in -े shows an action going on over time, as in चलते चलते. थक गए agrees with हम, which is plural."
     },
     {
      "id": "tl:9",
@@ -2185,7 +2185,7 @@
        "बिना is “without”."
       ]
      ],
-     "why": "बिना + perfective participle in -e means “without doing”, as in बिना बताए. चला गया is “went away, left”."
+     "why": "बिना + perfective participle in -े (-ए after a vowel) means “without doing”, as in बिना बताए. चला गया is “went away, left”."
     },
     {
      "id": "mn:3",
@@ -2223,7 +2223,7 @@
        "रोते रोते is “while crying”: he was still crying."
       ]
      ],
-     "why": "A repeated imperfective participle in -e shows an action running alongside the main verb, as in रोते रोते “crying all the while”. सोना takes no ने, so सो गया agrees with बच्चा."
+     "why": "A repeated imperfective participle in -े shows an action running alongside the main verb, as in रोते रोते “crying all the while”. सोना takes no ने, so सो गया agrees with बच्चा."
     },
     {
      "id": "mn:5",
@@ -2292,18 +2292,18 @@
      "id": "us:1",
      "t": "mc",
      "q": "Used as an adverb (हँसते हुए, लिए हुए), the participle ends in …",
-     "a": "-e, invariable",
+     "a": "-े, invariable",
      "wrong": [
       [
-       "-ī, always",
-       "-ī is feminine, used when the participle agrees as an adjective."
+       "-ी, always",
+       "-ी is feminine, used when the participle agrees as an adjective."
       ],
       [
-       "-ā, like the perfective",
-       "As an adverb the book's form is invariable -e."
+       "-ा, like the perfective",
+       "As an adverb the book's form is invariable -े."
       ]
      ],
-     "why": "Used as an adverb, the participle (+ हुए) has the invariable -e ending (हँसते हुए, पकड़े हुए, लिए हुए)."
+     "why": "Used as an adverb, the participle (+ हुए) has the invariable -े ending (हँसते हुए, पकड़े हुए, लिए हुए)."
     },
     {
      "id": "us:2",
@@ -2317,10 +2317,10 @@
       ],
       [
        "without",
-       "“Without” is बिना + perfective participle in -e."
+       "“Without” is बिना + perfective participle in -े."
       ]
      ],
-     "why": "Imperfective participle in -e + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
+     "why": "Imperfective participle in -े + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
     },
     {
      "id": "us:3",
@@ -2343,10 +2343,10 @@
      "id": "us:4",
      "t": "mc",
      "q": "Causative verbs such as बनवाना and लिखवाना contain …",
-     "a": "-vā- before -nā",
+     "a": "-वा- before -ना",
      "wrong": [
       [
-       "-ā- before -nā",
+       "-ा- before -ना",
        "That makes a transitive, such as बनाना."
       ],
       [
@@ -2354,7 +2354,7 @@
        "That makes some transitives, such as मारना from मरना."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "us:5",
@@ -2371,7 +2371,7 @@
        "लिखवाई is a past act: the letter was written."
       ]
      ],
-     "why": "Causative verbs in -vā- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
+     "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
     },
     {
      "id": "us:6",

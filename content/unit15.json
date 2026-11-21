@@ -3,13 +3,13 @@
  "n": 15,
  "title": "Go on learning Hindi!",
  "titleHi": "हिन्दी सीखते जाओ !",
- "scope": "Imperfective participle + रहना “to keep on doing” and + जाना “to go on doing” (progressive); perfective participle (invariable -ā) + करना “to do habitually”, including हुआ करना, जाया करना, आया करना; से revisited: “from, by, with, than, because of”, noun + से adverbs (मुश्किल से, आसानी से, ख़ुशी से), रूप से adverbs, verbs that take से, से “since” with a present-tense verb; जैसा “like” with the oblique or a possessive, जैसे (कि) “as, as though”; -सा “-ish, -like”, कोई-सा, एक-सा; inverted postpositions (बिना … के, बजाय … के, मारे … के, सिवा … के); reflexives ख़ुद, आप, स्वयं, अपने को, अपने आप, आपस में",
+ "scope": "Imperfective participle + रहना “to keep on doing” and + जाना “to go on doing” (progressive); perfective participle (invariable -ा) + करना “to do habitually”, including हुआ करना, जाया करना, आया करना; से revisited: “from, by, with, than, because of”, noun + से adverbs (मुश्किल से, आसानी से, ख़ुशी से), रूप से adverbs, verbs that take से, से “since” with a present-tense verb; जैसा “like” with the oblique or a possessive, जैसे (कि) “as, as though”; -सा “-ish, -like”, कोई-सा, एक-सा; inverted postpositions (बिना … के, बजाय … के, मारे … के, सिवा … के); reflexives ख़ुद, आप, स्वयं, अपने को, अपने आप, आपस में",
  "pages": "book 192–204",
  "skills": {
   "keep": "Keep on, go on",
   "habit": "Habitual किया करना",
   "se": "Uses of से",
-  "like": "जैसा and -sā",
+  "like": "जैसा and -सा",
   "refl": "Reflexives, postpositions",
   "usage": "Rules and usage",
   "meaning": "Reading sentences"
@@ -716,14 +716,14 @@
       ],
       [
        "सुनी",
-       "The participle in this construction is invariable in -ā: सुना."
+       "The participle in this construction is invariable in -ा: सुना."
       ],
       [
        "सुनया",
-       "Not a word. सुनना has a consonant stem: its perfective participle is सुना, with no -y-."
+       "Not a word. सुनना has a consonant stem: its perfective participle is सुना, with no -य-."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "hb:1",
@@ -736,14 +736,14 @@
      "wrong": [
       [
        "की",
-       "The participle is invariable in -ā — फ़ोन किया करती है. Only करना agrees with सीता."
+       "The participle is invariable in -ा — फ़ोन किया करती है. Only करना agrees with सीता."
       ],
       [
        "करती",
        "The habitual uses the perfective participle — किया करती है."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "hb:2",
@@ -763,7 +763,7 @@
        "The habitual uses the perfective participle. For जाना that is जाया."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "hb:3",
@@ -780,10 +780,10 @@
       ],
       [
        "हुई",
-       "The participle is invariable in -ā: हुआ."
+       "The participle is invariable in -ा, written -आ after a vowel: हुआ."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "hb:4",
@@ -796,7 +796,7 @@
      "wrong": [
       [
        "पढ़ी",
-       "The participle is invariable in -ā: पढ़ा करो, even though हिन्दी is feminine."
+       "The participle is invariable in -ा: पढ़ा करो, even though हिन्दी is feminine."
       ],
       [
        "पढ़ते",
@@ -804,10 +804,10 @@
       ],
       [
        "पढ़या",
-       "Not a word. पढ़ना has a consonant stem: its perfective participle is पढ़ा, with no -y-."
+       "Not a word. पढ़ना has a consonant stem: its perfective participle is पढ़ा, with no -य-."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "hb:5",
@@ -827,7 +827,7 @@
        "करते is plural. बहिन is one person."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "hb:6",
@@ -841,10 +841,10 @@
       ],
       [
        "राज हर साल दिल्ली आए करता है ।",
-       "The participle is invariable in -ā: आया करता है."
+       "The participle is invariable in -ा: आया करता है."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया.",
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया.",
      "hi": "राज हर साल दिल्ली आता है ।",
      "audio": true,
      "say": "राज हर साल दिल्ली आया करता है ।",
@@ -867,7 +867,7 @@
        "करता है is present habitual, not future."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "hb:8",
@@ -887,7 +887,7 @@
        "करेगी goes with वह. मैं takes करूँगी."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "hb:9",
@@ -904,7 +904,7 @@
        "करने लगा is “I began to work here”."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया.",
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया.",
      "say": "मैं यहाँ काम किया करता था ।",
      "en": "I[0] {used to}[4+5] work[2+3] here[1]. (a man speaking)"
     },
@@ -926,7 +926,7 @@
        "करती is feminine. लोग is masculine."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     }
    ]
   },
@@ -1284,7 +1284,7 @@
        "Not a word. Both parts agree: छोटा-सा, छोटी-सी, छोटे-से."
       ]
      ],
-     "why": "-sā (-sī, -se) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
+     "why": "-सा (-सी, -से) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
     },
     {
      "id": "js:5",
@@ -1304,7 +1304,7 @@
        "छोटी-सी is feminine. कमरा is masculine."
       ]
      ],
-     "why": "-sā (-sī, -se) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
+     "why": "-सा (-सी, -से) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
     },
     {
      "id": "js:6",
@@ -1324,7 +1324,7 @@
        "के-से is plural or oblique. आवाज़ is feminine singular."
       ]
      ],
-     "why": "-sā can follow a noun + possessive: नेता का-सा घमंड “arrogance like a politician's”. -sā (-sī, -se) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
+     "why": "-सा can follow a noun + possessive: नेता का-सा घमंड “arrogance like a politician's”. -सा (-सी, -से) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
     },
     {
      "id": "js:7",
@@ -1374,14 +1374,14 @@
      "wrong": [
       [
        "Sita was very tired today.",
-       "-sī moderates: “a bit tired, tired-ish”."
+       "-सी moderates: “a bit tired, tired-ish”."
       ],
       [
        "Sita was tired of waiting today.",
        "Nothing about waiting: थकी-सी is “somewhat tired”."
       ]
      ],
-     "why": "-sā (-sī, -se) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
+     "why": "-सा (-सी, -से) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
     }
    ]
   },
@@ -1660,10 +1660,10 @@
       ],
       [
        "खेलया",
-       "Not a word. खेलना has a consonant stem: its perfective participle is खेला, with no -y-."
+       "Not a word. खेलना has a consonant stem: its perfective participle is खेला, with no -य-."
       ]
      ],
-     "why": "Perfective participle + करना means “to do habitually”. The participle खेला stays in -ā, and only करना agrees with the subject, here करते थे.",
+     "why": "Perfective participle + करना means “to do habitually”. The participle खेला stays in -ा, and only करना agrees with the subject, here करते थे.",
      "alt": [
       [
        "इस",
@@ -1694,14 +1694,14 @@
      "wrong": [
       [
        "आई",
-       "The participle is invariable in -ā — आया करती थीं."
+       "The participle is invariable in -ा — आया करती थीं."
       ],
       [
        "करता",
        "करता is masculine. करना agrees with दादी — करती थीं."
       ]
      ],
-     "why": "In the habitual with करना the participle stays in -ā, आया, and only करना agrees. दादी takes the plural करती थीं for respect, with feminine agreement.",
+     "why": "In the habitual with करना the participle stays in -ा, आया, and only करना agrees. दादी takes the plural करती थीं for respect, with feminine agreement.",
      "alt": [
       [
        "हर",
@@ -1855,7 +1855,7 @@
        "Not a word. Both parts agree: छोटी-सी."
       ]
      ],
-     "why": "-sā after an adjective moderates or stresses it, and both parts agree. दुकान is feminine, so छोटी-सी is used.",
+     "why": "-सा after an adjective moderates or stresses it, and both parts agree. दुकान is feminine, so छोटी-सी is used.",
      "alt": [
       [
        "वहाँ",
@@ -2179,7 +2179,7 @@
   {
    "id": "usage",
    "title": "Rules and usage",
-   "desc": "Continuous and habitual, से, जैसा, -sā",
+   "desc": "Continuous and habitual, से, जैसा, -सा",
    "skill": "usage",
    "items": [
     {
@@ -2189,7 +2189,7 @@
      "a": "the imperfective participle, agreeing with the subject",
      "wrong": [
       [
-       "the perfective participle, always in -ā",
+       "the perfective participle, always in -ा",
        "That describes the habitual construction."
       ],
       [
@@ -2220,18 +2220,18 @@
      "id": "us:2",
      "t": "mc",
      "q": "In the habitual (perfective participle + करना), the participle …",
-     "a": "is always masculine singular in -ā",
+     "a": "is always masculine singular in -ा",
      "wrong": [
       [
        "agrees with the subject",
-       "Only करना agrees. The participle stays in -ā."
+       "Only करना agrees. The participle stays in -ा."
       ],
       [
        "agrees with the object",
-       "The participle stays in -ā, whatever the object."
+       "The participle stays in -ा, whatever the object."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "us:3",
@@ -2248,7 +2248,7 @@
        "The habitual uses the perfective participle, not the imperfective."
       ]
      ],
-     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ā (देखा करती है), and only करना agrees. With जाना the participle is जाया."
+     "why": "Perfective participle + करना “to do habitually”. The participle is invariable in -ा (देखा करती है), and only करना agrees. With जाना the participle is जाया."
     },
     {
      "id": "us:4",
@@ -2287,19 +2287,19 @@
     {
      "id": "us:6",
      "t": "mc",
-     "q": "What does -sā add to an adjective (छोटा-सा, गोरा-सा)?",
+     "q": "What does -सा add to an adjective (छोटा-सा, गोरा-सा)?",
      "a": "It moderates it (“-ish”) or stresses it (“tiny”)",
      "wrong": [
       [
        "It makes it plural",
-       "-sā agrees with the noun, but adds no plural meaning."
+       "-सा agrees with the noun, but adds no plural meaning."
       ],
       [
        "It makes it a question",
-       "Questions use क्या, कौनसा and so on. -sā is “-ish, rather”."
+       "Questions use क्या, कौनसा and so on. -सा is “-ish, rather”."
       ]
      ],
-     "why": "-sā (-sī, -se) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
+     "why": "-सा (-सी, -से) after an adjective moderates it (“-ish”) or stresses it (छोटी-सी “tiny”). It agrees, and takes the oblique when needed."
     }
    ]
   }

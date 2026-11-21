@@ -562,7 +562,7 @@
        "रहे is masculine plural. Respect makes a woman's auxiliary plural (हैं), but रही stays feminine."
       ]
      ],
-     "why": "रहा, रही, रहे agree with the subject like an -ā adjective; the auxiliary comes last."
+     "why": "रहा, रही, रहे agree with the subject like an -ा adjective; the auxiliary comes last."
     },
     {
      "id": "cn:1",
@@ -640,7 +640,7 @@
       ],
       [
        "कहानियें",
-       "Not a word: feminine nouns in -ī make the plural in -iyā̃, as in लड़कियाँ."
+       "Not a word: feminine nouns in -ी make the plural in -ियाँ, as in लड़कियाँ."
       ]
      ],
      "why": "कहानी “story” is feminine: plural कहानियाँ."
@@ -1011,7 +1011,7 @@
       ],
       [
        "घंटें",
-       "Not a word: masculine nouns in -ā make the plural in -e, with no nasal."
+       "Not a word: masculine nouns in -ा make the plural in -े, with no nasal."
       ]
      ],
      "why": "Time is possessed with के पास — मेरे पास समय है."
@@ -1027,7 +1027,7 @@
      "wrong": [
       [
        "हाथें",
-       "Not a word: masculine nouns that don't end in -ā are the same in the plural: चार हाथ."
+       "Not a word: masculine nouns that don't end in -ा are the same in the plural: चार हाथ."
       ],
       [
        "हाथों",
@@ -1161,7 +1161,7 @@
       ],
       [
        "दिनें",
-       "Not a word: दिन has no plural in -ẽ. The oblique plural is दिनों."
+       "Not a word: दिन has no plural in -ें. The oblique plural is दिनों."
       ]
      ],
      "why": "Phrases of time like this are oblique even though no postposition follows (a “ghostposition”)."
@@ -1422,14 +1422,14 @@
      "wrong": [
       [
        "सीधी",
-       "सीधी is the feminine adjective “straight”. The adverb ends in -e: सीधे."
+       "सीधी is the feminine adjective “straight”. The adverb ends in -े: सीधे."
       ],
       [
        "सीधें",
        "Not a word: the adverb is सीधे, with no nasal."
       ]
      ],
-     "why": "Some adverbs in -e pair with adjectives: कैसा and कैसे, सीधा and सीधे, बायाँ and बायें."
+     "why": "Some adverbs in -े pair with adjectives: कैसा and कैसे, सीधा and सीधे, बायाँ and बायें."
     },
     {
      "id": "mr:7",
@@ -2048,7 +2048,7 @@
        "बैठो is the तुम command. With आप, बैठिए."
       ]
      ],
-     "why": "On its own, अंदर is an adverb, “inside”. The आप command ends in -ie: बैठिए."
+     "why": "On its own, अंदर is an adverb, “inside”. The आप command ends in -िए: बैठिए."
     }
    ]
   },
