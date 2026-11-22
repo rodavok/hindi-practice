@@ -284,6 +284,31 @@ function build(){
     rulesOut[r.id] = o;
   }
 
+  // glossary (content/authoring/glossary.js): each term opens with the first unit whose questions or explanations
+  // use it, matched the way the app matches it (glMatcher), and its text is checked like a rule's
+  const GL = require("../content/authoring/glossary").terms, glOut = {};
+  {
+    const m = glMatcher(GL.map(t => [t.id, t.match])), firstU = {};
+    units.slice().sort((a, b) => a.n - b.n).forEach(u => u.lessons.forEach(l => l.items.forEach(it => {
+      const text = [it.q, it.why, ...(it.wrong || []).map(w => w[1])].filter(Boolean).join(" ");
+      m.find(text).forEach(id => { if (firstU[id] == null) firstU[id] = u.n; });
+    })));
+    const ids = new Set();
+    for (const t of GL){
+      const where = `glossary.js ${t.id}`, u0 = firstU[t.id];
+      if (ids.has(t.id)) problems.push(`${where}: duplicate id`); ids.add(t.id);
+      if (u0 == null){ problems.push(`${where}: no question or explanation uses this term`); continue; }
+      const d = t.def.map(x => typeof x === "string" ? [u0, x] : x).map(([u, s]) => {
+        if (u < u0) problems.push(`${where}: a sentence is set for unit ${u}, before the term is first met (unit ${u0})`);
+        if (!/[.!?]”?$/.test(s)) problems.push(`${where}: “${s}” should end with a full stop`);
+        hiTokens(s).forEach(w => { if (FU[w] == null || FU[w] > u) problems.push(`${where}: “${w}” is not taught by unit ${u}`); });
+        return [u, s];
+      });
+      (t.rules || []).forEach(r => { if (!rulesOut[r]) problems.push(`${where}: unknown rule “${r}”`); });
+      glOut[t.id] = {u: u0, t: t.title, m: t.match, d, ...(t.rules ? {r: t.rules} : {})};
+    }
+  }
+
   // rules from the items (their “why”), and example sentences
   const items = [];
   units.forEach(u => u.lessons.forEach(l => l.items.forEach(it => items.push({u: u.n, it,
@@ -323,7 +348,7 @@ function build(){
     heads[hi] = o;
   }
   const kinds = Object.fromEntries(Object.entries(KINDS).map(([k, [g, l, gid]]) => [k, [g, l, GU[gid] || 99]]));
-  return {data: {kinds, heads, rules: rulesOut}, problems, unclaimed: plain, OF};
+  return {data: {kinds, heads, rules: rulesOut, gloss: glOut}, problems, unclaimed: plain, OF};
 }
 
 if (require.main === module){
@@ -332,11 +357,19 @@ if (require.main === module){
   const json = JSON.stringify(data);
   fs.writeFileSync(OUT, json);
   const hs = Object.values(data.heads);
-  console.log(`content/words.json: ${hs.length} headwords, ${hs.reduce((a, h) => a + (h.f || []).length, 0)} forms, ${hs.filter(h => h.r).length} with related words, ${Object.keys(data.rules).length} rules, ${(json.length / 1024).toFixed(0)} KB`);
+  console.log(`content/words.json: ${hs.length} headwords, ${hs.reduce((a, h) => a + (h.f || []).length, 0)} forms, ${hs.filter(h => h.r).length} with related words, ${Object.keys(data.rules).length} rules, ${Object.keys(data.gloss).length} glossary terms, ${(json.length / 1024).toFixed(0)} KB`);
   console.log(`${unclaimed.length} ledger forms are neither a headword nor a known form (they get a plain page)${process.argv.includes("--report") ? ":\n" + unclaimed.join(" ") : ""}`);
   if (process.argv.includes("--report")){
     console.log("\nForms claimed by more than one headword:");
     Object.entries(OF).filter(([, hs]) => hs.length > 1).forEach(([f, hs]) => console.log(`  ${f}: ${hs.join(", ")}`));
   }
 }
-module.exports = {build, KINDS, OUT};
+/* Glossary term matcher, shared with the app (src/words.js has the same function): one pattern over every term,
+   longest first, so “conjunctive participle” is one term and not “participle”. find(text) lists the term ids met. */
+function glMatcher(terms){
+  const alts = terms.flatMap(([id, ms]) => ms.map(src => ({id, src, re: new RegExp(`^(?:${src})$`, "i")}))).sort((a, b) => b.src.length - a.src.length);
+  const all = new RegExp(`\\b(?:${alts.map(a => a.src).join("|")})\\b`, "gi");
+  const which = s => (alts.find(a => a.re.test(s)) || {}).id;
+  return {all, which, find: text => [...new Set([...String(text).matchAll(all)].map(x => which(x[0])).filter(Boolean))]};
+}
+module.exports = {build, KINDS, OUT, glMatcher};

@@ -43,14 +43,27 @@ const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } ca
 const body = v => { const {_t, ...b} = v; return JSON.stringify(b); };
 const seen = {}; // key -> body last stored, so save() writes only what changed
 /* app-wide settings and the game layer (src/fun.js): XP earned per day, badges with the time they were earned, daily goal, sound effects */
-const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, goal:100, sfx:true}, v || {}); if (!LEVELS[a.level]) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; return a; };
+const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true}, v || {}); if (!LEVELS[a.level]) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; return a; };
 let app = appDefaults(load(APPKEY));
+const glossNew = !(load(APPKEY) || {}).gloss; // saved progress from before the glossary: src/start.js backfills it
 if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (u1.translit != null) app.translit = u1.translit; if (u1.level != null) app.level = u1.level; } }
 seen[APPKEY] = body(app);
 const ustate = {};
 function ust(u){
-  if (!ustate[u.id]){ const s = ustate[u.id] = Object.assign({best:{}, missed:{}, skills:{}, srs:{}}, load(PFX + u.id) || {}); s.srs = s.srs || {}; seen[PFX + u.id] = body(s); }
+  if (!ustate[u.id]){ const s = ustate[u.id] = unitDefaults(load(PFX + u.id)); seen[PFX + u.id] = body(s); }
   return ustate[u.id];
+}
+/* a unit's progress: best score, missed items, skill counts, review boxes, and hist {lesson id: [[time, %, level], …]}, the last HIST_N runs */
+const HIST_N = 30;
+function unitDefaults(v){ const s = Object.assign({best:{}, missed:{}, skills:{}, srs:{}, hist:{}}, v || {}); s.srs = s.srs || {}; s.hist = s.hist || {}; return s; }
+/* score histories from two copies: every run either has, by time */
+function mergeHist(a, b){
+  const out = {};
+  [...new Set([...Object.keys(a || {}), ...Object.keys(b || {})])].sort().forEach(id => {
+    const by = {}; [...((a || {})[id] || []), ...((b || {})[id] || [])].forEach(r => { by[r[0]] = r; });
+    out[id] = Object.values(by).sort((x, y) => x[0] - y[0]).slice(-HIST_N);
+  });
+  return out;
 }
 const getKey = k => k === APPKEY ? app : ustate[k.slice(PFX.length)];
 function save(){
@@ -97,6 +110,7 @@ const sync = (() => {
     else {
       out.best = Object.assign({}, local.best, remote.best);
       for (const id in local.best) out.best[id] = Math.max(local.best[id] || 0, (remote.best || {})[id] || 0);
+      out.hist = mergeHist(local.hist, remote.hist);
     }
     out._t = Math.max(lt, rt);
     return out;
@@ -112,7 +126,7 @@ const sync = (() => {
     const changed = ob !== seen[k];
     if (changed || (local._t || 0) !== out._t){
       if (k === APPKEY) app = appDefaults(out);
-      else ustate[k.slice(PFX.length)] = Object.assign({best:{}, missed:{}, skills:{}, srs:{}}, out);
+      else ustate[k.slice(PFX.length)] = unitDefaults(out);
       seen[k] = ob; store(k, getKey(k));
     }
     if (ob !== rb) await write(k);
@@ -163,7 +177,7 @@ function restoreBackup(text){
     else {
       const local = ust(UNITS.find(u => PFX + u.id === k)), best = Object.assign({}, local.best, imp.best);
       for (const id in local.best) best[id] = Math.max(local.best[id] || 0, (imp.best || {})[id] || 0);
-      ustate[k.slice(PFX.length)] = Object.assign({best:{}, missed:{}, skills:{}, srs:{}}, imp, {best});
+      ustate[k.slice(PFX.length)] = unitDefaults(Object.assign({}, imp, {best, hist: mergeHist(local.hist, imp.hist)}));
     }
     const v = getKey(k); v._t = now; seen[k] = body(v); store(k, v); sync.dirty(k); n++;
   });
@@ -352,7 +366,7 @@ const sentences = s => String(s).split(/(?<=[^\s.][.!?])(?<!\b(?:e\.g|i\.e|etc|c
 const ENDING_RE = /(?<![\wऀ-ॿ])-([ऀ-ॿ]+)(-?)(?![\wऀ-ॿ])/g;
 function richText(s){
   const ends = [];   // word endings are set aside first so the word pass below does not take them
-  return esc(s).replace(ENDING_RE, (m, h, t) => ENDINGS[h] != null ? `\u0001${ends.push(endingHTML(h, t)) - 1}\u0002` : m)
+  return glLinkText(esc(s).replace(ENDING_RE, (m, h, t) => ENDINGS[h] != null ? `\u0001${ends.push(endingHTML(h, t)) - 1}\u0002` : m), ends)
     .replace(/[ऀ-ॣ०-ॿ][ऀ-ॣ०-ॿ‌‍]*(?:-[ऀ-ॣ०-ॿ]+)*/g, m => {
       const r = romHTML(m);
       return `<span class="hw">${hiColHTML(m)}${r ? `<span class="tr"> ${r}</span>` : ""}</span>`;
@@ -525,6 +539,7 @@ function home(){
       return `<button class="lesson" data-u="${u.id}" ${open ? "" : "disabled"}><span class="n">${u.n}</span><span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; }).join("")}
   </div>
   ${badgesHTML()}
+  ${glossHomeHTML()}
   <label class="note" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="unlock" ${app.unlockAll ? "checked" : ""}> Unlock every unit (normally a unit opens when the previous unit's test is passed)</label>
   <p class="note" id="syncnote">${esc(sync.label())}</p>
   ${backupHTML()}
@@ -578,7 +593,7 @@ const leave = () => run && run.u ? unitView(run.u) : home();
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false;
-  const head = `<div class="runhead"><button class="x" id="quit">Quit</button><div class="bar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>`;
+  const head = `<div class="runhead"><button class="x" id="quit">Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>`;
   let body = "";
   if (it.t === "mc" || it.t === "listen"){
     it._opts = shuffle(it.opts);
@@ -659,7 +674,9 @@ function finish(ok, chosen){
   const s = ust(it._u), sk = s.skills[it.skill] || (s.skills[it.skill] = {c:0, n:0}); sk.n++; if (ok) sk.c++;
   record(it, ok);
   const gain = funAnswer(it, ok);
+  glMeet(it, why);
   save();
+  barTo(100 * (run.i + 1) / run.items.length);
   const right = it.t === "tiles" ? it.ans.join(" ") : it.a;
   foot.hidden = false; foot.className = "foot " + (ok ? "good" : "bad");
   fb.innerHTML = `${motiSVG(ok ? "right" : "wrong", {h:50, crop:true, cls:"m-fb"})}<div class="fbt"><strong>${ok ? praiseHTML(gain) : "Not quite"}${gainHTML(gain)}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}</div>`;
@@ -673,13 +690,21 @@ function finish(ok, chosen){
   footbtns.innerHTML = `<button class="go" id="go">${run.i + 1 === run.items.length ? "See results" : "Continue"}</button>`;
   const go = document.getElementById("go"); go.onclick = next; go.focus({preventScroll:true});
 }
-function next(){ run.i++; if (run.i >= run.items.length) results(); else show(); }
+function next(){
+  if (run.ending) return;
+  if (run.i + 1 >= run.items.length){ run.ending = true; return lessonDone(() => { run.i++; results(); }); }
+  run.i++; show();
+}
 
 function results(){
   view = "results"; foot.hidden = true;
   const n = run.items.length, pct = Math.round(100 * run.right / n), l = run.lesson, u = run.u;
   if (l.id === "review"){ app.reviewDay = today(); app.reviewBest = Math.max(app.reviewDay === today() && app.reviewBest != null ? app.reviewBest : 0, pct); }
-  else if (u && l.id !== "mistakes" && l.id !== "retry") ust(u).best[l.id] = Math.max(ust(u).best[l.id] || 0, pct);
+  else if (u && l.id !== "mistakes" && l.id !== "retry"){
+    const s = ust(u), h = s.hist[l.id] = s.hist[l.id] || [];
+    s.best[l.id] = Math.max(s.best[l.id] || 0, pct);
+    h.push([Date.now(), pct, app.level]); if (h.length > HIST_N) h.splice(0, h.length - HIST_N);
+  }
   const fun = funResults(pct, n);
   save();
   const nextU = u && l.test && pct >= PASS ? UNITS[UNITS.indexOf(u) + 1] : null;
@@ -698,6 +723,7 @@ function results(){
   <h2>${esc(l.title)}</h2>
   ${fun.html}
   <div class="result"><div class="pct">${pct}%</div><div>${run.right} of ${n} correct. ${verdict}</div>${weak ? `<div class="note">Missed by area: ${esc(weak)}</div>` : ""}</div>
+  ${u && l.id !== "mistakes" && l.id !== "retry" ? histHTML(ust(u).hist[l.id]) : ""}
   <div class="row">${run.wrong.some(w => !w.it.nosave) ? `<button class="go" id="again">Retry the ones I missed</button>` : ""}<button class="go alt" id="back">${u ? "Back to lessons" : "Back to units"}</button></div>
   ${run.wrong.length ? `<h2>Review</h2><ul class="missed">${run.wrong.map(row).join("")}</ul>` : ""}`;
   root.querySelectorAll(".missed > li").forEach((li, i) => wireAsk(li, run.wrong[i].it, run.wrong[i].chosen));

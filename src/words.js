@@ -53,7 +53,9 @@ function openWord(form){
 }
 function openRule(id){
   wpIndex();
-  if (wpRuleVisible(id, wpMax())) wpPush("§" + id);
+  if (!wpRuleVisible(id, wpMax())) return;
+  glUnlock(["r:" + id], true); save();
+  wpPush("§" + id);
 }
 function wpPush(w){
   if (wpStack.length && wpStack[wpStack.length - 1] === w) return;
@@ -82,6 +84,7 @@ function wpBackLabel(){
   const prev = wpStack.length > 1 ? wpStack[wpStack.length - 2] : null;
   if (!prev) return "Back";
   if (wpIsRule(prev)){ const r = wpRule(prev.slice(1)); return esc(r ? r.t : "Back"); }
+  if (prev[0] === "¶") return glLabel(prev);
   return `<span class="hi" lang="hi">${esc(prev)}</span>`;
 }
 function wpBarHTML(title){
@@ -120,6 +123,7 @@ function wpRender(fresh){
   wpIndex();
   const max = wpMax(), w = wpStack[wpStack.length - 1];
   if (wpIsRule(w)) return wpRenderRule(w.slice(1), max);
+  if (w[0] === "¶") return glRender(w.slice(1), max);
   const viaForm = !wpHead(w) || (!wpHead(w).s.length && WP_OF[w]);
   const kinds = WX.kinds, kindOK = k => kinds[k] && kinds[k][2] <= max;
   const formKinds = (hd, f) => { const x = (wpHead(hd).f || []).find(r => r[0] === f); return x ? x[1].split(" ").filter(kindOK) : []; };
@@ -245,20 +249,20 @@ function ruleListHTML(u){
 
 /* one listener for every word and rule link, wherever it is drawn (drawing rewrites the text inside, so no per-element handlers) */
 document.addEventListener("click", e => {
-  const el = e.target.closest("[data-wp], [data-rule]");
+  const el = e.target.closest("[data-wp], [data-rule], [data-gl]");
   if (!el) return;
   if (!el.closest("#wsheet") && view === "run" && run && !run.done) return; // never before the question is answered
   e.preventDefault();
-  if (el.dataset.rule) openRule(el.dataset.rule); else openWord(el.dataset.wp);
+  if (el.dataset.gl) glOpen(el.dataset.gl); else if (el.dataset.rule) openRule(el.dataset.rule); else openWord(el.dataset.wp);
 });
 document.addEventListener("keydown", e => {
   if (wpIsOpen()){
     if (e.key === "Escape"){ e.preventDefault(); wpClose(); return; }
     const el = document.activeElement;
-    if ((e.key === "Enter" || e.key === " ") && el && el.matches("[data-wp]:not(button), [data-play]:not(button)")){ e.preventDefault(); el.click(); }
+    if ((e.key === "Enter" || e.key === " ") && el && el.matches("[data-wp]:not(button), [data-gl]:not(button), [data-play]:not(button)")){ e.preventDefault(); el.click(); }
     e.stopImmediatePropagation(); // the lesson underneath gets no keys while the sheet is open
     return;
   }
   const el = document.activeElement;
-  if ((e.key === "Enter" || e.key === " ") && el && el.matches("[data-wp]:not(button)")){ e.preventDefault(); e.stopImmediatePropagation(); el.click(); }
+  if ((e.key === "Enter" || e.key === " ") && el && el.matches("[data-wp]:not(button), [data-gl]:not(button)")){ e.preventDefault(); e.stopImmediatePropagation(); el.click(); }
 }, true);

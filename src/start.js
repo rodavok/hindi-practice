@@ -4,6 +4,7 @@ if ("speechSynthesis" in window){ pickVoice(); speechSynthesis.onvoiceschanged =
 soundDefs();
 motiDefs();
 genderWatch();
+if (glossNew) glBackfill();
 home();
 sync.start();
 /* Keep the last question clear of the fixed check bar, whose height varies on a phone. */

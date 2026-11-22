@@ -16,6 +16,8 @@ function mergeFun(out, other){
   // keys in a fixed order, so two devices that earned badges in different orders store the same text
   const ids = [...new Set([...Object.keys(ba), ...Object.keys(bb)])].sort();
   out.badges = Object.fromEntries(ids.map(id => [id, Math.min(ba[id] || Infinity, bb[id] || Infinity)]));
+  const ga = out.gloss || {}, gb = other.gloss || {}; // glossary unlocks (src/gloss.js), the same way
+  out.gloss = Object.fromEntries([...new Set([...Object.keys(ga), ...Object.keys(gb)])].sort().map(id => [id, Math.min(ga[id] || Infinity, gb[id] || Infinity)]));
   return out;
 }
 
@@ -119,8 +121,11 @@ function funResults(pct, n){
   const a = funSnapshot(), earned = run.xp + bonus, g = goalXP(), lv = levelOf(a.total);
   const goalHit = b.today < g && a.today >= g, lvUp = a.level > b.level, stUp = a.streak > b.streak;
   const big = pct >= PASS || goalHit || lvUp;
+  // Moti's face follows the score alone (the confetti also celebrates a goal or a level)
+  const [mood, say] = pct === 100 ? ["wow", "Perfect! Every single one."] : pct >= PASS ? ["right", "Nicely done!"]
+    : pct >= 50 ? ["hello", "Getting there. One more go?"] : ["wrong", "That was a tricky one. Look over the misses with me."];
   const html = `<div class="funres${big ? " fbig" : ""}">
-    <div class="m-res">${motiSVG(big ? "wow" : "hello", {h:big ? 124 : 100})}</div>
+    <div class="mhead m-res">${motiSVG(mood, {h:mood === "wow" ? 124 : 100})}<p class="bubble">${esc(say)}</p></div>
     <div class="earned"><span class="xpn" data-to="${earned}">${fxCalm() ? earned : 0}</span><span>XP earned</span></div>
     <div class="fparts">${parts.filter(p => p[1]).map(([k, v]) => `<span>${esc(k)} <b>+${v}</b></span>`).join("")}${run.bestCombo >= 3 ? `<span>Best combo <b>🔥 ${run.bestCombo}</b></span>` : ""}</div>
     <div class="frow">
@@ -136,6 +141,54 @@ function funResults(pct, n){
     if (el && !fxCalm()){ const to = +el.dataset.to, t0 = performance.now(), D = 900; const step = t => { const k = Math.min(1, (t - t0) / D); el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); }
     if (big){ sfx("done"); confetti(pct === 100 ? 220 : 140); }
   }};
+}
+
+/* ---- the run's progress bar: it moves when an answer is checked (show() then draws the next question at the
+   same width, so it never jumps), with a shine as it grows ---- */
+function barTo(p){
+  const i = root.querySelector(".runbar i"); if (!i) return;
+  i.style.width = p + "%";
+  if (fxCalm()) return;
+  i.classList.remove("grow"); void i.offsetWidth; i.classList.add("grow");
+}
+/* the last answer is in: the bar flashes, sparkles fly from its end, a chime, then the results.
+   The Continue button is spent at once, so a second tap or Enter can't open the results twice. */
+function lessonDone(then){
+  const r = run, go = document.getElementById("go");
+  if (go) go.disabled = true;
+  if (fxCalm()) return then();
+  const bar = root.querySelector(".runbar");
+  foot.hidden = true; root.classList.add("ending");
+  sfx("finish");
+  if (bar){
+    bar.classList.add("done");
+    const b = bar.getBoundingClientRect();
+    confetti(60, {x:b.right - 6, y:b.top + b.height / 2, spread:7, life:1300});
+  }
+  root.insertAdjacentHTML("beforeend", `<div class="endflash" aria-live="polite">${motiSVG("right", {h:96})}<b>Lesson complete!</b></div>`);
+  setTimeout(() => { root.classList.remove("ending"); if (run === r && view === "run") then(); }, 1300);
+}
+
+/* ---- results: this lesson's earlier scores, once there are two or more runs. One series, so no legend;
+   the dashed line is the pass mark; each point says its run, date, level and score on hover or tap. ---- */
+function histHTML(h){
+  if (!h || h.length < 2) return "";
+  const W = 440, H = 170, PL = 34, PR = 16, T = 16, B = 26, n = h.length;
+  const x = i => PL + i * (W - PL - PR) / (n - 1), y = p => T + (100 - p) * (H - T - B) / 100;
+  const pts = h.map(([t, p], i) => [x(i), y(p)]), path = pts.map(([a, b], i) => `${i ? "L" : "M"}${a.toFixed(1)},${b.toFixed(1)}`).join("");
+  const last = h[n - 1][1], prev = h[n - 2][1], best = Math.max(...h.slice(0, -1).map(r => r[1])), d = last - prev;
+  const trend = d > 0 ? `Up ${d} ${d === 1 ? "point" : "points"} on last time` : d < 0 ? `Down ${-d} ${d === -1 ? "point" : "points"} on last time` : "The same as last time";
+  const tip = ([t, p, lv], i) => `Run ${i + 1} · ${new Date(t).toLocaleDateString(undefined, {day:"numeric", month:"short"})} · ${(LEVELS[lv] || L()).name} · ${p}%`;
+  const ticks = [0, 50, 100].map(p => `<line x1="${PL}" x2="${W - PR}" y1="${y(p)}" y2="${y(p)}" class="hgrid"/><text x="${PL - 6}" y="${y(p) + 4}" text-anchor="end" class="hax">${p}</text>`).join("");
+  const xs = n <= 8 ? h.map((_, i) => i) : [0, Math.floor((n - 1) / 2), n - 1];
+  return `<div class="hist"><h3>Your runs of this lesson</h3><p class="note">${esc(trend)}${last > best ? ". A new best!" : `. Best before this: ${best}%.`} The dashed line is the ${PASS}% pass mark.</p>
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Scores of your ${n} runs of this lesson, from ${h[0][1]}% to ${last}% now">
+      ${ticks}<line x1="${PL}" x2="${W - PR}" y1="${y(PASS)}" y2="${y(PASS)}" class="hpass"/><text x="${PL - 6}" y="${y(PASS) + 4}" text-anchor="end" class="hax hpassl">${PASS}</text>
+      <path d="${path}" class="hline" pathLength="1"/>
+      ${pts.map(([a, b], i) => `<g class="hpt${i === n - 1 ? " now" : ""}"><title>${esc(tip(h[i], i))}</title><circle cx="${a}" cy="${b}" r="14" class="hhit"/><circle cx="${a}" cy="${b}" r="${i === n - 1 ? 6 : 4}" class="hdot"/></g>`).join("")}
+      <text x="${pts[n - 1][0] - 10}" y="${pts[n - 1][1] + (last >= prev && last < 92 || last < 12 ? -12 : 22)}" text-anchor="end" class="hlab">${last}%</text>
+      ${xs.map(i => `<text x="${x(i)}" y="${H - 5}" text-anchor="middle" class="hax">${i === n - 1 ? "now" : i + 1}</text>`).join("")}
+    </svg></div>`;
 }
 
 /* ---- home: streak, today's goal, level, the week, and one button to carry on ---- */
@@ -190,19 +243,21 @@ function toast(html){
   fxLayer().appendChild(t);
   setTimeout(() => t.classList.add("out"), 3200); setTimeout(() => t.remove(), 3700);
 }
-function confetti(n){
+function confetti(n, o){
   if (fxCalm()) return;
+  o = o || {};
   const cv = document.createElement("canvas"); cv.className = "confetti";
   const dpr = window.devicePixelRatio || 1, W = innerWidth, H = innerHeight;
   cv.width = W * dpr; cv.height = H * dpr; document.body.appendChild(cv);
   const x = cv.getContext("2d"); x.scale(dpr, dpr);
   const cols = ["#ff9a3c", "#ff3d7f", "#a24bf0", "#5a35b5", "#ffd23f", "#2ec4b6"];
-  const ps = [...Array(n)].map(() => ({x:W / 2 + (Math.random() - .5) * W * .3, y:H * .35, vx:(Math.random() - .5) * 13, vy:-Math.random() * 13 - 4, r:Math.random() * Math.PI, vr:(Math.random() - .5) * .4, w:6 + Math.random() * 6, h:4 + Math.random() * 6, c:cols[Math.floor(Math.random() * cols.length)]}));
+  const sp = o.spread || 13, life = o.life || 2600;
+  const ps = [...Array(n)].map(() => ({x:o.x != null ? o.x : W / 2 + (Math.random() - .5) * W * .3, y:o.y != null ? o.y : H * .35, vx:(Math.random() - .5) * sp, vy:-Math.random() * sp - 4, r:Math.random() * Math.PI, vr:(Math.random() - .5) * .4, w:6 + Math.random() * 6, h:4 + Math.random() * 6, c:cols[Math.floor(Math.random() * cols.length)]}));
   const t0 = performance.now();
   const step = t => {
     const age = t - t0; x.clearRect(0, 0, W, H);
-    ps.forEach(p => { p.vy += .32; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr; x.save(); x.globalAlpha = Math.max(0, 1 - age / 2600); x.translate(p.x, p.y); x.rotate(p.r); x.fillStyle = p.c; x.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); x.restore(); });
-    if (age < 2600) requestAnimationFrame(step); else cv.remove();
+    ps.forEach(p => { p.vy += .32; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr; x.save(); x.globalAlpha = Math.max(0, 1 - age / life); x.translate(p.x, p.y); x.rotate(p.r); x.fillStyle = p.c; x.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); x.restore(); });
+    if (age < life) requestAnimationFrame(step); else cv.remove();
   };
   requestAnimationFrame(step);
 }
@@ -216,10 +271,11 @@ function sfx(kind){
     const t = actx.currentTime + 0.02;
     const N = {right:[[659.3, 0, .09], [987.8, .07, .16]], wrong:[[233.1, 0, .12], [196, .1, .16]],
       combo:[[784, 0, .07], [1046.5, .06, .07], [1318.5, .12, .16]], badge:[[880, 0, .08], [1174.7, .08, .08], [1760, .16, .22]],
-      done:[[523.3, 0, .13], [659.3, .12, .13], [784, .24, .13], [1046.5, .36, .4]]}[kind];
+      done:[[523.3, 0, .13], [659.3, .12, .13], [784, .24, .13], [1046.5, .36, .4]],
+      finish:[[1046.5, 0, .05], [1318.5, .04, .05], [1568, .08, .05], [2093, .12, .05], [2637, .16, .18]]}[kind];
     N.forEach(([f, at, dur]) => {
       const o = actx.createOscillator(), g = actx.createGain();
-      o.type = kind === "wrong" ? "triangle" : "sine"; o.frequency.value = f;
+      o.type = kind === "wrong" || kind === "finish" ? "triangle" : "sine"; o.frequency.value = f;
       g.gain.setValueAtTime(0.0001, t + at); g.gain.linearRampToValueAtTime(kind === "wrong" ? .1 : .16, t + at + .012); g.gain.exponentialRampToValueAtTime(.0001, t + at + dur);
       o.connect(g); g.connect(actx.destination); o.start(t + at); o.stop(t + at + dur + .03);
     });
