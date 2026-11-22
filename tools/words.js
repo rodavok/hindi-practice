@@ -289,10 +289,9 @@ function build(){
   const GL = require("../content/authoring/glossary").terms, glOut = {};
   {
     const m = glMatcher(GL.map(t => [t.id, t.match])), firstU = {};
-    units.slice().sort((a, b) => a.n - b.n).forEach(u => u.lessons.forEach(l => l.items.forEach(it => {
-      const text = [it.q, it.why, ...(it.wrong || []).map(w => w[1])].filter(Boolean).join(" ");
-      m.find(text).forEach(id => { if (firstU[id] == null) firstU[id] = u.n; });
-    })));
+    // what the app shows: the items' questions and explanations, and the vocabulary glosses (“X means …”)
+    units.slice().sort((a, b) => a.n - b.n).forEach(u => [...u.vocab.map(v => v.en), ...u.lessons.flatMap(l => l.items.flatMap(it => [it.q, it.why, ...(it.wrong || []).map(w => w[1])]))]
+      .filter(Boolean).forEach(text => m.find(text).forEach(id => { if (firstU[id] == null) firstU[id] = u.n; })));
     const ids = new Set();
     for (const t of GL){
       const where = `glossary.js ${t.id}`, u0 = firstU[t.id];

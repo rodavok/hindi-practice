@@ -17,6 +17,7 @@ function glM(){ return GLM || (GLM = glMatcher(Object.entries(GL).map(([id, t]) 
 const glTerms = () => Object.keys(GL);
 const glRules = () => Object.keys((WX && WX.rules) || {});
 const glHas = k => !!app.gloss[k];
+const glOpenTerm = id => GL[id] && GL[id].u <= wpMax(); // a term is only linked, met or opened once its unit is open
 const glName = k => k[0] === "t" ? GL[k.slice(2)].t : WX.rules[k.slice(2)].t;
 
 /* escaped English text with the first mention of each term made a link; links go in stash, as richText does with endings */
@@ -25,7 +26,7 @@ function glLinkText(s, stash){
   const m = glM(), done = new Set();
   return s.replace(m.all, x => {
     const id = m.which(x);
-    if (!id || id === GL_SELF || done.has(id)) return x;
+    if (!id || id === GL_SELF || done.has(id) || !glOpenTerm(id)) return x;
     done.add(id);
     return `\u0001${stash.push(`<span class="gterm" data-gl="${id}" role="button" tabindex="0">${x}</span>`) - 1}\u0002`;
   });
@@ -44,7 +45,7 @@ function glUnlock(keys, quiet){
 /* what an answered question met: terms in the explanation shown, and rules whose words it uses */
 function glMeet(it, why, quiet){
   if (!WX || !it || it.t === "match") return [];
-  const keys = glM().find((why || []).join(" ")).map(id => "t:" + id);
+  const keys = glM().find((why || []).join(" ")).filter(glOpenTerm).map(id => "t:" + id);
   wpIndex();
   const n = it._u.n, forms = [it.word, it.hi, isHi(it.a || "") ? it.a : "", ...(it.say ? words(it.say) : []), ...(it.t === "tiles" ? it.ans : [])];
   [...new Set(forms.filter(Boolean).flatMap(f => isHi(f) ? f.split(/\s+/).map(wpClean) : []))].forEach(f => {
@@ -67,7 +68,7 @@ function glBackfill(){
 
 /* ---- pages in the sheet ---- */
 function glOpen(id){
-  if (id !== "*"){ if (!GL[id]) return; glUnlock(["t:" + id], true); save(); }
+  if (id !== "*"){ if (!glOpenTerm(id)) return; glUnlock(["t:" + id], true); save(); }
   wpPush("¶" + id);
 }
 const glLabel = key => key === "¶*" ? "Glossary" : esc((GL[key.slice(1)] || {}).t || "Back");

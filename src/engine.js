@@ -137,6 +137,7 @@ const sync = (() => {
     set("syncing");
     pulling = Promise.all(allKeys().map(pullOne)).then(ch => {
       set("synced");
+      if (ch.some(Boolean)) glBackfill(); // progress pulled from another device may hold questions this one hasn't met
       if (ch.some(Boolean) && (view === "home" || view === "unit")) rerender();
     }, () => set("error")).finally(() => { pulling = null; });
     return pulling;
@@ -182,6 +183,7 @@ function restoreBackup(text){
     const v = getKey(k); v._t = now; seen[k] = body(v); store(k, v); sync.dirty(k); n++;
   });
   if (!n) throw new Error("That backup holds no progress for these units.");
+  glBackfill();
   return b.saved ? new Date(b.saved) : null;
 }
 function backupHTML(){
@@ -589,7 +591,7 @@ function begin(lesson, items, u){
   run = {lesson, items, i:0, right:0, wrong:[], u:u || null, combo:0, bestCombo:0, xp:0, newBadges:[], before:funSnapshot()};
   view = "run"; show();
 }
-const leave = () => run && run.u ? unitView(run.u) : home();
+const leave = () => { root.classList.remove("ending"); return run && run.u ? unitView(run.u) : home(); };
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false;
