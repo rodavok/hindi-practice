@@ -6,6 +6,7 @@
 //   android/res/drawable/ic_launcher_background.xml   the gradient and highlight (adaptive-icon background)
 //   android/res/drawable/ic_launcher_foreground.xml   the glyph with its shadow and sparkles
 //   android/res/drawable/ic_launcher_monochrome.xml   the glyph alone, for themed (monochrome) icons
+//   android/res/drawable/ic_notify.xml   the glyph alone at 24dp, filling the square: the status-bar icon for reminders
 // The PNGs are committed so tools/build.js doesn't need a browser.
 // Usage: node tools/icons.js [--android-only]   (needs `npm install` for harfbuzzjs, and chromium on the PATH for the PNGs)
 const fs = require("fs"), path = require("path"), os = require("os"), {execFileSync} = require("child_process");
@@ -86,9 +87,16 @@ async function main(){
   const vStar = (cx, cy, r, a) => `  <path android:fillColor="#FFFFFF" android:fillAlpha="${a}" android:pathData="${star(cx, cy, r)}"/>\n`;
   const fg = vector(vGlyph(SHADOW, 0.35, 1.6) + vGlyph("#FFFFFF", 1, 0) + vStar(72, 36, 6, 1) + vStar(36, 74, 3.4, 0.9), "हि from Noto Sans Devanagari, with a shadow and sparkles.");
   const mono = vector(vGlyph("#FFFFFF", 1, 0), "हि alone, for themed icons.");
+  // status-bar icon: Android draws it as a silhouette from the alpha alone, so only the glyph, as large as it fits
+  const N = 24, nk = Math.min(0.8 * N / (x1 - x0), 0.8 * N / (y1 - y0));
+  const ntx = (N - nk * (x1 - x0)) / 2 - nk * x0, nty = (N + nk * (y1 - y0)) / 2 + nk * y0;
+  const notify = `<?xml version="1.0" encoding="utf-8"?>\n<!-- Written by tools/icons.js: हि alone, the status-bar icon for reminders. -->\n` +
+    `<vector ${NS} android:width="24dp" android:height="24dp" android:viewportWidth="${N}" android:viewportHeight="${N}">\n` +
+    `  <group android:translateX="${ntx.toFixed(3)}" android:translateY="${nty.toFixed(3)}" android:scaleX="${nk.toFixed(6)}" android:scaleY="${(-nk).toFixed(6)}">\n` +
+    glyphs.map(g => `    <group android:translateX="${g.dx}" android:translateY="${g.dy}">\n      <path android:fillColor="#FFFFFF" android:strokeColor="#FFFFFF" android:strokeWidth="${STROKE}" android:strokeLineJoin="round"\n        android:pathData="${g.d}"/>\n    </group>`).join("\n") + `\n  </group>\n</vector>\n`;
   const vdir = path.join(ROOT, "android/res/drawable");
   fs.mkdirSync(vdir, {recursive: true});
-  for (const [f, s] of [["ic_launcher_background.xml", bg], ["ic_launcher_foreground.xml", fg], ["ic_launcher_monochrome.xml", mono]]){
+  for (const [f, s] of [["ic_launcher_background.xml", bg], ["ic_launcher_foreground.xml", fg], ["ic_launcher_monochrome.xml", mono], ["ic_notify.xml", notify]]){
     fs.writeFileSync(path.join(vdir, f), s); console.log("android/res/drawable/" + f);
   }
   if (process.argv.includes("--android-only")) return;

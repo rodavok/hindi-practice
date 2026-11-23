@@ -4,6 +4,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.hindipractice">
   <!-- Only for the Google Fonts the page links to; everything else is inside the APK. -->
   <uses-permission android:name="android.permission.INTERNET"/>
+  <!-- Practice reminders (Reminders.java): showing them (asked for when they are turned on), and booking the
+       next one again after the phone restarts. -->
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
   <!-- Android 11+ hides other apps unless asked: this lets the app find the phone's text-to-speech engine. -->
   <queries>
     <intent><action android:name="android.intent.action.TTS_SERVICE"/></intent>
@@ -17,5 +21,14 @@
         <category android:name="android.intent.category.LAUNCHER"/>
       </intent-filter>
     </activity>
+    <!-- Not exported: only the app's own alarm and the system's broadcasts reach it. -->
+    <receiver android:name=".Reminders" android:exported="false">
+      <intent-filter>
+        <action android:name="android.intent.action.BOOT_COMPLETED"/>
+        <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+        <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+        <action android:name="android.intent.action.TIME_SET"/>
+      </intent-filter>
+    </receiver>
   </application>
 </manifest>

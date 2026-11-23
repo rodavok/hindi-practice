@@ -40,11 +40,12 @@ const unsigned = path.join(OUT, "unsigned.apk");
 run(path.join(BT, "aapt2"), ["link", "-I", JAR, "--manifest", path.join(AND, "AndroidManifest.xml"),
   "--min-sdk-version", String(MIN_SDK), "--target-sdk-version", String(TARGET_SDK),
   "--version-code", String(code), "--version-name", name, "-A", path.join(OUT, "assets"),
-  "-o", unsigned, path.join(OUT, "res.zip")]);
+  "--java", path.join(OUT, "gen"), "-o", unsigned, path.join(OUT, "res.zip")]); // gen/: R.java, for R.drawable.ic_notify
 
 // 3. Code: Java → class files → classes.dex, added to the APK.
 const javaFiles = [];
-(function walk(d){ for (const f of fs.readdirSync(d)){ const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else if (f.endsWith(".java")) javaFiles.push(p); } })(path.join(AND, "src"));
+for (const top of [path.join(AND, "src"), path.join(OUT, "gen")])
+  (function walk(d){ for (const f of fs.readdirSync(d)){ const p = path.join(d, f); if (fs.statSync(p).isDirectory()) walk(p); else if (f.endsWith(".java")) javaFiles.push(p); } })(top);
 fs.mkdirSync(path.join(OUT, "classes"));
 run(bin("javac"), ["--release", "11", "-Xlint:-options", "-classpath", JAR, "-d", path.join(OUT, "classes"), ...javaFiles]);
 const classFiles = [];

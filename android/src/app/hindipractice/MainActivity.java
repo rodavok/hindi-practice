@@ -4,7 +4,10 @@ import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
+import android.provider.Settings;
+import android.util.Base64;
 import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.webkit.JavascriptInterface;
@@ -14,6 +17,8 @@ import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import java.io.File;
+import java.io.FileOutputStream;
 import java.io.OutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.Locale;
@@ -24,10 +29,11 @@ import org.json.JSONObject;
  * reached from the page through window.HindiAndroid (see android/shim.js):
  *   - speech, through Android's text-to-speech in Hindi;
  *   - saving and loading a backup file, through the system file picker;
- *   - the back button, which steps back inside the app before leaving it.
+ *   - the back button, which steps back inside the app before leaving it;
+ *   - practice reminders: the page reports its progress and draws Moti, Reminders.java does the rest.
  */
 public class MainActivity extends Activity {
-  private static final int PICK_FILE = 1, SAVE_FILE = 2;
+  private static final int PICK_FILE = 1, SAVE_FILE = 2, ASK_NOTIFY = 3;
   private WebView web;
   private TextToSpeech tts;
   private volatile boolean ttsReady = false;
@@ -75,6 +81,7 @@ public class MainActivity extends Activity {
       @Override public void onError(String id) { event("error", id); }
       @Override public void onStop(String id, boolean interrupted) { event("stop", id); }
     });
+    Reminders.schedule(this);              // in case the alarm was lost (force stop, an update)
     if (saved != null) web.restoreState(saved);
     else web.loadUrl("file:///android_asset/index.html");
   }
@@ -99,6 +106,41 @@ public class MainActivity extends Activity {
           .setType("application/json").putExtra(Intent.EXTRA_TITLE, name);
         try { startActivityForResult(i, SAVE_FILE); }
         catch (ActivityNotFoundException e) { pendingSave = null; js("window.hpSaved && hpSaved(false)"); }
+      });
+    }
+    /** Reminder settings for the page: {"on", "hour", "minute", "allowed"}. */
+    @JavascriptInterface public String reminders() {
+      android.content.SharedPreferences p = Reminders.prefs(MainActivity.this);
+      try {
+        return new JSONObject().put("on", p.getBoolean("on", false)).put("hour", p.getInt("hour", 19))
+          .put("minute", p.getInt("minute", 0)).put("allowed", Reminders.allowed(MainActivity.this)).toString();
+      } catch (Exception e) { return "{}"; }
+    }
+    @JavascriptInterface public void setReminders(boolean on, int hour, int minute) {
+      if (hour < 0 || hour > 23 || minute < 0 || minute > 59) return;
+      Reminders.prefs(MainActivity.this).edit().putBoolean("on", on).putInt("hour", hour).putInt("minute", minute).apply();
+      Reminders.schedule(MainActivity.this);
+      if (on && Build.VERSION.SDK_INT >= 33 && checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED)
+        runOnUiThread(() -> requestPermissions(new String[]{"android.permission.POST_NOTIFICATIONS"}, ASK_NOTIFY));
+    }
+    /** The page's forecast after each save (see android/shim.js): {"goal": n, "days": [[date, xp, streak, endsTonight, away], …]}. */
+    @JavascriptInterface public void setProgress(String json) {
+      if (json.length() > 20000) return;
+      try { new JSONObject(json); } catch (Exception e) { return; }
+      Reminders.prefs(MainActivity.this).edit().putString("forecast", json).apply();
+    }
+    /** One of Moti's pictures as a base64 PNG, drawn by the page, kept in files/moti/ for notifications. */
+    @JavascriptInterface public void saveArt(String name, String png) {
+      if (!name.matches("[a-z]+-[a-z]+") || png.length() > 4_000_000) return;
+      File dir = new File(getFilesDir(), "moti");
+      dir.mkdirs();
+      try (FileOutputStream o = new FileOutputStream(new File(dir, name + ".png"))) { o.write(Base64.decode(png, Base64.DEFAULT)); }
+      catch (Exception e) { }
+    }
+    @JavascriptInterface public void openNotificationSettings() {
+      runOnUiThread(() -> {
+        try { startActivity(new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, getPackageName())); }
+        catch (ActivityNotFoundException e) { }
       });
     }
     @JavascriptInterface public void openSpeechSettings() {
@@ -129,6 +171,10 @@ public class MainActivity extends Activity {
     } else super.onActivityResult(req, res, data);
   }
 
+  @Override public void onRequestPermissionsResult(int req, String[] perms, int[] res) {
+    if (req == ASK_NOTIFY) js("window.hpNotifyPerm && hpNotifyPerm(" + Reminders.allowed(this) + ")");
+  }
+
   /** Back steps back inside the app (word page, lesson, unit) and only leaves it from the home screen. */
   @SuppressWarnings("deprecation")
   @Override public void onBackPressed() {
@@ -136,6 +182,11 @@ public class MainActivity extends Activity {
   }
 
   @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
+  @Override protected void onResume() {
+    super.onResume();
+    Reminders.cancelShown(this);           // the app is open: the reminder has done its job
+    if (web != null) js("window.hpNotifyPerm && hpNotifyPerm(" + Reminders.allowed(this) + ")"); // back from the settings screen
+  }
   @Override protected void onPause() { super.onPause(); if (tts != null) tts.stop(); }
   @Override protected void onDestroy() { if (tts != null) tts.shutdown(); web.destroy(); super.onDestroy(); }
 }
