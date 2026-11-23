@@ -138,7 +138,7 @@
       `<div class="seg" role="group" aria-label="Reminders"><button data-rem="0" aria-pressed="${!r.on}">Off</button><button data-rem="1" aria-pressed="${!!r.on}">On</button></div>` +
       `<input type="time" id="remtime" aria-label="Reminder time" value="${pad(r.hour == null ? 19 : r.hour)}:${pad(r.minute || 0)}"${r.on ? "" : " disabled"}></div>` +
       (r.on && !r.allowed ? `<p class="note remnote">Notifications are turned off for this app. <button class="chip" id="remset">Allow them</button></p>`
-        : r.on ? `<p class="note remnote">A nudge at this time if today's goal isn't met${(r.hour * 60 + r.minute) <= 21 * 60 ? ", and a warning at 10 pm if your streak would end" : ""}.</p>` : "") + `</div>`;
+        : r.on ? `<p class="note remnote">A nudge at this time if today's goal isn't met${(r.hour * 60 + r.minute) <= 21 * 60 ? ", and a warning at 10 pm if your streak would end" : ""}. <button class="chip" id="remtest">Send a test</button></p>` : "") + `</div>`;
     if (old) old.remove();
     goal.insertAdjacentHTML("afterend", html);
     const w = document.querySelector(".hero .remwrap"), t = w.querySelector("#remtime");
@@ -147,6 +147,8 @@
     t.onchange = () => { if (t.value) set(true); };
     const rs = w.querySelector("#remset");
     if (rs) rs.onclick = () => A.openNotificationSettings();
+    const rt = w.querySelector("#remtest");
+    if (rt) rt.onclick = () => A.testReminder();
   };
   window.hpNotifyPerm = () => remRow();
   new MutationObserver(remRow).observe(document.getElementById("app"), {childList: true, subtree: true});

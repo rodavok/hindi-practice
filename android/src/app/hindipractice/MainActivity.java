@@ -137,6 +137,12 @@ public class MainActivity extends Activity {
       try (FileOutputStream o = new FileOutputStream(new File(dir, name + ".png"))) { o.write(Base64.decode(png, Base64.DEFAULT)); }
       catch (Exception e) { }
     }
+    /** A sample reminder now, to see that notifications and Moti's picture work. */
+    @JavascriptInterface public void testReminder() {
+      android.content.SharedPreferences p = Reminders.prefs(MainActivity.this);
+      Reminders.post(MainActivity.this, "Reminders are on",
+        String.format(Locale.ROOT, "Moti will nudge you at %d:%02d on days the goal isn't met.", p.getInt("hour", 19), p.getInt("minute", 0)), "hello");
+    }
     @JavascriptInterface public void openNotificationSettings() {
       runOnUiThread(() -> {
         try { startActivity(new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, getPackageName())); }
