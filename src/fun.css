@@ -5,8 +5,14 @@
 .fstat b{font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums}
 .fstat small,.ring small{font-size:13px;color:var(--muted)}
 .fstat b.lv{font-size:18px}
-.flame{font-size:30px;line-height:1;filter:grayscale(1);opacity:.45}
-.flame.lit{filter:none;opacity:1}
+.flame{line-height:0}
+.diya{display:block}
+.diya:not(.lit){opacity:.5;filter:saturate(.35)}
+.diya .dy-glow{fill:#ffb627;opacity:.28}
+.gheerow{display:inline-flex;gap:1px;color:var(--line);margin-top:2px}
+.ghee{display:block}
+.day i .diya,.day i .ghee{display:block}
+.day.kept i{background:var(--paper);border-style:dashed;border-color:#d39a1c}
 .lvbar{width:100%;max-width:130px;height:8px;border-radius:4px}
 .lvbar i,.runhead .bar i{background:var(--grad)}
 .ring{position:relative}

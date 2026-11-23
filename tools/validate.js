@@ -29,6 +29,19 @@ for (const u of units) Object.assign(allTr, u.distractors || {});
     if (miss.length){ errors++; console.log(`ERROR glyphs.json: ${miss.length} ledger form(s) have no sound-colour data (run node tools/glyphs.js): ${miss.slice(0, 8).join(" ")}${miss.length > 8 ? " …" : ""}`); }
   }
 }
+// Moti's greetings (content/authoring/greetings.js): every word taught by the line's unit, with a romanisation and an English gloss.
+{
+  const G = require("../content/authoring/greetings.js"), byUnit = {};
+  for (const k of Object.keys(ledger)) byUnit[k] = new Set(Object.keys(ledger).filter(j => +j <= +k).flatMap(j => Object.keys(ledger[j].forms)));
+  G.forEach((g, i) => {
+    const at = `greetings.js line ${i + 1} (${g.hi})`, taught = byUnit[String(g.u)];
+    if (!taught){ errors++; console.log(`ERROR ${at}: no unit ${g.u}`); return; }
+    if (!g.en){ errors++; console.log(`ERROR ${at}: no English`); }
+    if (g.if && g.if !== "yesterday"){ errors++; console.log(`ERROR ${at}: unknown condition “${g.if}”`); }
+    hiTokens(g.hi).forEach(t => { if (!taught.has(t)){ errors++; console.log(`ERROR ${at}: “${t}” is not in the ledger for unit ${g.u} or earlier`); } else if (!allTr[t]){ errors++; console.log(`ERROR ${at}: no romanisation for “${t}”`); } });
+  });
+}
+
 // Word pages index (content/words.json, from tools/words.js) must be current, and its hand-made tables must check out.
 {
   const fs = require("fs");

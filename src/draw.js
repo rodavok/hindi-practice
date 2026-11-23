@@ -188,7 +188,7 @@ function drFinish(r){
 function speakDraw(text, els){
   if (!SND || !STROKES || !hasAudio()) return speak(text);
   if (drRun) drFinish(drRun);
-  const key = drClean(text), src = AUDIO[text.replace(/___/g, "").replace(/[।]/g, "").trim()] ? "clip" : voice ? "browser" : cloudTTS ? "cloud" : "";
+  const key = drClean(text), src = speakSource(text);
   if (src === "cloud" && !drHooked && cloudTTS.onPosition){
     drHooked = true;
     // start only from an early position, so a late report from a reading that was just replaced can't jump ahead

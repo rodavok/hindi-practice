@@ -3,6 +3,7 @@
 if ("speechSynthesis" in window){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 soundDefs();
 motiDefs();
+applyLook();
 genderWatch();
 if (glossNew) glBackfill();
 home();

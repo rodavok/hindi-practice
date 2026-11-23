@@ -42,8 +42,9 @@ const load = k => { try { return JSON.parse(localStorage.getItem(k)) || null; } 
 const store = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const body = v => { const {_t, ...b} = v; return JSON.stringify(b); };
 const seen = {}; // key -> body last stored, so save() writes only what changed
-/* app-wide settings and the game layer (src/fun.js): XP earned per day, badges with the time they were earned, daily goal, sound effects */
-const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true}, v || {}); if (!LEVELS[a.level]) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; return a; };
+/* app-wide settings and the game layer (src/fun.js): XP earned per day, badges with the time they were earned, daily goal,
+   sound effects; and the pearl shop (src/rewards.js): owned {item id: [time, pearls paid]} and look, the choices in use */
+const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level]) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", moti:"blue", accent:"violet", voice:""}, a.look); return a; };
 let app = appDefaults(load(APPKEY));
 const glossNew = !(load(APPKEY) || {}).gloss; // saved progress from before the glossary: src/start.js backfills it
 if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (u1.translit != null) app.translit = u1.translit; if (u1.level != null) app.level = u1.level; } }
@@ -229,6 +230,14 @@ function pickVoice(){
 }
 const audioSource = () => Object.keys(AUDIO).length ? "recorded clips" : voice ? "browser voice" : cloudTTS ? "built-in voice" : "";
 const hasAudio = () => !!audioSource();
+/* the source speak() will use for this text: a clip, a browser voice (the one picked in the shop, else the first
+   Hindi one) or the hosted voice. src/draw.js times the pen by it. */
+function speakSource(text){
+  if (AUDIO[text.replace(/___/g, "").replace(/[।]/g, "").trim()]) return "clip";
+  const ch = chosenVoice();
+  if (ch && ch.cloud) return "cloud";
+  return (ch && ch.web) || voice ? "browser" : cloudTTS ? "cloud" : "";
+}
 /* hooks (optional, used by speakDraw in src/draw.js): start() when the sound begins, end(ms heard), fail() */
 function speak(text, hooks){
   text = text.replace(/___/g, "").replace(/[।]/g, "").trim();
@@ -240,16 +249,17 @@ function speak(text, hooks){
       a.onplaying = () => call("start"); a.onended = () => call("end", a.duration * 1000); a.onerror = () => call("fail");
       a.play().catch(() => call("fail")); return;
     }
-    if (voice){
+    const ch = chosenVoice(), wv = ch ? ch.web : voice; // a voice picked in the shop (src/rewards.js), else the usual order
+    if (wv && !(ch && ch.cloud)){
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
-      u.voice = voice; u.lang = voice.lang; u.rate = 0.85;
+      u.voice = wv; u.lang = wv.lang; u.rate = 0.85;
       let t0 = 0;
       u.onstart = () => { t0 = performance.now(); call("start"); };
       u.onend = () => call("end", t0 ? performance.now() - t0 : 0);
       u.onerror = () => call("fail");
       speechSynthesis.speak(u);
-    } else if (cloudTTS) cloudTTS.speak(text, {language:"hi", rate:0.85}).then(r => call("end", r && r.playedMs), () => call("fail"));
+    } else if (cloudTTS) cloudTTS.speak(text, Object.assign({language:"hi", rate:0.85}, ch && ch.cloud ? {voice:ch.cloud} : {})).then(r => call("end", r && r.playedMs), () => call("fail"));
     else call("fail");
   } catch (e) { call("fail"); }
 }
@@ -525,7 +535,7 @@ function wireTools(){
 }
 
 function home(){
-  view = "home"; run = null; cur = null; foot.hidden = true;
+  view = "home"; run = null; cur = null; foot.hidden = true; applyLook();
   document.body.classList.toggle("notr", !app.translit);
   const rp = reviewPool(), nrev = rp.missed.length + rp.due.length, reviewedToday = app.reviewDay === today();
   root.innerHTML = `
@@ -533,13 +543,17 @@ function home(){
     <h1>Hindi practice<span class="hi" lang="hi">हिन्दी</span></h1>
     ${toolsHTML()}
   ${heroHTML()}
-  ${rp.done.length ? `<h2>Daily review</h2><div class="lessons"><button class="lesson test" data-review="1"><span class="n">↻</span><span><b>Review</b><small>${nrev ? `${nrev} ${nrev === 1 ? "item is" : "items are"} due from completed units` : "Nothing due. A short mixed set from completed units"}${reviewedToday ? " · done today" : ""}</small></span><span class="score${reviewedToday ? " ok" : ""}">${reviewedToday ? `${app.reviewBest}%` : nrev ? `${nrev} due` : "Extra"}</span></button></div>` : ""}
+  ${wotdHTML()}
+  ${rp.done.length ? `<h2>Daily review</h2><div class="lessons"><button class="lesson test" data-review="1"><span class="n">↻</span><span><b>Review</b><small>${nrev ? `${nrev} ${nrev === 1 ? "item is" : "items are"} due from completed units` : "Nothing due. A short mixed set from completed units"}${reviewedToday ? " · done today" : ""}</small></span><span class="score${reviewedToday ? " ok" : ""}">${reviewedToday ? `${app.reviewBest}%` : nrev ? `${nrev} due` : "Extra"}</span></button>${modesHTML(rp.done)}</div>` : ""}
   <h2>Units</h2>
   <div class="lessons">
     ${UNITS.map(u => { const s = ust(u), open = unlocked(u), tb = s.best.test;
       const doneL = u._lessons.filter(l => !l.test && (s.best[l.id] || 0) >= PASS).length, totL = u._lessons.filter(l => !l.test).length;
       return `<button class="lesson" data-u="${u.id}" ${open ? "" : "disabled"}><span class="n">${u.n}</span><span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; }).join("")}
   </div>
+  ${sofarHTML()}
+  ${perksHTML()}
+  ${shopHTML()}
   ${badgesHTML()}
   ${glossHomeHTML()}
   <label class="note" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="unlock" ${app.unlockAll ? "checked" : ""}> Unlock every unit (normally a unit opens when the previous unit's test is passed)</label>
@@ -553,6 +567,7 @@ function home(){
   const rv = root.querySelector("[data-review]");
   if (rv) rv.onclick = startReview;
   wireHero();
+  wireRewards();
 }
 function startReview(){ const items = reviewItems(); if (items.length) begin({id:"review", title:"Daily review"}, items); }
 
@@ -701,13 +716,14 @@ function next(){
 function results(){
   view = "results"; foot.hidden = true;
   const n = run.items.length, pct = Math.round(100 * run.right / n), l = run.lesson, u = run.u;
+  const newPearls = u && u._lessons.includes(l) ? pearlsFor(l, ust(u).best[l.id], pct) : 0; // the lesson's first 100% (src/rewards.js)
   if (l.id === "review"){ app.reviewDay = today(); app.reviewBest = Math.max(app.reviewDay === today() && app.reviewBest != null ? app.reviewBest : 0, pct); }
   else if (u && l.id !== "mistakes" && l.id !== "retry"){
     const s = ust(u), h = s.hist[l.id] = s.hist[l.id] || [];
     s.best[l.id] = Math.max(s.best[l.id] || 0, pct);
     h.push([Date.now(), pct, app.level]); if (h.length > HIST_N) h.splice(0, h.length - HIST_N);
   }
-  const fun = funResults(pct, n);
+  const fun = funResults(pct, n, newPearls);
   save();
   const nextU = u && l.test && pct >= PASS ? UNITS[UNITS.indexOf(u) + 1] : null;
   const verdict = l.test ? (pct >= PASS ? `Passed.${nextU ? ` Unit ${nextU.n} is open.` : ""}` : "Not yet. Work through the missed items below, then try again.") : pct === 100 ? "Clean run." : pct >= PASS ? "Solid. A few to review." : "Worth another pass.";
