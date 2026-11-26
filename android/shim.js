@@ -115,7 +115,7 @@
     x.fillStyle = g; x.fillRect(0, 0, W, H);
   };
   window.hpMotiArt = async () => {
-    for (const mood of ["hello", "right", "wrong", "rest"]){
+    for (const mood of ["judge"]){
       A.saveArt("icon-" + mood, await drawArt(mood, 256, 256, 200, softBg));
       A.saveArt("big-" + mood, await drawArt(mood, 1024, 512, 440, softBg));
     }

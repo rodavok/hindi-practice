@@ -1,7 +1,7 @@
 /* ---- Moti (मोती), the peachick mascot. One hidden sprite of shared shapes (motiDefs, added once to
    <body> because every render replaces #app and the answer panel), and motiSVG(mood) for each picture.
    Moods: hello, right, wrong ("Not quite"), wow (goal, level up, a passed run), rest (home before today's
-   first answer). Speaking is not a mood: while speak() is playing, body.moti-talk opens the beak and shows
+   first answer), judge (the APK's practice reminders: lids down, one brow up, wings folded). Speaking is not a mood: while speak() is playing, body.moti-talk opens the beak and shows
    sound waves on whatever pose is up. Moti only reacts to answers; it never times or hides anything.
    The plumage colours are CSS custom properties (--m-body, --m-fan…), which reach into the shared shapes
    through <use>, so the colour picked in the shop (src/rewards.js) and each swatch there can differ. ---- */
@@ -43,7 +43,7 @@ function motiDefs(){
 const MOTI_X = {open:[-124, 248], wide:[-134, 268], tail:[-62, 214]};
 function motiSVG(mood, o){
   o = o || {};
-  const pose = mood === "wow" ? "wide" : mood === "wrong" || mood === "rest" ? "tail" : "open";
+  const pose = mood === "wow" ? "wide" : mood === "wrong" || mood === "rest" || mood === "judge" ? "tail" : "open";
   const [x, w] = MOTI_X[pose], [y, hh] = !o.crop ? [-110, 202] : pose === "tail" ? [-70, 162] : [-106, 160];
   const h = o.h || 80, u = (id, a) => `<use href="#moti-${id}"${a || ""}/>`;
   const eyes = (a = "") => u("eye", a) + u("eye", ` x="36"${a}`);
@@ -61,6 +61,17 @@ function motiSVG(mood, o){
     + brows("M-29,-6Q-19,-13 -9,-8M29,-6Q19,-13 9,-8") + u("oh") + u("garland") + sp("116 -70") + sp("-116 -80", 0.8) + sp("-92 -98", 0.5) + waves;
   else if (mood === "rest") g = u("tail") + u("body") + `<path d="M-27,12Q-18,19 -9,12M9,12Q18,19 27,12" stroke="#1b1233" stroke-width="4" stroke-linecap="round" fill="none"/>` + u("shut")
     + `<text class="m-z" x="44" y="-30">z</text><text class="m-z m-z2" x="58" y="-50">z</text>`;
+  else if (mood === "judge"){
+    /* side-eye under heavy lids, one brow up and one flat, beak shut, wings folded like crossed arms */
+    const lid = cx => `<path d="M${cx - 16},10A16,14 0 0 1 ${cx + 16},10Z" style="fill:var(--m-body,#2f5fd0)"/>`;
+    g = u("tail") + `<g transform="rotate(4 0 70)">${u("body")}`
+      + `<circle cx="-27" cy="17" r="7" fill="#1b1233"/><circle cx="11" cy="17" r="7" fill="#1b1233"/>`
+      + lid(-19) + lid(19) + arcs("M-35,10L-3,10M3,10L35,10")
+      + brows("M-33,-11Q-22,-23 -8,-14M8,-4Q20,-7 33,-5") + u("shut")
+      + `<path d="M-52,24C-38,40 -6,48 22,43C28,42 30,51 23,53C-6,59 -40,52 -54,38Z" style="fill:var(--m-wing,#2853c0)"/>`
+      + `<path d="M52,30C38,46 6,54 -22,49C-28,48 -30,57 -23,59C6,65 40,58 54,44Z" style="fill:var(--m-wing,#2853c0)"/></g>`
+      + `<circle class="m-qb" cx="80" cy="-42" r="20"/><text class="m-q" x="80" y="-36" text-anchor="middle">…</text>`;
+  }
   else g = u("fan") + u("body") + eyes() + beak + waves;
   return `<svg class="moti m-${mood}${o.cls ? " " + o.cls : ""}" viewBox="${x} ${y} ${w} ${hh}" width="${Math.round(h * w / hh)}" height="${h}" aria-hidden="true" focusable="false">${g}</svg>`;
 }

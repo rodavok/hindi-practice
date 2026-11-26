@@ -30,6 +30,7 @@ import org.json.JSONObject;
  * Two times a day: the reminder time the person picked, and a later streak warning (WARN_HOUR) that only
  * speaks if a streak would end at midnight. Nothing is shown once today's goal is met.
  * Moti's pictures are PNGs the page draws from its own SVG (MainActivity.Bridge.saveArt), in files/moti/.
+ * Every reminder shows the same judgemental Moti (the "judge" mood in src/moti.js).
  */
 public class Reminders extends BroadcastReceiver {
   static final String PREFS = "reminders", CHANNEL = "reminders";
@@ -89,24 +90,21 @@ public class Reminders extends BroadcastReceiver {
       }
     } catch (Exception e) { }
     if (!found && !p.getString("forecast", "").isEmpty()) away = 14; // past the forecast: away two weeks or more
-    String title, text, mood;
+    String title, text;
     if (xp > 0) {
       if (xp >= goal || warn) return;                 // goal met, or the streak is already safe tonight
       title = (goal - xp) + " XP to today's goal";
       text = "You're nearly there. One more lesson?";
-      mood = "right";
     } else if (streak > 0) {
       if (warn && !ends) return;                      // the streak survives tonight anyway
       title = warn ? "Your " + streak + "-day streak ends at midnight" : "Keep your " + streak + "-day streak going";
       text = warn ? "One short lesson is enough to save it." : "A short lesson today keeps it alive. Moti is waiting.";
-      mood = warn ? "wrong" : "hello";
     } else {
       if (warn) return;                               // no streak to lose
       title = away < 0 ? "Ready for your first Hindi lesson?" : "Moti misses you";
       text = away < 0 ? "A few questions are enough to start a streak." : "Come back for a quick lesson and start a new streak.";
-      mood = away < 0 ? "hello" : "rest";
     }
-    post(c, title, text, mood);
+    post(c, title, text, "judge");
   }
 
   static void post(Context c, String title, String text, String mood) {
@@ -132,8 +130,10 @@ public class Reminders extends BroadcastReceiver {
     try { nm.notify(NOTE_ID, b.build()); } catch (SecurityException e) { } // notifications not allowed
   }
 
+  /** Moti's picture, or the "hello" one an older build drew, until the page has been opened once to draw the new one. */
   static Bitmap art(Context c, String name) {
-    File f = new File(new File(c.getFilesDir(), "moti"), name + ".png");
+    File dir = new File(c.getFilesDir(), "moti"), f = new File(dir, name + ".png");
+    if (!f.exists()) f = new File(dir, name.replaceFirst("-.*", "-hello") + ".png");
     return f.exists() ? BitmapFactory.decodeFile(f.getPath()) : null;
   }
 
