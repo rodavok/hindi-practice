@@ -515,12 +515,19 @@ const root = document.getElementById("app"), foot = document.getElementById("foo
 let view = "home", run = null, cur = null;
 const rerender = () => view === "unit" && cur ? unitView(cur) : home();
 
+const ICON = {
+  note:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l11-2v12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.8" fill="currentColor"/><circle cx="17.5" cy="16" r="2.8" fill="currentColor"/></svg>`,
+  spk:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`,
+  mute:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`,
+  back:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+  close:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>`
+};
 function toolsHTML(){
   const lv = L();
   return `<div class="tools">
-      <button class="chip" id="trbtn" aria-pressed="${app.translit}">Romanised hints ${app.translit ? "on" : "off"}</button>
-      <button class="chip" id="sfxbtn" aria-pressed="${app.sfx}">Sound effects ${app.sfx ? "on" : "off"}</button>
-      <span class="chip">${hasAudio() ? "Audio: " + audioSource() : "No audio"}</span>
+      <button class="tgl" id="trbtn" role="switch" aria-checked="${app.translit}"><i class="ti">ā</i>Romanised hints<b class="sw" aria-hidden="true"></b></button>
+      <button class="tgl" id="sfxbtn" role="switch" aria-checked="${app.sfx}"><i class="ti">${ICON.note}</i>Sound effects<b class="sw" aria-hidden="true"></b></button>
+      <span class="astat${hasAudio() ? "" : " off"}">${hasAudio() ? ICON.spk : ICON.mute}${hasAudio() ? "Audio: " + audioSource() : "No audio"}</span>
     </div></header>
   <div class="levelrow">
     <div class="seg" role="group" aria-label="Difficulty">${LEVELS.map((l, i) => `<button data-lv="${i}" aria-pressed="${i === app.level}">${l.name}</button>`).join("")}</div>
@@ -577,7 +584,7 @@ function unitView(u){
   const s = ust(u), missed = Object.keys(s.missed).filter(id => itemById(u, id));
   const sk = Object.keys(u._skills).filter(k => s.skills[k]);
   root.innerHTML = `
-  <button class="x" id="back" style="align-self:flex-start;padding-left:0">← All units</button>
+  <button class="navbtn" id="back">${ICON.back}All units</button>
   <header class="top">
     <h1>Unit ${u.n}: ${esc(u.title)}<span class="hi" lang="hi">${esc(u.titleHi)}</span></h1>
     ${toolsHTML()}
@@ -610,7 +617,7 @@ const leave = () => { root.classList.remove("ending"); return run && run.u ? uni
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false;
-  const head = `<div class="runhead"><button class="x" id="quit">Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>`;
+  const head = `<div class="runhead"><button class="navbtn" id="quit">${ICON.close}Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>`;
   let body = "";
   if (it.t === "mc" || it.t === "listen"){
     it._opts = shuffle(it.opts);
