@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moti 3D</title>
+<style>
+  :root { --bg: #ecebf2; --fg: #2b2840; --btn: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d1b29; --fg: #e8e6f3; --btn: #2c2a3b; } }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--fg); font: 14px system-ui, sans-serif; }
+  canvas { display: block; }
+  #ui { position: fixed; left: 12px; bottom: 12px; display: flex; gap: 6px; flex-wrap: wrap; }
+  button { background: var(--btn); color: var(--fg); border: 1px solid #8884; border-radius: 999px; padding: 6px 12px; font: inherit; }
+  #info { position: fixed; left: 12px; top: 10px; opacity: .7; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="info">moti.glb</div>
+<div id="ui">
+  <button data-v="front">Front</button><button data-v="three">¾</button><button data-v="side">Side</button>
+  <button data-v="back">Back</button><button data-v="spin">Spin</button>
+</div>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+
+/* WebGL if there is any; otherwise (some sandboxed browsers) a 2D-canvas painter's-algorithm fallback
+   that still loads the same moti.glb through GLTFLoader */
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); }
+catch (e) { renderer = soft(); }
+renderer.setPixelRatio(devicePixelRatio);
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, 50);
+const controls = new OrbitControls(camera, renderer.domElement);
+
+function soft(){
+  const cv = document.createElement("canvas"), cx = cv.getContext("2d");
+  let pr = 1, tex = null;
+  const L = new THREE.Vector3(1.5, 3, 2.5).normalize(), v = new THREE.Vector3(), n = new THREE.Vector3();
+  return { domElement: cv, soft: true,
+    setPixelRatio(p){ pr = p; },
+    setSize(w, h){ cv.width = w * pr; cv.height = h * pr; cv.style.width = w + "px"; cv.style.height = h + "px"; },
+    setAnimationLoop(f){ const t = () => { f(); requestAnimationFrame(t); }; requestAnimationFrame(t); },
+    render(scene, cam){
+      cx.clearRect(0, 0, cv.width, cv.height);
+      cam.updateMatrixWorld(); const W = cv.width, H = cv.height, tris = [];
+      scene.traverse(o => {
+        if (!o.isMesh || !o.material.map) return;
+        if (!tex){ const im = o.material.map.image, c = document.createElement("canvas"); c.width = im.width; c.height = im.height;
+          const g = c.getContext("2d"); g.drawImage(im, 0, 0); tex = { w: im.width, h: im.height, d: g.getImageData(0, 0, im.width, im.height).data }; }
+        const p = o.geometry.attributes.position, nr = o.geometry.attributes.normal, uv = o.geometry.attributes.uv;
+        for (let i = 0; i < p.count; i += 3){
+          const s = [], cen = new THREE.Vector3();
+          for (let k = 0; k < 3; k++){ v.fromBufferAttribute(p, i + k).applyMatrix4(o.matrixWorld); cen.add(v); v.project(cam); s.push([(v.x + 1) / 2 * W, (1 - v.y) / 2 * H, v.z]); }
+          cen.multiplyScalar(1 / 3);
+          n.fromBufferAttribute(nr, i).transformDirection(o.matrixWorld);
+          if (n.dot(cam.position.clone().sub(cen)) < 0) n.negate();          // double-sided
+          const tx = Math.floor(uv.getX(i) * tex.w), ty = Math.floor(uv.getY(i) * tex.h), q = (ty * tex.w + tx) * 4;
+          const lit = 0.62 + 0.18 * n.y + 0.45 * Math.max(0, n.dot(L));
+          const col = [0, 1, 2].map(c => Math.min(255, Math.round(tex.d[q + c] * lit)));
+          tris.push({ s, c: col });
+        }
+      });
+      /* z-buffered scanline fill */
+      const img = cx.createImageData(W, H), px = img.data, zb = new Float32Array(W * H).fill(Infinity);
+      for (const t of tris){
+        const [a, b, c] = t.s, col = t.c;
+        const x0 = Math.max(0, Math.floor(Math.min(a[0], b[0], c[0]))), x1 = Math.min(W - 1, Math.ceil(Math.max(a[0], b[0], c[0])));
+        const y0 = Math.max(0, Math.floor(Math.min(a[1], b[1], c[1]))), y1 = Math.min(H - 1, Math.ceil(Math.max(a[1], b[1], c[1])));
+        const area = (b[0] - a[0]) * (c[1] - a[1]) - (b[1] - a[1]) * (c[0] - a[0]);
+        if (Math.abs(area) < 1e-9) continue;
+        for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++){
+          const sx = x + .5, sy = y + .5;
+          const w0 = ((b[0] - sx) * (c[1] - sy) - (b[1] - sy) * (c[0] - sx)) / area;
+          const w1 = ((c[0] - sx) * (a[1] - sy) - (c[1] - sy) * (a[0] - sx)) / area, w2 = 1 - w0 - w1;
+          if (w0 < 0 || w1 < 0 || w2 < 0) continue;
+          const z = w0 * a[2] + w1 * b[2] + w2 * c[2], k = y * W + x;
+          if (z >= zb[k]) continue;
+          zb[k] = z; px[k * 4] = col[0]; px[k * 4 + 1] = col[1]; px[k * 4 + 2] = col[2]; px[k * 4 + 3] = 255;
+        }
+      }
+      cx.putImageData(img, 0, 0);
+    } };
+}
+controls.target.set(0, 0.8, 0);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8aa0, 2.2));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(1.5, 3, 2.5); scene.add(sun);
+const ground = new THREE.Mesh(new THREE.CircleGeometry(1.3, 24), new THREE.MeshLambertMaterial({ color: 0x9a98b0, transparent: true, opacity: .25 }));
+ground.rotation.x = -Math.PI / 2; scene.add(ground);
+
+let spin = false;
+const views = { front: [0, 0.85, 4.6], three: [2.6, 1.4, 3.7], side: [4.6, 0.9, 0], back: [-1.2, 1.2, -4.4] };
+window.view = v => { spin = v === "spin"; if (views[v]) camera.position.set(...views[v]); controls.update(); };
+document.querySelectorAll("button").forEach(b => b.onclick = () => view(b.dataset.v));
+view("three");
+
+new GLTFLoader().load("moti.glb", g => {
+  scene.add(g.scene);
+  let tris = 0; g.scene.traverse(o => { if (o.isMesh) tris += o.geometry.attributes.position.count / 3; });
+  document.getElementById("info").textContent = `moti.glb · ${tris} triangles`;
+  window.motiLoaded = tris;
+}, undefined, e => { document.getElementById("info").textContent = "Couldn't load moti.glb: " + e.message; console.error(e); });
+
+function resize(){ renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
+addEventListener("resize", resize); resize();
+renderer.setAnimationLoop(() => {
+  if (spin){ const a = performance.now() / 2000; camera.position.set(Math.sin(a) * 4.6, 1.1, Math.cos(a) * 4.6); }
+  controls.update(); renderer.render(scene, camera);
+});
+</script>
+</body>
+</html>
