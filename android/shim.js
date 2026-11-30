@@ -36,7 +36,7 @@
   };
   window.hpTTSReady = ok => {
     cloudTTS = ok ? androidTTS : null;
-    if (view === "home" || view === "unit") rerender();
+    rerender();
   };
   if (A.ttsReady()) window.hpTTSReady(true);
 
@@ -158,7 +158,7 @@
   window.hpBack = () => {
     if (typeof wpStack !== "undefined" && wpStack.length){ wpBack(); return true; }
     if (view === "run" || view === "results"){ leave(); return true; }
-    if (view === "unit"){ home(); return true; }
+    if (goBack()) return true;
     return false;
   };
 })();

@@ -167,16 +167,14 @@ function voicePickHTML(){
 }
 function shopHTML(){
   const bal = pearls();
-  return `<details class="badges shop" id="shop"${shopOpen ? " open" : ""}><summary>Pearl shop <span class="bcount">${pearlSVG(16)} ${bal}</span></summary>
+  return `<details class="badges shop" id="shop"><summary>Pearl shop <span class="bcount">${pearlSVG(16)} ${bal}</span></summary>
     <p class="note">Pearls (<span class="hi" lang="hi">मोती</span>, like Moti's name) come from your first 100% on each lesson (${PEARL.lesson} pearls) and each unit test (${PEARL.test}). Spend them on new looks. Nothing here changes the lessons.</p>
     ${SHOP_KINDS.map(([k, t, d]) => `<h3>${esc(t)}</h3><p class="note">${esc(d)}</p><div class="shgrid">${k !== "voice" ? shopFreeHTML(k) : ""}${SHOP.filter(i => i.kind === k).map(shopItemHTML).join("")}</div>${k === "voice" ? voicePickHTML() : ""}`).join("")}
     <p class="note shmsg" role="status"></p></details>`;
 }
-let shopOpen = false, shopConfirm = null;
+let shopConfirm = null;
 function wireRewards(){
-  const shop = document.getElementById("shop");
-  if (shop) shop.ontoggle = () => { shopOpen = shop.open; };
-  const redraw = () => { const y = scrollY; home(); scrollTo(0, y); };
+  const redraw = rerender;
   root.querySelectorAll("[data-try]").forEach(b => b.onclick = () => { const r = b.getBoundingClientRect(); confetti(90, {style:b.dataset.try, x:r.left + r.width / 2, y:r.top, spread:9}); });
   root.querySelectorAll("[data-buy]").forEach(b => b.onclick = () => {
     const it = SHOP.find(x => x.id === b.dataset.buy);

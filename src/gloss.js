@@ -104,9 +104,3 @@ function glRenderList(max){
   html += `</div>`;
   wpShow(html, "Glossary");
 }
-/* home: one button to the whole glossary */
-function glossHomeHTML(){
-  if (!glTerms().length) return "";
-  const c = glCount();
-  return `<button class="lesson glhome" data-gl="*"><span class="n">📖</span><span><b>Glossary</b><small>Grammar terms and special rules, unlocked as you meet them</small></span><span class="score">${c.n} of ${c.of}</span></button>`;
-}

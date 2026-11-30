@@ -139,7 +139,7 @@ const sync = (() => {
     pulling = Promise.all(allKeys().map(pullOne)).then(ch => {
       set("synced");
       if (ch.some(Boolean)) glBackfill(); // progress pulled from another device may hold questions this one hasn't met
-      if (ch.some(Boolean) && (view === "home" || view === "unit")) rerender();
+      if (ch.some(Boolean)) rerender();
     }, () => set("error")).finally(() => { pulling = null; });
     return pulling;
   }
@@ -199,7 +199,7 @@ function backupHTML(){
 function wireBackup(){
   const msg = t => { document.getElementById("bkmsg").textContent = t; };
   const ta = document.getElementById("bktext"), file = document.getElementById("bkfile");
-  const done = when => { home(); const d = document.querySelector("details.backup"); if (d) d.open = true; msg(`Progress restored${when && !isNaN(when) ? ` from the backup of ${when.toLocaleString()}` : ""}.`); };
+  const done = when => { rerender(); const d = document.querySelector("details.backup"); if (d) d.open = true; msg(`Progress restored${when && !isNaN(when) ? ` from the backup of ${when.toLocaleString()}` : ""}.`); };
   const tryRestore = text => { try { done(restoreBackup(text)); } catch (e) { msg(e.message); } };
   document.getElementById("bksave").onclick = () => {
     try {
@@ -226,7 +226,7 @@ let voice = null, cloudTTS = null, askClaude = null;
 function pickVoice(){
   if (!("speechSynthesis" in window)) return;
   voice = speechSynthesis.getVoices().find(v => /^hi(-|_|$)/i.test(v.lang)) || null;
-  if (view === "home" || view === "unit") rerender();
+  rerender();
 }
 const audioSource = () => Object.keys(AUDIO).length ? "recorded clips" : voice ? "browser voice" : cloudTTS ? "built-in voice" : "";
 const hasAudio = () => !!audioSource();
@@ -518,84 +518,144 @@ const askHTML = () => askClaude ? `<button class="askbtn">Ask Claude to explain 
 
 /* ---- views ---- */
 const root = document.getElementById("app"), foot = document.getElementById("foot"), fb = document.getElementById("fb"), footbtns = document.getElementById("footbtns");
-let view = "home", run = null, cur = null;
-const rerender = () => view === "unit" && cur ? unitView(cur) : home();
+let view = "home", run = null, cur = null, setFrom = null, homeY = 0;
+/* home and its sections (Daily review, Units, Rewards, Settings) plus a unit's page: everything but a run and its results */
+const SECTIONS = ["review", "units", "rewards", "settings"];
+const onMenu = () => view === "home" || view === "unit" || SECTIONS.includes(view);
+/* redraw the current page in place: same scroll, same <details> open or shut */
+function rerender(){
+  if (!onMenu()) return;
+  const y = scrollY, open = [...root.querySelectorAll("details")].map(d => d.open);
+  if (view === "unit" && cur) unitView(cur); else if (SECTIONS.includes(view)) section(view); else home();
+  const ds = root.querySelectorAll("details");
+  if (ds.length === open.length) ds.forEach((d, i) => { d.open = open[i]; });
+  scrollTo(0, y);
+}
+/* Back (the page's own button and Android's): a section goes home, a unit goes to Units, Settings to where it was opened */
+function goBack(){
+  if (view === "settings" && setFrom){ const u = setFrom; setFrom = null; unitView(u); }
+  else if (view === "unit") section("units");
+  else if (SECTIONS.includes(view)){ home(); scrollTo(0, homeY); return true; }
+  else return false;
+  scrollTo(0, 0); return true;
+}
 
 const ICON = {
   note:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l11-2v12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.8" fill="currentColor"/><circle cx="17.5" cy="16" r="2.8" fill="currentColor"/></svg>`,
   spk:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`,
   mute:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`,
   back:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
-  close:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>`
+  close:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>`,
+  gear:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l1.6 2.3 2.7-.7.6 2.7 2.7.6-.7 2.7 2.3 1.6-2.3 1.6.7 2.7-2.7.6-.6 2.7-2.7-.7L12 21.2l-1.6-2.3-2.7.7-.6-2.7-2.7-.6.7-2.7L2.8 12l2.3-1.6-.7-2.7 2.7-.6.6-2.7 2.7.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>`
 };
-function toolsHTML(){
+const audioWarnHTML = () => hasAudio() ? "" : `<div class="warn">No Hindi voice is available here, so words will not be read aloud and the listening lessons are off. Opening this page in Google Chrome usually fixes that.</div>`;
+const tglHTML = (id, on, icon, name, desc) => `<button class="tgl" id="${id}" role="switch" aria-checked="${on}"><i class="ti">${icon}</i><span class="tl">${name}<small>${desc}</small></span><b class="sw" aria-hidden="true"></b></button>`;
+function settingsHTML(){
   const lv = L();
-  return `<div class="tools">
-      <button class="tgl" id="trbtn" role="switch" aria-checked="${app.translit}"><i class="ti">ā</i>Romanised hints<b class="sw" aria-hidden="true"></b></button>
-      <button class="tgl" id="sfxbtn" role="switch" aria-checked="${app.sfx}"><i class="ti">${ICON.note}</i>Sound effects<b class="sw" aria-hidden="true"></b></button>
-      <button class="tgl" id="rqbtn" role="switch" aria-checked="${app.reasons}" title="After each answer, pick the reasons it is right or wrong before the explanation opens"><i class="ti">?</i>Reason check<b class="sw" aria-hidden="true"></b></button>
+  return `<div class="setlist">
+      ${tglHTML("trbtn", app.translit, "ā", "Romanised hints", "Romanisation under the Hindi")}
+      ${tglHTML("sfxbtn", app.sfx, ICON.note, "Sound effects", "Chimes for right and wrong answers")}
+      ${tglHTML("rqbtn", app.reasons, "?", "Reason check", "After each answer, pick the reasons it is right or wrong before the explanation opens")}
       <span class="astat${hasAudio() ? "" : " off"}">${hasAudio() ? ICON.spk : ICON.mute}${hasAudio() ? "Audio: " + audioSource() : "No audio"}</span>
-    </div></header>
+    </div>
+  ${audioWarnHTML()}
+  <h2>Difficulty</h2>
   <div class="levelrow">
     <div class="seg" role="group" aria-label="Difficulty">${LEVELS.map((l, i) => `<button data-lv="${i}" aria-pressed="${i === app.level}">${l.name}</button>`).join("")}</div>
     <span class="note">${lv.opts} choices per word, ${lv.pairs} pairs to match, ${lv.extra === 1 ? "1 extra tile" : `up to ${lv.extra} extra tiles`} in sentence building.</span>
   </div>
-  ${hasAudio() ? "" : `<div class="warn">No Hindi voice is available here, so words will not be read aloud and the listening lessons are off. Opening this page in Google Chrome usually fixes that.</div>`}`;
+  <h2>Units</h2>
+  <label class="setchk"><input type="checkbox" id="unlock" ${app.unlockAll ? "checked" : ""}><span>Unlock every unit<small>Normally a unit opens when the previous unit's test is passed.</small></span></label>
+  <h2>Progress</h2>
+  <p class="note" id="syncnote">${esc(sync.label())}</p>
+  ${backupHTML()}
+  <p class="note keys">Keys: 1 to 6 choose, Enter checks.</p>`;
 }
-function wireTools(){
+function wireSettings(){
   document.getElementById("trbtn").onclick = () => { app.translit = !app.translit; save(); rerender(); };
   document.getElementById("rqbtn").onclick = () => { app.reasons = !app.reasons; save(); rerender(); };
   document.getElementById("sfxbtn").onclick = () => { app.sfx = !app.sfx; save(); if (app.sfx) sfx("right"); rerender(); };
   root.querySelectorAll("[data-lv]").forEach(b => b.onclick = () => { app.level = +b.dataset.lv; save(); rerender(); });
+  document.getElementById("unlock").onchange = e => { app.unlockAll = e.target.checked; save(); rerender(); };
+  wireBackup();
 }
 
-function home(){
-  view = "home"; run = null; cur = null; foot.hidden = true; applyLook();
-  document.body.classList.toggle("notr", !app.translit);
-  const rp = reviewPool(), nrev = rp.missed.length + rp.due.length, reviewedToday = app.reviewDay === today();
-  root.innerHTML = `
-  <header class="top">
-    <h1>Hindi practice<span class="hi" lang="hi">हिन्दी</span></h1>
-    ${toolsHTML()}
-  ${heroHTML()}
-  ${wotdHTML()}
-  ${rp.done.length ? `<h2>Daily review</h2><div class="lessons"><button class="lesson test" data-review="1"><span class="n">↻</span><span><b>Review</b><small>${nrev ? `${nrev} ${nrev === 1 ? "item is" : "items are"} due from completed units` : "Nothing due. A short mixed set from completed units"}${reviewedToday ? " · done today" : ""}</small></span><span class="score${reviewedToday ? " ok" : ""}">${reviewedToday ? `${app.reviewBest}%` : nrev ? `${nrev} due` : "Extra"}</span></button>${modesHTML(rp.done)}</div>` : ""}
-  <h2>Units</h2>
-  <div class="lessons">
+/* the sections home links to, each its own page */
+function reviewSub(rp){
+  const nrev = rp.missed.length + rp.due.length, doneToday = app.reviewDay === today();
+  return {nrev, doneToday, text: nrev ? `${nrev} ${nrev === 1 ? "item is" : "items are"} due` : doneToday ? `Done today · ${app.reviewBest}%` : "Nothing due. A short mixed set"};
+}
+function unitsHTML(){
+  return `<div class="lessons">
     ${UNITS.map(u => { const s = ust(u), open = unlocked(u), tb = s.best.test;
       const doneL = u._lessons.filter(l => !l.test && (s.best[l.id] || 0) >= PASS).length, totL = u._lessons.filter(l => !l.test).length;
       return `<button class="lesson" data-u="${u.id}" ${open ? "" : "disabled"}><span class="n">${u.n}</span><span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; }).join("")}
-  </div>
-  ${sofarHTML()}
-  ${perksHTML()}
-  ${shopHTML()}
-  ${badgesHTML()}
-  ${glossHomeHTML()}
-  <label class="note" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="unlock" ${app.unlockAll ? "checked" : ""}> Unlock every unit (normally a unit opens when the previous unit's test is passed)</label>
-  <p class="note" id="syncnote">${esc(sync.label())}</p>
-  ${backupHTML()}
-  <p class="note keys">Keys: 1 to 6 choose, Enter checks.</p>`;
-  wireTools();
-  wireBackup();
-  document.getElementById("unlock").onchange = e => { app.unlockAll = e.target.checked; save(); home(); };
-  root.querySelectorAll("[data-u]").forEach(b => b.onclick = () => unitView(UNITS.find(u => u.id === b.dataset.u)));
+  </div>`;
+}
+function reviewHTML(){
+  const rp = reviewPool(), r = reviewSub(rp);
+  if (!rp.done.length) return `<p class="note">Daily review opens once you pass your first unit test. It mixes questions you missed with ones due again from every unit you have completed.</p>`;
+  return `<p class="note">Questions you missed, and ones due again, from every unit you have completed.</p>
+  <div class="lessons"><button class="lesson test" data-review="1"><span class="n">↻</span><span><b>Review</b><small>${r.nrev ? `${r.nrev} ${r.nrev === 1 ? "item is" : "items are"} due from completed units` : "Nothing due. A short mixed set from completed units"}${r.doneToday ? " · done today" : ""}</small></span><span class="score${r.doneToday ? " ok" : ""}">${r.doneToday ? `${app.reviewBest}%` : r.nrev ? `${r.nrev} due` : "Extra"}</span></button>${modesHTML(rp.done)}</div>
+  ${perkOn("modes") ? "" : `<p class="note">Review rounds (listening, sentences and a grand mix) open here as a streak reward.</p>`}`;
+}
+function rewardsHTML(){ return `${perksHTML()}${sofarHTML()}${shopHTML()}${badgesHTML()}`; }
+const SECTION_T = {review:"Daily review", units:"Units", rewards:"Rewards", settings:"Settings"};
+function section(name){
+  if (name === "settings" && view === "unit") setFrom = cur; else if (name !== "settings") setFrom = null;
+  view = name; run = null; if (name !== "settings") cur = null; foot.hidden = true; applyLook();
+  document.body.classList.toggle("notr", !app.translit);
+  const body = name === "review" ? reviewHTML() : name === "units" ? unitsHTML() : name === "rewards" ? rewardsHTML() : settingsHTML();
+  root.innerHTML = `<button class="navbtn" id="back">${ICON.back}${setFrom ? `Unit ${setFrom.n}` : "Home"}</button>
+  <header class="top"><h1>${SECTION_T[name]}</h1></header>
+  ${name !== "settings" ? audioWarnHTML() : ""}
+  ${body}`;
+  document.getElementById("back").onclick = goBack;
+  if (name === "settings") wireSettings();
+  if (name === "units") root.querySelectorAll("[data-u]").forEach(b => b.onclick = () => { unitView(UNITS.find(u => u.id === b.dataset.u)); scrollTo(0, 0); });
+  if (name === "rewards") root.querySelectorAll("details.badges:not(.sofar)").forEach(d => { d.open = true; });
   const rv = root.querySelector("[data-review]");
   if (rv) rv.onclick = startReview;
+  wireRewards();
+}
+const goSection = name => { if (view === "home") homeY = scrollY; section(name); scrollTo(0, 0); };
+
+function home(){
+  view = "home"; run = null; cur = null; setFrom = null; foot.hidden = true; applyLook();
+  document.body.classList.toggle("notr", !app.translit);
+  const rp = reviewPool(), r = reviewSub(rp), lv = L();
+  const passedN = UNITS.filter(passed).length, openN = UNITS.filter(unlocked).length;
+  const nb = BADGES.filter(b => app.badges[b.id]).length, best = streakNow().best, np = PERKS.filter(p => best >= p.days).length;
+  const tile = (attr, icon, name, sub, extra = "") => `<button class="navtile${extra}" ${attr}><span class="ni">${icon}</span><span class="nt"><b>${name}</b><small>${sub}</small></span></button>`;
+  root.innerHTML = `
+  <header class="top"><h1 class="hihead"><span class="hi" lang="hi">हिन्दी</span></h1></header>
+  ${audioWarnHTML()}
+  ${heroHTML()}
+  ${wotdHTML()}
+  <nav class="hnav" aria-label="Sections">
+    ${tile(`data-go="review"`, "↻", "Daily review", rp.done.length ? esc(r.text) : "Opens when you pass a unit test", rp.done.length && r.nrev && !r.doneToday ? " due" : "")}
+    ${tile(`data-go="units"`, `<span lang="hi">क</span>`, "Units", `${openN} open · ${passedN} of ${UNITS.length} tests passed`)}
+    ${tile(`data-go="rewards"`, pearlSVG(26), "Rewards", `${np} of ${PERKS.length} streak rewards · ${pearls()} pearls · ${nb} of ${BADGES.length} badges`)}
+    ${glTerms().length ? tile(`data-gl="*"`, "📖", "Glossary", `${glCount().n} of ${glCount().of} unlocked`) : ""}
+    ${tile(`data-go="settings"`, ICON.gear, "Settings", `${esc(LEVELS[app.level].name)} level · backup and restore`, " set")}
+  </nav>`;
+  root.querySelectorAll("[data-go]").forEach(b => b.onclick = () => goSection(b.dataset.go));
   wireHero();
   wireRewards();
 }
 function startReview(){ const items = reviewItems(); if (items.length) begin({id:"review", title:"Daily review"}, items); }
 
 function unitView(u){
-  view = "unit"; run = null; cur = u; foot.hidden = true;
+  view = "unit"; run = null; cur = u; setFrom = null; foot.hidden = true;
   document.body.classList.toggle("notr", !app.translit);
   const s = ust(u), missed = Object.keys(s.missed).filter(id => itemById(u, id));
   const sk = Object.keys(u._skills).filter(k => s.skills[k]);
   root.innerHTML = `
-  <button class="navbtn" id="back">${ICON.back}All units</button>
+  <div class="navrow"><button class="navbtn" id="back">${ICON.back}All units</button><button class="navbtn" id="setbtn" aria-label="Settings">${ICON.gear}Settings</button></div>
   <header class="top">
     <h1>Unit ${u.n}: ${esc(u.title)}<span class="hi" lang="hi">${esc(u.titleHi)}</span></h1>
-    ${toolsHTML()}
+  </header>
+  ${audioWarnHTML()}
   <p class="note">${qText(u.scope)}.</p>
   ${sk.length ? `<h2>Strengths and gaps</h2><div class="skills">${sk.map(k => { const x = s.skills[k], p = Math.round(100 * x.c / x.n); return `<div class="skill"><span><b>${esc(u._skills[k])}</b><em>${p}% of ${x.n}</em></span><div class="bar"><i style="width:${p}%"></i></div></div>`; }).join("")}</div>` : ""}
   <h2>Lessons</h2>
@@ -606,8 +666,8 @@ function unitView(u){
   </div>
   ${wordListHTML(u)}
   ${ruleListHTML(u)}`;
-  wireTools();
-  document.getElementById("back").onclick = home;
+  document.getElementById("back").onclick = goBack;
+  document.getElementById("setbtn").onclick = () => goSection("settings");
   root.querySelectorAll("[data-l]").forEach(b => b.onclick = () => start(u, b.dataset.l));
 }
 
@@ -621,7 +681,7 @@ function begin(lesson, items, u){
   run = {lesson, items, i:0, right:0, wrong:[], u:u || null, combo:0, bestCombo:0, xp:0, newBadges:[], before:funSnapshot()};
   view = "run"; show();
 }
-const leave = () => { root.classList.remove("ending"); return run && run.u ? unitView(run.u) : home(); };
+const leave = () => { root.classList.remove("ending"); const u = run && run.u; if (u) unitView(u); else section(run && /^(review|mode-)/.test(run.lesson.id) ? "review" : "units"); scrollTo(0, 0); };
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false; run.rq = null;

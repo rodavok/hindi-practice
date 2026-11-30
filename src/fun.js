@@ -266,7 +266,7 @@ function heroHTML(){
 function wireHero(){
   const nx = nextUp(), c = document.getElementById("cont");
   if (c && nx) c.onclick = nx.go;
-  root.querySelectorAll("[data-goal]").forEach(b => b.onclick = () => { app.goal = +b.dataset.goal; save(); home(); });
+  root.querySelectorAll("[data-goal]").forEach(b => b.onclick = () => { app.goal = +b.dataset.goal; save(); rerender(); });
 }
 
 /* ---- effects: a fixed layer outside #app (which every render replaces) for toasts, a canvas for confetti ---- */

@@ -13,7 +13,7 @@ if ("ResizeObserver" in window) new ResizeObserver(() => document.body.style.set
 /* Optional capabilities: the hosted page's hooks, else the local explain helper if it is running. */
 if (window.claude && typeof window.claude.use === "function"){
   window.claude.use("sample").then(s => { askClaude = s || null; }).catch(() => {});
-  window.claude.use("tts").then(t => { cloudTTS = t || null; if (view === "home" || view === "unit") rerender(); }).catch(() => {});
+  window.claude.use("tts").then(t => { cloudTTS = t || null; rerender(); }).catch(() => {});
 } else if (location.protocol.startsWith("http") && /^(localhost|127\.0\.0\.1)$/.test(location.hostname)){
   fetch("/api/explain", {method:"OPTIONS"}).then(r => { if (r.ok) askClaude = async (prompt, opts) => {
     const r2 = await fetch("/api/explain", {method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({prompt})});

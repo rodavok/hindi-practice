@@ -120,7 +120,6 @@
 /* glossary: terms linked in explanations, the home button */
 .gterm{text-decoration:underline dotted var(--accent);text-decoration-thickness:2px;text-underline-offset:3px;cursor:pointer}
 .gterm:hover,.gterm:focus-visible{color:var(--accent)}
-.glhome .n{font-size:22px}
 .gllocked{text-align:center}
 .glall{align-self:flex-start}
 @media (prefers-reduced-motion:no-preference){
