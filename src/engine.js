@@ -44,7 +44,7 @@ const body = v => { const {_t, ...b} = v; return JSON.stringify(b); };
 const seen = {}; // key -> body last stored, so save() writes only what changed
 /* app-wide settings and the game layer (src/fun.js): XP earned per day, badges with the time they were earned, daily goal,
    sound effects; and the pearl shop (src/rewards.js): owned {item id: [time, pearls paid]} and look, the choices in use */
-const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level]) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", moti:"blue", accent:"violet", voice:""}, a.look); return a; };
+const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, reasons:false, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level]) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", moti:"blue", accent:"violet", voice:""}, a.look); return a; };
 let app = appDefaults(load(APPKEY));
 const glossNew = !(load(APPKEY) || {}).gloss; // saved progress from before the glossary: src/start.js backfills it
 if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (u1.translit != null) app.translit = u1.translit; if (u1.level != null) app.level = u1.level; } }
@@ -533,6 +533,7 @@ function toolsHTML(){
   return `<div class="tools">
       <button class="tgl" id="trbtn" role="switch" aria-checked="${app.translit}"><i class="ti">ā</i>Romanised hints<b class="sw" aria-hidden="true"></b></button>
       <button class="tgl" id="sfxbtn" role="switch" aria-checked="${app.sfx}"><i class="ti">${ICON.note}</i>Sound effects<b class="sw" aria-hidden="true"></b></button>
+      <button class="tgl" id="rqbtn" role="switch" aria-checked="${app.reasons}" title="After each answer, pick the reasons it is right or wrong before the explanation opens"><i class="ti">?</i>Reason check<b class="sw" aria-hidden="true"></b></button>
       <span class="astat${hasAudio() ? "" : " off"}">${hasAudio() ? ICON.spk : ICON.mute}${hasAudio() ? "Audio: " + audioSource() : "No audio"}</span>
     </div></header>
   <div class="levelrow">
@@ -543,6 +544,7 @@ function toolsHTML(){
 }
 function wireTools(){
   document.getElementById("trbtn").onclick = () => { app.translit = !app.translit; save(); rerender(); };
+  document.getElementById("rqbtn").onclick = () => { app.reasons = !app.reasons; save(); rerender(); };
   document.getElementById("sfxbtn").onclick = () => { app.sfx = !app.sfx; save(); if (app.sfx) sfx("right"); rerender(); };
   root.querySelectorAll("[data-lv]").forEach(b => b.onclick = () => { app.level = +b.dataset.lv; save(); rerender(); });
 }
@@ -622,7 +624,7 @@ function begin(lesson, items, u){
 const leave = () => { root.classList.remove("ending"); return run && run.u ? unitView(run.u) : home(); };
 
 function show(){
-  const it = run.items[run.i]; run.sel = null; run.done = false;
+  const it = run.items[run.i]; run.sel = null; run.done = false; run.rq = null;
   const head = `<div class="runhead"><button class="navbtn" id="quit">${ICON.close}Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>`;
   let body = "";
   if (it.t === "mc" || it.t === "listen"){
@@ -711,15 +713,21 @@ function finish(ok, chosen){
   const right = it.t === "tiles" ? it.ans.join(" ") : it.a;
   foot.hidden = false; foot.className = "foot " + (ok ? "good" : "bad");
   fb.innerHTML = `${motiSVG(ok ? "right" : "wrong", {h:50, crop:true, cls:"m-fb"})}<div class="fbt"><strong>${ok ? praiseHTML(gain) : "Not quite"}${gainHTML(gain)}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}</div>`;
-  const al = alignFor(it), snd = it.t !== "match" ? soundsHTML(it) : "";
-  if (it.t !== "match" && (al || why.length || !ok || snd)){
-    const d = document.createElement("div"); d.className = "detail";
-    const wl = it.kind === "vocab" && wpKnown(it.word) ? `<button class="wmore" data-wp="${esc(it.word)}">Open the word page for <span class="hi" lang="hi">${esc(it.word)}</span> ›</button>` : "";
-    d.innerHTML = `${whyHTML(ex, it, chosen)}${al ? `<h3>Word by word</h3>${al}${WX ? `<p class="note">Tap a word to open its page.</p>` : ""}` : ""}${wl}${snd}${!ok ? askHTML() : ""}`;
-    if (d.innerHTML){ root.appendChild(d); wireAsk(d, it, chosen); }
-  }
+  const detail = () => {
+    const al = alignFor(it), snd = it.t !== "match" ? soundsHTML(it) : "";
+    if (it.t !== "match" && (al || why.length || !ok || snd)){
+      const d = document.createElement("div"); d.className = "detail";
+      const wl = it.kind === "vocab" && wpKnown(it.word) ? `<button class="wmore" data-wp="${esc(it.word)}">Open the word page for <span class="hi" lang="hi">${esc(it.word)}</span> ›</button>` : "";
+      d.innerHTML = `${whyHTML(ex, it, chosen)}${al ? `<h3>Word by word</h3>${al}${WX ? `<p class="note">Tap a word to open its page.</p>` : ""}` : ""}${wl}${snd}${!ok ? askHTML() : ""}`;
+      if (d.innerHTML){ root.appendChild(d); wireAsk(d, it, chosen); }
+    }
+  };
+  /* with Reason check on, the learner first picks the reasons (src/reasons.js); the Why panel follows */
+  const steps = rqSteps(it, ok, chosen, ex), item = run.i;
+  if (steps.length) rqRun(root, steps, () => { if (run && run.i === item && view === "run") detail(); }); else detail();
   footbtns.innerHTML = `<button class="go" id="go">${run.i + 1 === run.items.length ? "See results" : "Continue"}</button>`;
-  const go = document.getElementById("go"); go.onclick = next; go.focus({preventScroll:true});
+  const go = document.getElementById("go"); go.onclick = next;
+  if (steps.length){ if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); } else go.focus({preventScroll:true});
 }
 function next(){
   if (run.ending) return;
@@ -769,6 +777,11 @@ function results(){
 document.addEventListener("keydown", e => {
   if (view !== "run" || !run || wpIsOpen()) return;
   const it = run.items[run.i];
+  if (run.rq){ // a reason check is open: 1–9 tick reasons, Enter checks them
+    if (/^[1-9]$/.test(e.key) && +e.key <= run.rq.n){ run.rq.toggle(+e.key - 1); e.preventDefault(); }
+    else if (e.key === "Enter"){ run.rq.check(); e.preventDefault(); }
+    return;
+  }
   if (/^[1-6]$/.test(e.key) && (it.t === "mc" || it.t === "listen") && !run.done && +e.key <= it._opts.length){ pick(+e.key - 1); e.preventDefault(); }
   else if (e.key === "Enter"){ const go = document.getElementById("go"); if (go && !go.disabled && document.activeElement !== go){ go.click(); e.preventDefault(); } }
 });

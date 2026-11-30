@@ -28,8 +28,8 @@ const wordIndex = fs.existsSync(wfile) ? JSON.parse(fs.readFileSync(wfile, "utf8
 const sfile = path.join(ROOT, "content/strokes.json");
 const strokes = sounds && fs.existsSync(sfile) ? JSON.parse(fs.readFileSync(sfile, "utf8")) : null;
 const read = f => fs.readFileSync(path.join(ROOT, f), "utf8");
-const css = ["src/style.css", "src/draw.css", "src/words.css", "src/fun.css", "src/moti.css", "src/rewards.css"].map(read).join("\n");
-const js = ["src/engine.js", "src/fun.js", "src/moti.js", "src/draw.js", "src/words.js", "src/gloss.js", "src/rewards.js", "src/start.js"].map(read).join("\n");
+const css = ["src/style.css", "src/draw.css", "src/words.css", "src/fun.css", "src/moti.css", "src/rewards.css", "src/reasons.css"].map(read).join("\n");
+const js = ["src/engine.js", "src/fun.js", "src/moti.js", "src/draw.js", "src/words.js", "src/gloss.js", "src/rewards.js", "src/reasons.js", "src/start.js"].map(read).join("\n");
 const shell = read("src/shell.html");
 const endings = JSON.parse(fs.readFileSync(path.join(ROOT, "content/endings.json"), "utf8")).endings;
 // Moti's Hindi greetings (a streak reward), checked against the ledger by tools/validate.js.
