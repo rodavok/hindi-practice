@@ -349,7 +349,6 @@ function reviewItems(){
 }
 
 /* ---- why: the points shown under "Why", one sentence per bullet ---- */
-const withWhy = (it, parts) => it.why && !parts.some(p => p.includes(it.why)) ? [...parts, it.why] : parts;
 function wordWhy(w){
   return [`${w.hi} means “${w.en}”.`, ...(w.c === "n" && w.g ? [`${w.hi} is a ${w.g === "m" ? "masculine" : "feminine"} noun.`] : [])];
 }
@@ -359,16 +358,15 @@ function rightWhy(it){
   if (it.kind === "vocab"){ const w = it._u._V.find(x => x.hi === it.word); return w ? wordWhy(w) : []; }
   return it.why ? [it.why] : [];
 }
-/* after a wrong answer */
+/* after a wrong answer: why the chosen answer is wrong (bad) and why the right one is right (good) */
 function explain(it, chosen){
-  if (it.t === "match") return [];
-  if (it.t === "tiles") return withWhy(it, explainTiles(it, chosen));
-  if (it.kind === "vocab"){
+  if (it.t === "match") return {bad: [], good: []};
+  if (it.t !== "tiles" && it.kind === "vocab"){
     const V = it._u._V, c = V.find(x => x.hi === chosen || x.en === chosen), w = V.find(x => x.hi === it.word);
-    return c && w ? [`${c.hi} means “${c.en}”.`, ...wordWhy(w)] : [];
+    return {bad: c ? [`${c.hi} means “${c.en}”.`] : [], good: w ? wordWhy(w) : []};
   }
-  const e = it.wrongMap[chosen] || "";
-  return withWhy(it, e ? [e] : []);
+  const bad = it.t === "tiles" ? explainTiles(it, chosen) : it.wrongMap[chosen] ? [it.wrongMap[chosen]] : [];
+  return {bad, good: it.why && !bad.some(p => p.includes(it.why)) ? [it.why] : []};
 }
 /* sentences of a point: split after . ! ? (not a spaced Hindi “ ?” or e.g.) when the next sentence starts with a capital,
    Hindi, a digit or a quote. A short English lead-in such as “Not a word.” stays with the sentence after it. */
@@ -415,7 +413,15 @@ function genderWatch(){
   genderize(document.body);
   new MutationObserver(ms => ms.forEach(m => m.type === "characterData" ? genderize(m.target) : m.addedNodes.forEach(genderize))).observe(document.body, {childList: true, subtree: true, characterData: true});
 }
-const whyHTML = points => points.length ? `<ul class="why">${[...new Set(points.flatMap(sentences))].map(s => `<li>${richText(s)}</li>`).join("")}</ul>` : "";
+/* the Why panel: a red section for why the chosen answer is wrong, a blue one for why the right answer is right,
+   headed “Why <chosen> is wrong” and “Why <right answer> is right” */
+const ansText = (it, a) => it.t === "tiles" ? a.join(" ") : a;
+const whyName = s => isHi(s) ? richText(s) : `“${esc(s)}”`;
+function whyHTML({bad, good}, it, chosen){
+  const seen = new Set(), list = ps => [...new Set(ps.flatMap(sentences))].filter(s => !seen.has(s) && seen.add(s));
+  const sec = (cls, h, ss) => ss.length ? `<section class="why ${cls}"><h3>${h}</h3><ul>${ss.map(s => `<li>${richText(s)}</li>`).join("")}</ul></section>` : "";
+  return sec("why-bad", `Why ${whyName(ansText(it, chosen))} is wrong`, list(bad)) + sec("why-ok", `Why ${whyName(ansText(it, it.t === "tiles" ? it.ans : it.a))} is right`, list(good));
+}
 function explainTiles(it, got){
   const ans = it.ans, key = a => a.slice().sort().join(" ");
   if (key(ans) === key(got)) return [it.order || "You picked the right words but in the wrong order. Hindi puts the subject first and the verb last, with नहीं just before the verb. An adjective placed before a noun belongs to it (“a big room”). Placed after it, the adjective is what the sentence says about the noun (“the room is big”)."];
@@ -693,8 +699,9 @@ function check(){
 }
 function finish(ok, chosen){
   const it = run.items[run.i]; run.done = true;
-  const why = it.t === "match" ? (ok ? "" : `${run.m.errs} wrong ${run.m.errs === 1 ? "try" : "tries"} this round.`) : ok ? rightWhy(it) : explain(it, chosen);
-  if (ok) run.right++; else run.wrong.push({it, chosen, why});
+  const ex = ok ? {bad: [], good: rightWhy(it)} : explain(it, chosen);
+  const why = it.t === "match" ? (ok ? "" : `${run.m.errs} wrong ${run.m.errs === 1 ? "try" : "tries"} this round.`) : [...ex.bad, ...ex.good];
+  if (ok) run.right++; else run.wrong.push({it, chosen, why, ex});
   const s = ust(it._u), sk = s.skills[it.skill] || (s.skills[it.skill] = {c:0, n:0}); sk.n++; if (ok) sk.c++;
   record(it, ok);
   const gain = funAnswer(it, ok);
@@ -708,7 +715,7 @@ function finish(ok, chosen){
   if (it.t !== "match" && (al || why.length || !ok || snd)){
     const d = document.createElement("div"); d.className = "detail";
     const wl = it.kind === "vocab" && wpKnown(it.word) ? `<button class="wmore" data-wp="${esc(it.word)}">Open the word page for <span class="hi" lang="hi">${esc(it.word)}</span> ›</button>` : "";
-    d.innerHTML = `${why.length ? `<h3>Why</h3>${whyHTML(why)}` : ""}${al ? `<h3>Word by word</h3>${al}${WX ? `<p class="note">Tap a word to open its page.</p>` : ""}` : ""}${wl}${snd}${!ok ? askHTML() : ""}`;
+    d.innerHTML = `${whyHTML(ex, it, chosen)}${al ? `<h3>Word by word</h3>${al}${WX ? `<p class="note">Tap a word to open its page.</p>` : ""}` : ""}${wl}${snd}${!ok ? askHTML() : ""}`;
     if (d.innerHTML){ root.appendChild(d); wireAsk(d, it, chosen); }
   }
   footbtns.innerHTML = `<button class="go" id="go">${run.i + 1 === run.items.length ? "See results" : "Continue"}</button>`;
@@ -737,12 +744,12 @@ function results(){
   const by = {}; run.wrong.forEach(w => by[w.it.skill] = (by[w.it.skill] || 0) + 1);
   const label = k => (run.wrong.find(w => w.it.skill === k).it._u._skills[k]) || k;
   const weak = Object.keys(by).sort((a, b) => by[b] - by[a]).map(k => `${label(k)} (${by[k]})`).join(", ");
-  const row = ({it, chosen, why}) => {
+  const row = ({it, chosen, why, ex}) => {
     if (it.t === "match") return `<li>Match round: ${it.pairs.map(p => `${hiHTML(p[0])} = ${esc(p[1])}`).join(", ")}<span class="note">${esc(why)}</span></li>`;
     const mine = it.t === "tiles" ? chosen.join(" ") : chosen, right = it.t === "tiles" ? it.ans.join(" ") : it.a;
     return `<li><span>${it.t === "tiles" ? esc(plainEn(it.en)) : qText(it.q)}${it.hi ? ` ${hiHTML(it.hi)}` : ""}${it.reveal ? ` ${hiHTML(it.reveal)}` : ""}</span>
       <div class="cmp"><span class="yours"><b>You chose</b>${show1(mine)}</span><span class="right"><b>Right answer</b>${showLink(right)}</span></div>
-      ${whyHTML(why)}${askHTML()}</li>`;
+      ${whyHTML(ex, it, chosen)}${askHTML()}</li>`;
   };
   root.innerHTML = `
   <h2>${esc(l.title)}</h2>
