@@ -548,6 +548,30 @@ const ICON = {
   close:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>`,
   gear:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l1.6 2.3 2.7-.7.6 2.7 2.7.6-.7 2.7 2.3 1.6-2.3 1.6.7 2.7-2.7.6-.6 2.7-2.7-.7L12 21.2l-1.6-2.3-2.7.7-.6-2.7-2.7-.6.7-2.7L2.8 12l2.3-1.6-.7-2.7 2.7-.6.6-2.7 2.7.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.9"/></svg>`
 };
+/* one line icon per unit, after its title (24px grid, 1.9 stroke, accent on a paper disc) */
+const UICON = {
+  1:`<circle cx="12" cy="8" r="3.6"/><path d="M5 20.5c0-4.2 3.1-6.8 7-6.8s7 2.6 7 6.8"/>`,
+  2:`<path d="M3 5.5A2.5 2.5 0 0 1 5.5 3h8A2.5 2.5 0 0 1 16 5.5v4a2.5 2.5 0 0 1-2.5 2.5H8.5l-4 3.2V11.6A2.5 2.5 0 0 1 3 9.5z"/><path d="M8 6.3a1.6 1.6 0 1 1 2.4 1.4c-.6.3-.9.6-.9 1.2"/><circle cx="9.5" cy="10.3" r=".3"/><path d="M18.6 8.6A2.5 2.5 0 0 1 21 11v3.8a2.5 2.5 0 0 1-2 2.5v3l-3.4-2.9h-4.1A2.5 2.5 0 0 1 9 15v-.4"/>`,
+  3:`<path d="M3 11.3L12 3.8l9 7.5"/><path d="M5.5 9.5V20.5h13V9.5"/><path d="M10 20.5v-5h4v5"/>`,
+  4:`<rect x="4.5" y="4.5" width="15" height="16.5" rx="1.5"/><path d="M9.5 4.5L12 2l2.5 2.5"/><circle cx="12" cy="10.5" r="2.6"/><path d="M7.5 18.5c.6-2.6 2.3-4 4.5-4s3.9 1.4 4.5 4"/>`,
+  5:`<rect x="7" y="3" width="10" height="8.5" rx="1.5"/><rect x="4.5" y="11.5" width="15" height="3.5" rx="1"/><path d="M6.5 15v6M17.5 15v6"/>`,
+  6:`<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M3 12.5h18"/><path d="M10.5 12.5v2h3v-2"/>`,
+  7:`<rect x="3" y="3.5" width="18" height="12" rx="1"/><path d="M8 15.5L6 21M16 15.5l2 5.5"/><path d="M6.5 7.5h6.5M6.5 11h4"/><path d="M15 12.2l3-3"/>`,
+  8:`<path d="M6.5 11a5.5 5.5 0 0 1 11 0"/><path d="M12 5.5V3"/><path d="M4.5 11h15v10h-15z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/><path d="M7.5 14.5v2M16.5 14.5v2"/>`,
+  9:`<path d="M3.5 16.5l10.5-5 1.6 3.4-10.5 5z"/><path d="M14 11.5l5-2.4 2 4.2-5 2.4"/><path d="M10 16.8L7.6 21M10 16.8l2.4 4.2"/><path d="M8.5 3v4M6.5 5h4"/>`,
+  10:`<path d="M12 4c5 0 9 3 9 6.8s-4 6.7-9 6.7c-1 0-2-.1-2.9-.4L5 19.5l1-3.6C4.1 14.6 3 12.8 3 10.8 3 7 7 4 12 4z"/><circle cx="8.3" cy="10.8" r=".4"/><circle cx="12" cy="10.8" r=".4"/><circle cx="15.7" cy="10.8" r=".4"/>`,
+  11:`<rect x="5" y="7" width="14" height="12" rx="2"/><path d="M9.5 7V4.5h5V7"/><path d="M9 7v12M15 7v12"/><path d="M8 19v1.5M16 19v1.5"/>`,
+  12:`<circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l3.8 2.2"/>`,
+  13:`<path d="M9.5 17.5h5M10 20.5h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.5 1.1 1.3 1.1 2.1v1.6h5v-1.6c0-.8.4-1.6 1.1-2.1A6 6 0 0 0 12 3z"/>`,
+  14:`<path d="M5 8h14l-1.2 13H6.2z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/><path d="M8.2 18.5l3-4 2 2.4 1.4-1.4 2.2 3"/>`,
+  15:`<path d="M3 20.5h4.5V16h4.5v-4.5h4.5V7H21"/><path d="M4 12.5l6.5-6.5"/><path d="M6.5 6h4v4"/>`,
+  16:`<path d="M7.5 3l3.2 6.8M16.5 3l-3.2 6.8M7.5 3h9"/><circle cx="12" cy="15" r="5.8"/><path fill="currentColor" stroke-width="1" d="M12 12.2l.7 1.9 2 .05-1.6 1.2.6 1.95L12 16.15l-1.7 1.15.6-1.95-1.6-1.2 2-.05z"/>`,
+  17:`<path d="M12 3v18M9 21h6"/><path d="M12 5h6.5l2 2-2 2H12"/><path d="M12 11H5.5l-2 2 2 2H12"/>`,
+  18:`<path d="M12 20s-7.5-4.6-8.8-9.4C2.4 7.6 4.3 4.5 7.4 4.5c2 0 3.5 1.1 4.6 2.8 1.1-1.7 2.6-2.8 4.6-2.8 3.1 0 5 3.1 4.2 6.1C19.5 15.4 12 20 12 20z"/>`
+};
+const unitIcon = (u, cls = "") => UICON[u.n]
+  ? `<span class="uicon${cls}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${UICON[u.n]}</svg>${cls ? "" : `<em>${u.n}</em>`}</span>`
+  : `<span class="n">${u.n}</span>`;
 const audioWarnHTML = () => hasAudio() ? "" : `<div class="warn">No Hindi voice is available here, so words will not be read aloud and the listening lessons are off. Opening this page in Google Chrome usually fixes that.</div>`;
 const tglHTML = (id, on, icon, name, desc) => `<button class="tgl" id="${id}" role="switch" aria-checked="${on}"><i class="ti">${icon}</i><span class="tl">${name}<small>${desc}</small></span><b class="sw" aria-hidden="true"></b></button>`;
 function settingsHTML(){
@@ -589,7 +613,7 @@ function unitsHTML(){
   return `<div class="lessons">
     ${UNITS.map(u => { const s = ust(u), open = unlocked(u), tb = s.best.test;
       const doneL = u._lessons.filter(l => !l.test && (s.best[l.id] || 0) >= PASS).length, totL = u._lessons.filter(l => !l.test).length;
-      return `<button class="lesson" data-u="${u.id}" ${open ? "" : "disabled"}><span class="n">${u.n}</span><span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; }).join("")}
+      return `<button class="lesson unit" data-u="${u.id}" ${open ? "" : "disabled"}>${unitIcon(u)}<span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; }).join("")}
   </div>`;
 }
 function reviewHTML(){
@@ -652,8 +676,8 @@ function unitView(u){
   const sk = Object.keys(u._skills).filter(k => s.skills[k]);
   root.innerHTML = `
   <div class="navrow"><button class="navbtn" id="back">${ICON.back}All units</button><button class="navbtn" id="setbtn" aria-label="Settings">${ICON.gear}Settings</button></div>
-  <header class="top">
-    <h1>Unit ${u.n}: ${esc(u.title)}<span class="hi" lang="hi">${esc(u.titleHi)}</span></h1>
+  <header class="top uhead">
+    ${UICON[u.n] ? unitIcon(u, " big") : ""}<h1>Unit ${u.n}: ${esc(u.title)}<span class="hi" lang="hi">${esc(u.titleHi)}</span></h1>
   </header>
   ${audioWarnHTML()}
   <p class="note">${qText(u.scope)}.</p>

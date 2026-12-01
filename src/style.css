@@ -112,6 +112,15 @@ h2{font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute
 .lesson b{display:block;font-weight:600}
 .lesson small{color:var(--muted);font-size:14px}
 .lesson.test{border-width:2px;border-color:var(--accent)}
+/* unit icons (UICON in engine.js): a disc with the unit number on its corner in the Units list, larger beside a unit page's title */
+.lesson.unit{grid-template-columns:44px 1fr auto}
+.uicon{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--paper);color:var(--accent);flex:none}
+.uicon svg{width:26px;height:26px}
+.uicon em{position:absolute;right:-5px;bottom:-5px;min-width:20px;height:20px;padding:0 4px;box-sizing:border-box;border-radius:10px;background:var(--card);border:1px solid var(--line);color:var(--muted);font:600 12px/18px var(--display);font-style:normal;text-align:center}
+.uicon.big{width:60px;height:60px;background:var(--card);border:1px solid var(--line);box-sizing:border-box}
+.uicon.big svg{width:34px;height:34px}
+header.uhead{justify-content:flex-start;align-items:center;flex-wrap:nowrap;gap:14px}
+header.uhead h1{min-width:0}
 .score{font-variant-numeric:tabular-nums;font-size:14px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--paper);white-space:nowrap}
 .score.ok{background:var(--good-bg);color:var(--good)}
 /* runner */
@@ -216,6 +225,9 @@ body.notr .tr{display:none}
   .foot .row,.foot .go{width:100%}
   .lesson{grid-template-columns:28px 1fr;padding:12px}
   .lesson .score{grid-column:2;justify-self:start}
+  .lesson.unit{grid-template-columns:44px 1fr}
+  .uicon.big{width:50px;height:50px}
+  .uicon.big svg{width:30px;height:30px}
   .match{gap:8px}
 }
 
