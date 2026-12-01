@@ -14,7 +14,8 @@ const GLOSS = Object.assign({}, ...UNITS.map(u => u.gloss || {}));
 const AUDIO = DATA.audio || {};
 
 const BASE_SKILLS = {vocab:"Vocabulary", listen:"Listening", build:"Sentence building"};
-const LEVELS = [{name:"Easy", opts:3, extra:1, pairs:4},{name:"Standard", opts:4, extra:2, pairs:5},{name:"Hard", opts:6, extra:6, pairs:7}];
+/* Easy (index 0) is retired: kept only so old runs in a lesson's history keep their label; anyone on it moves to Standard */
+const LEVELS = [{name:"Easy", opts:3, extra:1, pairs:4, gone:true},{name:"Standard", opts:4, extra:2, pairs:5},{name:"Hard", opts:6, extra:6, pairs:7}];
 const PASS = 80;
 const isHi = s => /[ऀ-ॿ]/.test(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -44,10 +45,10 @@ const body = v => { const {_t, ...b} = v; return JSON.stringify(b); };
 const seen = {}; // key -> body last stored, so save() writes only what changed
 /* app-wide settings and the game layer (src/fun.js): XP earned per day, badges with the time they were earned, daily goal,
    sound effects; and the pearl shop (src/rewards.js): owned {item id: [time, pearls paid]} and look, the choices in use */
-const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, reasons:false, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level]) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", moti:"blue", accent:"violet", voice:""}, a.look); return a; };
+const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, reasons:false, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level] || LEVELS[a.level].gone) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", moti:"blue", accent:"violet", voice:""}, a.look); return a; };
 let app = appDefaults(load(APPKEY));
 const glossNew = !(load(APPKEY) || {}).gloss; // saved progress from before the glossary: src/start.js backfills it
-if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (u1.translit != null) app.translit = u1.translit; if (u1.level != null) app.level = u1.level; } }
+if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (u1.translit != null) app.translit = u1.translit; if (LEVELS[u1.level] && !LEVELS[u1.level].gone) app.level = u1.level; } }
 seen[APPKEY] = body(app);
 const ustate = {};
 function ust(u){
@@ -585,8 +586,8 @@ function settingsHTML(){
   ${audioWarnHTML()}
   <h2>Difficulty</h2>
   <div class="levelrow">
-    <div class="seg" role="group" aria-label="Difficulty">${LEVELS.map((l, i) => `<button data-lv="${i}" aria-pressed="${i === app.level}">${l.name}</button>`).join("")}</div>
-    <span class="note">${lv.opts} choices per word, ${lv.pairs} pairs to match, ${lv.extra === 1 ? "1 extra tile" : `up to ${lv.extra} extra tiles`} in sentence building.</span>
+    <div class="seg" role="group" aria-label="Difficulty">${LEVELS.map((l, i) => l.gone ? "" : `<button data-lv="${i}" aria-pressed="${i === app.level}">${l.name}</button>`).join("")}</div>
+    <span class="note">${lv.opts} choices per word, ${lv.pairs} pairs to match, up to ${lv.extra} extra tiles in sentence building.</span>
   </div>
   <h2>Units</h2>
   <label class="setchk"><input type="checkbox" id="unlock" ${app.unlockAll ? "checked" : ""}><span>Unlock every unit<small>Normally a unit opens when the previous unit's test is passed.</small></span></label>
