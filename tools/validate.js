@@ -108,6 +108,7 @@ for (const u of units){
         const opts = [it.a, ...wrong.map(x => x[0])];
         if (new Set(opts).size !== opts.length) err(u, w, "choices contain duplicates (or the answer is also listed as wrong)");
         if (wrong.length < 2) err(u, w, "needs at least two wrong choices");
+        else if (wrong.length > 5) err(u, w, `has ${wrong.length} wrong choices: Hard shows only the first five`);
         else if (wrong.length < 5 && !it.few) err(u, w, `has ${wrong.length} wrong choices: Hard shows five (mark it few if no more are plausible)`);
         if (!opts.includes(it.a)) err(u, w, "answer missing from choices");
         [it.hi, it.say, it.a].forEach(s => { checkTr(w, s); checkTaught(w, s); });

@@ -1232,8 +1232,8 @@
        "पड़ा is the perfective, and पड़ा है means “has had to”. A daily habit is पड़ता है."
       ],
       [
-       "पड़ रहा",
-       "पड़ रहा है means “is having to” now. A daily habit is पड़ता है."
+       "पड़ेगा",
+       "पड़ेगा is the future, and it does not go with है. A daily habit is पड़ता है."
       ],
       [
        "पड़ना",
@@ -1289,8 +1289,8 @@
        "होना is a neutral, matter-of-course “is to”: “He is to go back”."
       ],
       [
-       "उसे लौटना पड़ा था ।",
-       "पड़ा था is past: “had had to”. The sentence needs “will have to”."
+       "वह लौटेगा ।",
+       "लौटेगा is a plain future, “he will go back”, with no compulsion at all."
       ],
       [
        "वह लौटना चाहता है ।",
@@ -1457,8 +1457,8 @@
        "जिस is the oblique form, used before a postposition. Nothing follows लड़की here, so जो."
       ],
       [
-       "वह",
-       "वह लड़की means “that girl”, and makes a plain sentence. A relative clause starts with जो."
+       "किस",
+       "किस लड़की asks “which girl?”. A relative clause starts with जो."
       ],
       [
        "जिसने",
@@ -1521,8 +1521,8 @@
        "किस is the oblique of the question word कौन. The relative is जिस."
       ],
       [
-       "उस",
-       "उस आदमी ने makes a plain sentence. A relative clause needs जिस."
+       "कौन",
+       "कौन does not take ने, and it asks a question. A relative clause needs जिस."
       ],
       [
        "जिन",
@@ -1561,8 +1561,8 @@
        "जिन्होंने is plural. The correlative उसे is singular: जिसने."
       ],
       [
-       "उसने",
-       "उसने makes a plain sentence. A relative clause needs जिसने."
+       "कौन",
+       "कौन asks “who?”, and it would need ने here. A relative clause needs जिसने."
       ]
      ],
      "why": "Before a postposition जो becomes जिस (singular) or जिन (plural): जिसने, जिसे, जिन्होंने, जिन्हें. These match उसने, उसे, उन्होंने, उन्हें."
@@ -1621,8 +1621,8 @@
        "Not a word. The plural oblique of जो is जिन."
       ],
       [
-       "उन",
-       "उन बच्चों को makes a plain sentence. A relative clause needs जिन."
+       "किस",
+       "किस is singular and asks a question. A relative clause before बच्चों needs जिन."
       ],
       [
        "जिन्हें",
@@ -1653,8 +1653,8 @@
        "Not a word. जो does not take the noun ending -ों. Its plural oblique is जिन, and before ने जिन्होंने."
       ],
       [
-       "उन्होंने",
-       "उन्होंने makes a plain sentence. A relative clause needs जिन्होंने."
+       "किसने",
+       "किसने asks “who?”. A relative clause needs जिन्होंने."
       ],
       [
        "जिन्हें",
@@ -2007,8 +2007,8 @@
        "लगीं is plural. It is one sari."
       ],
       [
-       "लगती",
-       "लगती है means “do you like”, now. “Did you like” is लगी."
+       "लगतीं",
+       "लगतीं is plural and means a habit. “Did you like” is लगी."
       ],
       [
        "लगेगी",
@@ -3217,13 +3217,12 @@
   "रहीं": "rahī̃",
   "रहेंगी": "rahẽgī",
   "मिलूँ": "milū̃",
-  "पड़": "paṛ",
   "पड़ेंगी": "paṛẽgī",
   "पड़तीं": "paṛtī̃",
   "उससे": "usse",
   "मिलतीं": "miltī̃",
-  "लगेगी": "lagegī",
   "लगतीं": "lagtī̃",
+  "लगेगी": "lagegī",
   "लिखती": "likhtī"
  }
 }

@@ -58,8 +58,8 @@ const more = {
   "ko:7": [["औरतें कल शाम को लौटी ।", "लौटी is singular. औरतें is plural: लौटीं."], ["औरतें कल शाम को लौटेंगी ।", "लौटेंगी is the future: “will return”."], ["औरतें कल शाम को लौटती थीं ।", "लौटती थीं means “used to return”."]],
 
   "te:0": [["उषा बनारस गई होगी ।", "गई होगी means “must have gone”. “Had gone” is गई थी."], ["उषा बनारस गया था ।", "गया is masculine. Usha is a woman."], ["उषा बनारस जा रही थी ।", "जा रही थी means “was going”."]],
-  "te:1": [["है", "पहुँचा है means “has reached”, a fact. “May have” is पहुँचा हो."], ["था", "पहुँचा था means “had reached”."], ["होगी", "होगी is feminine. Mohan is a man."]],
-  "te:2": [["है", "पहुँची है means “has reached”, a fact. “Will have” is पहुँची होगी."], ["थी", "पहुँची थी means “had reached”."], ["हो", "पहुँची हो means “may have reached”. “Will have” is होगी."]],
+  "te:1": [["हैं", "हैं is plural. Mohan is one man, and “may have” is पहुँचा हो."], ["था", "पहुँचा था means “had reached”."], ["होगी", "होगी is feminine. Mohan is a man."]],
+  "te:2": [["थीं", "थीं is plural and past. रेलगाड़ी is singular, and “will have” is पहुँची होगी."], ["थी", "पहुँची थी means “had reached”."], ["हो", "पहुँची हो means “may have reached”. “Will have” is होगी."]],
   "te:3": [["They had come.", "That would be आए थे. आए होंगे means “must have come”."], ["They have come.", "That would be आए हैं. आए होंगे means “must have come”."], ["They were coming.", "That would be आ रहे थे. आए होंगे means “must have come”."]],
   "te:4": [["हैं", "गए हैं means “have gone”. “Had gone” is गए थे."], ["हों", "गए हों means “may have gone”."], ["थीं", "थीं is feminine plural. हम here takes the masculine plural: थे."]],
   "te:5": [["मेरी बहिनें स्कूल से लौटी थीं ।", "लौटी थीं means “had returned”. “Have returned” is लौटी हैं."], ["मेरी बहिनें स्कूल से लौटा है ।", "लौटा है is masculine singular. बहिनें is feminine plural."], ["मेरी बहिनें स्कूल से लौटी होंगी ।", "लौटी होंगी means “must have returned”."]],

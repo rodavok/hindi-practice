@@ -42,7 +42,7 @@ const more = {
   "tr:3": [["खिलाए", "खिलाए is plural. With ने the verb agrees with खाना, singular: खिलाया."], ["खिलवाया", "खिलवाया means “had someone serve”."], ["दिखाया", "दिखाया means “showed”. “Served” is खिलाया."]],
   "tr:4": [["दिखाईं", "दिखाईं is plural. With ने the verb agrees with गाड़ी, singular: दिखाई."], ["देखी", "देखी means “saw”. “Showed” is दिखाई."], ["दिखवाई", "दिखवाई means “had someone show”."]],
   "tr:5": [["by shortening the vowel of the first syllable", "It is lengthened: मरना, मारना."], ["by doubling the consonant", "Nothing is doubled. The first vowel is lengthened: मरना, मारना."], ["it is irregular, with no pattern", "There is a pattern: the first vowel is lengthened."]],
-  "tr:6": [["उड़ाते", "उड़ाते is the imperfective participle. The continuous uses the stem: उड़ा रहे हैं."], ["उड़ाना", "उड़ाना is the infinitive. The continuous uses the stem: उड़ा रहे हैं."]],
+  "tr:6": [["उड़ी", "उड़ी is a perfective, from उड़ना. The continuous uses the stem: उड़ा रहे हैं."], ["उड़ाना", "उड़ाना is the infinitive. The continuous uses the stem: उड़ा रहे हैं."]],
   "tr:7": [["लदा", "लदा is the perfective. Before गया the compound uses the stem: लद."], ["लादा", "लादा comes from लादना, “to load” something, and needs a doer."], ["लदते", "लदते is the imperfective. Before गया the compound uses the stem: लद."]],
   "tr:8": [["Explain this question to him.", "मुझे means “to me”."], ["Explain that question to me.", "यह means “this”."], ["Answer this question for me.", "समझाओ means “explain”."]],
   "tr:9": [["तोड़ देना", "तोड़ देना means “to break” it oneself."], ["बनवाना", "बनवाना means “to have something made”."], ["टूट जाना", "टूट जाना means “to get broken” by itself."]],
@@ -75,6 +75,6 @@ const more = {
 };
 
 const fake = {"गिरों": "girõ"};
-const later = {"उठाकर": "uṭhākar", "उठाते": "uṭhāte", "उड़ाते": "uṛāte", "कटवाओ": "kaṭvāo", "खड़ीं": "khaṛī̃", "खिलवाया": "khilvāyā", "खिलाए": "khilāe", "गिराए": "girāe", "गिराना": "girānā", "टूटता": "ṭūṭtā", "दिखवाई": "dikhvāī", "दिखाईं": "dikhāī̃", "धुलवाती": "dhulvātī", "धुले": "dhule", "पहुँचवाना": "pahũcvānā", "पूछकर": "pūchkar", "पूछते": "pūchte", "बचवाया": "bacvāyā", "बचाए": "bacāe", "बचीं": "bacī̃", "बचे": "bace", "बनता": "bantā", "बैठती": "baiṭhtī", "बैठीं": "baiṭhī̃", "रहकर": "rahkar", "लदते": "ladte", "लदा": "ladā", "लादा": "lādā", "लिखकर": "likhkar", "लिखवाईं": "likhvāī̃", "लिखवाती": "likhvātī", "सुलाकर": "sulākar", "सुलाया": "sulāyā", "सोचकर": "sockar"};
+const later = {"उड़ी": "uṛī", "उठाकर": "uṭhākar", "उठाते": "uṭhāte", "उड़ाते": "uṛāte", "कटवाओ": "kaṭvāo", "खड़ीं": "khaṛī̃", "खिलवाया": "khilvāyā", "खिलाए": "khilāe", "गिराए": "girāe", "गिराना": "girānā", "टूटता": "ṭūṭtā", "दिखवाई": "dikhvāī", "दिखाईं": "dikhāī̃", "धुलवाती": "dhulvātī", "धुले": "dhule", "पहुँचवाना": "pahũcvānā", "पूछकर": "pūchkar", "पूछते": "pūchte", "बचवाया": "bacvāyā", "बचाए": "bacāe", "बचीं": "bacī̃", "बचे": "bace", "बनता": "bantā", "बैठती": "baiṭhtī", "बैठीं": "baiṭhī̃", "रहकर": "rahkar", "लदते": "ladte", "लदा": "ladā", "लादा": "lādā", "लिखकर": "likhkar", "लिखवाईं": "likhvāī̃", "लिखवाती": "likhvātī", "सुलाकर": "sulākar", "सुलाया": "sulāyā", "सोचकर": "sockar"};
 
 module.exports = {more, fake, later, few: []};

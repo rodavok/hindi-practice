@@ -46,7 +46,7 @@ const more = {
   "bg:5": [["पढ़ें", "पढ़ें is the subjunctive. शुरू करना takes the direct infinitive: पढ़ना."], ["पढ़ो", "पढ़ो is a command. शुरू करना takes the direct infinitive: पढ़ना."], ["पढ़ा", "पढ़ा is the perfective. शुरू करना takes the direct infinitive: पढ़ना."]],
   "bg:6": [["खेलो", `खेलो is a command. ${LET}`], ["खेला", `खेला is the perfective. ${LET}`], ["खेलें", `खेलें is the subjunctive. ${LET}`]],
   "bg:7": [["दिया", "दिया is masculine singular. With ने the verb agrees with चिट्ठियाँ, दीं."], ["दें", "दें is the subjunctive. “Let” in the past is दीं."], ["देती", "देती is the imperfective participle. “Let” in the past is दीं."]],
-  "bg:8": [["आओ", `आओ is a command. ${LET}`], ["आए", `आए is the subjunctive or the perfective. ${LET}`], ["जाने", "जाने दो means “let him go”. The sentence needs “come in”: अंदर आने दो."]],
+  "bg:8": [["आओ", `आओ is a command. ${LET}`], ["आए", `आए is the subjunctive or the perfective. ${LET}`], ["बैठने", "बैठने दो means “let him sit”. The sentence needs “come in”, अंदर आने दो."]],
   "bg:9": [["जाओ", `जाओ is a command. ${LET}`], ["जाता", `जाता is the imperfective participle. ${LET}`], ["जाएँ", `जाएँ is the subjunctive. ${LET}`]],
   "bg:10": [["मेहमान खाना खाने लगेंगे ।", "लगेंगे is the future: “will begin”."], ["मेहमान खाना खाने लगीं ।", "लगीं is feminine. मेहमान here is masculine plural: लगे."], ["मेहमान खाना खाने दिए ।", "देना means “let”, not “begin”. “Began” is लगे."]],
   "bg:11": [["At night I began to feel cold.", "डर means “fear”. Cold is ठंड."], ["At night I was no longer afraid.", "लगने लगा means “began to”."], ["In the morning I began to feel afraid.", "रात को means “at night”."]],
@@ -62,7 +62,7 @@ const more = {
   "rl:8": [["I earn more money than Raj does.", "उतना मैं नहीं कमाता means “I don't earn as much”."], ["Raj earns as much money as I do.", "नहीं makes it negative, and मैं is the one who earns less."], ["I don't spend as much money as Raj does.", "कमाता means “earns”."]],
   "rl:9": [["It will be just as I say.", "तुम कहोगे means “you say”."], ["It was just as you said.", "होगा is the future: “will be”."], ["It will never be as you say.", "There is no नहीं in the sentence."]],
   "rl:10": [["इस", "इस तरह से means “in this way”. The relative is जिस."], ["जो", "जो does not go before तरह. The relative is जिस तरह."], ["किसी", "किसी तरह से means “somehow”. The relative is जिस."]],
-  "rl:11": [["को", "को does not go here. “Of the kind” is जिस तरह के."], ["से", "जिस तरह से means “in the way that”. “Of the kind” is जिस तरह के."], ["में", "में means “in”. “Of the kind” is जिस तरह के."]],
+  "rl:11": [["को", "को does not go here. “Of the kind” is जिस तरह के."], ["पर", "पर means “on”. “Of the kind” is जिस तरह के."], ["में", "में means “in”. “Of the kind” is जिस तरह के."]],
 
   "mn:0": [["This film will be shown to children.", "नहीं makes it negative: “won't be shown”."], ["This film won't be shown to adults.", "बच्चों means “children”."], ["This film isn't shown to children.", "जाएगी is the future: “will be”."]],
   "mn:1": [["The children began to sing and the grown-ups began to talk.", "खेलने means “to play”."], ["The grown-ups began to play and the children began to talk.", "बच्चे began to play, and बड़े began to talk."], ["The children will begin to play and the grown-ups will begin to talk.", "लगे is past: “began”."]],
@@ -83,6 +83,6 @@ const more = {
 };
 
 const fake = {};
-const later = {"उससे": "usse", "खेलकर": "khelkar", "खेलें": "khelẽ", "खेलो": "khelo", "टूटने": "ṭūṭne", "तोड़े": "toṛe", "तोड़ेगा": "toṛegā", "देती": "detī", "धुलतीं": "dhultī̃", "धुले": "dhule", "पढ़ें": "paṛhẽ", "बिकतीं": "biktī̃", "बिकी": "bikī", "बेचती": "bectī", "बोलकर": "bolkar", "भेजती": "bhejtī", "भौंका": "bhaũkā", "भौंको": "bhaũko", "लगतीं": "lagtī̃", "लगेंगी": "lagẽgī", "लगेंगे": "lagẽge"};
+const later = {"बैठने": "baiṭhne", "उससे": "usse", "खेलकर": "khelkar", "खेलें": "khelẽ", "खेलो": "khelo", "टूटने": "ṭūṭne", "तोड़े": "toṛe", "तोड़ेगा": "toṛegā", "देती": "detī", "धुलतीं": "dhultī̃", "धुले": "dhule", "पढ़ें": "paṛhẽ", "बिकतीं": "biktī̃", "बिकी": "bikī", "बेचती": "bectī", "बोलकर": "bolkar", "भेजती": "bhejtī", "भौंका": "bhaũkā", "भौंको": "bhaũko", "लगतीं": "lagtī̃", "लगेंगी": "lagẽgī", "लगेंगे": "lagẽge"};
 
 module.exports = {more, fake, later, few: []};

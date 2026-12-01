@@ -1294,8 +1294,8 @@
        "डरना takes से, not a possessive."
       ],
       [
-       "में",
-       "में means “in”. डरना takes से."
+       "के लिए",
+       "के लिए means “for”. डरना takes से."
       ],
       [
        "पर",
@@ -1913,8 +1913,8 @@
        "आपस में means “among themselves”. “Herself” is ख़ुद."
       ],
       [
-       "ही",
-       "ही means “only”: “only Mother made it”. “Herself” is ख़ुद."
+       "भी",
+       "भी means “too”: “Mother made it too”. “Herself” is ख़ुद."
       ],
       [
        "साथ",
@@ -2045,8 +2045,8 @@
        "ख़ुद means “oneself”. “Among themselves” is आपस में."
       ],
       [
-       "अपनों",
-       "अपनों means “one's own people”. “Among themselves” is आपस में."
+       "अपने को",
+       "अपने को means “oneself” as an object, and में cannot follow it. “Among themselves” is आपस में."
       ]
      ],
      "why": "ख़ुद “myself, yourself, himself …” (more formal आप, स्वयं) depends on the subject. As an object, “oneself” is अपने को or अपने आप को. अपने आप is also “of one's own accord”, आपस में “among themselves”."
@@ -2105,8 +2105,8 @@
        "के सिवा means “except”. “For joy” is ख़ुशी के मारे."
       ],
       [
-       "साथ",
-       "के साथ means “with”. “For joy” is ख़ुशी के मारे."
+       "बाद",
+       "के बाद means “after”. “For joy” is ख़ुशी के मारे."
       ],
       [
        "बारे में",
@@ -3112,7 +3112,6 @@
   "बड़े-से": "baṛe-se",
   "नए-से": "nae-se",
   "पहनो": "pahno",
-  "थकी": "thakī",
-  "अपनों": "apnõ"
+  "थकी": "thakī"
  }
 }

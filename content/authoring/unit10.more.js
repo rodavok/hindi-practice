@@ -13,7 +13,7 @@ const more = {
   "su:1": [goes("आओ", "तुम", "आए, for सीता"), m("जाए", "may go", "The sentence needs “may come”, आए."), part("आती", "आए")],
   "su:2": [m("जाएँ", "should go", "The sentence needs “should come”, आएँ."), goes("आऊँ", "मैं", "आएँ, for आप"), part("आते", "आएँ")],
   "su:3": [goes("दें", "हम, आप, ये and वे", "दूँ, for मैं"), fut("दूँगा", "दूँ"), m("लूँ", "should I take", "The sentence needs “give”, दूँ.")],
-  "su:4": [["है", "है is present, a plain statement. After शायद and न, the sentence needs the subjunctive हो."], ["था", "था is past: “he wasn't at home”. The sentence needs the subjunctive हो."], ["होगा", "होगा is the future. न goes with the subjunctive, हो."]],
+  "su:4": [["है", "है is present, a plain statement. After शायद and न, the sentence needs the subjunctive हो."], ["था", "था is past: “he wasn't at home”. The sentence needs the subjunctive हो."], ["होता", "होता makes an unfulfilled condition, “wouldn't have been”. After शायद and न, the sentence needs हो."]],
   "su:5": [fut("बोलेंगे", "बोलें"), goes("बोलो", "तुम", "बोलें, for बच्चे"), part("बोलते", "बोलें")],
   "su:6": [goes("लें", "हम, आप, ये and वे", "लूँ, for मैं"), fut("लूँगा", "लूँ"), m("दूँ", "should I give", "The sentence needs “have, take”, लूँ.")],
   "su:7": [["हम बाज़ार जाएँगे ?", "जाएँगे is the future: “Will we go to the market?”. “Shall we” is the subjunctive, जाएँ."], ["हम बाज़ार जाओ ?", "जाओ goes with तुम. हम takes जाएँ."], ["हम बाज़ार जाते ?", "जाते is the imperfective participle and needs an auxiliary. “Shall we” is जाएँ."]],
@@ -49,7 +49,7 @@ const more = {
   "co:2": [["आऊँ", "आऊँ is the subjunctive: “should I come back?”. The result here is a plain future, आऊँगा."], part("आता", "आऊँगा"), m("जाऊँगा", "I will go", "The sentence needs “I will come back”, वापस आऊँगा.")],
   "co:3": [m("मगर", "but", "“If” is अगर."), m("शायद", "perhaps", "“If” is अगर."), m("और", "and", "“If” is अगर.")],
   "co:4": [["लाइए", "लाइए is the आप command. This is said to तुम, लाओ."], ["लाएगा", "लाएगा is the future for वह. The sentence needs a command to तुम, लाओ."], ["लाएँ", "लाएँ is the subjunctive for आप. The sentence needs a command to तुम, लाओ."]],
-  "co:5": [part("मिलती", "मिले"), ["मिलेगी", "मिलेगी is the future, and न does not go with it. The sentence needs the subjunctive, मिले."], goes("मिलूँ", "मैं", "मिले, for बस")],
+  "co:5": [part("मिलती", "मिले"), ["मिला", "मिला is masculine, and बस is feminine. The sentence needs the subjunctive, मिले."], goes("मिलूँ", "मैं", "मिले, for बस")],
   "co:6": [["अगर पिंकी घर पर हो तो वह यह किताब दो ।", "वह is the direct form. “Give her” needs उसे."], ["तो पिंकी घर पर हो अगर उसे यह किताब दो ।", "अगर starts the condition and तो starts the result."], ["पिंकी घर पर हो और उसे यह किताब दो ।", "और means “and”. The result of a condition starts with तो."]],
   "co:7": [["कि", "कि means “that”. “Otherwise” is नहीं तो."], ["ही", "ही means “only”. “Otherwise” is नहीं तो."], ["और", "और means “and”. “Otherwise” is नहीं तो."]],
 

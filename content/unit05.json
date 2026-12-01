@@ -834,8 +834,8 @@
        "कर is the bare stem, the तू command."
       ],
       [
-       "रखो",
-       "रखो means “put”. बंद करो means “close”."
+       "दो",
+       "बंद दो is not used. “Close” is बंद करो."
       ],
       [
        "कीजिएगा",
@@ -2171,7 +2171,7 @@
       ],
       [
        "उसके",
-       "उसके means “his” and needs a noun after it. “Him” is उसे."
+       "उसके यहाँ means “to his place”. “Him” is उसे."
       ]
      ],
      "why": "A person as object takes को, and उसे is short for उस को."
@@ -2979,7 +2979,6 @@
   "लिखा": "likhā",
   "पढ़ा": "paṛhā",
   "जाइएगा": "jāiegā",
-  "रखो": "rakho",
   "कीजिएगा": "kījiegā",
   "देखो": "dekho",
   "आइएगा": "āiegā",

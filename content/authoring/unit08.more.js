@@ -26,8 +26,8 @@ const more = {
   "pc:4": [["सीता अपनी सहेली के साथ गपशप कर रही है ।", "This is the sentence unchanged, in the present."], ["सीता अपनी सहेली के साथ गपशप कर रही थीं ।", "थीं is plural. Sita, spoken of plainly, is singular."], ["सीता अपनी सहेली के साथ गपशप कर रहे थे ।", "रहे थे is masculine plural. Sita is a woman."]],
   "pc:5": [["हो", "हो is present: “Where are you going?”."], ["था", "था is masculine singular. This is asked of a woman, with तुम."], ["हैं", "हैं goes with आप, and it is present."]],
 
-  "hv:0": [["के", "के is masculine plural. बहिनें is feminine, so की."], ["के पास", `के पास is for things one has with one. ${REL}`], ["से", `से means “from”. ${REL}`]],
-  "hv:1": [["के", "के is plural or oblique. मकान here is direct singular, so का."], ["से", `से means “from”. ${REL}`], ["में", `में means “in”. ${REL}`]],
+  "hv:0": [["में", `में means “in”. ${REL}`], ["के पास", `के पास is for things one has with one. ${REL}`], ["से", `से means “from”. ${REL}`]],
+  "hv:1": [["के", "के would go with गाँव, giving “in my uncle's village there is a big house”. The house is the uncle's, so का."], ["से", `से means “from”. ${REL}`], ["में", `में means “in”. ${REL}`]],
   "hv:2": [["आपकी", "आपकी is feminine. पास takes के, आपके पास."], ["मेरे", "मेरे पास means “I have”. The question asks about “you”."], ["उसके", "उसके पास means “he has” or “she has”. The question asks about “you”."]],
   "hv:3": [["के पास", "के पास is for things one has with one. Illnesses take को."], ["से", "से means “from” or “since”. Illnesses take को."], ["में", "में means “in”. Illnesses take को."]],
   "hv:4": [["का", "का is masculine singular. बेटे is plural, so के."], ["के पास", `के पास is for things one has with one. ${REL}`], ["से", `से means “from”. ${REL}`]],

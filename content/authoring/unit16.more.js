@@ -27,7 +27,7 @@ const more = {
   "yd:0": [["था", "था is past: “Did you remember?”. अब भी means “still”, now."], ["थी", "थी is past and feminine. गाना is masculine, and अब भी means now."], ["हूँ", "हूँ goes with मैं. The verb agrees with गाना, है."]],
   "yd:1": [["आई", "आई is past: “I missed my village”, once. A present feeling is आती है."], ["आतीं", "Only हैं takes the plural nasal, and याद is singular: आती है."], ["आएगी", "आएगी is the future, and it does not go with है."]],
   "yd:2": [["करना", "याद करना means “to remember” or “to miss”. “Remind” is याद दिलाना."], ["दिलाया", "दिलाया is the perfective. The command for later is the infinitive: दिलाना."], ["दिलाता", "दिलाता is the imperfective participle. The command for later is the infinitive: दिलाना."]],
-  "yd:3": [["करना", "याद करना means “to remember” or “to learn by heart”. “Keep in mind” is याद रखना."], ["रखा", "रखा is the perfective. The command is the infinitive: याद रखना."], ["रखता", "रखता is the imperfective participle. The command is the infinitive: याद रखना."]],
+  "yd:3": [["होना", "याद होना means “to be remembered”. “Keep in mind” is याद रखना."], ["रखा", "रखा is the perfective. The command is the infinitive: याद रखना."], ["रखता", "रखता is the imperfective participle. The command is the infinitive: याद रखना."]],
   "yd:4": [["हमारा", "हमारा means “our”. With दिखाई देना the one who sees takes को, हमें."], ["हमसे", "हमसे means “from us”. With दिखाई देना the one who sees takes को, हमें."]],
   "yd:5": [["सुन", "सुन is the stem. “Hear” here is सुनाई देना."], ["सुनना", "सुनना is the infinitive. “Can't hear” is सुनाई नहीं देता."], ["याद", "याद देना is not used. “Hear” is सुनाई देना."]],
   "yd:6": [["Mother missed you a lot.", "करती हैं is present: “misses”."], ["Father misses you a lot.", "माँ means “Mother”."], ["Mother doesn't miss you at all.", "There is no नहीं in the sentence."]],
@@ -50,7 +50,7 @@ const more = {
   "rp:6": [["Far from the hustle and bustle of the village there's a little town.", "शहर means “town” and गाँव means “village”."], ["In the middle of the hustle and bustle of the town there's a little village.", "दूर means “far”."], ["Far from the hustle and bustle of the town there's a big village.", "छोटा-सा means “little”."]],
   "rp:8": [["तीन", "दो तीन means “two or three”. “Two each” is दो दो."], not("दोओं", "“Both” is दोनों, and “two each” is दो दो."), ["चार", "दो चार means “a few”. “Two each” is दो दो."]],
 
-  "ch:0": [["चाहे", "चाहे means “whether”, and it pairs with चाहे or या. “Either … or” is या तो … या."], ["जब", "जब means “when”. “Either … or” is या तो … या."], ["अगर", "अगर means “if”. “Either … or” is या तो … या."]],
+  "ch:0": [["क्या", "क्या asks a question. “Either … or” is या तो … या."], ["जब", "जब means “when”. “Either … or” is या तो … या."], ["अगर", "अगर means “if”. “Either … or” is या तो … या."]],
   "ch:1": [["पर", "न बड़ा है पर साफ़ means “not big but clean”. “Neither … nor” is न … न."], ["तो", "तो does not fit here. “Neither … nor” is न … न."], ["नहीं", "नहीं does not pair with न. “Neither … nor” is न … न."]],
   "ch:2": [["या", "या pairs with या. With चाहे the sentence needs चाहे … चाहे."], ["अगर", "अगर means “if”. “Whether … or” is चाहे … चाहे."], ["जब", "जब means “when”. “Whether … or” is चाहे … चाहे."]],
   "ch:3": [["ही", "ही means “only”. “No matter what” is क्यों न."], ["कि", "कि means “that”. “No matter what” is क्यों न."], ["मत", "मत goes with commands. “No matter what” is क्यों न."]],

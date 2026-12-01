@@ -25,7 +25,7 @@ const more = {
   "cd:1": [m("जाइए", "please go", "The sentence needs “come”, आइए."), m("बैठिए", "please sit", "The sentence needs “come”, आइए."), m("लाइए", "please bring", "The sentence needs “come”, आइए.")],
   "cd:2": [m("आ", "come", "The sentence needs “go”, जा."), ["जाइएगा", "जाइएगा is the extra-polite command, for आप. This is said to तू."], m("बैठ", "sit", "The sentence needs “go”, जा.")],
   "cd:3": [m("खिलाइए", "please feed” or “please serve", "The sentence asks the listener to eat: खाइए."), m("लाइए", "please bring", "The sentence needs “have, eat”, खाइए."), m("रखिए", "please put", "The sentence needs “have, eat”, खाइए.")],
-  "cd:4": [m("रखो", "put", "बंद करो means “close”."), ["कीजिएगा", "कीजिएगा is the extra-polite command, for आप. This is said to तुम."], m("देखो", "look", "बंद करो means “close”.")],
+  "cd:4": [["दो", "बंद दो is not used. “Close” is बंद करो."], ["कीजिएगा", "कीजिएगा is the extra-polite command, for आप. This is said to तुम."], m("देखो", "look", "बंद करो means “close”.")],
   "cd:5": [m("जाओ", "go", "The sentence needs “come”, आओ."), m("बैठो", "sit", "The sentence needs “come”, आओ."), ["आइएगा", "आइएगा is the extra-polite command, for आप. Children are told आओ."]],
   "cd:6": [["पढ़ो", "पढ़ो is the plain तुम command, less polite than पढ़िए."], ["पढ़", "पढ़ is the bare stem, the तू command, the least polite."], ["लिखिएगा", "लिखिएगा is the extra-polite form of लिखिए, “write”."]],
   "cd:7": [["आप वह किताब लीजिए ।", "लीजिए means “take”. “Bring” is लाइए."], ["आप वह किताब रखिए ।", "रखिए means “put”. “Bring” is लाइए."], ["आप वह किताब दीजिए ।", "दीजिए means “give”. “Bring” is लाइए."]],
@@ -70,7 +70,7 @@ const more = {
   "ko:5": [["मैं", "मैं has one: मुझ को becomes मुझे."], ["वह", "वह has one: उस को becomes उसे."], ["कौन", "कौन has one: किस को becomes किसे."]],
   "ko:6": [pp("पर", OBJ), pp("में", OBJ), pp("तक", OBJ)],
   "ko:7": [["को shows that the dog is the subject", "The subject is तुम, left unsaid. को marks a specific object."], ["को makes the command polite", "Politeness comes from the verb form. को marks a specific object."], ["Because कुत्ता is masculine", "Gender has nothing to do with it. को marks a specific object."]],
-  "ko:8": [["मुझे", "मुझे means “me”: “Don't bring me here”."], ["हमें", "हमें means “us”: “Don't bring us here”."], ["उसके", "उसके means “his” and needs a noun after it. “Him” is उसे."]],
+  "ko:8": [["मुझे", "मुझे means “me”: “Don't bring me here”."], ["हमें", "हमें means “us”: “Don't bring us here”."], ["उसके", "उसके यहाँ means “to his place”. “Him” is उसे."]],
   "ko:9": [["उन्हें", "उन्हें means “them” for people farther away. “These people” is इन्हें."], ["इसे", "इसे is singular, “this one”. “These people” is इन्हें."], ["हमें", "हमें means “us”. “These people” is इन्हें."]],
 
   "mn:0": [["They really like tea.", "कॉफ़ी is coffee. Tea is चाय."], ["They really liked coffee.", "है is present: “like”, not “liked”."], ["Do they really like coffee?", "There is no क्या, and the sentence ends in a full stop."]],

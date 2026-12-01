@@ -1820,8 +1820,8 @@
        "खोना with लेना is not used. “Got lost” is खो गई."
       ],
       [
-       "चुकी",
-       "खो चुकी है means “has already been lost”. “Got lost” is खो गई."
+       "रही",
+       "खो रही needs an auxiliary and means “is getting lost”. “Got lost” is खो गई."
       ]
      ],
      "why": "With verbs that can be transitive or intransitive (खोना, बदलना), जाना as the second verb makes the use intransitive."
@@ -2019,8 +2019,8 @@
        "ले दीजिए is not used here. “Take them to school” is ले जाइए."
       ],
       [
-       "जाएँगे",
-       "जाएँगे is the future, not a request: ले जाइए."
+       "जाता",
+       "ले जाता needs an auxiliary and means a habit. The request is ले जाइए."
       ]
      ],
      "why": "In लौट आना, ले जाना, निकल आना both verbs keep their meaning. The last verb is आना or जाना, so there is no ने."
