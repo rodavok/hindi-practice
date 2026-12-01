@@ -191,6 +191,12 @@ body.notr .tr{display:none}
 .cmp b{font-weight:600;color:var(--ink);font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin-right:6px}
 .foot{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding-top:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom, 0px));padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
 .foot .in{max-width:660px;margin:0 auto;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+/* before an answer the footer is just the Check button, edge to edge along the bottom */
+.foot.checking{padding:0;border-top:0}
+.foot.checking .in{max-width:none;display:block}
+.foot.checking .fb{display:none}
+.foot.checking .go{display:block;width:100%;border-radius:0;font-size:19px;padding:18px max(16px, env(safe-area-inset-right, 0px)) calc(18px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px))}
+.foot.checking .go:disabled{opacity:1;background:var(--line);color:var(--muted)}
 .foot.good{background:var(--good-bg)} .foot.bad{background:var(--bad-bg)}
 .fb{flex:1;min-width:200px;font-size:15px}
 .fb strong{display:block;font-size:17px}

@@ -735,7 +735,7 @@ function show(){
   if (it.t === "mc" || it.t === "listen") root.querySelectorAll(".opt").forEach(b => b.onclick = () => pick(+b.dataset.k));
   if (it.t === "tiles") drawTiles();
   if (it.t === "match") root.querySelectorAll(".match .opt").forEach(b => b.onclick = () => matchClick(b));
-  foot.hidden = it.t === "match"; foot.className = "foot";
+  foot.hidden = it.t === "match"; foot.className = "foot checking";
   fb.innerHTML = "";
   footbtns.innerHTML = `<button class="go" id="go" disabled>Check</button>`;
   document.getElementById("go").onclick = check;
