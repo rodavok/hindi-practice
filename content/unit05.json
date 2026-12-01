@@ -519,6 +519,18 @@
       [
        "लिखो",
        "लिखो is the तुम command, stem + -ो."
+      ],
+      [
+       "लिखिए",
+       "लिखिए is the आप command. The stem is the infinitive without -ना: लिख."
+      ],
+      [
+       "लिखा",
+       "लिखा is another form of the verb. The stem is the infinitive without -ना: लिख."
+      ],
+      [
+       "लि",
+       "Not a word: only -ना comes off. The stem is लिख."
       ]
      ],
      "why": "The infinitive is the stem plus -ना: likh + nā."
@@ -536,6 +548,18 @@
       [
        "सुनो",
        "सुनो is the तुम command, stem + -ो."
+      ],
+      [
+       "सुनना",
+       "सुनना is the infinitive itself. The stem drops -ना: सुन."
+      ],
+      [
+       "सुनिए",
+       "सुनिए is the आप command. The stem is सुन."
+      ],
+      [
+       "सुनन",
+       "Not a word: only -ना comes off. The stem is सुन."
       ]
      ],
      "why": "Remove -ना from सुनना and सुन is left."
@@ -553,6 +577,18 @@
       [
        "बैठ",
        "बैठ is the stem (and the तू command), not the infinitive."
+      ],
+      [
+       "बैठो",
+       "बैठो is the तुम command of बैठना, not an infinitive. Infinitives end in -ना."
+      ],
+      [
+       "बैठिएगा",
+       "बैठिएगा is the extra-polite command of बैठना, not an infinitive."
+      ],
+      [
+       "बोलना",
+       "बोलना means “to speak”. बैठिए comes from बैठना, “to sit”."
       ]
      ],
      "why": "Dictionaries list verbs by the infinitive, stem + -ना."
@@ -570,6 +606,18 @@
       [
        "रखना",
        "रखना means “to put, keep”."
+      ],
+      [
+       "देना",
+       "देना means “to give”."
+      ],
+      [
+       "बुलाना",
+       "बुलाना means “to call” or “to invite”."
+      ],
+      [
+       "ढूँढ़ना",
+       "ढूँढ़ना means “to look for”."
       ]
      ],
      "why": "लाना means “to bring”. The तुम command of लाना is लाओ."
@@ -587,6 +635,18 @@
       [
        "बताना",
        "बताना means “to tell”."
+      ],
+      [
+       "पूछना",
+       "पूछना means “to ask”."
+      ],
+      [
+       "कहना",
+       "कहना means “to say”."
+      ],
+      [
+       "लाना",
+       "लाना means “to bring”."
       ]
      ],
      "why": "बुलाना means “to call, invite”. The तुम command of बुलाना is बुलाओ."
@@ -604,6 +664,18 @@
       [
        "As -ने in the dictionary form",
        "Dictionaries list verbs in the -ना form: बोलना, पढ़ना."
+      ],
+      [
+       "As a nasal sign on the stem",
+       "-ना is written in full, as in सुनना."
+      ],
+      [
+       "Joined to the stem with a hyphen",
+       "There is no hyphen: लिखना is one word."
+      ],
+      [
+       "As -ना only after a vowel",
+       "It is -ना after any stem: खाना, लिखना."
       ]
      ],
      "why": "The infinitive is stem + -ना, with a full न."
@@ -632,6 +704,18 @@
       [
        "पढ़",
        "पढ़ alone is the तू command. With तुम the command is stem + -ो."
+      ],
+      [
+       "पढ़िएगा",
+       "पढ़िएगा is the extra-polite command, for आप. This is said to तुम."
+      ],
+      [
+       "लिखो",
+       "लिखो means “write”. The sentence needs “read”, पढ़ो."
+      ],
+      [
+       "पढ़ा",
+       "पढ़ा is not a command. The तुम command adds -ो to the stem: पढ़ो."
       ]
      ],
      "why": "Each pronoun has its own command: तू पढ़, तुम पढ़ो, आप पढ़िए."
@@ -652,6 +736,18 @@
       [
        "आ",
        "आ is the bare stem, the तू command, far too blunt with आप."
+      ],
+      [
+       "जाइए",
+       "जाइए means “please go”. The sentence needs “come”, आइए."
+      ],
+      [
+       "बैठिए",
+       "बैठिए means “please sit”. The sentence needs “come”, आइए."
+      ],
+      [
+       "लाइए",
+       "लाइए means “please bring”. The sentence needs “come”, आइए."
       ]
      ],
      "why": "आप takes stem + -इए after a vowel: आइए."
@@ -672,6 +768,18 @@
       [
        "जाइए",
        "जाइए is the polite आप command. With तू the command is the bare stem."
+      ],
+      [
+       "आ",
+       "आ means “come”. The sentence needs “go”, जा."
+      ],
+      [
+       "जाइएगा",
+       "जाइएगा is the extra-polite command, for आप. This is said to तू."
+      ],
+      [
+       "बैठ",
+       "बैठ means “sit”. The sentence needs “go”, जा."
       ]
      ],
      "why": "The तू command is the stem alone. Its brevity shows intimacy or bluntness."
@@ -692,6 +800,18 @@
       [
        "खा",
        "खा is the bare stem, the तू command."
+      ],
+      [
+       "खिलाइए",
+       "खिलाइए means “please feed” or “please serve”. The sentence asks the listener to eat: खाइए."
+      ],
+      [
+       "लाइए",
+       "लाइए means “please bring”. The sentence needs “have, eat”, खाइए."
+      ],
+      [
+       "रखिए",
+       "रखिए means “please put”. The sentence needs “have, eat”, खाइए."
       ]
      ],
      "why": "खाना gives खाइए, the stem खा + -इए."
@@ -712,6 +832,18 @@
       [
        "कर",
        "कर is the bare stem, the तू command."
+      ],
+      [
+       "रखो",
+       "रखो means “put”. बंद करो means “close”."
+      ],
+      [
+       "कीजिएगा",
+       "कीजिएगा is the extra-polite command, for आप. This is said to तुम."
+      ],
+      [
+       "देखो",
+       "देखो means “look”. बंद करो means “close”."
       ]
      ],
      "why": "In बंद करना “to close”, only करना changes. बंद stays as it is."
@@ -732,6 +864,18 @@
       [
        "आइए",
        "आइए is the आप command. With तुम the command is stem + -ो."
+      ],
+      [
+       "जाओ",
+       "जाओ means “go”. The sentence needs “come”, आओ."
+      ],
+      [
+       "बैठो",
+       "बैठो means “sit”. The sentence needs “come”, आओ."
+      ],
+      [
+       "आइएगा",
+       "आइएगा is the extra-polite command, for आप. Children are told आओ."
       ]
      ],
      "why": "तुम लोग takes the तुम command, stem + -ओ after a vowel."
@@ -749,6 +893,18 @@
       [
        "पढ़ना",
        "The infinitive पढ़ना can be a command, but it lacks the deference of the आप form."
+      ],
+      [
+       "पढ़ो",
+       "पढ़ो is the plain तुम command, less polite than पढ़िए."
+      ],
+      [
+       "पढ़",
+       "पढ़ is the bare stem, the तू command, the least polite."
+      ],
+      [
+       "लिखिएगा",
+       "लिखिएगा is the extra-polite form of लिखिए, “write”."
       ]
      ],
      "why": "Adding -गा to the आप command makes it extra polite: “please be so kind as to read”."
@@ -766,6 +922,18 @@
       [
        "आप वह किताब ला ।",
        "ला is the bare stem, the तू command."
+      ],
+      [
+       "आप वह किताब लीजिए ।",
+       "लीजिए means “take”. “Bring” is लाइए."
+      ],
+      [
+       "आप वह किताब रखिए ।",
+       "रखिए means “put”. “Bring” is लाइए."
+      ],
+      [
+       "आप वह किताब दीजिए ।",
+       "दीजिए means “give”. “Bring” is लाइए."
       ]
      ],
      "why": "आप takes stem + -इए after a vowel: लाइए.",
@@ -787,6 +955,18 @@
       [
        "The extra-polite command",
        "That would be पढ़िएगा. The infinitive lacks the deference of the आप command."
+      ],
+      [
+       "The ordinary तुम command",
+       "That would be पढ़ो. पढ़ना, the infinitive, is a command for later."
+      ],
+      [
+       "The polite आप command",
+       "That would be पढ़िए. पढ़ना, the infinitive, is a command for later."
+      ],
+      [
+       "A negative command",
+       "There is no मत or न. पढ़ना, the infinitive, is a command for later."
       ]
      ],
      "why": "The infinitive often gives a “deferred” command, and is most at home where तुम would be used.",
@@ -808,6 +988,18 @@
       [
        "सुनो",
        "सुनो is the familiar तुम command, not the polite one."
+      ],
+      [
+       "सुनना",
+       "सुनना is the infinitive, a command for later. To catch someone's attention politely, say सुनिए."
+      ],
+      [
+       "बैठिए",
+       "बैठिए means “please sit”."
+      ],
+      [
+       "आइए",
+       "आइए means “please come”. It welcomes someone in."
       ]
      ],
      "why": "सुनिए “please listen” is the polite way to attract attention."
@@ -836,6 +1028,18 @@
       [
        "लो",
        "लो is the तुम command of लेना."
+      ],
+      [
+       "दीजिए",
+       "दीजिए means “please give”. The sentence needs “take”, लीजिए."
+      ],
+      [
+       "ले",
+       "ले is the bare stem, the तू command. आप takes लीजिए."
+      ],
+      [
+       "लाइए",
+       "लाइए means “please bring”. The sentence needs “take”, लीजिए."
       ]
      ],
      "why": "Four verbs have irregular आप commands: कीजिए, लीजिए, दीजिए, पीजिए."
@@ -856,6 +1060,18 @@
       [
        "दीजिए",
        "दीजिए is the आप command. With तुम it is दो."
+      ],
+      [
+       "लो",
+       "लो means “take”. The sentence needs “give”, दो."
+      ],
+      [
+       "दे",
+       "दे is the bare stem, the तू command. तुम takes दो."
+      ],
+      [
+       "लाओ",
+       "लाओ means “bring”. The sentence needs “give”, दो."
       ]
      ],
      "why": "देना and लेना have irregular तुम commands: दो and लो."
@@ -876,6 +1092,18 @@
       [
        "दो",
        "दो is the तुम command. With आप it is दीजिए."
+      ],
+      [
+       "लीजिए",
+       "लीजिए means “please take”. The sentence needs “give”, दीजिए."
+      ],
+      [
+       "दे",
+       "दे is the bare stem, the तू command. आप takes दीजिए."
+      ],
+      [
+       "दिजिए",
+       "Not a word: दीजिए keeps the long vowel of the irregular command: दीजिए."
       ]
      ],
      "why": "देना gives the irregular आप command दीजिए."
@@ -896,6 +1124,18 @@
       [
        "कर",
        "कर is the bare stem, the तू command."
+      ],
+      [
+       "करइए",
+       "Not a word: करना is irregular, and its आप command is कीजिए."
+      ],
+      [
+       "दीजिए",
+       "दीजिए means “please give”. आराम कीजिए means “please rest”."
+      ],
+      [
+       "बैठिए",
+       "बैठिए means “please sit”. आराम कीजिए means “please rest”."
       ]
      ],
      "why": "आराम करना “to rest”: करना has the irregular आप command कीजिए."
@@ -916,6 +1156,18 @@
       [
        "पियो",
        "पियो is the तुम command."
+      ],
+      [
+       "पी",
+       "पी is the bare stem, the तू command. आप takes पीजिए."
+      ],
+      [
+       "पिजिए",
+       "Not a word: पीना keeps its long vowel: पीजिए."
+      ],
+      [
+       "रखिए",
+       "रखिए means “please put”. “Smoke” is सिग्रेट पीजिए."
       ]
      ],
      "why": "पीना “to drink; to smoke” gives the irregular आप command पीजिए."
@@ -933,6 +1185,18 @@
       [
        "आना, जाना, लेना, देना",
        "आना and जाना are regular: आइए, जाइए."
+      ],
+      [
+       "करना, लेना, देना, होना",
+       "होना is not one of them. पीना is the fourth: पीजिए."
+      ],
+      [
+       "लेना, देना, पीना, लाना",
+       "लाना is regular: लाइए. करना is the fourth: कीजिए."
+      ],
+      [
+       "करना, देना, पीना, बोलना",
+       "बोलना is regular. लेना is the fourth: लीजिए."
       ]
      ],
      "why": "करना कीजिए, लेना लीजिए, देना दीजिए, पीना पीजिए."
@@ -950,6 +1214,18 @@
       [
        "ले, दे",
        "ले and दे are the bare stems, the तू commands."
+      ],
+      [
+       "लीजिए, दीजिए",
+       "These are the आप commands. तुम takes लो and दो."
+      ],
+      [
+       "लेना, देना",
+       "These are the infinitives. तुम takes लो and दो."
+      ],
+      [
+       "लो, दे",
+       "दे is the bare stem, the तू command. तुम takes दो."
       ]
      ],
      "why": "लेना and देना are irregular in the तुम command: लो, दो."
@@ -967,6 +1243,18 @@
       [
        "तुम ठंडी कॉफ़ी पी ।",
        "पी is the bare stem, the तू command."
+      ],
+      [
+       "तुम ठंडा कॉफ़ी पियो ।",
+       "ठंडा is masculine. कॉफ़ी is feminine, so ठंडी."
+      ],
+      [
+       "तुम ठंडी कॉफ़ी दो ।",
+       "दो means “give”. “Have, drink” is पियो."
+      ],
+      [
+       "तुम ठंडी कॉफ़ी पीजिएगा ।",
+       "पीजिएगा is the extra-polite command, for आप. तुम takes पियो."
       ]
      ],
      "why": "पीना gives पियो in the तुम command.",
@@ -999,6 +1287,18 @@
       [
        "क्या",
        "क्या asks a question. It cannot make a command negative."
+      ],
+      [
+       "भी",
+       "भी means “too”. “Don't” in a तुम command is मत."
+      ],
+      [
+       "तो",
+       "तो after पलंग पर would mean “at least”. “Don't” is मत."
+      ],
+      [
+       "पर",
+       "पर means “on”, and the sentence already has it after पलंग. “Don't” is मत."
       ]
      ],
      "why": "मत (or the milder न) before the verb makes a command negative."
@@ -1016,6 +1316,18 @@
       [
        "नहीं",
        "The book makes commands negative with न or मत, not नहीं."
+      ],
+      [
+       "ज़रा",
+       "ज़रा softens a command: “just”, “a moment”. It is not negative."
+      ],
+      [
+       "क्या",
+       "क्या asks a question. It is not negative."
+      ],
+      [
+       "जल्दी",
+       "जल्दी means “quickly”. It is not negative."
       ]
      ],
      "why": "The negative for commands is न or, more forcefully, मत."
@@ -1036,6 +1348,18 @@
       [
        "पर",
        "पर means “on”. The person asked takes से."
+      ],
+      [
+       "का",
+       "का means “of”. पूछना takes से for the person asked."
+      ],
+      [
+       "में",
+       "में means “in”. पूछना takes से for the person asked."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”. पूछना takes से for the person asked."
       ]
      ],
      "why": "पूछना “to ask” and कहना “to say” mark the person addressed with से."
@@ -1056,6 +1380,18 @@
       [
        "का",
        "का shows possession, “the servant's”."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”. कहना takes से for the person spoken to."
+      ],
+      [
+       "में",
+       "में means “in”. कहना takes से for the person spoken to."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”. कहना takes से for the person spoken to."
       ]
      ],
      "why": "कहना “to say (to)” takes से for the person addressed."
@@ -1076,6 +1412,18 @@
       [
        "में",
        "में means “in”."
+      ],
+      [
+       "का",
+       "का means “of”. बताना takes को for the person told."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”. बताना takes को for the person told."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”. बताना takes को for the person told."
       ]
      ],
      "why": "बताना takes को for the person told, the indirect object."
@@ -1093,6 +1441,18 @@
       [
        "तुम यह खाना मत खाइए ।",
        "खाइए is the आप command. With तुम keep खाओ."
+      ],
+      [
+       "तुम यह खाना मत खा ।",
+       "खा is the तू command. With तुम it stays खाओ."
+      ],
+      [
+       "मत तुम यह खाना खाओ ।",
+       "मत goes just before the verb."
+      ],
+      [
+       "तुम यह खाना मत खिलाओ ।",
+       "खिलाओ means “feed” or “serve”. The verb stays खाओ."
       ]
      ],
      "why": "मत (or न) goes just before the verb.",
@@ -1117,6 +1477,18 @@
       [
        "क्या",
        "क्या asks a question. It cannot make a command negative."
+      ],
+      [
+       "भी",
+       "भी means “too”: “Please go there too”. It is not negative."
+      ],
+      [
+       "ज़रा",
+       "ज़रा softens it: “Please just go there”. It is not negative."
+      ],
+      [
+       "तो",
+       "तो does not make a command negative. “Don't” here is न."
       ]
      ],
      "why": "न before the verb is the milder “don't”. मत would also be correct."
@@ -1145,6 +1517,18 @@
       [
        "के",
        "के is plural or oblique. थैला here is singular and direct."
+      ],
+      [
+       "को",
+       "को means “to”. Possession is shown with का, के or की."
+      ],
+      [
+       "से",
+       "से means “from” or “with”. Possession is shown with का, के or की."
+      ],
+      [
+       "में",
+       "में means “in”. Possession is shown with का, के or की."
       ]
      ],
      "why": "का agrees with the thing possessed, थैला, not with Raj."
@@ -1165,6 +1549,18 @@
       [
        "के",
        "के is masculine plural or oblique. साइकिल is feminine."
+      ],
+      [
+       "को",
+       "को means “to”. Possession is shown with का, के or की."
+      ],
+      [
+       "से",
+       "से means “from” or “with”. Possession is shown with का, के or की."
+      ],
+      [
+       "में",
+       "में means “in”. Possession is shown with का, के or की."
       ]
      ],
      "why": "With a feminine thing possessed, का becomes की."
@@ -1185,6 +1581,18 @@
       [
        "की",
        "की is feminine. खिलौना is masculine."
+      ],
+      [
+       "को",
+       "को means “to”. Possession is shown with का, के or की."
+      ],
+      [
+       "से",
+       "से means “from” or “with”. Possession is shown with का, के or की."
+      ],
+      [
+       "में",
+       "में means “in”. Possession is shown with का, के or की."
       ]
      ],
      "why": "With a masculine plural thing possessed, का becomes के."
@@ -1205,6 +1613,18 @@
       [
        "लड़कों",
        "लड़कों is plural, “boys'”. उस is singular."
+      ],
+      [
+       "लड़की",
+       "लड़की means “girl”. The sentence needs “boy”, लड़के."
+      ],
+      [
+       "लड़को",
+       "लड़को is the form for calling out to boys. Before का, one boy is लड़के."
+      ],
+      [
+       "लड़कें",
+       "Not a word: -ें is a feminine plural ending. Before का, लड़का becomes लड़के."
       ]
      ],
      "why": "Being a postposition, का needs the oblique case before it."
@@ -1225,6 +1645,18 @@
       [
        "बच्चो",
        "बच्चो is the vocative, for calling out to children."
+      ],
+      [
+       "बच्चा",
+       "बच्चा is the plain singular. Before के, the plural is बच्चों."
+      ],
+      [
+       "लड़कियों",
+       "लड़कियों means “girls”. The sentence needs “children”, बच्चों."
+      ],
+      [
+       "बच्चें",
+       "Not a word: -ें is a feminine plural ending. Before के, the plural of बच्चा is बच्चों."
       ]
      ],
      "why": "The owner before का is oblique: बच्चों."
@@ -1245,6 +1677,18 @@
       [
        "की",
        "की is feminine. कमरा is masculine."
+      ],
+      [
+       "को",
+       "को means “to”. Possession is shown with का, के or की."
+      ],
+      [
+       "से",
+       "से means “from” or “with”. Possession is shown with का, के or की."
+      ],
+      [
+       "में",
+       "में means “in”. Possession is shown with का, के or की."
       ]
      ],
      "why": "When the thing possessed is oblique, का becomes के."
@@ -1265,6 +1709,18 @@
       [
        "मेरी",
        "मेरी would agree with गाड़ी, but “my” goes with देवर."
+      ],
+      [
+       "उसके",
+       "उसके means “his” or “her”. The sentence needs “my”, मेरे."
+      ],
+      [
+       "तुम्हारे",
+       "तुम्हारे means “your”. The sentence needs “my”, मेरे."
+      ],
+      [
+       "मुझे",
+       "मुझे means “to me”. “My” is मेरा, मेरे, मेरी."
       ]
      ],
      "why": "मेरा agrees with देवर, which is oblique before की, although देवर itself does not change."
@@ -1285,6 +1741,18 @@
       [
        "वह का",
        "का needs the oblique: वह becomes उस, written उसका."
+      ],
+      [
+       "उसके",
+       "उसके goes with a masculine plural or oblique noun. कुत्ता is direct singular, so उसका."
+      ],
+      [
+       "मेरा",
+       "मेरा means “my”. The sentence needs “his”, उसका."
+      ],
+      [
+       "उसे",
+       "उसे means “to him” or “him”. “His” is उसका."
       ]
      ],
      "why": "उसका “his, her” agrees with the thing possessed, like any का."
@@ -1305,6 +1773,18 @@
       [
        "कौन की",
        "कौन becomes किस before a postposition, written किसकी."
+      ],
+      [
+       "किसके",
+       "किसके goes with a masculine plural or oblique noun. किताब is feminine, so किसकी."
+      ],
+      [
+       "उसकी",
+       "उसकी means “his” or “her”: “Is this his book?”."
+      ],
+      [
+       "कौनसी",
+       "कौनसी means “which”: “Which book is this?”."
       ]
      ],
      "why": "किसका “whose?” agrees with the thing possessed."
@@ -1325,6 +1805,18 @@
       [
        "उसके",
        "उसके is “his, her”, for one person. Mohan and Sita are two."
+      ],
+      [
+       "उनकी",
+       "उनकी is feminine. बच्चे is masculine plural, so उनके."
+      ],
+      [
+       "मेरे",
+       "मेरे means “my”. The sentence needs “their”, उनके."
+      ],
+      [
+       "उन्हें",
+       "उन्हें means “to them” or “them”. “Their” is उनका, उनके, उनकी."
       ]
      ],
      "why": "उनका “their” agrees with बच्चे, masculine plural."
@@ -1345,6 +1837,18 @@
       [
        "की",
        "की would agree with गाड़ी. The first का belongs to दोस्त."
+      ],
+      [
+       "को",
+       "को means “to”. Possession is shown with का, के or की."
+      ],
+      [
+       "से",
+       "से means “from” or “with”. Possession is shown with का, के or की."
+      ],
+      [
+       "में",
+       "में means “in”. Possession is shown with का, के or की."
       ]
      ],
      "why": "In a chain each का agrees with the next noun, and a noun before a postposition is oblique."
@@ -1365,6 +1869,18 @@
       [
        "नौकरें",
        "Not a word: the oblique plural of नौकर is नौकरों."
+      ],
+      [
+       "नौकरो",
+       "नौकरो is the form for calling out to servants. Before का, the plural is नौकरों."
+      ],
+      [
+       "नौकरे",
+       "Not a word: a masculine noun ending in a consonant does not take -े. Before का, the plural is नौकरों."
+      ],
+      [
+       "बच्चों",
+       "बच्चों means “children”. The sentence needs “servants”, नौकरों."
       ]
      ],
      "why": "The owner before का is oblique, here plural: नौकरों."
@@ -1393,6 +1909,18 @@
       [
        "का",
        "पापा का would mean “Papa's”."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”. The person who receives takes को."
+      ],
+      [
+       "में",
+       "में means “in”. The person who receives takes को."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”. The person who receives takes को."
       ]
      ],
      "why": "The indirect object, the person something is given to, takes को."
@@ -1413,6 +1941,18 @@
       [
        "मेरा",
        "मेरा means “my”."
+      ],
+      [
+       "उसे",
+       "उसे means “to him” or “to her”. The sentence needs “me”, मुझे."
+      ],
+      [
+       "हमें",
+       "हमें means “to us”. The sentence needs “me”, मुझे."
+      ],
+      [
+       "तुम्हें",
+       "तुम्हें means “to you”. The sentence needs “me”, मुझे."
       ]
      ],
      "why": "मुझे is the short form of मुझ को."
@@ -1433,6 +1973,18 @@
       [
        "के",
        "के would make “the girls' samosas”, and leave no one being served."
+      ],
+      [
+       "का",
+       "का means “of”. The person who receives takes को."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”. The person who receives takes को."
+      ],
+      [
+       "में",
+       "में means “in”. The person who receives takes को."
       ]
      ],
      "why": "With खिलाना “to give to eat” the person served is the indirect object, with को."
@@ -1453,6 +2005,18 @@
       [
        "उसका",
        "उसका means “his, her (possessive)”."
+      ],
+      [
+       "मुझे",
+       "मुझे पसंद नहीं means “I don't like”."
+      ],
+      [
+       "हमें",
+       "हमें पसंद नहीं means “we don't like”."
+      ],
+      [
+       "तुम्हें",
+       "तुम्हें पसंद नहीं means “you don't like”."
       ]
      ],
      "why": "उसे is the short form of उस को."
@@ -1470,6 +2034,18 @@
       [
        "इन्हें",
        "इन्हें is इन को, “to these (people)”."
+      ],
+      [
+       "उसे",
+       "उसे is the short form of उस को."
+      ],
+      [
+       "तुम्हें",
+       "तुम्हें is the short form of तुम को."
+      ],
+      [
+       "उनका",
+       "उनका means “their”. It is not a form of उन को."
       ]
      ],
      "why": "Oblique pronoun + को has a short form: उन को = उन्हें."
@@ -1487,6 +2063,18 @@
       [
        "हम",
        "हम को has the short form हमें."
+      ],
+      [
+       "मैं",
+       "मैं has one: मुझ को becomes मुझे."
+      ],
+      [
+       "वह",
+       "वह has one: उस को becomes उसे."
+      ],
+      [
+       "कौन",
+       "कौन has one: किस को becomes किसे."
       ]
      ],
      "why": "आप को has no alternative form."
@@ -1507,6 +2095,18 @@
       [
        "का",
        "का shows possession."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”. A specific object, especially a person, takes को."
+      ],
+      [
+       "में",
+       "में means “in”. A specific object, especially a person, takes को."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”. A specific object, especially a person, takes को."
       ]
      ],
      "why": "People as direct objects nearly always take को."
@@ -1524,6 +2124,18 @@
       [
        "को means “to”: “wake to the dog”",
        "With a direct object को is not translated. It marks the object as specific."
+      ],
+      [
+       "को shows that the dog is the subject",
+       "The subject is तुम, left unsaid. को marks a specific object."
+      ],
+      [
+       "को makes the command polite",
+       "Politeness comes from the verb form. को marks a specific object."
+      ],
+      [
+       "Because कुत्ता is masculine",
+       "Gender has nothing to do with it. को marks a specific object."
       ]
      ],
      "why": "को marks a specific direct object, much like “the” in English.",
@@ -1548,6 +2160,18 @@
       [
        "उसका",
        "उसका means “his”."
+      ],
+      [
+       "मुझे",
+       "मुझे means “me”: “Don't bring me here”."
+      ],
+      [
+       "हमें",
+       "हमें means “us”: “Don't bring us here”."
+      ],
+      [
+       "उसके",
+       "उसके means “his” and needs a noun after it. “Him” is उसे."
       ]
      ],
      "why": "A person as object takes को, and उसे is short for उस को."
@@ -1568,6 +2192,18 @@
       [
        "इनका",
        "इनका means “their (of these people)”."
+      ],
+      [
+       "उन्हें",
+       "उन्हें means “them” for people farther away. “These people” is इन्हें."
+      ],
+      [
+       "इसे",
+       "इसे is singular, “this one”. “These people” is इन्हें."
+      ],
+      [
+       "हमें",
+       "हमें means “us”. “These people” is इन्हें."
       ]
      ],
      "why": "इन्हें is the short form of इन को."
@@ -1887,6 +2523,18 @@
       [
        "We really like coffee.",
        "उन्हें is उन को, “to them”. “We” would be हमें."
+      ],
+      [
+       "They really like tea.",
+       "कॉफ़ी is coffee. Tea is चाय."
+      ],
+      [
+       "They really liked coffee.",
+       "है is present: “like”, not “liked”."
+      ],
+      [
+       "Do they really like coffee?",
+       "There is no क्या, and the sentence ends in a full stop."
       ]
      ],
      "why": "उन्हें is the short form of उन को. With पसंद the person takes को and the thing liked, कॉफ़ी, is the subject."
@@ -1906,6 +2554,18 @@
       [
        "Raj, don't come here.",
        "There is no मत or न, so the command is positive."
+      ],
+      [
+       "Raj, come here quickly.",
+       "ज़रा means “a moment” or “just”. “Quickly” is जल्दी."
+      ],
+      [
+       "Raj, sit here a moment.",
+       "आओ means “come”. “Sit” is बैठो."
+      ],
+      [
+       "Raj, bring it here a moment.",
+       "आओ means “come”. “Bring” is लाओ."
       ]
      ],
      "why": "आओ is the तुम command of आना. ज़रा means “just, a little”."
@@ -1925,6 +2585,18 @@
       [
        "Please tell the servant that he is ill.",
        "उसे is the person told. नौकर is the one who is ill."
+      ],
+      [
+       "Please tell me that the servant is ill.",
+       "उसे means “him” or “her”, not “me”."
+      ],
+      [
+       "Please tell him that the servant was ill.",
+       "है is present: “is ill”."
+      ],
+      [
+       "Please tell him that the washerman is ill.",
+       "नौकर means “servant”. A washerman is धोबी."
       ]
      ],
      "why": "With बताना the person told takes को, and उसे is the short form of उस को. कि introduces what is told."
@@ -1944,6 +2616,18 @@
       [
        "Brother, don't feed the dog.",
        "There is no मत or न, so the command is positive."
+      ],
+      [
+       "Brother, give the dog some water.",
+       "खिलाओ means “give something to eat”. Water is पानी."
+      ],
+      [
+       "Brother, wake the dog.",
+       "खिलाओ means “feed”. “Wake” is जगाओ."
+      ],
+      [
+       "Brother, look at the dog.",
+       "खिलाओ means “feed”. “Look” is देखो."
       ]
      ],
      "why": "खिलाना means “to feed, give to eat”, and खिलाओ is its तुम command. The one fed takes को."
@@ -1963,6 +2647,18 @@
       [
        "Please eat these fruits in the kitchen.",
        "“Eat” would be खाइए. रखिए is “please put”."
+      ],
+      [
+       "Please wash these fruits in the kitchen.",
+       "रखिए means “put”. “Wash” is धोइए."
+      ],
+      [
+       "Please put this fruit in the kitchen.",
+       "ये means “these”."
+      ],
+      [
+       "Please put these fruits in the cupboard.",
+       "रसोईघर means “kitchen”. A cupboard is अलमारी."
       ]
      ],
      "why": "रखिए is the आप command of रखना, “to put, keep”. रसोईघर में means “in the kitchen”."
@@ -1982,6 +2678,18 @@
       [
        "Who is outside?",
        "That would be बाहर कौन है ? किसका asks about the owner."
+      ],
+      [
+       "Whose dogs are outside?",
+       "कुत्ता and है are singular: one dog."
+      ],
+      [
+       "Whose horse is outside?",
+       "कुत्ता means “dog”. A horse is घोड़ा."
+      ],
+      [
+       "Whose dog is inside?",
+       "बाहर means “outside”."
       ]
      ],
      "why": "किसका means “whose” and agrees with the thing owned, कुत्ता, which is masculine singular."
@@ -2001,6 +2709,18 @@
       [
        "Is this your kurta?",
        "That would be क्या यह आपका कुरता है ?"
+      ],
+      [
+       "Which kurta is mine?",
+       "आपका means “yours”."
+      ],
+      [
+       "Which kurtas are yours?",
+       "कौनसा and है are singular: one kurta."
+      ],
+      [
+       "Which bag is yours?",
+       "कुरता means “kurta”. A bag is थैला."
       ]
      ],
      "why": "कौनसा means “which” and agrees like an -ा adjective, here with कुरता, which is masculine singular."
@@ -2020,6 +2740,18 @@
       [
        "Come early this morning.",
        "कल means “yesterday” or “tomorrow”. A command can only look ahead, so it is “tomorrow”."
+      ],
+      [
+       "Come early tomorrow night.",
+       "सुबह means “morning”."
+      ],
+      [
+       "Go early tomorrow morning.",
+       "आना means “come”."
+      ],
+      [
+       "Come late tomorrow morning.",
+       "जल्दी means “early”."
       ]
      ],
      "why": "The infinitive आना is used here as a command, mostly in तुम contexts and often for something later. कल with a command means “tomorrow”."
@@ -2045,6 +2777,18 @@
       [
        "बैठो",
        "बैठो is the familiar तुम command."
+      ],
+      [
+       "बैठ",
+       "बैठ is the bare stem, the तू command, the least polite."
+      ],
+      [
+       "बैठना",
+       "बैठना is the infinitive, a command for later. It is not the most polite."
+      ],
+      [
+       "बैठा",
+       "बैठा is not a command form."
       ]
      ],
      "why": "The ending -िएगा is an extra-polite variant of the आप command."
@@ -2062,6 +2806,18 @@
       [
        "का",
        "का shows possession."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”. कहना and पूछना take से for the person addressed."
+      ],
+      [
+       "में",
+       "में means “in”. कहना and पूछना take से for the person addressed."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”. कहना and पूछना take से for the person addressed."
       ]
      ],
      "why": "माँ से पूछो “ask Mother”, उस से कहो “tell him”."
@@ -2079,6 +2835,18 @@
       [
        "A command for later",
        "That is the infinitive used as a command."
+      ],
+      [
+       "Extra politeness",
+       "Extra politeness is the -इएगा form, as in बैठिएगा. The bare stem is intimate or blunt."
+      ],
+      [
+       "A command to several people",
+       "Several people get the तुम command. The bare stem is intimate or blunt."
+      ],
+      [
+       "A negative command",
+       "Negative commands add मत or न. The bare stem is intimate or blunt."
       ]
      ],
      "why": "The तू command is the stem alone; its brevity accentuates its lack of formality."
@@ -2096,6 +2864,18 @@
       [
        "Never: को only means “to”",
        "को also marks a specific direct object, as in उस नौकर को बुलाओ."
+      ],
+      [
+       "Only when it is plural",
+       "Number does not matter. A specific object, and nearly always a person, takes को."
+      ],
+      [
+       "Only when it is a thing, never a person",
+       "It is the other way round: a person nearly always takes को."
+      ],
+      [
+       "Only in negative commands",
+       "को marks a specific object in any sentence."
       ]
      ],
      "why": "को marks a specific direct object, often like English “the”."
@@ -2113,6 +2893,18 @@
       [
        "का",
        "का stays only when the thing possessed is masculine singular and direct."
+      ],
+      [
+       "कों",
+       "Not a word: का never takes -ों. Before an oblique masculine noun it becomes के."
+      ],
+      [
+       "को",
+       "को is a separate postposition. का becomes के."
+      ],
+      [
+       "कि",
+       "कि means “that” and joins a clause. का becomes के."
       ]
      ],
      "why": "का agrees with the thing possessed in gender, number and case."
@@ -2130,6 +2922,18 @@
       [
        "किसका",
        "किसका means “whose?”."
+      ],
+      [
+       "कितना",
+       "कितना agrees like an -ा adjective too, but it means “how much”."
+      ],
+      [
+       "कैसा",
+       "कैसा agrees like an -ा adjective too, but it means “what kind of”."
+      ],
+      [
+       "क्या",
+       "क्या means “what” and does not change."
       ]
      ],
      "why": "कौनसा, कौनसी, कौनसे “which?” agree with their noun."
@@ -2150,15 +2954,41 @@
   "usage": 1
  },
  "distractors": {
+  "लि": "li",
   "सु": "su",
+  "सुनन": "sunan",
   "बैठिना": "baiṭhinā",
   "पढ़ोगा": "paṛhogā",
   "लेइए": "leie",
   "देओ": "deo",
   "देइए": "deie",
+  "दिजिए": "dijie",
+  "करइए": "karie",
   "पीइए": "pīie",
+  "पिजिए": "pijie",
   "लेओ": "leo",
+  "लड़कें": "laṛkẽ",
+  "बच्चें": "baccẽ",
   "नौकरें": "naukarẽ",
-  "उन्हे": "unhe"
+  "नौकरे": "naukre",
+  "उन्हे": "unhe",
+  "कों": "kõ"
+ },
+ "untaught": {
+  "लिखिए": "likhie",
+  "लिखा": "likhā",
+  "पढ़ा": "paṛhā",
+  "जाइएगा": "jāiegā",
+  "रखो": "rakho",
+  "कीजिएगा": "kījiegā",
+  "देखो": "dekho",
+  "आइएगा": "āiegā",
+  "लिखिएगा": "likhiegā",
+  "पीजिएगा": "pījiegā",
+  "किसके": "kiske",
+  "उनकी": "unkī",
+  "नौकरो": "naukro",
+  "धोइए": "dhoie",
+  "बैठा": "baiṭhā"
  }
 }

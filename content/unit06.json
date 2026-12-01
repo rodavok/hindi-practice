@@ -582,6 +582,18 @@
       [
        "करतीं",
        "The nasal -तीं appears only when हैं is dropped after नहीं. With हैं present, the feminine participle is -ती."
+      ],
+      [
+       "करते",
+       "करते is masculine plural. The sentence needs करती."
+      ],
+      [
+       "करना",
+       "करना is the infinitive. The present needs the participle, करती."
+      ],
+      [
+       "करो",
+       "करो is a command. The present needs the participle, करती."
       ]
      ],
      "why": "The participle agrees with the subject: masculine -ता, feminine -ती."
@@ -602,6 +614,18 @@
       [
        "पीते",
        "-ते is masculine plural, for हम, तुम, आप and plural subjects. मैं takes -ता."
+      ],
+      [
+       "पीतीं",
+       "पीतीं is feminine plural. The sentence needs पीता."
+      ],
+      [
+       "पीना",
+       "पीना is the infinitive. The present needs the participle, पीता."
+      ],
+      [
+       "पियो",
+       "पियो is a command. The present needs the participle, पीता."
       ]
      ],
      "why": "मैं पीता हूँ for a man, मैं पीती हूँ for a woman."
@@ -622,6 +646,18 @@
       [
        "है",
        "है goes with तू, यह and वह. तुम takes हो."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं. तुम takes हो."
+      ],
+      [
+       "थे",
+       "थे is past: पढ़ते थे means “used to read”."
+      ],
+      [
+       "था",
+       "था is past and singular. तुम takes हो."
       ]
      ],
      "why": "The participle is followed by the present of होना, as in तुम पढ़ते हो."
@@ -642,6 +678,18 @@
       [
        "बोलना",
        "बोलना is the infinitive. The tense uses the participle, stem + -ता, -ती, -ते."
+      ],
+      [
+       "बोलो",
+       "बोलो is a command. The present needs the participle, बोलते."
+      ],
+      [
+       "सीखते",
+       "सीखते means “learn”. The sentence needs “speak”, बोलते."
+      ],
+      [
+       "समझते",
+       "समझते means “understand”. The sentence needs “speak”, बोलते."
       ]
      ],
      "why": "हम takes the -ते participle and हैं (a group of women would say बोलती हैं)."
@@ -662,6 +710,18 @@
       [
        "उठतीं",
        "The nasal -तीं appears only when हैं is dropped after नहीं. With हैं present, the feminine participle is -ती."
+      ],
+      [
+       "उठता",
+       "उठता is masculine singular. The sentence needs उठती."
+      ],
+      [
+       "उठना",
+       "उठना is the infinitive. The present needs the participle, उठती."
+      ],
+      [
+       "सोती",
+       "सोती means “sleeps”. The sentence needs “gets up”, उठती."
       ]
      ],
      "why": "A respected woman takes the feminine participle with हैं."
@@ -682,6 +742,18 @@
       [
        "जानती",
        "जानती is feminine. Mohan is a man."
+      ],
+      [
+       "सीखते",
+       "सीखते means “learns”. The sentence needs “knows”, जानते."
+      ],
+      [
+       "बोलते",
+       "बोलते means “speaks”. The sentence needs “knows”, जानते."
+      ],
+      [
+       "जानतीं",
+       "जानतीं is feminine plural. The sentence needs जानते."
       ]
      ],
      "why": "Respect takes plural agreement, as with है and हैं in unit 1."
@@ -702,6 +774,18 @@
       [
        "हँसतीं",
        "The nasal -तीं appears only when हैं is dropped after नहीं. With हैं present, the feminine participle is -ती."
+      ],
+      [
+       "हँसाती",
+       "हँसाती means “make others laugh”. The sentence needs “laugh”, हँसती."
+      ],
+      [
+       "बोलती",
+       "बोलती means “talk”. The sentence needs “laugh”, हँसती."
+      ],
+      [
+       "हँसता",
+       "हँसता is masculine singular. The sentence needs हँसती."
       ]
      ],
      "why": "Feminine plural: -ती with हैं."
@@ -719,6 +803,18 @@
       [
        "मेरी बहिनें संस्कृत सीखते हैं ।",
        "सीखते is masculine. बहिनें are feminine."
+      ],
+      [
+       "मेरी बहिनें संस्कृत सीखती है ।",
+       "है is singular. बहिनें is plural, so हैं."
+      ],
+      [
+       "मेरी बहिनें संस्कृत सीखता है ।",
+       "The verb is unchanged. It must agree with बहिनें, which is feminine plural."
+      ],
+      [
+       "मेरा बहिनें संस्कृत सीखती हैं ।",
+       "मेरा is masculine singular. बहिनें is feminine plural, so मेरी."
       ]
      ],
      "why": "Feminine plural: the participle is सीखती and the auxiliary हैं.",
@@ -743,6 +839,18 @@
       [
        "खेलना",
        "खेलना is the infinitive. A statement uses the participle."
+      ],
+      [
+       "खेलती",
+       "खेलती is feminine. बच्चे is masculine plural, so खेलते."
+      ],
+      [
+       "हँसते",
+       "हँसते means “laugh”. The sentence needs “play”, खेलते."
+      ],
+      [
+       "खेलो",
+       "खेलो is a command. The present needs the participle, खेलते."
       ]
      ],
      "why": "Masculine plural: -ते with हैं."
@@ -763,6 +871,18 @@
       [
        "करो",
        "करो is the तुम command, not a statement."
+      ],
+      [
+       "करती",
+       "करती is feminine. This is asked of a man."
+      ],
+      [
+       "कीजिए",
+       "कीजिए is a command. The present needs the participle, करते."
+      ],
+      [
+       "करना",
+       "करना is the infinitive. The present needs the participle, करते."
       ]
      ],
      "why": "आप takes -ते (or -ती for a woman) with हैं."
@@ -783,6 +903,18 @@
       [
        "सोना",
        "सोना is the infinitive (and also the noun “gold”). The tense uses the participle."
+      ],
+      [
+       "सोते",
+       "सोते is masculine plural. The sentence needs सोती."
+      ],
+      [
+       "सोचती",
+       "सोचती means “think”. The sentence needs “sleep”, सोती."
+      ],
+      [
+       "सोतीं",
+       "सोतीं is feminine plural. मैं is singular, and हूँ stays."
       ]
      ],
      "why": "सोना “to sleep”: stem so-, participle सोता, सोती, सोते."
@@ -811,6 +943,18 @@
       [
        "जातीं",
        "जातीं is the feminine plural form used when हैं is dropped. Mohan is a man."
+      ],
+      [
+       "जाती",
+       "जाती is feminine. मोहन is a man."
+      ],
+      [
+       "आता",
+       "आता means “comes”. The sentence needs “goes”, जाता."
+      ],
+      [
+       "जाना",
+       "जाना is the infinitive. The negative keeps the participle, जाता."
       ]
      ],
      "why": "In a negative sentence the auxiliary can be dropped: मोहन दफ़्तर नहीं जाता ।"
@@ -831,6 +975,18 @@
       [
        "जाते",
        "जाते is masculine. बेटियाँ are feminine."
+      ],
+      [
+       "जाता",
+       "जाता is masculine singular. The sentence needs जातीं."
+      ],
+      [
+       "जातें",
+       "Not a word: the masculine plural participle has no nasal: जाते. Here the subject is feminine plural, so जातीं."
+      ],
+      [
+       "आतीं",
+       "आतीं means “come”. The sentence needs “go”, जातीं."
       ]
      ],
      "why": "Without the auxiliary, a feminine plural participle is nasalized to make up for the lost हैं."
@@ -848,6 +1004,18 @@
       [
        "सीता शुक्रवार को बाज़ार मत जाती ।",
        "मत is only for commands. Statements are made negative with नहीं."
+      ],
+      [
+       "सीता शुक्रवार को बाज़ार नहीं जाता ।",
+       "जाता is masculine. Sita is a woman."
+      ],
+      [
+       "नहीं सीता शुक्रवार को बाज़ार जाती ।",
+       "नहीं goes just before the verb."
+      ],
+      [
+       "सीता शुक्रवार को बाज़ार कभी नहीं जाती ।",
+       "कभी नहीं means “never”. The sentence only says she doesn't go on Fridays."
       ]
      ],
      "why": "नहीं goes before the verb, and है can be dropped.",
@@ -869,6 +1037,18 @@
       [
        "लड़कियाँ ends in a nasal, so the verb copies it",
        "The nasal makes up for the dropped हैं. It has nothing to do with the noun's ending."
+      ],
+      [
+       "The nasal makes the verb negative, like नहीं",
+       "नहीं makes it negative. The nasal belongs to हैं, which has been dropped."
+      ],
+      [
+       "It shows respect for the girls, like जी",
+       "Respect is not the reason. The nasal belongs to हैं, which has been dropped."
+      ],
+      [
+       "It marks a question, like क्या",
+       "This is a statement. The nasal belongs to हैं, which has been dropped."
       ]
      ],
      "why": "With हैं it is बोलती हैं, and without it नहीं बोलतीं.",
@@ -893,6 +1073,18 @@
       [
        "हँसता",
        "हँसता is singular. लड़के is plural."
+      ],
+      [
+       "हँसाते",
+       "हँसाते means “make others laugh”. The sentence needs “laugh”, हँसते."
+      ],
+      [
+       "हँसती",
+       "हँसती is feminine. लड़के is masculine."
+      ],
+      [
+       "हँसतीं",
+       "हँसतीं is feminine plural. लड़के is masculine plural, so हँसते."
       ]
      ],
      "why": "कभी नहीं “never”; the masculine plural stays हँसते without हैं."
@@ -913,6 +1105,18 @@
       [
        "हमेशा",
        "हमेशा means “always”."
+      ],
+      [
+       "अक्सर",
+       "अक्सर means “often”. The sentence needs “sometimes”, कभी कभी."
+      ],
+      [
+       "फिर",
+       "फिर means “again”. The sentence needs “sometimes”, कभी कभी."
+      ],
+      [
+       "ख़ूब",
+       "ख़ूब means “a lot”. The sentence needs “sometimes”, कभी कभी."
       ]
      ],
      "why": "कभी कभी “sometimes”, कभी नहीं “never”."
@@ -930,6 +1134,18 @@
       [
        "मेरी सहेलियाँ उर्दू मत समझतीं ।",
        "मत is only for commands. Statements are made negative with नहीं."
+      ],
+      [
+       "मेरी सहेलियाँ उर्दू नहीं समझते ।",
+       "समझते is masculine. सहेलियाँ is feminine plural, so समझतीं."
+      ],
+      [
+       "नहीं मेरी सहेलियाँ उर्दू समझतीं ।",
+       "नहीं goes just before the verb."
+      ],
+      [
+       "मेरी सहेलियाँ उर्दू नहीं सीखतीं ।",
+       "सीखतीं means “learn”. “Understand” is समझतीं."
       ]
      ],
      "why": "Feminine plural without हैं gives नहीं समझतीं.",
@@ -962,6 +1178,18 @@
       [
        "जानती",
        "जानना needs the knower as subject (मेरी पत्नी गुजराती जानती है). With को the verb is आना."
+      ],
+      [
+       "पसंद",
+       "पसंद है means “likes”. Knowing a language is आना, गुजराती आती है."
+      ],
+      [
+       "आते",
+       "आते is masculine plural. The verb agrees with गुजराती, which is feminine singular."
+      ],
+      [
+       "बोलती",
+       "बोलती needs the speaker as subject: मेरी पत्नी गुजराती बोलती है. With को, a language is known with आना."
       ]
      ],
      "why": "Knowing a language: X को (language) आना, literally “Gujarati comes to my wife”."
@@ -982,6 +1210,18 @@
       [
        "उसका",
        "उसका means “his”. The knower takes को."
+      ],
+      [
+       "मुझे",
+       "मुझे means “to me”: “I don't know Hindi at all”."
+      ],
+      [
+       "हमें",
+       "हमें means “to us”: “We don't know Hindi at all”."
+      ],
+      [
+       "उसकी",
+       "उसकी means “his” or “her”. With आना the knower takes को, उसे."
       ]
      ],
      "why": "उसे (= उस को) … आती. Hindi “comes to” him."
@@ -1002,6 +1242,18 @@
       [
        "बोलते",
        "बोलना is “to speak”. To call someone something is कहना."
+      ],
+      [
+       "कहती",
+       "कहती is feminine. लोग is masculine plural, so कहते."
+      ],
+      [
+       "जानते",
+       "जानते means “know”. The sentence needs “call”, कहते."
+      ],
+      [
+       "कहो",
+       "कहो is a command. The present needs the participle, कहते."
       ]
      ],
      "why": "X को Y कहना “to call X Y”; X को क्या कहते हैं ? asks what X is called."
@@ -1022,6 +1274,18 @@
       [
        "होते",
        "होते is masculine plural. हवा is feminine singular."
+      ],
+      [
+       "होतीं",
+       "होतीं is feminine plural. हवा is singular."
+      ],
+      [
+       "थी",
+       "थी is past: “the air was cold”. A general truth uses होती है."
+      ],
+      [
+       "होना",
+       "होना is the infinitive. The present needs the participle, होती."
       ]
      ],
      "why": "होता है states what is generally true. है alone describes one particular case."
@@ -1039,6 +1303,18 @@
       [
        "मैं मालूम हूँ कि आज दुकान बंद है ।",
        "मालूम takes the को construction: मुझे मालूम है."
+      ],
+      [
+       "मुझे मालूम था कि आज दुकान बंद है ।",
+       "था is past: “I knew”."
+      ],
+      [
+       "मुझे पसंद है कि आज दुकान बंद है ।",
+       "पसंद means “liked”. “Know” is मालूम."
+      ],
+      [
+       "उसे मालूम है कि आज दुकान बंद है ।",
+       "उसे means “to him” or “to her”: “He knows …”."
       ]
      ],
      "why": "मुझे मालूम है “I know”, मालूम होता है “it seems”."
@@ -1059,6 +1335,18 @@
       [
        "सीखता",
        "सीखता is singular. There are two people."
+      ],
+      [
+       "सीखतीं",
+       "सीखतीं is feminine plural. With a man and a woman together, the verb is masculine plural: सीखते."
+      ],
+      [
+       "बोलते",
+       "बोलते means “speak”. The sentence needs “learn”, सीखते."
+      ],
+      [
+       "समझते",
+       "समझते means “understand”. The sentence needs “learn”, सीखते."
       ]
      ],
      "why": "A man and a woman together take the masculine plural."
@@ -1079,6 +1367,18 @@
       [
        "पुराना",
        "पुराना is singular. There are several things."
+      ],
+      [
+       "नए",
+       "नए means “new”. The sentence needs “old”, पुराने."
+      ],
+      [
+       "सस्ते",
+       "सस्ते means “cheap”. The sentence needs “old”, पुराने."
+      ],
+      [
+       "पुरानीं",
+       "Not a word: an adjective never takes a nasal. With mixed nouns it agrees with the nearest, पलंग, पुराने."
       ]
      ],
      "why": "With things, the gender of the nearest item decides; the verb follows the same rule."
@@ -1099,6 +1399,18 @@
       [
        "दिन",
        "दिन means “day”. Clock time is बजे."
+      ],
+      [
+       "समय",
+       "कितने समय asks “how much time”. Clock time is told with बजे, कितने बजे."
+      ],
+      [
+       "बजा",
+       "बजा is a different form. Clock time is told with बजे, कितने बजे."
+      ],
+      [
+       "बजें",
+       "Not a word: clock time is told with बजे."
       ]
      ],
      "why": "कितने बजे ? “at what time?”, सात बजे “at seven o'clock”."
@@ -1116,6 +1428,18 @@
       [
        "I often go for walks.",
        "The imperfective is usually habitual, but here it is an idiom for leaving now."
+      ],
+      [
+       "Good, I'm coming.",
+       "चलता हूँ here means “I'm leaving”, not “I'm coming”."
+      ],
+      [
+       "I'm fine, thanks.",
+       "अच्छा here means “well” or “OK”, and चलता हूँ means “I'm leaving”."
+      ],
+      [
+       "Well, I walked.",
+       "हूँ is present. चलता हूँ here means “I'm leaving”."
       ]
      ],
      "why": "The imperfective is used idiomatically for something about to happen: मैं चलता हूँ “I'm off”."
@@ -1136,6 +1460,18 @@
       [
        "के",
        "के would be for a plural or respected subject. बेटा is one boy."
+      ],
+      [
+       "से",
+       "से means “from” or “since”. Age is told with का, दस साल का."
+      ],
+      [
+       "को",
+       "को is not used for age. Age is told with का, दस साल का."
+      ],
+      [
+       "में",
+       "में means “in”. Age is told with का, दस साल का."
       ]
      ],
      "why": "In X साल का “X years old”, का agrees with the person."
@@ -1153,6 +1489,18 @@
       [
        "The postposition after it does not make it oblique",
        "It does: का is a postposition. Here the years are taken as a single block."
+      ],
+      [
+       "Because a number comes before it",
+       "Numbers do not stop a noun becoming oblique, as in दस घरों में."
+      ],
+      [
+       "Because साल is feminine",
+       "साल is masculine, and gender is not the reason."
+      ],
+      [
+       "Because the word after it is not a postposition",
+       "का is a postposition. The ten years are one block of time."
       ]
      ],
      "why": "The same idea gives दस दिन में “in ten days”."
@@ -1181,6 +1529,18 @@
       [
        "तुम्हारी",
        "तुम्हारी goes with तुम. With तू the possessive is तेरा."
+      ],
+      [
+       "आपकी",
+       "आपकी is “your” for आप. This is said to तू."
+      ],
+      [
+       "मेरी",
+       "मेरी means “my”. The sentence needs “your”, तेरी."
+      ],
+      [
+       "तेरे",
+       "तेरे goes with a masculine plural or oblique noun. किताब is feminine, so तेरी."
       ]
      ],
      "why": "तू gives तेरा, तेरी, तेरे."
@@ -1201,6 +1561,18 @@
       [
        "इसका",
        "इसका is singular. बच्चे is plural."
+      ],
+      [
+       "मेरे",
+       "मेरे means “my”. The sentence needs “her”, इसके."
+      ],
+      [
+       "हमारे",
+       "हमारे means “our”. The sentence needs “her”, इसके."
+      ],
+      [
+       "तेरे",
+       "तेरे means “your”. The sentence needs “her”, इसके."
       ]
      ],
      "why": "इसका “his, her (of this one)” agrees like an -ा adjective."
@@ -1218,6 +1590,18 @@
       [
        "कौनसा",
        "कौनसा means “which?”."
+      ],
+      [
+       "उनका",
+       "उनका means “their”. It does not ask a question."
+      ],
+      [
+       "कौन",
+       "कौन means “who”."
+      ],
+      [
+       "किन्हें",
+       "किन्हें means “to whom”, about several people."
       ]
      ],
      "why": "किन is the plural oblique of कौन, so किन + का."
@@ -1238,6 +1622,18 @@
       [
        "हमारी",
        "हमारी is feminine. कमरा is masculine."
+      ],
+      [
+       "मेरे",
+       "मेरे means “my”. The sentence needs “our”, हमारे."
+      ],
+      [
+       "तुम्हारे",
+       "तुम्हारे means “your”. The sentence needs “our”, हमारे."
+      ],
+      [
+       "हमें",
+       "हमें means “to us”. “Our” is हमारा, हमारे, हमारी."
       ]
      ],
      "why": "A possessive agrees with its noun in case as well: हमारे कमरे में."
@@ -1255,6 +1651,18 @@
       [
        "यह साइकिल मेरा है ।",
        "मेरा is masculine. साइकिल is feminine."
+      ],
+      [
+       "यह साइकिल मुझे है ।",
+       "मुझे means “to me”. “Mine” is मेरी."
+      ],
+      [
+       "यह साइकिल तेरी है ।",
+       "तेरी means “yours”."
+      ],
+      [
+       "यह साइकिल मेरे है ।",
+       "मेरे is masculine plural or oblique. साइकिल is feminine, so मेरी."
       ]
      ],
      "why": "After the noun, the possessive is what the sentence says about it: “is mine”."
@@ -1275,6 +1683,18 @@
       [
        "हमारा",
        "हमारा is masculine. दादी is feminine."
+      ],
+      [
+       "मेरी",
+       "मेरी means “my”. The sentence needs “our”, हमारी."
+      ],
+      [
+       "तुम्हारी",
+       "तुम्हारी means “your”. The sentence needs “our”, हमारी."
+      ],
+      [
+       "हमें",
+       "हमें means “to us”. “Our” is हमारा, हमारे, हमारी."
       ]
      ],
      "why": "हमारा “our” agrees with दादी."
@@ -1295,6 +1715,18 @@
       [
        "इनके",
        "इनके is plural or oblique. बेटा is singular and direct."
+      ],
+      [
+       "इनकी",
+       "इनकी is feminine. बेटा is masculine, so इनका."
+      ],
+      [
+       "इन्हें",
+       "इन्हें means “to him” or “him”. “His” is इनका."
+      ],
+      [
+       "उसका",
+       "उसका is neither respectful nor for someone nearby. Prakash ji is here and respected: इनका."
       ]
      ],
      "why": "A respected person is referred to in the plural: इनका, उनका."
@@ -1323,6 +1755,18 @@
       [
        "अपनी",
        "अपना agrees with भाई, which is masculine and oblique before के साथ, not with Sita."
+      ],
+      [
+       "अपना",
+       "अपना is direct. के साथ makes भाई oblique, so अपने."
+      ],
+      [
+       "मेरे",
+       "मेरे means “my”. Sita's own brother is अपने भाई."
+      ],
+      [
+       "उसकी",
+       "उसकी is feminine, and it would mean someone else's. Sita's own brother is अपने भाई."
       ]
      ],
      "why": "अपना refers back to the subject and agrees with the thing possessed."
@@ -1343,6 +1787,18 @@
       [
        "अपना",
        "अपना is singular. कपड़े is plural."
+      ],
+      [
+       "अपनी",
+       "अपनी is feminine. कपड़े is masculine plural, so अपने."
+      ],
+      [
+       "तुम्हारे",
+       "तुम्हारे means “your”. The sentence needs “my own”, अपने."
+      ],
+      [
+       "उसके",
+       "उसके means “his” or “her”. The sentence needs “my own”, अपने."
       ]
      ],
      "why": "“My” referring back to मैं is अपना."
@@ -1363,6 +1819,18 @@
       [
        "अपनी",
        "अपनी is feminine. जूते is masculine plural."
+      ],
+      [
+       "अपना",
+       "अपना is singular. जूते is plural, so अपने."
+      ],
+      [
+       "मेरे",
+       "मेरे means “my”. The sentence needs “your own”, अपने."
+      ],
+      [
+       "उसके",
+       "उसके means “his” or “her”. The sentence needs “your own”, अपने."
       ]
      ],
      "why": "Commands always take अपना for “your”."
@@ -1383,6 +1851,18 @@
       [
        "मेरा",
        "मेरा is masculine. बहिन is feminine."
+      ],
+      [
+       "मेरे",
+       "मेरे is masculine plural or oblique. बहिन is feminine, so मेरी."
+      ],
+      [
+       "तुम्हारी",
+       "तुम्हारी means “your”. The sentence needs “my”, मेरी."
+      ],
+      [
+       "उसकी",
+       "उसकी means “his” or “her”. The sentence needs “my”, मेरी."
       ]
      ],
      "why": "In a joint subject joined by और the ordinary possessive is used."
@@ -1403,6 +1883,18 @@
       [
        "मेरी",
        "मेरी is feminine. भाई is masculine."
+      ],
+      [
+       "मेरे",
+       "मेरे is plural or oblique. भाई here is direct singular, so मेरा."
+      ],
+      [
+       "तुम्हारा",
+       "तुम्हारा means “your”. The sentence needs “my”, मेरा."
+      ],
+      [
+       "हमारा",
+       "हमारा means “our”. The sentence needs “my”, मेरा."
       ]
      ],
      "why": "अपना never goes with the subject itself."
@@ -1420,6 +1912,18 @@
       [
        "मोहन अपनी अख़बार पढ़ता है ।",
        "अख़बार is masculine, so it is अपना."
+      ],
+      [
+       "मोहन मेरा अख़बार पढ़ता है ।",
+       "मेरा means “my”: “Mohan reads my newspaper”."
+      ],
+      [
+       "मोहन अपना अख़बार पढ़ती है ।",
+       "पढ़ती is feminine. Mohan is a man."
+      ],
+      [
+       "अपना मोहन अख़बार पढ़ता है ।",
+       "अपना goes just before the thing owned, अख़बार."
       ]
      ],
      "why": "अपना points back to the subject, Mohan."
@@ -1440,6 +1944,18 @@
       [
        "अपनी",
        "अपनी is feminine. कपड़े is masculine."
+      ],
+      [
+       "अपनों",
+       "An adjective never takes -ों. Before कपड़े, अपना becomes अपने."
+      ],
+      [
+       "अपनें",
+       "Not a word: the masculine plural has no nasal: अपने."
+      ],
+      [
+       "हमारे",
+       "हमारे means “our”, and मेरे already says whose. अपने adds “very own”."
       ]
      ],
      "why": "A possessive followed by अपना is emphatic: “my very own”."
@@ -1460,6 +1976,18 @@
       [
        "अपने",
        "Respect makes masculine forms plural, but दादी is feminine: अपनी."
+      ],
+      [
+       "अपना",
+       "अपना is masculine. दादी is feminine, so अपनी."
+      ],
+      [
+       "उसकी",
+       "उसकी means “his” or “her”. The sentence needs “their own”, अपनी."
+      ],
+      [
+       "हमारी",
+       "हमारी means “our”. The sentence needs “their own”, अपनी."
       ]
      ],
      "why": "प्यार करना “to love” marks the person loved with से or को."
@@ -1477,6 +2005,18 @@
       [
        "Only with मैं and हम",
        "अपना works with every subject: सीता अपने भाई के साथ बाज़ार जाती है."
+      ],
+      [
+       "Only when the owner is plural",
+       "Number does not matter. अपना is used when the owner is the subject of the same clause."
+      ],
+      [
+       "Whenever the owner is the listener",
+       "The listener's things are तुम्हारा or आपका unless the listener is the subject."
+      ],
+      [
+       "Only in commands",
+       "अपना works in any sentence where the owner is the subject."
       ]
      ],
      "why": "If you can add “own” without changing the sense, use अपना (except in a joint subject)."
@@ -1505,6 +2045,18 @@
       [
        "का",
        "Compound postpositions begin with के, not का."
+      ],
+      [
+       "को",
+       "को means “to”. नीचे takes के, के नीचे, “under”."
+      ],
+      [
+       "से",
+       "से means “from”. नीचे takes के, के नीचे, “under”."
+      ],
+      [
+       "में",
+       "में means “in”. नीचे takes के, के नीचे, “under”."
       ]
      ],
      "why": "के नीचे “beneath, below”."
@@ -1525,6 +2077,18 @@
       [
        "दरवाज़ों",
        "दरवाज़ों is plural. There is one door."
+      ],
+      [
+       "दरवाज़ें",
+       "Not a word: -ें is a feminine plural ending. Before के, दरवाज़ा becomes दरवाज़े."
+      ],
+      [
+       "खिड़की",
+       "खिड़की means “window”. The sentence needs “door”, दरवाज़े."
+      ],
+      [
+       "पेड़",
+       "पेड़ means “tree”. The sentence needs “door”, दरवाज़े."
       ]
      ],
      "why": "के पीछे “behind” needs the oblique case."
@@ -1545,6 +2109,18 @@
       [
        "का",
        "Compound postpositions never begin with का. तरफ़ is feminine, so it is की तरफ़."
+      ],
+      [
+       "को",
+       "को means “to”. तरफ़ is feminine, so it takes की, की तरफ़."
+      ],
+      [
+       "में",
+       "में means “in”. तरफ़ is feminine, so it takes की, की तरफ़."
+      ],
+      [
+       "से",
+       "से means “from”. तरफ़ is feminine, so it takes की, की तरफ़."
       ]
      ],
      "why": "की तरफ़ “towards” and की तरह “like” use की."
@@ -1565,6 +2141,18 @@
       [
        "तुम्हारी",
        "लिए is preceded by के, so तुम्हारा becomes तुम्हारे."
+      ],
+      [
+       "मेरे",
+       "मेरे means “my”. मेरे लिए is “for me”. The sentence needs “for you”, तुम्हारे लिए."
+      ],
+      [
+       "आपके",
+       "आपके is “your” for आप. This is said to तुम."
+      ],
+      [
+       "तुम्हारा",
+       "तुम्हारा is direct. Before लिए the possessive takes -े: तुम्हारे."
       ]
      ],
      "why": "मेरे लिए, तुम्हारे लिए, उसके लिए …"
@@ -1585,6 +2173,18 @@
       [
        "मेरी",
        "साथ is preceded by के, so मेरा becomes मेरे."
+      ],
+      [
+       "मेरा",
+       "मेरा is direct. Before साथ the possessive takes -े: मेरे."
+      ],
+      [
+       "तुम्हारे",
+       "तुम्हारे means “your”. The sentence needs “with me”, मेरे साथ."
+      ],
+      [
+       "उसके",
+       "उसके means “his” or “her”. The sentence needs “with me”, मेरे साथ."
       ]
      ],
      "why": "के साथ “with”: मेरे साथ “with me”."
@@ -1605,6 +2205,18 @@
       [
        "का",
        "Postpositions use की or के, never का."
+      ],
+      [
+       "को",
+       "को means “to”. तरह is feminine, so it takes की, की तरह."
+      ],
+      [
+       "से",
+       "से means “from”. तरह is feminine, so it takes की, की तरह."
+      ],
+      [
+       "में",
+       "में means “in”. तरह is feminine, so it takes की, की तरह."
       ]
      ],
      "why": "की तरह “like”."
@@ -1625,6 +2237,18 @@
       [
        "में",
        "के यहाँ means “at the place of”. में cannot go before यहाँ."
+      ],
+      [
+       "का",
+       "का is direct. यहाँ “place” takes के, के यहाँ."
+      ],
+      [
+       "को",
+       "को means “to”. “At someone's place” is के यहाँ."
+      ],
+      [
+       "से",
+       "से means “from”. “At someone's place” is के यहाँ."
       ]
      ],
      "why": "के यहाँ “at someone's place (home)”."
@@ -1645,6 +2269,18 @@
       [
        "पर",
        "पर means “on”. “Before” is से पहले."
+      ],
+      [
+       "को",
+       "को means “to”. “Before” a time is से पहले."
+      ],
+      [
+       "में",
+       "में means “in”. “Before” a time is से पहले."
+      ],
+      [
+       "तक",
+       "तक means “until”. “Before” a time is से पहले."
       ]
      ],
      "why": "पहले “before” can take से or के."
@@ -1665,6 +2301,18 @@
       [
        "के लिए",
        "के लिए means “for”."
+      ],
+      [
+       "के पीछे",
+       "के पीछे means “behind”. “About” is के बारे में."
+      ],
+      [
+       "के सामने",
+       "के सामने means “opposite” or “in front of”. “About” is के बारे में."
+      ],
+      [
+       "की तरफ़",
+       "की तरफ़ means “towards”. “About” is के बारे में."
       ]
      ],
      "why": "के बारे में “about, concerning” has three words."
@@ -1685,6 +2333,18 @@
       [
        "ऊपर",
        "के ऊपर means “on top of”."
+      ],
+      [
+       "पास",
+       "पास means “near”. The sentence needs “opposite”, सामने."
+      ],
+      [
+       "नीचे",
+       "नीचे means “under”. The sentence needs “opposite”, सामने."
+      ],
+      [
+       "अंदर",
+       "अंदर means “inside”. The sentence needs “opposite”, सामने."
       ]
      ],
      "why": "के सामने “facing, opposite”."
@@ -2033,6 +2693,18 @@
       [
        "My uncle sometimes laughs.",
        "“Sometimes” would be कभी कभी."
+      ],
+      [
+       "My uncle never makes us laugh.",
+       "हँसते means “laugh”. Making others laugh is हँसाना."
+      ],
+      [
+       "My uncle never laughed.",
+       "हँसते, with हैं dropped, is present."
+      ],
+      [
+       "My aunt never laughs.",
+       "चाचा means “uncle”."
       ]
      ],
      "why": "कभी नहीं means “never”. In the negative the auxiliary can be dropped, leaving हँसते."
@@ -2052,6 +2724,18 @@
       [
        "My husband doesn't learn Sanskrit.",
        "Learning is सीखना, as in मेरे पति संस्कृत नहीं सीखते."
+      ],
+      [
+       "My wife doesn't know Sanskrit.",
+       "पति means “husband”. A wife is पत्नी."
+      ],
+      [
+       "My husband knows Sanskrit.",
+       "नहीं makes it negative: “doesn't know”."
+      ],
+      [
+       "My husband doesn't know Hindi.",
+       "संस्कृत is Sanskrit, not Hindi."
       ]
      ],
      "why": "Knowing a language is X को plus the language plus आना. आती agrees with संस्कृत, which is feminine, and है can be left out in the negative, as here."
@@ -2071,6 +2755,18 @@
       [
        "Sita goes to her friend's school.",
        "के साथ means “with”, not “of”."
+      ],
+      [
+       "Sita goes to school with my friend.",
+       "अपनी means “her own”, the subject's."
+      ],
+      [
+       "Sita goes to school with her sister.",
+       "सहेली means a girl's friend. A sister is बहिन."
+      ],
+      [
+       "Sita went to school with her friend.",
+       "जाती है is present: “goes”."
       ]
      ],
      "why": "अपनी refers back to the subject, सीता, so अपनी सहेली is her own friend. के साथ means “with”."
@@ -2090,6 +2786,18 @@
       [
        "Mohan goes to his office by bus.",
        "गाड़ी is a car; a bus would be बस."
+      ],
+      [
+       "Mohan goes to the office in my car.",
+       "उसकी means “his” or “her”, not “my”."
+      ],
+      [
+       "Mohan goes to the station in his (someone else's) car.",
+       "दफ़्तर means “office”. A station is स्टेशन."
+      ],
+      [
+       "Someone else drives Mohan's car to the office.",
+       "मोहन is the subject, the one who goes. उसकी गाड़ी is someone else's car."
       ]
      ],
      "why": "उसकी agrees with गाड़ी, which is feminine, and refers to someone other than the subject. The subject's own car would be अपनी गाड़ी."
@@ -2109,6 +2817,18 @@
       [
        "In villages people go to bed early.",
        "उठना is “to get up”. Going to bed would be सोना."
+      ],
+      [
+       "In villages people get up late.",
+       "जल्दी means “early”."
+      ],
+      [
+       "In cities people get up early.",
+       "गाँवों means “villages”. Cities are शहरों."
+      ],
+      [
+       "In villages children get up early.",
+       "लोग means “people”. Children are बच्चे."
       ]
      ],
      "why": "The imperfective present describes habits, so उठते हैं is “get up” as a regular thing. गाँवों में is oblique plural, “in villages”."
@@ -2128,6 +2848,18 @@
       [
        "The boss knows he is ill today.",
        "मालिक is the subject of the second clause only. मालूम होता है means “it seems”."
+      ],
+      [
+       "It seems the boss was ill today.",
+       "हैं is present: “is”."
+      ],
+      [
+       "It seems the servant is ill today.",
+       "मालिक means “boss” or “owner”. A servant is नौकर."
+      ],
+      [
+       "It seems the boss is angry today.",
+       "बीमार means “ill”. Angry is नाराज़."
       ]
      ],
      "why": "मालूम होता है means “it seems”. मुझे मालूम है means “I know”."
@@ -2147,6 +2879,18 @@
       [
        "There is a big tree inside our office.",
        "“Inside” is के अंदर."
+      ],
+      [
+       "There is a big tree behind their office.",
+       "हमारे means “our”."
+      ],
+      [
+       "There is a small tree behind our office.",
+       "बड़ा means “big”."
+      ],
+      [
+       "There is a big tree above our office.",
+       "पीछे means “behind”. Above is ऊपर."
       ]
      ],
      "why": "के पीछे means “behind” and takes the oblique. The possessive before दफ़्तर is oblique too, so हमारा becomes हमारे."
@@ -2166,6 +2910,18 @@
       [
        "Pinki never makes anyone laugh.",
        "हमेशा means “always”. “Never” is कभी नहीं."
+      ],
+      [
+       "Pinki sometimes makes everyone laugh.",
+       "हमेशा means “always”."
+      ],
+      [
+       "Everyone always makes Pinki laugh.",
+       "पिंकी is the subject: she makes everyone laugh."
+      ],
+      [
+       "Pinki always laughs.",
+       "हँसाती means “makes laugh”. “Laughs” is हँसती."
       ]
      ],
      "why": "हँसाना means “to make laugh”, and हमेशा means “always”. हँसाती है agrees with पिंकी, who is feminine."
@@ -2191,6 +2947,18 @@
       [
        "Whenever the subject is plural",
        "Plural subjects keep हैं, as in बच्चे बग़ीचे में खेलते हैं."
+      ],
+      [
+       "Whenever the subject is feminine",
+       "Gender does not matter. The auxiliary can be dropped in negative sentences."
+      ],
+      [
+       "In commands",
+       "Commands have no auxiliary at all. It is dropped in negative sentences."
+      ],
+      [
+       "When a word for “sometimes” comes first",
+       "That does not drop it. Negative sentences do."
       ]
      ],
      "why": "After नहीं the auxiliary is often left out: मोहन दफ़्तर नहीं जाता."
@@ -2208,6 +2976,18 @@
       [
        "A single event in the past",
        "The past of होना is था. This tense is present."
+      ],
+      [
+       "Only plans for the future",
+       "It describes habits, regular events and ongoing states of mind."
+      ],
+      [
+       "A command",
+       "Commands have their own forms, such as पढ़ो and पढ़िए."
+      ],
+      [
+       "Something that might happen",
+       "It describes what usually happens: habits, regular events and states of mind."
       ]
      ],
      "why": "बोलता है “speaks” (habitually), सोचता है “thinks”."
@@ -2225,6 +3005,18 @@
       [
        "With the oblique pronoun: मुझ के लिए",
        "With pronouns, compound postpositions are built on the possessive form. मेरा gives मेरे लिए."
+      ],
+      [
+       "With the को form: मुझे के लिए",
+       "मुझे already contains को. Compound postpositions take the possessive: मेरे लिए."
+      ],
+      [
+       "With the possessive in -ा: मेरा लिए",
+       "The possessive takes -े before a compound postposition: मेरे लिए."
+      ],
+      [
+       "Only with अपना, अपने लिए",
+       "अपने लिए is used when the owner is the subject. मेरे लिए, उसके साथ are the general pattern."
       ]
      ],
      "why": "मेरा → मेरे लिए, हमारा → हमारी तरफ़, अपना → अपने बारे में."
@@ -2242,6 +3034,18 @@
       [
        "है",
        "है is the verb."
+      ],
+      [
+       "उसे ज़ुकाम",
+       "उसे is the को form of वह, and an oblique word is never part of the subject. The subject is ज़ुकाम."
+      ],
+      [
+       "वह",
+       "वह is not in the sentence. Its को form उसे is oblique, so it cannot be the subject."
+      ],
+      [
+       "को",
+       "को is a postposition, hidden inside उसे. The subject is ज़ुकाम."
       ]
      ],
      "why": "In the को construction the thing (here ज़ुकाम) is the subject, and the person takes को."
@@ -2259,6 +3063,18 @@
       [
        "Because the postposition means “towards”",
        "की is the feminine form of का. तरफ़ is a noun meaning “direction”."
+      ],
+      [
+       "Because the subject is feminine",
+       "The subject makes no difference. तरफ़ and तरह are feminine nouns."
+      ],
+      [
+       "Because they come after a pronoun",
+       "They take की after any word. तरफ़ and तरह are feminine nouns."
+      ],
+      [
+       "Because it shows respect",
+       "की here is just the feminine of का, matching तरफ़ and तरह."
       ]
      ],
      "why": "Other compound postpositions begin with के."
@@ -2279,15 +3095,39 @@
   "usage": 1
  },
  "distractors": {
+  "जातें": "jātẽ",
   "हँसतें": "hãstẽ",
+  "पुरानीं": "purānī̃",
+  "बजें": "bajẽ",
   "सालों": "sālõ",
+  "अपनें": "apnẽ",
+  "दरवाज़ें": "darvāzẽ",
   "पीतें": "pītẽ",
   "सोतें": "sotẽ",
   "रहतें": "rahtẽ",
   "डरतें": "ḍartẽ",
-  "अपनें": "apnẽ",
   "हमारें": "hamārẽ",
   "बग़ीचें": "bagīcẽ",
   "पेड़ें": "peṛẽ"
+ },
+ "untaught": {
+  "पीतीं": "pītī̃",
+  "बोलो": "bolo",
+  "समझते": "samajhte",
+  "उठता": "uṭhtā",
+  "जानतीं": "jāntī̃",
+  "खेलती": "kheltī",
+  "खेलो": "khelo",
+  "सोचती": "soctī",
+  "सोतीं": "sotī̃",
+  "आतीं": "ātī̃",
+  "हँसाते": "hãsāte",
+  "आते": "āte",
+  "कहती": "kahtī",
+  "होतीं": "hotī̃",
+  "बजा": "bajā",
+  "इनकी": "inkī",
+  "पढ़ती": "paṛhtī",
+  "अपनों": "apnõ"
  }
 }

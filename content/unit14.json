@@ -532,6 +532,18 @@
       [
        "जाते",
        "जाते is masculine plural. मिठाई is feminine."
+      ],
+      [
+       "जातीं",
+       "जातीं is plural. मिठाई is singular: जाती."
+      ],
+      [
+       "जाएगी",
+       "जाएगी is the future: “won't be made”. A general fact is जाती."
+      ],
+      [
+       "गई",
+       "गई is past: “wasn't made”. A general fact is जाती."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -556,6 +568,14 @@
       [
        "बोलया",
        "Not a word. बोलना has a consonant stem, so its perfective is बोला, बोली, with no -य-."
+      ],
+      [
+       "बोलती",
+       "बोलती is the imperfective participle. The passive is the perfective participle + जाना."
+      ],
+      [
+       "बोलने",
+       "बोलने is the oblique infinitive. The passive is the perfective participle + जाना."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -580,6 +600,14 @@
       [
        "भेजया",
        "Not a word. भेजना has a consonant stem, so its perfective is भेजा, भेजी, with no -य-."
+      ],
+      [
+       "भेजीं",
+       "Only the last word takes the plural nasal: भेजी गईं."
+      ],
+      [
+       "भेजती",
+       "भेजती is the imperfective participle. The passive is the perfective participle + जाना."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -600,6 +628,18 @@
       [
        "जाएँगे",
        "जाएँगे is plural. It is one hospital."
+      ],
+      [
+       "गया",
+       "बनाया गया means “was built”. The sentence needs “will be built”, जाएगा."
+      ],
+      [
+       "जाता",
+       "बनाया जाता needs an auxiliary and means “is built” regularly. The sentence needs जाएगा."
+      ],
+      [
+       "जाए",
+       "बनाया जाए means “should be built”. The sentence needs “will be built”, जाएगा."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -619,6 +659,18 @@
       [
        "I wrote this book last year.",
        "That would be the active मैंने यह किताब लिखी. लिखी गई थी is passive."
+      ],
+      [
+       "This book will be written next year.",
+       "लिखी गई थी is past: “was written”."
+      ],
+      [
+       "This book was read last year.",
+       "लिखी means “written”. “Read” is पढ़ी."
+      ],
+      [
+       "This letter was written last year.",
+       "किताब means “book”."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -636,6 +688,18 @@
       [
        "बोलना",
        "बोलना is the active verb “to speak”."
+      ],
+      [
+       "बोलने जाना",
+       "बोलने जाना means “to go to speak”. The passive is the perfective + जाना, बोला जाना."
+      ],
+      [
+       "बोलता जाना",
+       "बोलता जाना means “to keep on speaking”. The passive is बोला जाना."
+      ],
+      [
+       "बुलाया जाना",
+       "बुलाया जाना means “to be called”. “To be spoken” is बोला जाना."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -656,6 +720,18 @@
       [
        "जाए",
        "जाए is the subjunctive. The passive needs the participle जाया before गया."
+      ],
+      [
+       "जाता",
+       "ले जाता needs an auxiliary. The passive of ले जाना is ले जाया गया."
+      ],
+      [
+       "जा",
+       "ले जा गया is not a form. The passive of ले जाना is ले जाया गया."
+      ],
+      [
+       "आया",
+       "ले आया means “brought”. “Taken upstairs” is ले जाया गया."
       ]
      ],
      "why": "ले जाना “to take away” has a passive too, ले जाया जाना. The participle of जाना in a passive is जाया."
@@ -676,6 +752,18 @@
       [
        "गया",
        "गया is singular. ताज़े फल is plural here, and ख़रीदे already shows it: ख़रीदे गए."
+      ],
+      [
+       "गईं",
+       "गईं is feminine plural. It agrees with फल, which is masculine plural: गए."
+      ],
+      [
+       "जाते",
+       "ख़रीदे जाते हैं means “are bought” regularly. “Has been bought” is ख़रीदे गए हैं."
+      ],
+      [
+       "जाएँ",
+       "जाएँ is the subjunctive and does not go with हैं. The sentence needs गए."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -693,6 +781,18 @@
       [
        "यहाँ बहुत चाय पी जाती हैं ।",
        "हैं is plural. चाय is a singular subject: है."
+      ],
+      [
+       "यहाँ बहुत चाय पी जाती थी ।",
+       "जाती थी is past: “used to be drunk”."
+      ],
+      [
+       "लोग यहाँ बहुत चाय पी जाती है ।",
+       "The doer is to be left out, and लोग does not fit with a passive verb."
+      ],
+      [
+       "यहाँ बहुत चाय पी गई है ।",
+       "पी गई है means “has been drunk”. A general fact is पी जाती है."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense.",
@@ -717,6 +817,18 @@
       [
        "जाते",
        "जाते is plural. It is one town."
+      ],
+      [
+       "गया",
+       "रखा गया था means “had been kept”. “Used to be kept” is रखा जाता था."
+      ],
+      [
+       "जा रहा",
+       "रखा जा रहा था means “was being kept”. “Used to be kept” is रखा जाता था."
+      ],
+      [
+       "जाए",
+       "जाए is the subjunctive and does not go with था. The sentence needs जाता."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -737,6 +849,18 @@
       [
        "जाओ",
        "जाओ is the तुम command. A passive suggestion takes the subjunctive: जाएँ."
+      ],
+      [
+       "जाएँगी",
+       "जाएँगी is the future: “Will the windows be opened?”. “Shall” is the subjunctive, जाएँ."
+      ],
+      [
+       "गईं",
+       "खोली गईं means “were opened”. “Shall” is the subjunctive, जाएँ."
+      ],
+      [
+       "जातीं",
+       "जातीं needs an auxiliary and means a habit. “Shall” is the subjunctive, जाएँ."
       ]
      ],
      "why": "The subjunctive passive makes a suggestion or request: खोली जाएँ “should be opened”."
@@ -769,6 +893,14 @@
       [
        "खोलया",
        "Not a word. खोलना has a consonant stem, so its perfective is खोला, with no -य-. The gap needs गया anyway."
+      ],
+      [
+       "गए",
+       "गए is plural. With को on the subject, the verb is masculine singular: गया."
+      ],
+      [
+       "जाएगा",
+       "जाएगा is the future: “will be opened”. “Were opened” is गया."
       ]
      ],
      "why": "If the subject takes को, the passive reverts to masculine singular (खिड़कियों को खोला गया)."
@@ -793,6 +925,14 @@
       [
        "पकड़या",
        "Not a word. पकड़ना has a consonant stem, so its perfective is पकड़ा, with no -य-. The gap needs गया anyway."
+      ],
+      [
+       "जाएगा",
+       "जाएगा is the future: “will be caught”. Here कल means “yesterday”: गया."
+      ],
+      [
+       "जाता",
+       "पकड़ा जाता needs an auxiliary and means a habit. “Were caught” is गया."
       ]
      ],
      "why": "If the subject takes को, the passive reverts to masculine singular (खिड़कियों को खोला गया)."
@@ -813,6 +953,18 @@
       [
        "को",
        "को would make the writer the person it was written to. The doer takes से or के द्वारा."
+      ],
+      [
+       "के लिए",
+       "के लिए means “for”. The doer in a passive takes के द्वारा."
+      ],
+      [
+       "के साथ",
+       "के साथ means “with”, in company. The doer in a passive takes के द्वारा."
+      ],
+      [
+       "का",
+       "का means “of”. The doer in a passive takes के द्वारा."
       ]
      ],
      "why": "The doer, if mentioned, takes से or, more formally, के द्वारा. ने is never used in the passive."
@@ -833,6 +985,18 @@
       [
        "जाते",
        "जाते is plural. It is one bag."
+      ],
+      [
+       "गया",
+       "उठाया नहीं गया means “couldn't lift”, once in the past. “Can't” is जाता."
+      ],
+      [
+       "जाएगा",
+       "जाएगा is the future: “won't be able to lift”. “Can't” is जाता."
+      ],
+      [
+       "जा",
+       "जा is the stem. The sentence needs जाता."
       ]
      ],
      "why": "A negative passive with से often means “can't (bring oneself to)”: the person takes से."
@@ -853,6 +1017,18 @@
       [
        "मुझे",
        "मुझे is the को form. Inability in the passive takes से — मुझसे."
+      ],
+      [
+       "मैं",
+       "मैं is direct. In a passive of inability the doer takes से, मुझसे."
+      ],
+      [
+       "उससे",
+       "उससे means “by him” or “by her”. The sentence needs “I”: मुझसे."
+      ],
+      [
+       "हमसे",
+       "हमसे means “by us”. The sentence needs “I”: मुझसे."
       ]
      ],
      "why": "A negative passive with से often means “can't (bring oneself to)”: the person takes से."
@@ -872,6 +1048,18 @@
       [
        "The children were told to keep quiet.",
        "Nothing is said or told. से with a negative passive shows inability."
+      ],
+      [
+       "The children couldn't speak.",
+       "चुप रहना means “keep quiet”."
+      ],
+      [
+       "The children managed to keep quiet.",
+       "नहीं makes it negative: “couldn't”."
+      ],
+      [
+       "We couldn't keep the children quiet.",
+       "बच्चों से marks the children as the ones who couldn't."
       ]
      ],
      "why": "Even intransitive verbs such as रहना can be used in a passive of inability."
@@ -892,6 +1080,18 @@
       [
        "जाता",
        "The passive uses the perfective participle. For जाना that is जाया."
+      ],
+      [
+       "जा",
+       "जा is the stem. In the passive the participle of जाना is जाया."
+      ],
+      [
+       "जाना",
+       "जाना is the infinitive. In the passive the participle of जाना is जाया."
+      ],
+      [
+       "जाकर",
+       "जाकर means “having gone”. In the passive the participle of जाना is जाया."
       ]
      ],
      "why": "Some intransitive verbs have a passive too, used for suggestions. The participle of जाना there is जाया, not गया."
@@ -909,6 +1109,18 @@
       [
        "चोर ने पकड़ा गया ।",
        "ने is never used in the passive."
+      ],
+      [
+       "चोर पकड़ा जाएगा ।",
+       "जाएगा is the future: “will be caught”."
+      ],
+      [
+       "पुलिस को चोर पकड़ा गया ।",
+       "The doer is to be left out, and पुलिस को does not mark a doer."
+      ],
+      [
+       "चोर को पकड़ा गए ।",
+       "गए is plural. With को the verb is masculine singular: गया."
       ]
      ],
      "why": "If the subject takes को, the passive reverts to masculine singular (खिड़कियों को खोला गया).",
@@ -932,6 +1144,18 @@
       [
        "The guests will be seated in the garden.",
        "गया is past. The future would be बिठाया जाएगा."
+      ],
+      [
+       "The guests were seen in the garden.",
+       "बिठाया means “seated”. “Seen” is देखा."
+      ],
+      [
+       "The guests were seated in the house.",
+       "बग़ीचे means “garden”."
+      ],
+      [
+       "The guests seated us in the garden.",
+       "This is passive: someone seated the guests."
       ]
      ],
      "why": "If the subject takes को, the passive reverts to masculine singular (खिड़कियों को खोला गया)."
@@ -964,6 +1188,14 @@
       [
        "तोड़ाया",
        "Not a word. The perfective of तोड़ना is तोड़ा, तोड़ी, with nothing added."
+      ],
+      [
+       "तोड़े",
+       "तोड़े is plural. With ने the verb agrees with खिड़की, तोड़ी."
+      ],
+      [
+       "तोड़ेगा",
+       "तोड़ेगा is the future, and it does not go with ने. The sentence needs तोड़ी."
       ]
      ],
      "why": "Hindi often has two verbs where English has one: intransitive टूटना “break (by itself)” and transitive तोड़ना “break (something)”. बनना, बिकना and धुलना are the intransitive partners of बनाना, बेचना and धोना."
@@ -988,6 +1220,14 @@
       [
        "टूटाया",
        "Not a word. टूटना has no -ाया form. The compound verb needs the stem टूट."
+      ],
+      [
+       "टूटा",
+       "टूट गई uses the stem टूट. टूटा is a perfective participle."
+      ],
+      [
+       "टूटने",
+       "टूटने is the oblique infinitive. टूट गई uses the stem टूट."
       ]
      ],
      "why": "Hindi often has two verbs where English has one: intransitive टूटना “break (by itself)” and transitive तोड़ना “break (something)”. बनना, बिकना and धुलना are the intransitive partners of बनाना, बेचना and धोना."
@@ -1008,6 +1248,18 @@
       [
        "बिकते",
        "बिकते is masculine. साड़ियाँ is feminine."
+      ],
+      [
+       "बेचती",
+       "बेचती needs someone who sells. The saris themselves are on sale: बिकती."
+      ],
+      [
+       "बिकतीं",
+       "Only हैं takes the plural nasal: बिकती हैं."
+      ],
+      [
+       "बिकी",
+       "बिकी हैं means “have been sold”. “Are sold” is बिकती हैं."
       ]
      ],
      "why": "बिकना “to be sold” is the intransitive partner of बेचना. बेची जाती हैं (passive) would also be right, with more stress on the act of selling."
@@ -1025,6 +1277,18 @@
       [
        "टूटना",
        "टूटना “to break (by itself)” pairs with तोड़ना."
+      ],
+      [
+       "बनवाना",
+       "बनवाना means “to have something made” by someone else."
+      ],
+      [
+       "बेचना",
+       "बेचना means “to sell”, and it pairs with बिकना."
+      ],
+      [
+       "धुलना",
+       "धुलना means “to be washed”, and it pairs with धोना."
       ]
      ],
      "why": "बनना “to be made, come into being” is the intransitive partner of बनाना."
@@ -1045,6 +1309,18 @@
       [
        "धुलता",
        "धुलता is singular. कपड़े is plural."
+      ],
+      [
+       "धोते",
+       "धोते needs someone who washes. The clothes themselves get washed: धुलते."
+      ],
+      [
+       "धुले",
+       "धुले हैं means “have been washed”. A daily habit is धुलते हैं."
+      ],
+      [
+       "धुलतीं",
+       "धुलतीं is feminine plural. कपड़े is masculine plural: धुलते."
       ]
      ],
      "why": "धुलना “to be washed” is the intransitive partner of धोना. धोए जाते हैं (passive) would also be right."
@@ -1064,6 +1340,18 @@
       [
        "A new bridge was built in the town.",
        "बन रहा है is continuous: it is still being built."
+      ],
+      [
+       "A new bridge is being broken in the town.",
+       "बन रहा है means “is being built”."
+      ],
+      [
+       "A new road is being built in the town.",
+       "पुल means “bridge”."
+      ],
+      [
+       "A new bridge will be built in the village.",
+       "बन रहा है is happening now, and शहर means “town”."
       ]
      ],
      "why": "Hindi often has two verbs where English has one: intransitive टूटना “break (by itself)” and transitive तोड़ना “break (something)”. बनना, बिकना and धुलना are the intransitive partners of बनाना, बेचना and धोना."
@@ -1084,6 +1372,18 @@
       [
        "हुए",
        "हुए is plural. It is one piece of work."
+      ],
+      [
+       "किया",
+       "शुरू किया needs a doer with ने. The work itself began: शुरू हुआ."
+      ],
+      [
+       "होगा",
+       "होगा is the future. Here कल means “yesterday”."
+      ],
+      [
+       "हो",
+       "हो is the subjunctive. “Began” is हुआ."
       ]
      ],
      "why": "शुरू होना “to begin” is intransitive. शुरू किया गया (passive) would also be right."
@@ -1116,6 +1416,14 @@
       [
        "लगनेगा",
        "Not a word. The future of लगना is लगेगा, built on the stem. Here the past लगा is needed."
+      ],
+      [
+       "लगता",
+       "लगता needs an auxiliary and means a habit. “Began” is लगा."
+      ],
+      [
+       "लगेगा",
+       "लगेगा is the future: “will begin”."
       ]
      ],
      "why": "Oblique infinitive + लगना “to begin to”. लगना takes no ने, and it agrees with its subject."
@@ -1136,6 +1444,18 @@
       [
        "भौंकता",
        "भौंकता is the imperfective participle. लगना “to begin” takes the oblique infinitive."
+      ],
+      [
+       "रोने",
+       "रोने लगा means “began to cry”. The dog began to bark: भौंकने."
+      ],
+      [
+       "भौंका",
+       "भौंका is the perfective. लगना “begin” takes the oblique infinitive."
+      ],
+      [
+       "भौंको",
+       "भौंको is a command. लगना “begin” takes the oblique infinitive."
       ]
      ],
      "why": "Oblique infinitive + लगना “to begin to”. लगना takes no ने, and it agrees with its subject."
@@ -1156,6 +1476,18 @@
       [
        "लगे",
        "लगे is masculine. लड़कियाँ is feminine."
+      ],
+      [
+       "लगा",
+       "लगा is masculine singular. सब लड़कियाँ is feminine plural: लगीं."
+      ],
+      [
+       "लगेंगी",
+       "लगेंगी is the future: “will begin”."
+      ],
+      [
+       "लगतीं",
+       "लगतीं means a habit. “Began” is लगीं."
       ]
      ],
      "why": "Oblique infinitive + लगना “to begin to”. लगना takes no ने, and it agrees with its subject."
@@ -1176,6 +1508,18 @@
       [
        "राज को",
        "“To begin” with लगना takes a plain subject: राज."
+      ],
+      [
+       "राज से",
+       "से means “from Raj” or “with Raj”. लगना “begin” never takes ने, so राज stays direct."
+      ],
+      [
+       "राज का",
+       "का means “Raj's”. लगना “begin” never takes ने, so राज stays direct."
+      ],
+      [
+       "राज में",
+       "में means “in Raj”. लगना “begin” never takes ने, so राज stays direct."
       ]
      ],
      "why": "Oblique infinitive + लगना “to begin to”. लगना takes no ने, and it agrees with its subject."
@@ -1196,6 +1540,18 @@
       [
        "हुआ",
        "शुरू होना is intransitive and takes no ने. With सीता ने the verb is शुरू किया."
+      ],
+      [
+       "किए",
+       "किए is plural. With the infinitive सीखना, शुरू किया is masculine singular."
+      ],
+      [
+       "करेगी",
+       "करेगी is the future, and it does not go with ने. The sentence needs किया."
+      ],
+      [
+       "कीं",
+       "कीं is feminine plural. The sentence needs किया."
       ]
      ],
      "why": "Direct infinitive + शुरू करना is also “to begin to”, often deliberate. It takes ने in the perfective."
@@ -1216,6 +1572,18 @@
       [
        "पढ़ते",
        "पढ़ते is the imperfective participle. शुरू करना takes the infinitive."
+      ],
+      [
+       "पढ़ें",
+       "पढ़ें is the subjunctive. शुरू करना takes the direct infinitive: पढ़ना."
+      ],
+      [
+       "पढ़ो",
+       "पढ़ो is a command. शुरू करना takes the direct infinitive: पढ़ना."
+      ],
+      [
+       "पढ़ा",
+       "पढ़ा is the perfective. शुरू करना takes the direct infinitive: पढ़ना."
       ]
      ],
      "why": "Direct infinitive + शुरू करना is also “to begin to”, often deliberate. It takes ने in the perfective."
@@ -1236,6 +1604,18 @@
       [
        "खेलते",
        "खेलते is the imperfective participle. देना “to let” takes the oblique infinitive."
+      ],
+      [
+       "खेलो",
+       "खेलो is a command. देना “let” takes the oblique infinitive."
+      ],
+      [
+       "खेला",
+       "खेला is the perfective. देना “let” takes the oblique infinitive."
+      ],
+      [
+       "खेलें",
+       "खेलें is the subjunctive. देना “let” takes the oblique infinitive."
       ]
      ],
      "why": "Oblique infinitive + देना “to let, allow”. देना takes ने in the perfective, and it agrees with a direct object unless the object takes को."
@@ -1256,6 +1636,18 @@
       [
        "दी",
        "दी is singular. चिट्ठियाँ is plural, and the nasal goes on the last word: दीं."
+      ],
+      [
+       "दिया",
+       "दिया is masculine singular. With ने the verb agrees with चिट्ठियाँ, दीं."
+      ],
+      [
+       "दें",
+       "दें is the subjunctive. “Let” in the past is दीं."
+      ],
+      [
+       "देती",
+       "देती is the imperfective participle. “Let” in the past is दीं."
       ]
      ],
      "why": "Oblique infinitive + देना “to let, allow”. देना takes ने in the perfective, and it agrees with a direct object unless the object takes को."
@@ -1276,6 +1668,18 @@
       [
        "आता",
        "आता is the imperfective participle. देना “to let” takes the oblique infinitive."
+      ],
+      [
+       "आओ",
+       "आओ is a command. देना “let” takes the oblique infinitive."
+      ],
+      [
+       "आए",
+       "आए is the subjunctive or the perfective. देना “let” takes the oblique infinitive."
+      ],
+      [
+       "जाने",
+       "जाने दो means “let him go”. The sentence needs “come in”: अंदर आने दो."
       ]
      ],
      "why": "Oblique infinitive + देना “to let, allow”. देना takes ने in the perfective, and it agrees with a direct object unless the object takes को."
@@ -1296,6 +1700,18 @@
       [
        "गए",
        "गए is the perfective. देना “to let” takes the oblique infinitive: जाने."
+      ],
+      [
+       "जाओ",
+       "जाओ is a command. देना “let” takes the oblique infinitive."
+      ],
+      [
+       "जाता",
+       "जाता is the imperfective participle. देना “let” takes the oblique infinitive."
+      ],
+      [
+       "जाएँ",
+       "जाएँ is the subjunctive. देना “let” takes the oblique infinitive."
       ]
      ],
      "why": "Oblique infinitive + देना “to let, allow”. देना takes ने in the perfective, and it agrees with a direct object unless the object takes को."
@@ -1313,6 +1729,18 @@
       [
        "मेहमान खाना खाना लगे ।",
        "लगना “to begin” takes the oblique infinitive — खाने."
+      ],
+      [
+       "मेहमान खाना खाने लगेंगे ।",
+       "लगेंगे is the future: “will begin”."
+      ],
+      [
+       "मेहमान खाना खाने लगीं ।",
+       "लगीं is feminine. मेहमान here is masculine plural: लगे."
+      ],
+      [
+       "मेहमान खाना खाने दिए ।",
+       "देना means “let”, not “begin”. “Began” is लगे."
       ]
      ],
      "why": "Oblique infinitive + लगना “to begin to”. लगना takes no ने, and it agrees with its subject.",
@@ -1334,6 +1762,18 @@
       [
        "At night I began to frighten people.",
        "डर लगना is “to feel fear”. The person who feels it takes को."
+      ],
+      [
+       "At night I began to feel cold.",
+       "डर means “fear”. Cold is ठंड."
+      ],
+      [
+       "At night I was no longer afraid.",
+       "लगने लगा means “began to”."
+      ],
+      [
+       "In the morning I began to feel afraid.",
+       "रात को means “at night”."
       ]
      ],
      "why": "Oblique infinitive + लगना “to begin to”. लगना takes no ने, and it agrees with its subject."
@@ -1362,6 +1802,18 @@
       [
        "उतना",
        "उतना is the correlative, which picks up the relative in the second clause."
+      ],
+      [
+       "जितनी",
+       "जितनी is feminine. खाना is masculine: जितना."
+      ],
+      [
+       "जो",
+       "जो खाना means “the food which”, and its correlative is वह. With उतना the relative is जितना."
+      ],
+      [
+       "जैसा",
+       "जैसा means “as, like”. With उतना the relative is जितना."
       ]
      ],
      "why": "जितना … उतना “as much … as”. Both agree like adjectives with what they describe."
@@ -1382,6 +1834,18 @@
       [
        "जितनी",
        "जितनी is the relative. The second clause takes the correlative उतनी."
+      ],
+      [
+       "वैसी",
+       "वैसी means “of that kind”. The correlative of जितनी is उतनी."
+      ],
+      [
+       "उतने",
+       "उतने is masculine. किताबें is feminine plural: उतनी."
+      ],
+      [
+       "वे",
+       "वे would mean “those books”. The correlative of जितनी is उतनी."
       ]
      ],
      "why": "जितना … उतना “as much … as”. Both agree like adjectives with what they describe."
@@ -1402,6 +1866,18 @@
       [
        "जैसा",
        "जैसा opens the relative clause. The second clause takes the correlative वैसा."
+      ],
+      [
+       "उतना",
+       "उतना means “that much”. The correlative of जैसा is वैसा."
+      ],
+      [
+       "वह",
+       "वह means “that”. The correlative of जैसा is वैसा."
+      ],
+      [
+       "वहाँ",
+       "वहाँ means “there”. The correlative of जैसा is वैसा."
       ]
      ],
      "why": "जैसा … वैसा “as … so” describes kind or manner. जिस तरह का … उस तरह का and जिस तरह (से) … उस तरह (से) are alternatives."
@@ -1422,6 +1898,18 @@
       [
        "जैसे",
        "जैसे is masculine plural or oblique. साड़ी is feminine singular."
+      ],
+      [
+       "जितनी",
+       "जितनी means “as many” or “as much”. With वैसी the relative is जैसी."
+      ],
+      [
+       "कैसी",
+       "कैसी asks “what kind?”. A relative clause needs जैसी."
+      ],
+      [
+       "वैसी",
+       "वैसी is the correlative. The relative clause starts with जैसी."
       ]
      ],
      "why": "जैसा … वैसा “as … so” describes kind or manner. जिस तरह का … उस तरह का and जिस तरह (से) … उस तरह (से) are alternatives."
@@ -1446,6 +1934,14 @@
       [
        "जहाँओं",
        "Not a word. जहाँ never changes."
+      ],
+      [
+       "जब",
+       "जब means “when”. With वहाँ the relative is जहाँ."
+      ],
+      [
+       "यहाँ",
+       "यहाँ means “here”. A relative clause needs जहाँ."
       ]
      ],
      "why": "जहाँ … वहाँ “where … there”, जहाँ भी “wherever”, जिधर … उधर “whither … thither”."
@@ -1466,6 +1962,18 @@
       [
        "से",
        "जहाँ से is “from where”. “Wherever” is जहाँ भी."
+      ],
+      [
+       "ही",
+       "जहाँ ही is not used. “Wherever” is जहाँ भी."
+      ],
+      [
+       "तो",
+       "तो does not follow जहाँ. “Wherever” is जहाँ भी."
+      ],
+      [
+       "कि",
+       "कि means “that”. “Wherever” is जहाँ भी."
       ]
      ],
      "why": "जहाँ … वहाँ “where … there”, जहाँ भी “wherever”, जिधर … उधर “whither … thither”."
@@ -1490,6 +1998,14 @@
       [
        "जिधरों",
        "Not a word. जिधर never changes."
+      ],
+      [
+       "उधर",
+       "उधर is the correlative, already in the sentence. The relative is जिधर."
+      ],
+      [
+       "जब",
+       "जब means “when”. With उधर the relative is जिधर."
       ]
      ],
      "why": "जहाँ … वहाँ “where … there”, जहाँ भी “wherever”, जिधर … उधर “whither … thither”."
@@ -1507,6 +2023,18 @@
       [
        "वहाँ बहुत अमीर लोग आते हैं कहाँ सीता काम करती है ।",
        "कहाँ is the question word. The relative is जहाँ."
+      ],
+      [
+       "वहाँ बहुत अमीर लोग आते हैं जहाँ सीता काम नहीं करती है ।",
+       "नहीं changes the meaning: “where Sita doesn't work”."
+      ],
+      [
+       "यहाँ बहुत अमीर लोग आते हैं जहाँ सीता काम करती है ।",
+       "The correlative of जहाँ is वहाँ, not यहाँ."
+      ],
+      [
+       "वहाँ बहुत अमीर लोग आते थे जहाँ सीता काम करती है ।",
+       "आते थे is past. The sentence is present: आते हैं."
       ]
      ],
      "why": "The two clauses can be swapped round, correlative clause first, without changing the meaning.",
@@ -1530,6 +2058,18 @@
       [
        "I earn as much money as Raj does.",
        "नहीं makes it negative: not as much."
+      ],
+      [
+       "I earn more money than Raj does.",
+       "उतना मैं नहीं कमाता means “I don't earn as much”."
+      ],
+      [
+       "Raj earns as much money as I do.",
+       "नहीं makes it negative, and मैं is the one who earns less."
+      ],
+      [
+       "I don't spend as much money as Raj does.",
+       "कमाता means “earns”."
       ]
      ],
      "why": "जितना … उतना “as much … as”. Both agree like adjectives with what they describe."
@@ -1549,6 +2089,18 @@
       [
        "Whatever happens, you will talk about it.",
        "जैसा … वैसा compares manner: things will happen the way you say."
+      ],
+      [
+       "It will be just as I say.",
+       "तुम कहोगे means “you say”."
+      ],
+      [
+       "It was just as you said.",
+       "होगा is the future: “will be”."
+      ],
+      [
+       "It will never be as you say.",
+       "There is no नहीं in the sentence."
       ]
      ],
      "why": "जैसा … वैसा “as … so” describes kind or manner. जिस तरह का … उस तरह का and जिस तरह (से) … उस तरह (से) are alternatives."
@@ -1569,6 +2121,18 @@
       [
        "उस",
        "उस तरह is the correlative, which comes in the second clause."
+      ],
+      [
+       "इस",
+       "इस तरह से means “in this way”. The relative is जिस."
+      ],
+      [
+       "जो",
+       "जो does not go before तरह. The relative is जिस तरह."
+      ],
+      [
+       "किसी",
+       "किसी तरह से means “somehow”. The relative is जिस."
       ]
      ],
      "why": "जैसा … वैसा “as … so” describes kind or manner. जिस तरह का … उस तरह का and जिस तरह (से) … उस तरह (से) are alternatives."
@@ -1589,6 +2153,18 @@
       [
        "की",
        "की is feminine. कपड़े is masculine."
+      ],
+      [
+       "को",
+       "को does not go here. “Of the kind” is जिस तरह के."
+      ],
+      [
+       "से",
+       "जिस तरह से means “in the way that”. “Of the kind” is जिस तरह के."
+      ],
+      [
+       "में",
+       "में means “in”. “Of the kind” is जिस तरह के."
       ]
      ],
      "why": "जैसा … वैसा “as … so” describes kind or manner. जिस तरह का … उस तरह का and जिस तरह (से) … उस तरह (से) are alternatives."
@@ -2110,6 +2686,18 @@
       [
        "This film wasn't shown to children.",
        "जाएगी is future: “won't be shown”."
+      ],
+      [
+       "This film will be shown to children.",
+       "नहीं makes it negative: “won't be shown”."
+      ],
+      [
+       "This film won't be shown to adults.",
+       "बच्चों means “children”."
+      ],
+      [
+       "This film isn't shown to children.",
+       "जाएगी is the future: “will be”."
       ]
      ],
      "why": "दिखाई जाएगी is the future passive of दिखाना, agreeing with फ़िल्म, feminine. बच्चों को is “to the children”."
@@ -2129,6 +2717,18 @@
       [
        "The children played and the grown-ups talked.",
        "लगे adds “began to”."
+      ],
+      [
+       "The children began to sing and the grown-ups began to talk.",
+       "खेलने means “to play”."
+      ],
+      [
+       "The grown-ups began to play and the children began to talk.",
+       "बच्चे began to play, and बड़े began to talk."
+      ],
+      [
+       "The children will begin to play and the grown-ups will begin to talk.",
+       "लगे is past: “began”."
       ]
      ],
      "why": "Oblique infinitive + लगना means “to begin to”. लगे is masculine plural, agreeing with the subjects बच्चे and बड़े."
@@ -2148,6 +2748,18 @@
       [
        "I'm beginning to fall asleep!",
        "“Begin to” is लगना. देना with the oblique infinitive is “let”."
+      ],
+      [
+       "Let me go!",
+       "सोने means “to sleep”."
+      ],
+      [
+       "Let him sleep!",
+       "मुझे means “me”."
+      ],
+      [
+       "Don't let me sleep!",
+       "There is no मत in the sentence."
       ]
      ],
      "why": "Oblique infinitive + देना means “to let, allow”. The person allowed takes को, here मुझे."
@@ -2167,6 +2779,18 @@
       [
        "Less work got done today than in the whole week.",
        "It is the other way round: the week saw less work than today."
+      ],
+      [
+       "More work got done in the whole week than today.",
+       "It is the other way round: the week did not match today."
+      ],
+      [
+       "Not as much work got done in the whole month as today.",
+       "हफ़्ते means “week”."
+      ],
+      [
+       "Not as much work got done yesterday as in the whole week.",
+       "आज means “today”, and today did more."
       ]
      ],
      "why": "जितना … उतना means “as much … as”. जितना and उतना agree with काम, masculine singular."
@@ -2186,6 +2810,18 @@
       [
        "Where is the big hotel that used to be by the pond?",
        "जहाँ is the relative “where”, not a question."
+      ],
+      [
+       "Where there used to be a hotel, there's now a big pond.",
+       "It is the other way round: the pond came first."
+      ],
+      [
+       "Where there used to be a pond, there's now a big hospital.",
+       "होटल is a hotel. A hospital is अस्पताल."
+      ],
+      [
+       "Where there is a pond, there will be a big hotel.",
+       "था is past and है is present."
       ]
      ],
      "why": "जहाँ … वहाँ means “where … there”. जहाँ is the relative “where”, and the question word is कहाँ."
@@ -2205,6 +2841,18 @@
       [
        "Inferior goods will be sold in the shop.",
        "जा रहा था is past continuous: “were being sold”."
+      ],
+      [
+       "Inferior goods were being bought in the shop.",
+       "बेचा means “sold”."
+      ],
+      [
+       "Inferior goods are being sold in the shop.",
+       "था is past: “were being sold”."
+      ],
+      [
+       "Inferior goods were being sold in the market.",
+       "दुकान means “shop”."
       ]
      ],
      "why": "बेचा जा रहा था is the past continuous passive, “was being sold”. बेचा, रहा and था agree with सामान, masculine singular."
@@ -2224,6 +2872,18 @@
       [
        "The poor fellow wasn't told.",
        "“Told” would be बताया. बोला गया is from बोलना “to speak”."
+      ],
+      [
+       "The poor fellow couldn't hear.",
+       "बोला means “spoken”, so this is about speaking."
+      ],
+      [
+       "The poor fellow could speak.",
+       "नहीं makes it negative: “couldn't”."
+      ],
+      [
+       "We couldn't speak to the poor fellow.",
+       "उस बेचारे से marks the poor fellow as the one who couldn't."
       ]
      ],
      "why": "A negative passive with से often means “couldn't”, and the person takes से. With no subject to agree with, the passive is masculine singular, बोला गया."
@@ -2249,6 +2909,18 @@
       [
        "the imperfective participle + जाना",
        "The passive uses the perfective participle: बोला जाना."
+      ],
+      [
+       "the infinitive + जाना",
+       "बोलना जाना is not a form. The passive is the perfective + जाना, बोला जाना."
+      ],
+      [
+       "the perfective participle + होना",
+       "That makes tenses like बोला है. The passive uses जाना."
+      ],
+      [
+       "the conjunctive participle + जाना",
+       "बोलकर जाना means “speak and go”. The passive is बोला जाना."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense."
@@ -2266,6 +2938,18 @@
       [
        "Always masculine singular, as after को",
        "Only when the subject takes को. Otherwise both parts agree with the subject."
+      ],
+      [
+       "The doer, marked with ने",
+       "A passive has no ने. The verb agrees with the subject, unless it takes को."
+      ],
+      [
+       "Always feminine, as in बोली गई",
+       "It agrees with the subject: बोला गया, बोली गई."
+      ],
+      [
+       "The word before जाना",
+       "The verb agrees with the subject, unless it takes को."
       ]
      ],
      "why": "The passive is the perfective participle + जाना (बोला जाना “to be spoken”). Both parts agree with the subject, in any tense. If the subject takes को, the passive reverts to masculine singular (खिड़कियों को खोला गया)."
@@ -2283,6 +2967,18 @@
       [
        "को",
        "को on the subject makes the passive masculine singular. The doer takes से or के द्वारा."
+      ],
+      [
+       "में",
+       "में means “in”. The doer takes से or के द्वारा."
+      ],
+      [
+       "का",
+       "का means “of”. The doer takes से or के द्वारा."
+      ],
+      [
+       "पर",
+       "पर means “on”. The doer takes से or के द्वारा."
       ]
      ],
      "why": "The doer, if mentioned, takes से or, more formally, के द्वारा. ने is never used in the passive."
@@ -2300,6 +2996,18 @@
       [
        "A planned action",
        "Planned action is more typical of शुरू करना or the infinitive + होना."
+      ],
+      [
+       "A past habit",
+       "A past habit is the imperfective + था. A negative passive with से suggests inability."
+      ],
+      [
+       "Respect for the doer",
+       "Respect has nothing to do with it. A negative passive with से suggests inability."
+      ],
+      [
+       "A command",
+       "Commands have their own forms. A negative passive with से suggests inability."
       ]
      ],
      "why": "A negative passive with से often means “can't (bring oneself to)”: the person takes से."
@@ -2317,6 +3025,18 @@
       [
        "the oblique infinitive, with ने in the perfective",
        "That describes देना “to let”. लगना never takes ने."
+      ],
+      [
+       "the conjunctive participle, as in खाकर लगा",
+       "लगना takes the oblique infinitive: खाने लगा."
+      ],
+      [
+       "the stem, as in खा लगा",
+       "लगना takes the oblique infinitive: खाने लगा."
+      ],
+      [
+       "the direct infinitive, never ने",
+       "लगना takes the oblique infinitive: खाने लगा."
       ]
      ],
      "why": "Oblique infinitive + लगना “to begin to”. लगना takes no ने, and it agrees with its subject."
@@ -2334,6 +3054,18 @@
       [
        "the direct infinitive, like शुरू करना",
        "देना “to let” takes the oblique infinitive: जाने दो."
+      ],
+      [
+       "the direct infinitive, with ने, खेलना दिया",
+       "देना “let” takes the oblique infinitive: खेलने दिया."
+      ],
+      [
+       "the stem, as in खेल दिया",
+       "खेल दिया is a compound verb, “played”. “Let play” is खेलने दिया."
+      ],
+      [
+       "the conjunctive participle, as in खेलकर दिया",
+       "देना “let” takes the oblique infinitive: खेलने दिया."
       ]
      ],
      "why": "Oblique infinitive + देना “to let, allow”. देना takes ने in the perfective, and it agrees with a direct object unless the object takes को."
@@ -2351,6 +3083,18 @@
       [
        "जाया is a dialect form of गया",
        "It is standard: the passive of जाना always uses जाया."
+      ],
+      [
+       "जाया is the future of जाना",
+       "The future is जाएगा. In the passive the participle of जाना is जाया."
+      ],
+      [
+       "जाया is feminine",
+       "जाया is masculine, the form used in an impersonal passive. It is the passive participle of जाना."
+      ],
+      [
+       "Both are fine: कहाँ गया जाए ?",
+       "In the passive the participle of जाना is जाया, never गया."
       ]
      ],
      "why": "Some intransitive verbs have a passive too, used for suggestions. The participle of जाना there is जाया, not गया."
@@ -2368,6 +3112,18 @@
       [
        "बेची जाती हैं is only used in the past",
        "The passive can be used in any tense."
+      ],
+      [
+       "बिकती हैं is the passive of बेचना",
+       "बिकना is its own intransitive verb. The passive of बेचना is बेची जाती हैं."
+      ],
+      [
+       "बेची जाती हैं is more casual than बिकती हैं",
+       "The passive stresses the act of selling. बिकना means things being on sale."
+      ],
+      [
+       "बिकती हैं only means “are bought”",
+       "बिकना means “to be sold, to be on sale”."
       ]
      ],
      "why": "Hindi often has two verbs where English has one: intransitive टूटना “break (by itself)” and transitive तोड़ना “break (something)”. बनना, बिकना and धुलना are the intransitive partners of बनाना, बेचना and धोना."
@@ -2398,5 +3154,33 @@
   "जिधरों": "jidharõ",
   "हँसनेगा": "hãsnegā",
   "देनेगा": "denegā"
+ },
+ "untaught": {
+  "भेजती": "bhejtī",
+  "उससे": "usse",
+  "हमसे": "hamse",
+  "तोड़े": "toṛe",
+  "तोड़ेगा": "toṛegā",
+  "टूटा": "ṭūṭā",
+  "टूटने": "ṭūṭne",
+  "बेचती": "bectī",
+  "बिकतीं": "biktī̃",
+  "बिकी": "bikī",
+  "बनवाना": "banvānā",
+  "धुले": "dhule",
+  "धुलतीं": "dhultī̃",
+  "भौंका": "bhaũkā",
+  "भौंको": "bhaũko",
+  "लगेंगी": "lagẽgī",
+  "लगतीं": "lagtī̃",
+  "करेगी": "karegī",
+  "पढ़ें": "paṛhẽ",
+  "खेलो": "khelo",
+  "खेला": "khelā",
+  "खेलें": "khelẽ",
+  "देती": "detī",
+  "लगेंगे": "lagẽge",
+  "बोलकर": "bolkar",
+  "खेलकर": "khelkar"
  }
 }

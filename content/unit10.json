@@ -452,6 +452,18 @@
       [
        "बनाऊँगा",
        "बनाऊँगा is the future, “will I make?”, a plain question about what will happen. An offer, “shall I?”, uses the subjunctive."
+      ],
+      [
+       "बनाएँ",
+       "बनाएँ goes with हम, आप, ये and वे. The sentence needs बनाऊँ, for मैं."
+      ],
+      [
+       "बनाओ",
+       "बनाओ is a command. The sentence needs the subjunctive बनाऊँ, “shall I make”."
+      ],
+      [
+       "बनाता",
+       "बनाता is the imperfective participle and needs an auxiliary. The sentence needs बनाऊँ."
       ]
      ],
      "why": "The subjunctive is the future without -गा/-गी/-गे: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
@@ -472,6 +484,18 @@
       [
        "आऊँ",
        "आऊँ goes with मैं."
+      ],
+      [
+       "आओ",
+       "आओ goes with तुम. The sentence needs आए, for सीता."
+      ],
+      [
+       "जाए",
+       "जाए means “may go”. The sentence needs “may come”, आए."
+      ],
+      [
+       "आती",
+       "आती is the imperfective participle and needs an auxiliary. The sentence needs आए."
       ]
      ],
      "why": "शायद “perhaps” often takes the subjunctive: शायद सीता आए “Sita may come”."
@@ -492,6 +516,18 @@
       [
        "आओ",
        "आओ goes with तुम. आप takes -एँ after a vowel."
+      ],
+      [
+       "जाएँ",
+       "जाएँ means “should go”. The sentence needs “should come”, आएँ."
+      ],
+      [
+       "आऊँ",
+       "आऊँ goes with मैं. The sentence needs आएँ, for आप."
+      ],
+      [
+       "आते",
+       "आते is the imperfective participle and needs an auxiliary. The sentence needs आएँ."
       ]
      ],
      "why": "The आप subjunctive is a polite suggestion or mild command."
@@ -512,6 +548,18 @@
       [
        "दे",
        "दे goes with तू, यह and वह. मैं takes दूँ."
+      ],
+      [
+       "दें",
+       "दें goes with हम, आप, ये and वे. The sentence needs दूँ, for मैं."
+      ],
+      [
+       "दूँगा",
+       "दूँगा is the future, a plain statement. The sentence needs the subjunctive, दूँ."
+      ],
+      [
+       "लूँ",
+       "लूँ means “should I take”. The sentence needs “give”, दूँ."
       ]
      ],
      "why": "होना, लेना and देना follow their futures: हूँ, हो, हों — लूँ, ले, लें — दूँ, दे, दें."
@@ -532,6 +580,18 @@
       [
        "हूँ",
        "हूँ goes only with मैं."
+      ],
+      [
+       "है",
+       "है is present, a plain statement. After शायद and न, the sentence needs the subjunctive हो."
+      ],
+      [
+       "था",
+       "था is past: “he wasn't at home”. The sentence needs the subjunctive हो."
+      ],
+      [
+       "होगा",
+       "होगा is the future. न goes with the subjunctive, हो."
       ]
      ],
      "why": "होना, लेना and देना follow their futures: हूँ, हो, हों — लूँ, ले, लें — दूँ, दे, दें."
@@ -552,6 +612,18 @@
       [
        "बोलूँ",
        "बोलूँ goes only with मैं."
+      ],
+      [
+       "बोलेंगे",
+       "बोलेंगे is the future, a plain statement. The sentence needs the subjunctive, बोलें."
+      ],
+      [
+       "बोलो",
+       "बोलो goes with तुम. The sentence needs बोलें, for बच्चे."
+      ],
+      [
+       "बोलते",
+       "बोलते is the imperfective participle and needs an auxiliary. The sentence needs बोलें."
       ]
      ],
      "why": "The subjunctive is the future without -गा/-गी/-गे: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
@@ -572,6 +644,18 @@
       [
        "ले",
        "ले goes with तू, यह and वह. मैं takes लूँ."
+      ],
+      [
+       "लें",
+       "लें goes with हम, आप, ये and वे. The sentence needs लूँ, for मैं."
+      ],
+      [
+       "लूँगा",
+       "लूँगा is the future, a plain statement. The sentence needs the subjunctive, लूँ."
+      ],
+      [
+       "दूँ",
+       "दूँ means “should I give”. The sentence needs “have, take”, लूँ."
       ]
      ],
      "why": "Between two choices कि can mean “or”: लूँ कि … “should I take … or …?”."
@@ -589,6 +673,18 @@
       [
        "हम बाज़ार जाए ?",
        "जाए is singular. हम takes the plural: जाएँ."
+      ],
+      [
+       "हम बाज़ार जाएँगे ?",
+       "जाएँगे is the future: “Will we go to the market?”. “Shall we” is the subjunctive, जाएँ."
+      ],
+      [
+       "हम बाज़ार जाओ ?",
+       "जाओ goes with तुम. हम takes जाएँ."
+      ],
+      [
+       "हम बाज़ार जाते ?",
+       "जाते is the imperfective participle and needs an auxiliary. “Shall we” is जाएँ."
       ]
      ],
      "why": "Drop -गे from the future: जाएँगे → जाएँ.",
@@ -610,6 +706,18 @@
       [
        "देंगे",
        "देंगे is the future. Drop -गे for the subjunctive: दें."
+      ],
+      [
+       "दे",
+       "दे goes with तू, यह and वह. The sentence needs दें, for आप."
+      ],
+      [
+       "दूँ",
+       "दूँ goes with मैं. The sentence needs दें, for आप."
+      ],
+      [
+       "दीजिए",
+       "दीजिए is the आप command. The subjunctive is दें."
       ]
      ],
      "why": "होना, लेना and देना follow their futures: हूँ, हो, हों — लूँ, ले, लें — दूँ, दे, दें."
@@ -627,6 +735,18 @@
       [
        "होंगे",
        "होंगे is the future, “will be” or “must be”. Drop -गे for the subjunctive: हों."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं. The sentence needs हों, for वे."
+      ],
+      [
+       "हैं",
+       "हैं is present. The subjunctive of होना with वे is हों."
+      ],
+      [
+       "होएँ",
+       "Not a word: होना is irregular: हो, हों."
       ]
      ],
      "why": "होना, लेना and देना follow their futures: हूँ, हो, हों — लूँ, ले, लें — दूँ, दे, दें."
@@ -647,6 +767,18 @@
       [
        "कहूँ",
        "कहूँ goes only with मैं."
+      ],
+      [
+       "कहो",
+       "कहो goes with तुम. The sentence needs कहे, for पिंकी."
+      ],
+      [
+       "कहेगी",
+       "कहेगी is the future, a plain statement. The sentence needs the subjunctive, कहे."
+      ],
+      [
+       "कहती",
+       "कहती is the imperfective participle and needs an auxiliary. The sentence needs कहे."
       ]
      ],
      "why": "The subjunctive is made negative with न — न कहे “should not tell”."
@@ -675,6 +807,18 @@
       [
        "सोते",
        "सोते is the imperfective participle. After ज़रूरी है कि the verb is subjunctive."
+      ],
+      [
+       "सोएँगे",
+       "सोएँगे is the future, a plain statement. The sentence needs the subjunctive, सोएँ."
+      ],
+      [
+       "सोओ",
+       "सोओ goes with तुम. The sentence needs सोएँ, for बच्चे."
+      ],
+      [
+       "उठें",
+       "उठें means “should get up”. The sentence needs “go to sleep”, सोएँ."
       ]
      ],
      "why": "After expressions of wish, request, possibility or necessity (ज़रूरी है कि, संभव है कि, निवेदन है कि, … से कहो कि) the कि clause takes the subjunctive."
@@ -695,6 +839,18 @@
       [
        "पड़ूँ",
        "पड़ूँ goes only with मैं."
+      ],
+      [
+       "पड़ो",
+       "पड़ो goes with तुम. The sentence needs पड़े, for पानी."
+      ],
+      [
+       "पड़ता",
+       "पड़ता is the imperfective participle and needs an auxiliary. The sentence needs पड़े."
+      ],
+      [
+       "पड़ा",
+       "पड़ा is a past form. संभव है कि takes the subjunctive, पड़े."
       ]
      ],
      "why": "After expressions of wish, request, possibility or necessity (ज़रूरी है कि, संभव है कि, निवेदन है कि, … से कहो कि) the कि clause takes the subjunctive."
@@ -715,6 +871,18 @@
       [
        "पियो",
        "पियो is the तुम form. आप takes -एँ after a vowel."
+      ],
+      [
+       "पिऊँ",
+       "पिऊँ goes with मैं. The sentence needs पिएँ, for आप."
+      ],
+      [
+       "पिएँगे",
+       "पिएँगे is the future, a plain statement. The sentence needs the subjunctive, पिएँ."
+      ],
+      [
+       "पीते",
+       "पीते is the imperfective participle and needs an auxiliary. The sentence needs पिएँ."
       ]
      ],
      "why": "निवेदन है कि “the request is that …” is a polite formula followed by the subjunctive."
@@ -735,6 +903,18 @@
       [
        "बोलो",
        "बोलो goes with तुम."
+      ],
+      [
+       "बोलूँ",
+       "बोलूँ goes with मैं. The sentence needs बोले, for मोहन."
+      ],
+      [
+       "बोलता",
+       "बोलता is the imperfective participle and needs an auxiliary. The sentence needs बोले."
+      ],
+      [
+       "बोलना",
+       "बोलना is the infinitive. असंभव है कि takes the subjunctive, बोले."
       ]
      ],
      "why": "संभव and असंभव है कि take the subjunctive: “it is (im)possible that he might …”."
@@ -755,6 +935,18 @@
       [
        "आएगी",
        "आएगी is feminine. Raj is a man."
+      ],
+      [
+       "आता",
+       "आता is the imperfective participle and needs an auxiliary. The sentence needs the future आएगा."
+      ],
+      [
+       "आऊँगा",
+       "आऊँगा goes with मैं. The sentence needs आएगा, for राज."
+      ],
+      [
+       "जाएगा",
+       "जाएगा means “will go”. The sentence needs “will come”, आएगा."
       ]
      ],
      "why": "A confident expectation (यक़ीन, विश्वास) takes the future, not the subjunctive."
@@ -775,6 +967,18 @@
       [
        "करें",
        "करें is plural. वह, spoken of plainly, takes the singular: करे."
+      ],
+      [
+       "करूँ",
+       "करूँ goes with मैं. The sentence needs करे, for वह."
+      ],
+      [
+       "करेगा",
+       "करेगा is the future, a plain statement. The sentence needs the subjunctive, करे."
+      ],
+      [
+       "करता",
+       "करता is the imperfective participle and needs an auxiliary. The sentence needs करे."
       ]
      ],
      "why": "Reported commands: X से कहो कि … + subjunctive “tell X to …”."
@@ -795,6 +999,18 @@
       [
        "जाऊँ",
        "जाऊँ goes only with मैं."
+      ],
+      [
+       "जाएँ",
+       "जाएँ goes with आप, हम, ये and वे. The sentence needs जाओ, for तुम."
+      ],
+      [
+       "जाती",
+       "जाती is the imperfective participle and needs an auxiliary. The sentence needs जाओ."
+      ],
+      [
+       "आओ",
+       "आओ means “come”. The sentence needs “go”, जाओ."
       ]
      ],
      "why": "उचित है कि “it is proper that” takes the subjunctive. The तुम subjunctive looks like the command form: जाओ."
@@ -823,6 +1039,18 @@
       [
        "हूँ",
        "हूँ goes only with मैं."
+      ],
+      [
+       "है",
+       "है states a fact: “he is having his meal”. After शायद, the sentence needs हो."
+      ],
+      [
+       "था",
+       "था is past: “he was having his meal”."
+      ],
+      [
+       "होगी",
+       "होगी is feminine. Mohan is a man."
       ]
      ],
      "why": "The subjunctive हो, हों as an auxiliary gives “may be …ing”, “may …”: खा रहा हो, जानती हो. The future होगा is surer: “must be”."
@@ -843,6 +1071,18 @@
       [
        "जानते",
        "जानते is masculine plural. लड़की is feminine singular."
+      ],
+      [
+       "सीखती",
+       "सीखती means “learns”. The sentence needs “knows”, जानती."
+      ],
+      [
+       "बोलती",
+       "बोलती means “speaks”. The sentence needs “knows”, जानती."
+      ],
+      [
+       "जानतीं",
+       "जानतीं is feminine plural. लड़की is singular."
       ]
      ],
      "why": "The imperfective participle + हो — “may know, may be in the habit of”."
@@ -860,6 +1100,18 @@
       [
        "राज दफ़्तर में काम कर रहे हो ।",
        "रहे is plural. Raj, spoken of plainly, takes रहा."
+      ],
+      [
+       "राज दफ़्तर में काम कर रहा था ।",
+       "था is past: “was working”."
+      ],
+      [
+       "राज दफ़्तर में काम कर रहा होगा ।",
+       "This is the sentence unchanged: “must be working”, an assumption. “May be” is हो."
+      ],
+      [
+       "राज दफ़्तर में काम करता हो ।",
+       "करता हो is about a habit: “may work”. “May be working” keeps रहा."
       ]
      ],
      "why": "होगा “must be” becomes हो “may be”, and रहा stays.",
@@ -884,6 +1136,18 @@
       [
        "हूँ",
        "हूँ goes only with मैं."
+      ],
+      [
+       "थे",
+       "थे is past: “If Father was resting”."
+      ],
+      [
+       "थी",
+       "थी is feminine and past. पिता जी is masculine plural."
+      ],
+      [
+       "होएँ",
+       "Not a word: होना is irregular: हो, हों."
       ]
      ],
      "why": "The continuous may stand in an अगर clause, with the subjunctive auxiliary."
@@ -901,6 +1165,18 @@
       [
        "शायद मेहमान अभी आ रही हों ।",
        "रही is feminine. मेहमान is masculine: आ रहे हों."
+      ],
+      [
+       "शायद मेहमान अभी जा रहे हों ।",
+       "जा means “go”. “Come” is आ."
+      ],
+      [
+       "शायद मेहमान अभी आ रहा हो ।",
+       "आ रहा हो is singular. मेहमान here is plural, “the guests”."
+      ],
+      [
+       "शायद मेहमान कल आ रहे हों ।",
+       "कल means “yesterday” or “tomorrow”. “Now” is अभी."
       ]
      ],
      "why": "The subjunctive हो, हों as an auxiliary gives “may be …ing”, “may …”: खा रहा हो, जानती हो. The future होगा is surer: “must be”."
@@ -929,6 +1205,18 @@
       [
        "जाए",
        "The subjunctive needs कि and a different person: चाहता है कि वह जाए. Here Suhas himself will go."
+      ],
+      [
+       "जाता",
+       "जाता is the imperfective participle and needs an auxiliary. The sentence needs the infinitive जाना."
+      ],
+      [
+       "जाऊँ",
+       "जाऊँ is the subjunctive for मैं. When the one who wants also acts, चाहना takes the infinitive: जाना."
+      ],
+      [
+       "आना",
+       "आना means “to come”. The sentence needs “to go”, जाना."
       ]
      ],
      "why": "चाहना + direct infinitive when the one who wants is the one who acts (मैं जाना चाहता हूँ), with a different person, चाहना कि + subjunctive (मैं चाहता हूँ कि तुम जाओ)."
@@ -949,6 +1237,18 @@
       [
        "चाहिए",
        "चाहिए is a separate construction with को (मुझे … चाहिए). With मैं as subject the verb is चाहना."
+      ],
+      [
+       "चाहते",
+       "चाहते is masculine plural. The speaker is one woman: चाहती."
+      ],
+      [
+       "चाहूँ",
+       "चाहूँ is the subjunctive. With हूँ the sentence needs the participle, चाहती."
+      ],
+      [
+       "चाहे",
+       "चाहे is the subjunctive. With हूँ the sentence needs the participle, चाहती."
       ]
      ],
      "why": "चाहना is a regular verb: चाहता, चाहती, चाहते + है."
@@ -969,6 +1269,18 @@
       [
        "पढ़े",
        "पढ़े goes with तू, यह and वह. मैं takes पढ़ूँ."
+      ],
+      [
+       "पढ़ूँगा",
+       "पढ़ूँगा is the future, a plain statement. The sentence needs the subjunctive, पढ़ूँ."
+      ],
+      [
+       "पढ़ो",
+       "पढ़ो goes with तुम. The sentence needs पढ़ूँ, for मैं."
+      ],
+      [
+       "लिखूँ",
+       "लिखूँ means “I should write”. The sentence needs “read”, पढ़ूँ."
       ]
      ],
      "why": "चाहना + direct infinitive when the one who wants is the one who acts (मैं जाना चाहता हूँ), with a different person, चाहना कि + subjunctive (मैं चाहता हूँ कि तुम जाओ)."
@@ -989,6 +1301,18 @@
       [
        "खाए",
        "खाए is singular. आप takes the plural: खाएँ."
+      ],
+      [
+       "खाएँगे",
+       "खाएँगे is the future, a plain statement. The sentence needs the subjunctive, खाएँ."
+      ],
+      [
+       "खाओ",
+       "खाओ goes with तुम. The sentence needs खाएँ, for आप."
+      ],
+      [
+       "बनाएँ",
+       "बनाएँ means “should make”. The sentence needs “eat, have”, खाएँ."
       ]
      ],
      "why": "चाहना + direct infinitive when the one who wants is the one who acts (मैं जाना चाहता हूँ), with a different person, चाहना कि + subjunctive (मैं चाहता हूँ कि तुम जाओ)."
@@ -1009,6 +1333,18 @@
       [
        "आओ",
        "आओ goes with तुम. हम takes आएँ."
+      ],
+      [
+       "आए",
+       "आए goes with तू, यह and वह. The sentence needs आएँ, for हम."
+      ],
+      [
+       "आऊँ",
+       "आऊँ goes with मैं. The sentence needs आएँ, for हम."
+      ],
+      [
+       "आना",
+       "आना is the infinitive. When someone else is to act, चाहना takes कि and the subjunctive: आएँ."
       ]
      ],
      "why": "The subjunctive stays the same after a past चाहता था."
@@ -1026,6 +1362,18 @@
       [
        "मैं घर जाने चाहता हूँ ।",
        "चाहना takes the direct infinitive, जाना, not the oblique."
+      ],
+      [
+       "मैं घर जाना चाहती हूँ ।",
+       "चाहती is feminine. The speaker is a man."
+      ],
+      [
+       "मैं घर जाना चाहिए ।",
+       "चाहिए means “need, should”, and it takes मुझे. “Want” is चाहता हूँ."
+      ],
+      [
+       "मैं घर जाता चाहता हूँ ।",
+       "चाहना takes the infinitive: जाना."
       ]
      ],
      "why": "चाहना + direct infinitive when the one who wants is the one who acts (मैं जाना चाहता हूँ), with a different person, चाहना कि + subjunctive (मैं चाहता हूँ कि तुम जाओ)."
@@ -1043,6 +1391,18 @@
       [
        "माँ चाहती हैं कि आप कल फिर आएँगे ।",
        "आएँगे is the future. After चाहना कि the verb is subjunctive: आएँ."
+      ],
+      [
+       "माँ चाहती हैं कि तुम कल फिर आएँ ।",
+       "आएँ goes with आप, not तुम. The original sentence uses आप."
+      ],
+      [
+       "माँ चाहती हैं कि आप कल फिर आना ।",
+       "आना is the infinitive. After चाहती हैं कि the verb is subjunctive: आएँ."
+      ],
+      [
+       "माँ चाहती हैं कि आप कल फिर आए ।",
+       "आए is singular. आप takes आएँ."
       ]
      ],
      "why": "चाहना + direct infinitive when the one who wants is the one who acts (मैं जाना चाहता हूँ), with a different person, चाहना कि + subjunctive (मैं चाहता हूँ कि तुम जाओ).",
@@ -1067,6 +1427,18 @@
       [
        "करना",
        "Raj wants others to act, so use कि + subjunctive, not the infinitive."
+      ],
+      [
+       "करेंगी",
+       "करेंगी is the future, a plain statement. The sentence needs the subjunctive, करें."
+      ],
+      [
+       "करो",
+       "करो goes with तुम. The sentence needs करें, for बहिनें."
+      ],
+      [
+       "करती",
+       "करती is the imperfective participle and needs an auxiliary. The sentence needs करें."
       ]
      ],
      "why": "मदद करना “to help”: X की मदद करना “to help X”."
@@ -1095,6 +1467,18 @@
       [
        "और",
        "और is “and”. A condition needs तो."
+      ],
+      [
+       "भी",
+       "भी means “too”. The second half of an “if” sentence starts with तो."
+      ],
+      [
+       "पर",
+       "पर means “but”. The second half of an “if” sentence starts with तो."
+      ],
+      [
+       "ही",
+       "ही means “only”. The second half of an “if” sentence starts with तो."
       ]
      ],
      "why": "अगर (or यदि) … तो — the अगर clause may be imperfective, future or subjunctive; the तो clause is usually future or a command. अगर can be dropped, तो cannot."
@@ -1115,6 +1499,18 @@
       [
        "आऊँ",
        "आऊँ goes only with मैं."
+      ],
+      [
+       "आए",
+       "आए is singular. आप लोग takes आएँ."
+      ],
+      [
+       "आइए",
+       "आइए is a command. An अगर clause needs a statement: आएँ."
+      ],
+      [
+       "जाएँ",
+       "जाएँ means “go”. The sentence needs “come”, आएँ."
       ]
      ],
      "why": "अगर (or यदि) … तो — the अगर clause may be imperfective, future or subjunctive; the तो clause is usually future or a command. अगर can be dropped, तो cannot."
@@ -1135,6 +1531,18 @@
       [
        "आएगा",
        "आएगा goes with तू, यह and वह. मैं takes आऊँगा."
+      ],
+      [
+       "आऊँ",
+       "आऊँ is the subjunctive: “should I come back?”. The result here is a plain future, आऊँगा."
+      ],
+      [
+       "आता",
+       "आता is the imperfective participle and needs an auxiliary. The sentence needs आऊँगा."
+      ],
+      [
+       "जाऊँगा",
+       "जाऊँगा means “I will go”. The sentence needs “I will come back”, वापस आऊँगा."
       ]
      ],
      "why": "The तो clause usually has the future: “I will come back”."
@@ -1155,6 +1563,18 @@
       [
        "तो",
        "तो begins the second clause, “then”. The first clause begins with अगर."
+      ],
+      [
+       "मगर",
+       "मगर means “but”. “If” is अगर."
+      ],
+      [
+       "शायद",
+       "शायद means “perhaps”. “If” is अगर."
+      ],
+      [
+       "और",
+       "और means “and”. “If” is अगर."
       ]
      ],
      "why": "अगर (or यदि) … तो — the अगर clause may be imperfective, future or subjunctive; the तो clause is usually future or a command. अगर can be dropped, तो cannot."
@@ -1175,6 +1595,18 @@
       [
        "लाता",
        "लाता is the imperfective participle. The तो clause here is a command: लाओ."
+      ],
+      [
+       "लाइए",
+       "लाइए is the आप command. This is said to तुम, लाओ."
+      ],
+      [
+       "लाएगा",
+       "लाएगा is the future for वह. The sentence needs a command to तुम, लाओ."
+      ],
+      [
+       "लाएँ",
+       "लाएँ is the subjunctive for आप. The sentence needs a command to तुम, लाओ."
       ]
      ],
      "why": "The तो clause can be a command, and the अगर clause can be continuous."
@@ -1195,6 +1627,18 @@
       [
        "मिलें",
        "मिलें is plural. बस is singular."
+      ],
+      [
+       "मिलती",
+       "मिलती is the imperfective participle and needs an auxiliary. The sentence needs मिले."
+      ],
+      [
+       "मिलेगी",
+       "मिलेगी is the future, and न does not go with it. The sentence needs the subjunctive, मिले."
+      ],
+      [
+       "मिलूँ",
+       "मिलूँ goes with मैं. The sentence needs मिले, for बस."
       ]
      ],
      "why": "With मिलना “to be found, got”, the thing got is the subject and the person takes को."
@@ -1212,6 +1656,18 @@
       [
        "अगर पिंकी घर पर हो कि उसे यह किताब दो ।",
        "The second clause begins with तो, not कि."
+      ],
+      [
+       "अगर पिंकी घर पर हो तो वह यह किताब दो ।",
+       "वह is the direct form. “Give her” needs उसे."
+      ],
+      [
+       "तो पिंकी घर पर हो अगर उसे यह किताब दो ।",
+       "अगर starts the condition and तो starts the result."
+      ],
+      [
+       "पिंकी घर पर हो और उसे यह किताब दो ।",
+       "और means “and”. The result of a condition starts with तो."
       ]
      ],
      "why": "अगर (or यदि) … तो — the अगर clause may be imperfective, future or subjunctive; the तो clause is usually future or a command. अगर can be dropped, तो cannot.",
@@ -1234,6 +1690,18 @@
       [
        "भी",
        "भी तो is not “otherwise”. “Otherwise” is नहीं तो."
+      ],
+      [
+       "कि",
+       "कि means “that”. “Otherwise” is नहीं तो."
+      ],
+      [
+       "ही",
+       "ही means “only”. “Otherwise” is नहीं तो."
+      ],
+      [
+       "और",
+       "और means “and”. “Otherwise” is नहीं तो."
       ]
      ],
      "why": "नहीं तो “otherwise, if not”."
@@ -1262,6 +1730,18 @@
       [
        "दूधवाले",
        "दूधवाले is plural or oblique. हमारा and आता are masculine singular."
+      ],
+      [
+       "ऊपरवाला",
+       "ऊपरवाला means “the one upstairs”. A milkman is दूधवाला."
+      ],
+      [
+       "दूध",
+       "दूध means “milk”. A milkman is दूधवाला."
+      ],
+      [
+       "रिक्शेवाला",
+       "रिक्शेवाला is a rickshaw driver. A milkman is दूधवाला."
       ]
      ],
      "why": "वाला, वाली, वाले agree like an -ा adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
@@ -1282,6 +1762,18 @@
       [
        "रिक्शेवाली",
        "रिक्शेवाली is feminine. The driver here is a man."
+      ],
+      [
+       "दूधवाले",
+       "दूधवाले is the milkman. The rickshaw driver is रिक्शेवाले."
+      ],
+      [
+       "रिक्शे",
+       "रिक्शे means “rickshaw”. The driver is रिक्शेवाला, and before से it is रिक्शेवाले."
+      ],
+      [
+       "रिक्शेवालों",
+       "रिक्शेवालों is plural. There is one driver: रिक्शेवाले."
       ]
      ],
      "why": "The noun before वाला may itself be oblique: रिक्शा → रिक्शेवाला. Before a postposition, वाला becomes वाले."
@@ -1302,6 +1794,18 @@
       [
        "नीचेवाली",
        "नीचेवाली is feminine. कमरा is masculine."
+      ],
+      [
+       "ऊपरवाले",
+       "ऊपरवाले means “upstairs”. The sentence needs “downstairs”, नीचेवाले."
+      ],
+      [
+       "नीचे",
+       "नीचे alone is an adverb, “down, below”. Before a noun it takes वाला, as in नीचेवाले."
+      ],
+      [
+       "नीचेवालों",
+       "नीचेवालों is the oblique plural. कमरे here is singular: नीचेवाले."
       ]
      ],
      "why": "After an adverb, वाला makes an adjective: नीचेवाला कमरा “the downstairs room”."
@@ -1322,6 +1826,18 @@
       [
        "बोलनेवाला",
        "बोलनेवाला is singular. बहुत-से and हैं need the plural: बोलनेवाले."
+      ],
+      [
+       "बोलनेवाली",
+       "बोलनेवाली is feminine. A mixed group of speakers is masculine plural: बोलनेवाले."
+      ],
+      [
+       "पढ़नेवाले",
+       "पढ़नेवाले means “readers”. The sentence needs “speakers”, बोलनेवाले."
+      ],
+      [
+       "सीखनेवाले",
+       "सीखनेवाले means “learners”. The sentence needs “speakers”, बोलनेवाले."
       ]
      ],
      "why": "Oblique infinitive + वाला names the doer: हिन्दी बोलनेवाला “Hindi speaker”."
@@ -1342,6 +1858,18 @@
       [
        "चलनावाली",
        "Not a word: before वाला the infinitive is oblique, चलने."
+      ],
+      [
+       "चलती",
+       "चलती है means “goes”, as a habit. “About to leave” is चलनेवाली है."
+      ],
+      [
+       "चलानेवाली",
+       "चलानेवाली means “driver”. The train itself is about to leave: चलनेवाली."
+      ],
+      [
+       "रुकनेवाली",
+       "रुकनेवाली है means “is about to stop”."
       ]
      ],
      "why": "Oblique infinitive + वाला + है — “is about to …”."
@@ -1362,6 +1890,18 @@
       [
        "खानेवाला",
        "खानेवाला is singular. बच्चे is plural: खानेवाले थे."
+      ],
+      [
+       "खाते",
+       "खाते थे means “used to eat”. “About to eat” is खानेवाले थे."
+      ],
+      [
+       "बनानेवाले",
+       "बनानेवाले थे means “were about to make”."
+      ],
+      [
+       "खा रहे",
+       "खा रहे थे means “were eating”. “About to eat” is खानेवाले थे."
       ]
      ],
      "why": "With था, थी, थे — “was about to …”."
@@ -1382,6 +1922,18 @@
       [
        "आनावाले",
        "Not a word: before वाला the infinitive is oblique, आने."
+      ],
+      [
+       "पिछले",
+       "पिछले महीने means “last month”."
+      ],
+      [
+       "जानेवाले",
+       "जानेवाले means “going” or “about to go”. The coming month is आनेवाले महीने."
+      ],
+      [
+       "आते",
+       "आते is the imperfective participle and needs an auxiliary. The sentence needs आनेवाले."
       ]
      ],
      "why": "आनेवाला “coming, next” is an adjective made with वाला."
@@ -1402,6 +1954,18 @@
       [
        "रहनावाली",
        "Not a word: before वाला the infinitive is oblique, रहने."
+      ],
+      [
+       "रहनेवाले",
+       "रहनेवाले is masculine. Sita is a woman: रहनेवाली."
+      ],
+      [
+       "रहती",
+       "रहती है means “lives”. “Is from” is रहनेवाली है."
+      ],
+      [
+       "जानेवाली",
+       "जानेवाली means “about to go”. “Is from” is रहनेवाली है."
       ]
      ],
      "why": "X का रहनेवाला means “a resident of X, from X”. का agrees with रहनेवाला."
@@ -1422,6 +1986,18 @@
       [
        "गानेवाले",
        "गानेवाले is plural or oblique. लड़की is singular and direct here: गानेवाली."
+      ],
+      [
+       "सुननेवाली",
+       "सुननेवाली means “listener”. The sentence needs “who sings”, गानेवाली."
+      ],
+      [
+       "गानावाली",
+       "Not a word: वाला follows the oblique infinitive: गानेवाली."
+      ],
+      [
+       "बजानेवाली",
+       "बजानेवाली means “player” of an instrument. The sentence needs “who sings”, गानेवाली."
       ]
      ],
      "why": "वाला, वाली, वाले agree like an -ा adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
@@ -1442,6 +2018,18 @@
       [
        "करनेवाला",
        "करनेवाला is masculine. Pinki is a woman."
+      ],
+      [
+       "करती",
+       "करती थी means “used to start”. “About to” is करनेवाली थी."
+      ],
+      [
+       "होनेवाली",
+       "शुरू होना means the work starts by itself. Pinki starts it: शुरू करनेवाली."
+      ],
+      [
+       "करनेवाले",
+       "करनेवाले is masculine plural. Pinki is one woman: करनेवाली."
       ]
      ],
      "why": "With था, थी, थे — “was about to …”. Before वाला the infinitive is oblique, in -ने: बोलनेवाला, आनेवाला."
@@ -1462,6 +2050,18 @@
       [
        "होनेवाली",
        "होनेवाली is feminine. काम is masculine."
+      ],
+      [
+       "करनेवाला",
+       "ख़त्म करना needs someone who finishes it. The work itself finishes: ख़त्म होनेवाला."
+      ],
+      [
+       "होता",
+       "होता है means “finishes”, as a habit. “About to” is होनेवाला है."
+      ],
+      [
+       "होनेवाले",
+       "होनेवाले is plural. काम is singular: होनेवाला."
       ]
      ],
      "why": "Oblique infinitive + वाला + है — “is about to …”."
@@ -1479,6 +2079,18 @@
       [
        "दिल्लीवाले",
        "दिल्लीवाले is plural or oblique: “people from Delhi”."
+      ],
+      [
+       "लंदनवाली",
+       "लंदनवाली means “the woman from London”."
+      ],
+      [
+       "बनारसवाली",
+       "बनारसवाली means “the woman from Banaras”."
+      ],
+      [
+       "दिल्लीवालियाँ",
+       "दिल्लीवालियाँ is plural: “the women from Delhi”."
       ]
      ],
      "why": "वाला, वाली, वाले agree like an -ा adjective. It relates a person or thing to the noun, adverb or oblique infinitive before it."
@@ -1880,6 +2492,18 @@
       [
        "Prakash doesn't know about this.",
        "Nothing here is negative. शायद … हो is “may”."
+      ],
+      [
+       "Prakash may not know about this.",
+       "There is no न in the sentence."
+      ],
+      [
+       "Prakash knew about this.",
+       "हो is the subjunctive: “may know”."
+      ],
+      [
+       "Prakash may like this.",
+       "मालूम means “known”. “Like” is पसंद."
       ]
      ],
      "why": "शायद with the subjunctive expresses uncertainty, so मालूम हो means “may know”."
@@ -1899,6 +2523,18 @@
       [
        "You want me to meet your brother.",
        "मैं is the one who wants. तुम मिलो is the wish."
+      ],
+      [
+       "I want you to meet my sister.",
+       "भाई means “brother”."
+      ],
+      [
+       "I wanted you to meet my brother.",
+       "चाहता हूँ is present: “want”."
+      ],
+      [
+       "I want you to help my brother.",
+       "मिलो means “meet”. “Help” is मदद करो."
       ]
      ],
      "why": "When the subject changes, चाहना is followed by कि and the subjunctive. The one who wants is मैं, and the one who is to meet is तुम."
@@ -1918,6 +2554,18 @@
       [
        "His little sister is very fond of Mohan.",
        "Mohan is the subject (चाहता है). को marks the one he is fond of."
+      ],
+      [
+       "Mohan is very fond of his big sister.",
+       "छोटी means “little” or “younger”."
+      ],
+      [
+       "Mohan is very fond of my little sister.",
+       "अपनी means “his own”, the subject's."
+      ],
+      [
+       "Mohan wants to see his little sister.",
+       "चाहना with को means “to be fond of”. There is no word for “see”."
       ]
      ],
      "why": "With a person as its object, marked by को, चाहना means “to be fond of”."
@@ -1937,6 +2585,18 @@
       [
        "Mohan has come back and given me his address.",
        "अगर … तो is “if … then”, and दीजिए is a request."
+      ],
+      [
+       "If Mohan comes back, please give me his address.",
+       "उसे means “to him” and मेरा means “my”."
+      ],
+      [
+       "If Mohan goes away, please give him my address.",
+       "वापस आए means “comes back”."
+      ],
+      [
+       "When Mohan came back, I gave him my address.",
+       "अगर means “if”, and दीजिए is a polite command."
       ]
      ],
      "why": "अगर … तो means “if … then”, and the अगर clause here has the subjunctive आए. दीजिए is a polite request, “please give”."
@@ -1956,6 +2616,18 @@
       [
        "My brother drives the car every day.",
        "Nothing here says “every day”. गाड़ी चलानेवाला आदमी is “the man driving the car”."
+      ],
+      [
+       "The man washing the car is my brother.",
+       "चलानेवाला means “driving”. Washing is धोनेवाला."
+      ],
+      [
+       "The man driving the car is my friend.",
+       "भाई means “brother”."
+      ],
+      [
+       "The woman driving the car is my sister.",
+       "आदमी means “man”."
       ]
      ],
      "why": "Oblique infinitive + वाला before a noun works like an adjective, “who …s” or “…ing”."
@@ -1975,6 +2647,18 @@
       [
        "Pratap was on his way to Delhi.",
        "That would be जा रहा था, the continuous. जानेवाला था is “was about to go”."
+      ],
+      [
+       "Pratap is about to go to Delhi.",
+       "था is past: “was about to”."
+      ],
+      [
+       "Pratap was about to come to Delhi.",
+       "जाना means “to go”."
+      ],
+      [
+       "Pratap was from Delhi.",
+       "“From Delhi” would be दिल्ली का रहनेवाला. जानेवाला means “about to go”."
       ]
      ],
      "why": "Oblique infinitive + वाला with था means “was about to …”."
@@ -1994,6 +2678,18 @@
       [
        "His house isn't far away, as far as I know.",
        "नहीं goes with पता था — “I didn't know”. दूर “far” is not negated."
+      ],
+      [
+       "I didn't know that his house was so near.",
+       "दूर means “far”."
+      ],
+      [
+       "He didn't know that my house was so far away.",
+       "मुझे means “to me” and उसका means “his”."
+      ],
+      [
+       "I don't know whether his house is far away.",
+       "था is past: “didn't know”."
       ]
      ],
      "why": "पता होना means “to know”, and the one who knows takes को, as in मुझे पता था “I knew”. नहीं before था makes it “I didn't know”."
@@ -2019,6 +2715,18 @@
       [
        "Add हो to the imperfective participle",
        "बोलता हो is the subjunctive auxiliary, “may speak (habitually)”. The plain subjunctive is one word, बोले."
+      ],
+      [
+       "Add -ना to the stem",
+       "That makes the infinitive. The subjunctive is the future without -गा, -गी or -गे."
+      ],
+      [
+       "Add -ता to the stem",
+       "That makes the imperfective participle. The subjunctive is the future without -गा, -गी or -गे."
+      ],
+      [
+       "Add -इए to the stem",
+       "That makes the polite command. The subjunctive is the future without -गा, -गी or -गे."
       ]
      ],
      "why": "The subjunctive is the future without -गा/-गी/-गे: मैं बोलूँ, तू, यह, वह बोले, तुम बोलो, हम, आप, ये, वे बोलें. Masculine and feminine forms are the same."
@@ -2036,6 +2744,18 @@
       [
        "The मैं form: बोलूँ",
        "There is no command for मैं. बोलूँ is “may I speak?”."
+      ],
+      [
+       "The वह form: बोले is the same as बोलो",
+       "बोले and बोलो differ. Only the तुम form matches the command."
+      ],
+      [
+       "The हम form: बोलें is the same as बोलो",
+       "बोलें and बोलो differ. Only the तुम form matches the command."
+      ],
+      [
+       "None: बोलो is only ever a command",
+       "बोलो is also the तुम subjunctive."
       ]
      ],
      "why": "This is why the तुम subjunctive (तुम रहो) reads as a mild command."
@@ -2053,6 +2773,18 @@
       [
        "With नहीं",
        "नहीं is the usual negative of the other tenses. With the subjunctive the book uses न, although नहीं is also heard in speech."
+      ],
+      [
+       "With कभी",
+       "कभी means “ever” or “sometime”. A subjunctive is made negative with न."
+      ],
+      [
+       "With भी",
+       "भी means “too”. A subjunctive is made negative with न."
+      ],
+      [
+       "With ही",
+       "ही means “only”. A subjunctive is made negative with न."
       ]
      ],
      "why": "The negative for subjunctives is न."
@@ -2070,6 +2802,18 @@
       [
        "Neither अगर nor तो",
        "अगर is often dropped: राज आए तो …"
+      ],
+      [
+       "Both अगर and तो",
+       "तो must stay. Only अगर can be left out."
+      ],
+      [
+       "कि, which joins the halves",
+       "कि is not used in an “if” sentence. Only अगर can be left out."
+      ],
+      [
+       "न",
+       "न makes a subjunctive negative. Only अगर can be left out."
       ]
      ],
      "why": "अगर (or यदि) … तो — the अगर clause may be imperfective, future or subjunctive; the तो clause is usually future or a command. अगर can be dropped, तो cannot."
@@ -2087,6 +2831,18 @@
       [
        "The imperfective: अगर वह आता है",
        "The imperfective is a neutral forecast."
+      ],
+      [
+       "The command: अगर वह आओ",
+       "A command cannot follow अगर. The subjunctive makes the condition least likely."
+      ],
+      [
+       "The infinitive: अगर वह आना",
+       "The infinitive cannot follow अगर like this. The subjunctive makes the condition least likely."
+      ],
+      [
+       "The continuous: अगर वह आ रहा है",
+       "The continuous treats it as already happening. The subjunctive makes the condition least likely."
       ]
      ],
      "why": "Imperfective is neutral, future is likely, subjunctive is less likely (“should he come”)."
@@ -2104,6 +2860,18 @@
       [
        "When the wish is in the past",
        "चाहता था कि … takes the subjunctive too, when the subject changes."
+      ],
+      [
+       "When the wish is negative",
+       "Negative or not, the plain infinitive is used when the one who wants also acts."
+      ],
+      [
+       "When the one who wants is a woman",
+       "Gender does not matter. The plain infinitive is used when the one who wants also acts."
+      ],
+      [
+       "When someone else is to act",
+       "Then चाहना takes कि and the subjunctive."
       ]
      ],
      "why": "चाहना + direct infinitive when the one who wants is the one who acts (मैं जाना चाहता हूँ), with a different person, चाहना कि + subjunctive (मैं चाहता हूँ कि तुम जाओ)."
@@ -2121,6 +2889,18 @@
       [
        "कि",
        "कि means “that”, or “or” between choices."
+      ],
+      [
+       "तो",
+       "तो means “then”."
+      ],
+      [
+       "परंतु",
+       "परंतु means “but”."
+      ],
+      [
+       "अवश्य",
+       "अवश्य means “certainly”."
       ]
      ],
      "why": "यदि वह आए तो … = अगर वह आए तो …"
@@ -2138,6 +2918,18 @@
       [
        "जाता",
        "जाता is the imperfective participle, “goes, going”."
+      ],
+      [
+       "आनेवाला",
+       "आनेवाला means “about to come”."
+      ],
+      [
+       "जा रहा",
+       "जा रहा means “going”, the continuous. “About to go” is जानेवाला."
+      ],
+      [
+       "जाना",
+       "जाना is the infinitive, “to go”. “About to go” is जानेवाला."
       ]
      ],
      "why": "Before वाला the infinitive is oblique, in -ने: बोलनेवाला, आनेवाला."
@@ -2155,6 +2947,18 @@
       [
        "“must be going”",
        "That would be जा रहा होगा."
+      ],
+      [
+       "“has gone”",
+       "जानेवाला है looks ahead: “is about to go”."
+      ],
+      [
+       "“should go”",
+       "That would be the subjunctive, जाए. जानेवाला है means “is about to go”."
+      ],
+      [
+       "“goes every day”",
+       "That would be जाता है. जानेवाला है means “is about to go”."
       ]
      ],
      "why": "Oblique infinitive + वाला + होना — “about to …”. Before वाला the infinitive is oblique, in -ने: बोलनेवाला, आनेवाला."
@@ -2178,13 +2982,59 @@
   "देऊँ": "deū̃",
   "लेऊँ": "leū̃",
   "देएँ": "deẽ",
+  "होएँ": "hoẽ",
   "बोलनावाले": "bolnāvāle",
   "चलनावाली": "calnāvālī",
   "आनावाले": "ānāvāle",
   "रहनावाली": "rahnāvālī",
+  "गानावाली": "gānāvālī",
   "करनावाला": "karnāvālā",
   "होनावाली": "honāvālī",
   "लेएँ": "leẽ",
   "जानावाला": "jānāvālā"
+ },
+ "untaught": {
+  "बनाएँ": "banāẽ",
+  "बनाओ": "banāo",
+  "बोलेंगे": "bolẽge",
+  "कहेगी": "kahegī",
+  "कहती": "kahtī",
+  "सोएँगे": "soẽge",
+  "सोओ": "soo",
+  "उठें": "uṭhẽ",
+  "पड़ो": "paṛo",
+  "पड़ता": "paṛtā",
+  "पिऊँ": "piū̃",
+  "पिएँगे": "piẽge",
+  "करूँ": "karū̃",
+  "करेगा": "karegā",
+  "जानतीं": "jāntī̃",
+  "चाहूँ": "cāhū̃",
+  "पढ़ूँगा": "paṛhū̃gā",
+  "करेंगी": "karẽgī",
+  "लाएगा": "lāegā",
+  "लाएँ": "lāẽ",
+  "मिलती": "miltī",
+  "मिलेगी": "milegī",
+  "मिलूँ": "milū̃",
+  "रिक्शेवालों": "rikśevālõ",
+  "नीचेवालों": "nīcevālõ",
+  "बोलनेवाली": "bolnevālī",
+  "पढ़नेवाले": "paṛhnevāle",
+  "सीखनेवाले": "sīkhnevāle",
+  "चलती": "caltī",
+  "चलानेवाली": "calānevālī",
+  "रुकनेवाली": "ruknevālī",
+  "बनानेवाले": "banānevāle",
+  "जानेवाले": "jānevāle",
+  "जानेवाली": "jānevālī",
+  "सुननेवाली": "sunnevālī",
+  "बजानेवाली": "bajānevālī",
+  "करनेवाले": "karnevāle",
+  "होनेवाले": "honevāle",
+  "लंदनवाली": "landanvālī",
+  "बनारसवाली": "banārasvālī",
+  "दिल्लीवालियाँ": "dillīvāliyā̃",
+  "धोनेवाला": "dhonevālā"
  }
 }

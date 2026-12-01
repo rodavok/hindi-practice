@@ -531,6 +531,14 @@
       [
        "जाऊँगे",
        "Not a word: मैं takes -ूँगा or -ूँगी, never a plural ending."
+      ],
+      [
+       "जाएँगे",
+       "जाएँगे goes with हम, आप, ये and वे. मैं takes जाऊँगा."
+      ],
+      [
+       "जाओगे",
+       "जाओगे goes with तुम. मैं takes जाऊँगा."
       ]
      ],
      "why": "The future adds -ूँगा to the stem for मैं, -ेगा for तू, यह, वह, -ोगे for तुम and -ेंगे for हम, आप, ये, वे. Feminine forms end in -ी: -ूँगी, -ेगी, -ोगी, -ेंगी."
@@ -551,6 +559,18 @@
       [
        "लिखेंगी",
        "लिखेंगी is plural. Sita, spoken of plainly, takes the singular."
+      ],
+      [
+       "लिखूँगी",
+       "लिखूँगी goes with मैं. Sita takes लिखेगी."
+      ],
+      [
+       "लिखोगी",
+       "लिखोगी goes with तुम. Sita takes लिखेगी."
+      ],
+      [
+       "लिखती",
+       "लिखती is the imperfective participle and needs an auxiliary. “Will write” is लिखेगी."
       ]
      ],
      "why": "वह, यह and a singular noun take -ेगा if masculine or -ेगी if feminine."
@@ -571,6 +591,18 @@
       [
        "आओगा",
        "Not a word: तुम always takes plural agreement, -ोगे (or -ोगी)."
+      ],
+      [
+       "आऊँगा",
+       "आऊँगा goes with मैं. तुम takes आओगे."
+      ],
+      [
+       "आएगा",
+       "आएगा goes with तू, यह and वह. तुम takes आओगे."
+      ],
+      [
+       "जाओगे",
+       "जाओगे means “you will go”. The sentence needs “come”, आओगे."
       ]
      ],
      "why": "तुम — आओगे (to men or a mixed group), आओगी (to women)."
@@ -591,6 +623,18 @@
       [
        "आएगा",
        "आएगा is singular. आप always takes plural agreement."
+      ],
+      [
+       "आऊँगा",
+       "आऊँगा goes with मैं. आप takes आएँगे."
+      ],
+      [
+       "जाएँगे",
+       "जाएँगे means “will go”. The sentence needs “come”, आएँगे."
+      ],
+      [
+       "आइए",
+       "आइए is a command, “please come”. The question needs the future, आएँगे."
       ]
      ],
      "why": "After a vowel stem the endings are spelled with a full vowel letter, as in आएगा, आएँगे."
@@ -608,6 +652,18 @@
       [
        "पिंकी तबला सीखेगा ।",
        "सीखेगा is masculine. Pinki is a girl."
+      ],
+      [
+       "पिंकी तबला सीखेंगी ।",
+       "सीखेंगी is plural. Pinki is one girl, so सीखेगी."
+      ],
+      [
+       "पिंकी तबला सीखती थी ।",
+       "सीखती थी is past: “used to learn”."
+      ],
+      [
+       "पिंकी तबला सीखेगी है ।",
+       "The future is one word with no auxiliary: सीखेगी."
       ]
      ],
      "why": "The future has no separate auxiliary: सीखती है becomes सीखेगी.",
@@ -632,6 +688,18 @@
       [
        "ख़रीदेगी",
        "ख़रीदेगी goes with वह or यह. मैं takes -ूँगी."
+      ],
+      [
+       "ख़रीदेंगी",
+       "ख़रीदेंगी goes with हम, आप, ये and वे. मैं takes ख़रीदूँगी."
+      ],
+      [
+       "ख़रीदोगी",
+       "ख़रीदोगी goes with तुम. मैं takes ख़रीदूँगी."
+      ],
+      [
+       "ख़रीदती",
+       "ख़रीदती is the imperfective participle and needs an auxiliary. “Will buy” is ख़रीदूँगी."
       ]
      ],
      "why": "The future adds -ूँगा to the stem for मैं, -ेगा for तू, यह, वह, -ोगे for तुम and -ेंगे for हम, आप, ये, वे. Feminine forms end in -ी: -ूँगी, -ेगी, -ोगी, -ेंगी."
@@ -649,6 +717,18 @@
       [
        "मोहन आज नहीं आएगी ।",
        "आएगी is feminine. Mohan is a man."
+      ],
+      [
+       "मोहन आज आएगा ।",
+       "There is no नहीं, “Mohan will come today”."
+      ],
+      [
+       "मोहन आज नहीं जाएगा ।",
+       "जाएगा means “will go”. “Come” is आएगा."
+      ],
+      [
+       "नहीं मोहन आज आएगा ।",
+       "नहीं goes just before the verb."
       ]
      ],
      "why": "नहीं goes before the future verb, which needs no auxiliary."
@@ -669,6 +749,18 @@
       [
        "खाऊँगा",
        "खाऊँगा goes with मैं."
+      ],
+      [
+       "खाएगी",
+       "खाएगी is feminine. This is said to a boy."
+      ],
+      [
+       "खाएँगे",
+       "खाएँगे goes with हम, आप, ये and वे. तू takes खाएगा."
+      ],
+      [
+       "खाता",
+       "खाता is the imperfective participle and needs an auxiliary. “Will eat” is खाएगा."
       ]
      ],
      "why": "तू takes the same endings as वह — खाएगा, खाएगी."
@@ -689,6 +781,18 @@
       [
        "लौटोगे",
        "-ोगे goes only with तुम."
+      ],
+      [
+       "लौटूँगा",
+       "लौटूँगा goes with मैं. वे लोग takes लौटेंगे."
+      ],
+      [
+       "लौटेंगी",
+       "लौटेंगी is feminine. लोग is masculine."
+      ],
+      [
+       "लौटते",
+       "लौटते is the imperfective participle and needs an auxiliary. “Will return” is लौटेंगे."
       ]
      ],
      "why": "The future adds -ूँगा to the stem for मैं, -ेगा for तू, यह, वह, -ोगे for तुम and -ेंगे for हम, आप, ये, वे. Feminine forms end in -ी: -ूँगी, -ेगी, -ोगी, -ेंगी."
@@ -717,6 +821,18 @@
       [
        "दूँगी",
        "दूँगी is feminine. The speaker is a man."
+      ],
+      [
+       "देगा",
+       "देगा goes with तू, यह and वह. मैं takes दूँगा."
+      ],
+      [
+       "देंगे",
+       "देंगे goes with हम, आप, ये and वे. मैं takes दूँगा."
+      ],
+      [
+       "लूँगा",
+       "लूँगा means “I will take”. The sentence needs “give”, दूँगा."
       ]
      ],
      "why": "होना, लेना and देना are irregular: हूँगा, होगा, होगे, होंगे — लूँगा, लेगी, लेंगे — दूँगा, देगा, देंगे."
@@ -737,6 +853,18 @@
       [
        "लेंगे",
        "लेंगे is masculine. This is asked of a woman."
+      ],
+      [
+       "लेगी",
+       "लेगी is singular. आप always takes the plural: लेंगी."
+      ],
+      [
+       "देंगी",
+       "देंगी means “will give”. The sentence needs “take”, लेंगी."
+      ],
+      [
+       "लोगी",
+       "लोगी goes with तुम. आप takes लेंगी."
       ]
      ],
      "why": "होना, लेना and देना are irregular: हूँगा, होगा, होगे, होंगे — लूँगा, लेगी, लेंगे — दूँगा, देगा, देंगे."
@@ -757,6 +885,18 @@
       [
        "होंगी",
        "होंगी is plural. गर्मी is singular."
+      ],
+      [
+       "थी",
+       "थी is past: “it was very hot”. Here कल means “tomorrow”."
+      ],
+      [
+       "होंगे",
+       "होंगे is masculine plural. गर्मी is feminine singular."
+      ],
+      [
+       "है",
+       "है is present: “it is very hot”."
       ]
      ],
      "why": "होना has होगा, होगी in the singular and होंगे, होंगी in the plural."
@@ -777,6 +917,18 @@
       [
        "होगा",
        "होगा is singular. तुम always takes plural agreement."
+      ],
+      [
+       "होगी",
+       "होगी is feminine. This is asked of a man."
+      ],
+      [
+       "हो",
+       "हो is present: “Are you at home?”."
+      ],
+      [
+       "हूँगा",
+       "हूँगा goes with मैं. तुम takes होगे."
       ]
      ],
      "why": "होना, लेना and देना are irregular: हूँगा, होगा, होगे, होंगे — लूँगा, लेगी, लेंगे — दूँगा, देगा, देंगे."
@@ -797,6 +949,18 @@
       [
        "लेगी",
        "लेगी goes with वह or यह. मैं takes लूँगी."
+      ],
+      [
+       "दूँगी",
+       "दूँगी means “I will give”. The sentence needs “take”, लूँगी."
+      ],
+      [
+       "लेंगी",
+       "लेंगी goes with हम, आप, ये and वे. मैं takes लूँगी."
+      ],
+      [
+       "लोगी",
+       "लोगी goes with तुम. मैं takes लूँगी."
       ]
      ],
      "why": "होना, लेना and देना are irregular: हूँगा, होगा, होगे, होंगे — लूँगा, लेगी, लेंगे — दूँगा, देगा, देंगे."
@@ -817,6 +981,18 @@
       [
        "पिएगी",
        "पिएगी is feminine. बच्चा is masculine."
+      ],
+      [
+       "पिएँगे",
+       "पिएँगे goes with हम, आप, ये and वे. बच्चा takes पिएगा."
+      ],
+      [
+       "पिऊँगा",
+       "पिऊँगा goes with मैं. बच्चा takes पिएगा."
+      ],
+      [
+       "पियो",
+       "पियो is a command. “Won't drink” is नहीं पिएगा."
       ]
      ],
      "why": "Stems in -ी and -ू shorten the vowel in the future: पीना → पिएगा, छूना → छुएगा."
@@ -834,6 +1010,18 @@
       [
        "छुऊँगा",
        "छुऊँगा is the मैं form. वह takes -एगा after a vowel."
+      ],
+      [
+       "छुएगी",
+       "छुएगी is feminine. वह here is a man."
+      ],
+      [
+       "छुएँगे",
+       "छुएँगे goes with हम, आप, ये and वे."
+      ],
+      [
+       "छुओगे",
+       "छुओगे goes with तुम."
       ]
      ],
      "why": "छूना shortens ū to u in the future: छुएगा."
@@ -854,6 +1042,18 @@
       [
        "हूँगी",
        "हूँगी is feminine. The speaker is a man."
+      ],
+      [
+       "हूँ",
+       "हूँ is present: “I am in the office”."
+      ],
+      [
+       "होंगे",
+       "होंगे goes with हम, आप, ये and वे. मैं takes हूँगा."
+      ],
+      [
+       "था",
+       "था is past: “I was in the office”."
       ]
      ],
      "why": "होना, लेना and देना are irregular: हूँगा, होगा, होगे, होंगे — लूँगा, लेगी, लेंगे — दूँगा, देगा, देंगे."
@@ -882,6 +1082,18 @@
       [
        "होगा",
        "होगा goes with वह. मैं takes हूँगा."
+      ],
+      [
+       "था",
+       "था is past: “I was going”."
+      ],
+      [
+       "हूँगी",
+       "हूँगी is feminine. The speaker is a man."
+      ],
+      [
+       "होंगे",
+       "होंगे goes with हम, आप, ये and वे. मैं takes हूँगा."
       ]
      ],
      "why": "The future continuous is the stem + रहा, रही, रहे + the future of होना."
@@ -902,6 +1114,18 @@
       [
        "थी",
        "थी is past: “was studying”."
+      ],
+      [
+       "होंगी",
+       "होंगी is plural. बेटी is singular."
+      ],
+      [
+       "है",
+       "है is present: “is studying”."
+      ],
+      [
+       "हूँगी",
+       "हूँगी goes with मैं. बेटी takes होगी."
       ]
      ],
      "why": "पढ़ रही होगी “will be studying”."
@@ -922,6 +1146,18 @@
       [
        "थी",
        "थी is feminine and past."
+      ],
+      [
+       "होगी",
+       "होगी is feminine. Raj is a man."
+      ],
+      [
+       "था",
+       "था is past: “Raj was in the office”."
+      ],
+      [
+       "हूँगा",
+       "हूँगा goes with मैं. Raj takes होगा."
       ]
      ],
      "why": "The future of होना can make an assumption about the present: “must be”. It may follow a continuous (जा रहा होगा) or an imperfective participle (जाता होगा)."
@@ -942,6 +1178,18 @@
       [
        "हूँगी",
        "हूँगी goes only with मैं."
+      ],
+      [
+       "है",
+       "है is present and states a fact: “Mother is working”. “Must be” is होंगी."
+      ],
+      [
+       "थीं",
+       "थीं is past: “was working”."
+      ],
+      [
+       "होगा",
+       "होगा is masculine singular. Mother takes the feminine plural of respect, होंगी."
       ]
      ],
      "why": "The future of होना can make an assumption about the present: “must be”. It may follow a continuous (जा रहा होगा) or an imperfective participle (जाता होगा)."
@@ -962,6 +1210,18 @@
       [
        "है",
        "है states a fact: “studies”. “Presumably” is an assumption: पढ़ती होगी."
+      ],
+      [
+       "होंगी",
+       "होंगी is plural. लड़की is singular."
+      ],
+      [
+       "थी",
+       "पढ़ती थी is past: “used to study”."
+      ],
+      [
+       "हूँगी",
+       "हूँगी goes with मैं. लड़की takes होगी."
       ]
      ],
      "why": "The imperfective participle + होगा makes an assumption about a habit or state."
@@ -979,6 +1239,18 @@
       [
        "सीता चिट्ठी लिख रही होगा ।",
        "होगा is masculine. Sita is a woman."
+      ],
+      [
+       "सीता चिट्ठी लिख रही थी ।",
+       "थी is past: “Sita was writing a letter”."
+      ],
+      [
+       "सीता चिट्ठी लिख रही है ।",
+       "This is the sentence unchanged, a fact, not an assumption."
+      ],
+      [
+       "सीता चिट्ठी लिखती होगी ।",
+       "लिखती होगी is about a habit: “Sita presumably writes letters”. “Must be writing” keeps रही."
       ]
      ],
      "why": "है becomes होगी — रही stays.",
@@ -1000,6 +1272,18 @@
       [
        "A past habit",
        "A past habit would be the imperfective with था."
+      ],
+      [
+       "A command",
+       "Commands have their own forms. होगा here makes an assumption about the present."
+      ],
+      [
+       "Respect for the person",
+       "Respect would make it plural, होंगे. होगा here makes an assumption about the present."
+      ],
+      [
+       "A wish",
+       "होगा here makes an assumption about the present: “he must be”."
       ]
      ],
      "why": "The future of होना can make an assumption about the present: “must be”. It may follow a continuous (जा रहा होगा) or an imperfective participle (जाता होगा)."
@@ -1020,6 +1304,18 @@
       [
        "था",
        "था is past: “was”. कल with the future means “tomorrow”."
+      ],
+      [
+       "होगी",
+       "होगी is feminine. Pratap is a man."
+      ],
+      [
+       "है",
+       "है is present: “Pratap is on the plane”."
+      ],
+      [
+       "हूँगा",
+       "हूँगा goes with मैं. Pratap takes होगा."
       ]
      ],
      "why": "कल is “yesterday” or “tomorrow”; the tense decides."
@@ -1048,6 +1344,18 @@
       [
        "तो",
        "तो sets मैं against others (“as for me”). “Only” is ही."
+      ],
+      [
+       "नहीं",
+       "नहीं before यह would deny the work, and it belongs before the verb. “Only I” is मैं ही."
+      ],
+      [
+       "सिर्फ़",
+       "सिर्फ़ before यह limits the work: “I will do only this work”. “Only I” is मैं ही."
+      ],
+      [
+       "अभी",
+       "अभी means “right now”. “Only I” is मैं ही."
       ]
      ],
      "why": "ही emphasises or limits the word just before it, often “only”."
@@ -1068,6 +1376,18 @@
       [
        "वहीं",
        "वहीं is “right there”."
+      ],
+      [
+       "वही",
+       "वही means “that very one”, not a place. “Right here” is यहीं."
+      ],
+      [
+       "इसी",
+       "इसी is the oblique of यही, used before a postposition. “Right here” is यहीं."
+      ],
+      [
+       "वहाँ",
+       "वहाँ means “there”. The sentence needs “right here”, यहीं."
       ]
      ],
      "why": "यहाँ + ही = यहीं, वहाँ + ही = वहीं."
@@ -1088,6 +1408,18 @@
       [
        "वही",
        "वही is “that very one, the same”."
+      ],
+      [
+       "इसी",
+       "इसी is the oblique of यही. साड़ी here is direct, so यही."
+      ],
+      [
+       "उसी",
+       "उसी is the oblique of वही, “that very”. The sentence needs “this very”, यही."
+      ],
+      [
+       "अभी",
+       "अभी means “right now”. The sentence needs “this very”, यही."
       ]
      ],
      "why": "यह + ही = यही, वह + ही = वही."
@@ -1108,6 +1440,18 @@
       [
        "वही",
        "वही is direct. A time phrase is oblique: उसी दिन."
+      ],
+      [
+       "इसी",
+       "इसी दिन means “this very day”. The sentence needs “that same day”, उसी दिन."
+      ],
+      [
+       "वहीं",
+       "वहीं means “right there”, a place. The sentence needs “that same day”, उसी दिन."
+      ],
+      [
+       "उन्हीं",
+       "उन्हीं is plural. दिन here is one day, so उसी."
       ]
      ],
      "why": "उस + ही = उसी, इस + ही = इसी."
@@ -1128,6 +1472,18 @@
       [
        "सिर्फ़",
        "सिर्फ़ goes before what it limits: सिर्फ़ दो घंटे. ही follows it: दो ही घंटे."
+      ],
+      [
+       "तो",
+       "तो would contrast the hours with something else. “Only” is ही."
+      ],
+      [
+       "नहीं",
+       "नहीं does not belong here. “Only” is ही."
+      ],
+      [
+       "और",
+       "दो और घंटे means “two more hours”. “Only” is ही."
       ]
      ],
      "why": "ही emphasises or limits the word just before it, often “only”."
@@ -1148,6 +1504,18 @@
       [
        "यहीं",
        "यहीं is “right here”, a place, not a time."
+      ],
+      [
+       "वहीं",
+       "वहीं means “right there”. The sentence needs “right now”, अभी."
+      ],
+      [
+       "यही",
+       "यही means “this very one”. The sentence needs “right now”, अभी."
+      ],
+      [
+       "कभी",
+       "कभी means “ever” or “sometime”. The sentence needs “right now”, अभी."
       ]
      ],
      "why": "अब + ही = अभी “right now”."
@@ -1165,6 +1533,18 @@
       [
        "हमें",
        "हमें is हम को, “to us”."
+      ],
+      [
+       "हमारी",
+       "हमारी means “our”. हम + ही becomes हमीं."
+      ],
+      [
+       "हमी",
+       "Not a word: हम + ही keeps the nasal: हमीं."
+      ],
+      [
+       "तुम्हीं",
+       "तुम्हीं is तुम + ही."
       ]
      ],
      "why": "Some pronouns coalesce with ही — मुझी, हमीं, उसी, उन्हीं."
@@ -1182,6 +1562,18 @@
       [
        "उन्हें",
        "उन्हें is उन को, “to them”."
+      ],
+      [
+       "इन्हीं",
+       "इन्हीं is इन + ही."
+      ],
+      [
+       "उसी",
+       "उसी is उस + ही."
+      ],
+      [
+       "उनका",
+       "उनका means “their”. उन + ही becomes उन्हीं."
       ]
      ],
      "why": "उन + ही = उन्हीं, इन + ही = इन्हीं, तुम + ही = तुम्हीं."
@@ -1202,6 +1594,18 @@
       [
        "वह",
        "यह वह दुकान है is just “this is that shop”. “The same” needs ही — वही."
+      ],
+      [
+       "उसी",
+       "उसी is the oblique of वही, used before a postposition. Here दुकान is direct: वही."
+      ],
+      [
+       "वहाँ",
+       "वहाँ means “there”. The sentence needs “the same”, वही."
+      ],
+      [
+       "कोई",
+       "कोई means “some”. The sentence needs “the same”, वही."
       ]
      ],
      "why": "वही and उसी also mean “the same”."
@@ -1222,6 +1626,18 @@
       [
        "इसे",
        "इसे is इस को, “to this”."
+      ],
+      [
+       "किस",
+       "किस लिए asks “why?”. “That's why” is इसी लिए."
+      ],
+      [
+       "इसका",
+       "इसका means “its” or “his”. “That's why” is इसी लिए."
+      ],
+      [
+       "अपने",
+       "अपने लिए means “for oneself”. “That's why” is इसी लिए."
       ]
      ],
      "why": "इसी लिए “for this very reason, that's why” is more emphatic than इस लिए “so”."
@@ -1239,6 +1655,18 @@
       [
        "सीता भी गुजराती जानती है ।",
        "भी means “also”: “Sita too knows Gujarati”."
+      ],
+      [
+       "सीता ही गुजराती नहीं जानती है ।",
+       "नहीं makes it negative: “Only Sita doesn't know Gujarati”."
+      ],
+      [
+       "सीता तो गुजराती जानती है ।",
+       "तो contrasts Sita with others: “Sita, for her part, knows Gujarati”. “Only” is ही."
+      ],
+      [
+       "सीता ही गुजराती जानती थी ।",
+       "जानती थी is past: “Only Sita knew Gujarati”."
       ]
      ],
      "why": "ही follows the word it limits and does not change its case."
@@ -1267,6 +1695,18 @@
       [
        "बहुत-से",
        "बहुत-से is masculine. साड़ियाँ is feminine."
+      ],
+      [
+       "कम",
+       "कम means “few”. The sentence needs “many”, बहुत-सी."
+      ],
+      [
+       "कुछ",
+       "कुछ means “some”. The sentence needs “many”, बहुत-सी."
+      ],
+      [
+       "सब",
+       "सब means “all”. The sentence needs “many”, बहुत-सी."
       ]
      ],
      "why": "बहुत-सा, -सी, -से “many, a lot of” agrees with its noun."
@@ -1287,6 +1727,18 @@
       [
        "बहुत-सा",
        "बहुत-सा is singular. लोग is plural."
+      ],
+      [
+       "कम",
+       "कम means “few”. The sentence needs “many”, बहुत-से."
+      ],
+      [
+       "कुछ",
+       "कुछ means “some”. The sentence needs “many”, बहुत-से."
+      ],
+      [
+       "थोड़े",
+       "थोड़े means “a few”. The sentence needs “many”, बहुत-से."
       ]
      ],
      "why": "बहुत-से लोग “many people”."
@@ -1307,6 +1759,18 @@
       [
        "लाल-से",
        "लाल-से is plural. कुरता is singular."
+      ],
+      [
+       "लाल",
+       "लाल means “red”. “Reddish” adds -सा: लाल-सा."
+      ],
+      [
+       "बहुत लाल",
+       "बहुत लाल means “very red”. “Reddish” is लाल-सा."
+      ],
+      [
+       "सफ़ेद-सा",
+       "सफ़ेद-सा means “whitish”. The sentence needs “reddish”, लाल-सा."
       ]
      ],
      "why": "-सा after an adjective gives an “-ish” sense and agrees like an -ा adjective."
@@ -1327,6 +1791,18 @@
       [
        "कम से कम",
        "कम से कम is “at least”, and needs a number after it."
+      ],
+      [
+       "सारे",
+       "बहुत सारे means “very many”. “Very few” is बहुत कम."
+      ],
+      [
+       "अच्छे",
+       "अच्छे means “good”. “Very few” is बहुत कम."
+      ],
+      [
+       "बूढ़े",
+       "बूढ़े means “old”. “Very few” is बहुत कम."
       ]
      ],
      "why": "कम “little, few, less” and ज़्यादा “much, many, more” are both adjectives and adverbs."
@@ -1347,6 +1823,18 @@
       [
        "बहुत कम",
        "बहुत कम is “very little”."
+      ],
+      [
+       "सिर्फ़",
+       "सिर्फ़ means “only”. “At least” is कम से कम."
+      ],
+      [
+       "कोई",
+       "कोई before a number means “about”. “At least” is कम से कम."
+      ],
+      [
+       "और",
+       "दो और घंटे means “two more hours”. “At least” is कम से कम."
       ]
      ],
      "why": "कम से कम “at least”, ज़्यादा से ज़्यादा and अधिक से अधिक “at most”."
@@ -1367,6 +1855,18 @@
       [
        "बहुत-से",
        "बहुत-से is “many”, and does not go with a number."
+      ],
+      [
+       "कोई",
+       "कोई before a number means “about”. “At most” is ज़्यादा से ज़्यादा."
+      ],
+      [
+       "और",
+       "पाँच और समोसे means “five more samosas”. “At most” is ज़्यादा से ज़्यादा."
+      ],
+      [
+       "कुछ",
+       "कुछ means “some”. “At most” is ज़्यादा से ज़्यादा."
       ]
      ],
      "why": "ज़्यादा से ज़्यादा “at most”."
@@ -1384,6 +1884,18 @@
       [
        "बहुत-सा बड़ा मकान",
        "बहुत-सा बड़ा मकान is singular: “a lot of big house”."
+      ],
+      [
+       "बहुत-सी बड़ी मकान",
+       "बहुत-सी and बड़ी are feminine. मकान is masculine."
+      ],
+      [
+       "बड़े बहुत-से मकान",
+       "Quantity words come first: बहुत-से बड़े मकान."
+      ],
+      [
+       "कुछ बड़े मकान",
+       "कुछ means “some”, not “many”."
       ]
      ],
      "why": "-से after बहुत shows that it qualifies the noun, not the adjective."
@@ -1404,6 +1916,18 @@
       [
        "कम से कम",
        "कम से कम is “at least”, and needs a quantity after it."
+      ],
+      [
+       "सब",
+       "सब means “all”. “A certain amount” is थोड़ा-बहुत."
+      ],
+      [
+       "ज़्यादा से ज़्यादा",
+       "ज़्यादा से ज़्यादा means “at most”. “A certain amount” is थोड़ा-बहुत."
+      ],
+      [
+       "बहुत कम",
+       "बहुत कम means “very little”. “A certain amount” is थोड़ा-बहुत."
       ]
      ],
      "why": "थोड़ा-बहुत “a certain amount, some”."
@@ -1436,6 +1960,14 @@
       [
        "रहनें",
        "Not a word: the oblique infinitive ends in -ने, with no nasal."
+      ],
+      [
+       "रहो",
+       "रहो is a command. As a subject, the infinitive stays direct: रहना."
+      ],
+      [
+       "रहूँगा",
+       "रहूँगा is the future, “I will live”. As a subject, the infinitive stays direct: रहना."
       ]
      ],
      "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -े before a postposition or for purpose (जाने)."
@@ -1456,6 +1988,18 @@
       [
        "खानें",
        "Not a word: the oblique infinitive ends in -ने, with no nasal."
+      ],
+      [
+       "खाता",
+       "खाता is the imperfective participle. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "खाओ",
+       "खाओ is a command. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "पीने",
+       "पीने means “drinking”. The sentence needs “eating”, खाने."
       ]
      ],
      "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -े before a postposition or for purpose (जाने)."
@@ -1476,6 +2020,18 @@
       [
        "पहुँचते",
        "पहुँचते is the imperfective participle. “On reaching” is the oblique infinitive + पर."
+      ],
+      [
+       "पहुँचनें",
+       "Not a word: the oblique infinitive has no nasal: पहुँचने."
+      ],
+      [
+       "जाने",
+       "जाने means “going”. The sentence needs “reaching”, पहुँचने."
+      ],
+      [
+       "पहुँचो",
+       "पहुँचो is a command. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
       ]
      ],
      "why": "Oblique infinitive + पर “on …ing”."
@@ -1496,6 +2052,18 @@
       [
        "खेलनें",
        "Not a word: the oblique infinitive ends in -ने, with no nasal."
+      ],
+      [
+       "खेलते",
+       "खेलते is the imperfective participle. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "खेलो",
+       "खेलो is a command. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "पढ़ने",
+       "पढ़ने means “to study”. The sentence needs “to play”, खेलने."
       ]
      ],
      "why": "The oblique infinitive on its own can express purpose, “in order to”."
@@ -1516,6 +2084,18 @@
       [
        "बाद",
        "के बाद means “after”."
+      ],
+      [
+       "पहले",
+       "भेजने के पहले means “before sending”. “In order to” is के लिए."
+      ],
+      [
+       "बारे में",
+       "भेजने के बारे में means “about sending”. “In order to” is के लिए."
+      ],
+      [
+       "पास",
+       "के पास means “near” or “with”. “In order to” is के लिए."
       ]
      ],
      "why": "Purpose: the oblique infinitive alone, or followed by के लिए or को."
@@ -1536,6 +2116,18 @@
       [
        "सुनता",
        "सुनता is the imperfective participle. “Worth …ing” is the oblique infinitive + लायक़."
+      ],
+      [
+       "सुनो",
+       "सुनो is a command. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "गाने",
+       "गाने लायक़ means “worth singing”. The sentence needs “worth listening to”, सुनने लायक़."
+      ],
+      [
+       "देखने",
+       "देखने लायक़ means “worth seeing”. The sentence needs “worth listening to”, सुनने लायक़."
       ]
      ],
      "why": "Oblique infinitive + (के) लायक़ or योग्य “worth …ing”."
@@ -1556,6 +2148,18 @@
       [
        "आते",
        "आते is plural. The subject is the infinitive, which is singular."
+      ],
+      [
+       "पसंद",
+       "पसंद है means “likes”. “Can, knows how to” is आना, बजाना आता है."
+      ],
+      [
+       "आतीं",
+       "आतीं is feminine plural. The infinitive बजाना is a masculine noun, so आता."
+      ],
+      [
+       "चाहिए",
+       "चाहिए means “needs” or “should”. “Can, knows how to” is आना, बजाना आता है."
       ]
      ],
      "why": "X को + infinitive + आना “X knows how to …”."
@@ -1576,6 +2180,18 @@
       [
        "बनाता",
        "बनाता is the imperfective participle. आना takes the infinitive."
+      ],
+      [
+       "बनाते",
+       "बनाते is the imperfective participle. With आना the skill is the infinitive: बनाना."
+      ],
+      [
+       "खाना",
+       "खाना खाना नहीं आता means “can't eat”. “Cook” is खाना बनाना."
+      ],
+      [
+       "बनाओ",
+       "बनाओ is a command. With आना the skill is the infinitive: बनाना."
       ]
      ],
      "why": "The infinitive is the subject of आता है, so it stays direct."
@@ -1596,6 +2212,18 @@
       [
        "करूँगा",
        "करूँगा is the future, “I will do”; it cannot go before जा रहा हूँ."
+      ],
+      [
+       "करता",
+       "करता is the imperfective participle. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "करो",
+       "करो is a command. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "कर",
+       "कर is the stem. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
       ]
      ],
      "why": "Oblique infinitive + जा रहा हूँ “I'm going to …”, as in English."
@@ -1616,6 +2244,18 @@
       [
        "चलानें",
        "Not a word: the oblique infinitive ends in -ने, with no nasal."
+      ],
+      [
+       "चलाते",
+       "चलाते is the imperfective participle. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "चलाओ",
+       "चलाओ is a command. Before a postposition, or for purpose, the infinitive takes -े: the oblique infinitive."
+      ],
+      [
+       "धोने",
+       "धोने means “washing”. The sentence needs “driving”, चलाने."
       ]
      ],
      "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -े before a postposition or for purpose (जाने)."
@@ -1633,6 +2273,18 @@
       [
        "Because जाने is the imperfective participle",
        "The participle is जाता, जाते. जाने is the oblique of the infinitive जाना."
+      ],
+      [
+       "Because जाने is feminine",
+       "The infinitive is a masculine noun. Before से it is oblique: जाने."
+      ],
+      [
+       "Because जाने is a command",
+       "Commands are जाओ, जाइए. जाने is the oblique infinitive."
+      ],
+      [
+       "Because से makes it the future",
+       "से does not change the tense. Before a postposition the infinitive is oblique: जाने."
       ]
      ],
      "why": "The infinitive is also a masculine noun: direct as a subject (जाना), oblique in -े before a postposition or for purpose (जाने)."
@@ -2072,6 +2724,18 @@
       [
        "Raj is on the train at the moment, I know.",
        "है would state it as a fact. होगा is an assumption: “must be”."
+      ],
+      [
+       "Raj must be on the plane at the moment.",
+       "रेलगाड़ी means “train”. A plane is हवाई जहाज़."
+      ],
+      [
+       "Raj must be at the station at the moment.",
+       "रेलगाड़ी में means “on the train”."
+      ],
+      [
+       "Raj must not be on the train at the moment.",
+       "There is no नहीं in the sentence."
       ]
      ],
      "why": "The future of होना can make an assumption about the present: होगा “must be”. इस समय means “at the moment”."
@@ -2091,6 +2755,18 @@
       [
        "We returned last month.",
        "अगले महीने is “next month”, and लौटेंगे is future."
+      ],
+      [
+       "We'll return only next year.",
+       "महीने means “month”."
+      ],
+      [
+       "Only we will return next month.",
+       "ही limits the word just before it, अगले महीने, not हम."
+      ],
+      [
+       "We won't return next month.",
+       "There is no नहीं in the sentence."
       ]
      ],
      "why": "ही after अगले महीने limits it, giving “only next month, not before”. लौटेंगे is the future of लौटना, “will return”."
@@ -2110,6 +2786,18 @@
       [
        "I have quite expensive clothes.",
        "-से after an adjective like महँगे would give “quite expensive”. बहुत-से is “many”."
+      ],
+      [
+       "I have very few clothes.",
+       "बहुत-से means “many”."
+      ],
+      [
+       "I had lots of clothes.",
+       "हैं is present: “have”."
+      ],
+      [
+       "He has lots of clothes.",
+       "मेरे पास means “I have”."
       ]
      ],
      "why": "बहुत-से means “many, a lot of” and agrees with कपड़े, which is masculine plural. मेरे पास … हैं means “I have”."
@@ -2129,6 +2817,18 @@
       [
        "Nobody drinks the water of this village.",
        "Nothing here says “nobody”. पीने लायक़ is “worth drinking, fit to drink”."
+      ],
+      [
+       "The water of this village is fit to drink.",
+       "नहीं makes it negative: “isn't fit”."
+      ],
+      [
+       "The water of that village isn't fit to drink.",
+       "इस means “this”."
+      ],
+      [
+       "The milk of this village isn't fit to drink.",
+       "पानी means “water”. Milk is दूध."
       ]
      ],
      "why": "The oblique infinitive + लायक़ means “worth …ing, fit to …”. पीने is the oblique of पीना."
@@ -2148,6 +2848,18 @@
       [
        "My little brother doesn't like riding a bicycle.",
        "“Like” would be पसंद."
+      ],
+      [
+       "My little brother can ride a bicycle.",
+       "नहीं makes it negative: “can't”."
+      ],
+      [
+       "My big brother can't ride a bicycle.",
+       "छोटे means “little” or “younger”."
+      ],
+      [
+       "My little brother can't drive a car.",
+       "साइकिल is a bicycle. A car is गाड़ी."
       ]
      ],
      "why": "X को + infinitive + आना means “X knows how to …”. साइकिल चलाना means “to ride a bicycle”."
@@ -2167,6 +2879,18 @@
       [
        "This room is very small.",
        "बड़ा is “big”, and काफ़ी is “quite”, not “very”."
+      ],
+      [
+       "This room is the biggest.",
+       "“Biggest” would be सब से बड़ा. काफ़ी means “quite”."
+      ],
+      [
+       "That room is quite big.",
+       "यह means “this”."
+      ],
+      [
+       "This house is quite big.",
+       "कमरा means “room”. A house is मकान or घर."
       ]
      ],
      "why": "Before an adjective, काफ़ी means “quite”."
@@ -2186,6 +2910,18 @@
       [
        "There is no food in this room.",
        "मना “prohibited” is not “there is no”."
+      ],
+      [
+       "Smoking is not allowed in this room.",
+       "खाना खाना means “eating food”. Smoking is सिग्रेट पीना."
+      ],
+      [
+       "Eating is allowed in this room.",
+       "मना means “forbidden”."
+      ],
+      [
+       "Eating is not allowed in that room.",
+       "इस means “this”."
       ]
      ],
      "why": "The infinitive can be used as a verbal noun, as in खाना खाना “eating food”. मना means “prohibited, not allowed”."
@@ -2211,6 +2947,18 @@
       [
        "पीना, छूना, होना",
        "पीना and छूना only shorten their vowel: पिएगा, छुएगा."
+      ],
+      [
+       "होना, करना, देना",
+       "करना is regular in the future: करेगा. लेना is the third."
+      ],
+      [
+       "लेना, देना, पीना",
+       "पीना only shortens its vowel: पिएगा. होना is the third."
+      ],
+      [
+       "आना, जाना, होना",
+       "आना and जाना are regular: आएगा, जाएगा."
       ]
      ],
      "why": "होना, लेना and देना are irregular: हूँगा, होगा, होगे, होंगे — लूँगा, लेगी, लेंगे — दूँगा, देगा, देंगे."
@@ -2228,6 +2976,18 @@
       [
        "Only in the negative, with नहीं",
        "The negative is नहीं बोलेगा, still with no auxiliary."
+      ],
+      [
+       "Yes: it adds था",
+       "था is past. The future is one word: बोलेगा."
+      ],
+      [
+       "Only with आप",
+       "Not with any subject. The future is one word: बोलेंगे."
+      ],
+      [
+       "Only in questions, with क्या",
+       "Not in questions either. The future is one word: बोलेगा."
       ]
      ],
      "why": "The future adds -ूँगा to the stem for मैं, -ेगा for तू, यह, वह, -ोगे for तुम and -ेंगे for हम, आप, ये, वे. Feminine forms end in -ी: -ूँगी, -ेगी, -ोगी, -ेंगी."
@@ -2245,6 +3005,18 @@
       [
        "यहीं is plural, यही singular",
        "Neither is plural. The nasal comes from यहाँ."
+      ],
+      [
+       "यहीं is feminine, यही masculine",
+       "Neither shows gender. यहीं is a place, “right here”, and यही is “this very one”."
+      ],
+      [
+       "यही is “right here”, and यहीं is “this very one”",
+       "It is the other way round: the nasal यहीं is the place."
+      ],
+      [
+       "यहीं is polite, यही casual",
+       "Politeness has nothing to do with it. यहीं is a place and यही is “this very one”."
       ]
      ],
      "why": "Likewise वहीं “right there” and वही “that very one”."
@@ -2262,6 +3034,18 @@
       [
        "“Many red (things)”",
        "-सा after बहुत gives “many”; after an adjective it gives “-ish”."
+      ],
+      [
+       "“Only red”",
+       "“Only red” would be लाल ही. -सी adds “-ish”."
+      ],
+      [
+       "“The red one”",
+       "-सी adds “-ish”: “reddish”."
+      ],
+      [
+       "“Not red”",
+       "-सी adds “-ish”: “reddish”."
       ]
      ],
      "why": "-सा agrees like an -ा adjective: लाल-सा, लाल-सी, लाल-से."
@@ -2279,6 +3063,18 @@
       [
        "Yes: the word before ही becomes plural",
        "ही has nothing to do with number."
+      ],
+      [
+       "Yes: ही is a postposition, like को",
+       "ही is not a postposition, so the word before it stays as it is."
+      ],
+      [
+       "Yes: the word before ही becomes feminine",
+       "ही changes nothing about the word before it, except that some pronouns join with it, as in यही."
+      ],
+      [
+       "Only for pronouns: मैं ही becomes मुझ ही",
+       "मैं ही stays direct. Some pronouns just join with ही, as in यही, but the case does not change."
       ]
      ],
      "why": "ही emphasises or limits the word just before it, often “only”."
@@ -2296,6 +3092,18 @@
       [
        "पर",
        "पर is the everyday short word for “but”."
+      ],
+      [
+       "और",
+       "और means “and”."
+      ],
+      [
+       "या",
+       "या means “or”."
+      ],
+      [
+       "कि",
+       "कि means “that” and joins a clause."
       ]
      ],
      "why": "Formal words: पुस्तक, कठिन, व्यवस्था, परंतु — everyday words: किताब, मुश्किल, इंतज़ाम, लेकिन."
@@ -2321,12 +3129,50 @@
   "देऊँगा": "deū̃gā",
   "लेएगी": "leegī",
   "हमहीं": "hamhī̃",
+  "हमी": "hamī",
   "उनहीं": "unhī̃",
   "रहनें": "rahnẽ",
   "खानें": "khānẽ",
+  "पहुँचनें": "pahũcnẽ",
   "खेलनें": "khelnẽ",
   "चलानें": "calānẽ",
   "देऊँगी": "deū̃gī",
   "मुझही": "mujhhī"
+ },
+ "untaught": {
+  "जाओगे": "jāoge",
+  "लिखूँगी": "likhū̃gī",
+  "लिखोगी": "likhogī",
+  "लिखती": "likhtī",
+  "आऊँगा": "āū̃gā",
+  "सीखेंगी": "sīkhẽgī",
+  "ख़रीदेंगी": "kharīdẽgī",
+  "ख़रीदोगी": "kharīdogī",
+  "ख़रीदती": "kharīdtī",
+  "खाएँगे": "khāẽge",
+  "लौटूँगा": "lauṭū̃gā",
+  "लौटेंगी": "lauṭẽgī",
+  "लौटते": "lauṭte",
+  "देंगी": "dẽgī",
+  "लोगी": "logī",
+  "पिएँगे": "piẽge",
+  "पिऊँगा": "piū̃gā",
+  "छुएगी": "chuegī",
+  "छुएँगे": "chuẽge",
+  "छुओगे": "chuoge",
+  "सफ़ेद-सा": "safed-sā",
+  "रहो": "raho",
+  "रहूँगा": "rahū̃gā",
+  "पहुँचो": "pahũco",
+  "खेलो": "khelo",
+  "पढ़ने": "paṛhne",
+  "देखने": "dekhne",
+  "आतीं": "ātī̃",
+  "बनाते": "banāte",
+  "बनाओ": "banāo",
+  "चलाओ": "calāo",
+  "धोने": "dhone",
+  "करेगा": "karegā",
+  "बोलेंगे": "bolẽge"
  }
 }

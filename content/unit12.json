@@ -483,6 +483,14 @@
       [
        "नहानाकर",
        "Not a word. कर goes on the bare stem, not on the infinitive: नहाकर."
+      ],
+      [
+       "नहाना",
+       "नहाना is the infinitive. “Having …, after …ing” is the stem + कर, the conjunctive participle."
+      ],
+      [
+       "नहाएगा",
+       "नहाएगा is the future, and two finite verbs can't stand side by side. “Having …, after …ing” is the stem + कर, the conjunctive participle."
       ]
      ],
      "why": "The conjunctive participle is the verb stem + कर (नहाकर “having bathed”, “after bathing”). It links a first action to the main verb."
@@ -503,6 +511,18 @@
       [
        "पहुँचना",
        "पहुँचना is the infinitive. The conjunctive participle is the stem + कर."
+      ],
+      [
+       "पहुँचते",
+       "पहुँचते is the imperfective participle. “Having …, after …ing” is the stem + कर, the conjunctive participle."
+      ],
+      [
+       "पहुँचेंगे",
+       "पहुँचेंगे is the future, and two finite verbs can't stand side by side. “Having …, after …ing” is the stem + कर, the conjunctive participle."
+      ],
+      [
+       "पहुँचनाकर",
+       "Not a word: कर follows the stem, not the infinitive: पहुँचकर."
       ]
      ],
      "why": "The conjunctive participle is the verb stem + कर (नहाकर “having bathed”, “after bathing”). It links a first action to the main verb."
@@ -527,6 +547,14 @@
       [
        "कियाकर",
        "Not a word. कर never goes on the perfective participle, and करना has करके."
+      ],
+      [
+       "करता",
+       "करता is the imperfective participle. करना is irregular here: करके."
+      ],
+      [
+       "करना",
+       "करना is the infinitive. करना is irregular here: करके."
       ]
      ],
      "why": "करना is the exception: its conjunctive participle is करके only."
@@ -551,6 +579,14 @@
       [
        "गई",
        "गई is the perfective. Hindi does not string two finite verbs together like this. The first action is जाकर."
+      ],
+      [
+       "जाती",
+       "जाती is the imperfective participle. “Having …, after …ing” is the stem + कर, the conjunctive participle."
+      ],
+      [
+       "आकर",
+       "आकर means “having come”. The sentence needs “having gone”, जाकर."
       ]
      ],
      "why": "The conjunctive participle is the verb stem + कर (नहाकर “having bathed”, “after bathing”). It links a first action to the main verb. The main verb ख़रीदना still takes ने, सीता ने."
@@ -571,6 +607,18 @@
       [
        "पिंकी को",
        "को does not mark the subject of सो जाना. The subject stays in the plain form."
+      ],
+      [
+       "पिंकी से",
+       "से means “from Pinki” or “with Pinki”. The main verb सो गई takes no ने, so पिंकी stays direct, with no postposition."
+      ],
+      [
+       "पिंकी का",
+       "का means “Pinki's”. The main verb सो गई takes no ने, so पिंकी stays direct, with no postposition."
+      ],
+      [
+       "पिंकी में",
+       "में means “in Pinki”. The main verb सो गई takes no ने, so पिंकी stays direct, with no postposition."
       ]
      ],
      "why": "The conjunctive participle does not affect the main clause: whether the doer takes ने depends only on the main verb."
@@ -595,6 +643,14 @@
       [
        "दौड़नाकर",
        "Not a word. कर goes on the bare stem: दौड़कर."
+      ],
+      [
+       "चलकर",
+       "चलकर means “walking”. The sentence needs “running”, दौड़कर."
+      ],
+      [
+       "दौड़ेंगे",
+       "दौड़ेंगे is the future, and two finite verbs can't stand side by side. “Having …, after …ing” is the stem + कर, the conjunctive participle."
       ]
      ],
      "why": "Some conjunctive participles work as adverbs of manner: दौड़कर “running”, हँसकर “laughingly”."
@@ -615,6 +671,18 @@
       [
        "होकर",
        "होकर “via” follows the name of a place (लखनऊ से होकर)."
+      ],
+      [
+       "भूलकर",
+       "भूलकर means “forgetting” or “by mistake”. “Deliberately” is जान-बूझकर."
+      ],
+      [
+       "दौड़कर",
+       "दौड़कर means “running”. “Deliberately” is जान-बूझकर."
+      ],
+      [
+       "नहाकर",
+       "नहाकर means “after bathing”. “Deliberately” is जान-बूझकर."
       ]
      ],
      "why": "जान-बूझकर “deliberately” is built on two conjunctive participles."
@@ -635,6 +703,18 @@
       [
        "भूलकर",
        "राज को भूलकर would mean “having forgotten Raj”, and भूलकर भी is “even by mistake”. “Except” is को छोड़कर."
+      ],
+      [
+       "लेकर",
+       "राज को लेकर means “bringing Raj along”. “Except” is छोड़कर."
+      ],
+      [
+       "देखकर",
+       "राज को देखकर means “on seeing Raj”. “Except” is छोड़कर."
+      ],
+      [
+       "मिलकर",
+       "मिलकर means “together” or “having met”. “Except” is छोड़कर."
       ]
      ],
      "why": "X को छोड़कर “apart from X, except X”."
@@ -655,6 +735,18 @@
       [
        "छोड़कर",
        "छोड़कर “except” follows को, not a route."
+      ],
+      [
+       "जाकर",
+       "जाकर means “having gone”. “Via” is होकर."
+      ],
+      [
+       "आकर",
+       "लखनऊ से आकर means “having come from Lucknow”. “Via” is होकर."
+      ],
+      [
+       "लौटकर",
+       "लौटकर means “having returned”. “Via” is होकर."
       ]
      ],
      "why": "(से) होकर “via”: लखनऊ से होकर “via Lucknow”."
@@ -672,6 +764,18 @@
       [
        "मोहन ने घर लौटा अख़बार पढ़ा ।",
        "लौटा is the perfective. The first action goes into the conjunctive participle, लौटकर."
+      ],
+      [
+       "मोहन ने घर लौटकर अख़बार पढ़ी ।",
+       "पढ़ी is feminine. With ने the verb agrees with अख़बार, which is masculine: पढ़ा."
+      ],
+      [
+       "मोहन ने घर लौटकर अख़बार पढ़ता ।",
+       "पढ़ता is the imperfective participle and needs an auxiliary. The main verb is पढ़ा."
+      ],
+      [
+       "मोहन को घर लौटकर अख़बार पढ़ा ।",
+       "पढ़ना takes ने in the perfective, not को, मोहन ने."
       ]
      ],
      "why": "The conjunctive participle does not affect the main clause: whether the doer takes ने depends only on the main verb.",
@@ -697,6 +801,14 @@
       [
        "खाना खानाकर हम बाज़ार गए ।",
        "खानाकर is not a word. कर goes on the bare stem: खाकर."
+      ],
+      [
+       "खाना खाकर हम बाज़ार जाकर ।",
+       "The sentence has no main verb. जाकर must become गए."
+      ],
+      [
+       "खाना खाने हम बाज़ार गए ।",
+       "खाना खाने गए means “went to eat”, for purpose. “After eating” is खाकर."
       ]
      ],
      "why": "The conjunctive participle is the verb stem + कर (नहाकर “having bathed”, “after bathing”). It links a first action to the main verb.",
@@ -721,6 +833,18 @@
       [
        "करकर",
        "Not a word. करना is the exception: its conjunctive participle is करके only."
+      ],
+      [
+       "किया",
+       "किया is the perfective. “Please” is कृपा करके."
+      ],
+      [
+       "करना",
+       "करना is the infinitive. “Please” is कृपा करके."
+      ],
+      [
+       "करता",
+       "करता is the imperfective participle. “Please” is कृपा करके."
       ]
      ],
      "why": "कृपा करके and मेहरबानी करके “kindly, please” are conjunctive participles of करना."
@@ -749,6 +873,18 @@
       [
        "बजता",
        "बजता is the imperfective, “strikes (regularly)”. Telling the time uses the perfective बजा."
+      ],
+      [
+       "बजकर",
+       "बजकर is used with minutes past the hour: एक बजकर दस मिनट. “One o'clock” is एक बजा."
+      ],
+      [
+       "बजेगा",
+       "बजेगा is the future: “Will it strike one?”."
+      ],
+      [
+       "बजी",
+       "बजी is feminine. The time agrees with the masculine: एक बजा."
       ]
      ],
      "why": "Telling the time: एक बजा है, but दो बजे हैं and upwards. “At” a time is the oblique बजे, even for one o'clock."
@@ -769,6 +905,18 @@
       [
        "बजकर",
        "बजकर adds minutes past the hour (चार बजकर दस मिनट)."
+      ],
+      [
+       "बजने",
+       "बजने में is used for minutes to the hour. “Half past four” is साढ़े चार बजे."
+      ],
+      [
+       "बजी",
+       "बजी is feminine. Above one, the time is masculine plural: बजे."
+      ],
+      [
+       "बजेंगे",
+       "बजेंगे is the future: “It will be half past four”."
       ]
      ],
      "why": "Telling the time: एक बजा है, but दो बजे हैं and upwards. “At” a time is the oblique बजे, even for one o'clock."
@@ -786,6 +934,18 @@
       [
        "फ़िल्म सवा बजे शुरू होगी ।",
        "सवा बजे is at a quarter past one."
+      ],
+      [
+       "फ़िल्म ढाई बजे शुरू होगी ।",
+       "ढाई means “two and a half”: half past two."
+      ],
+      [
+       "फ़िल्म पौने दो बजे शुरू होगी ।",
+       "पौने दो means “a quarter to two”."
+      ],
+      [
+       "फ़िल्म एक बजे शुरू होगी ।",
+       "एक बजे means “at one o'clock”."
       ]
      ],
      "why": "सवा “plus a quarter”, साढ़े “plus a half” (from three upwards), पौने “less a quarter”. 1.30 is डेढ़, 2.30 is ढाई.",
@@ -808,6 +968,18 @@
       [
        "सवा दो",
        "सवा दो is a quarter past two."
+      ],
+      [
+       "साढ़े दो",
+       "साढ़े is not used with one and two. Half past two is ढाई."
+      ],
+      [
+       "पौने दो",
+       "पौने दो means “a quarter to two”."
+      ],
+      [
+       "दो",
+       "दो बजे means “at two o'clock”."
       ]
      ],
      "why": "सवा “plus a quarter”, साढ़े “plus a half” (from three upwards), पौने “less a quarter”. 1.30 is डेढ़, 2.30 is ढाई."
@@ -828,6 +1000,18 @@
       [
        "सवा",
        "सवा सात is a quarter past seven."
+      ],
+      [
+       "साढ़े",
+       "साढ़े सात means “half past seven”."
+      ],
+      [
+       "आधा",
+       "आधा means “half”, and it is not used for clock time."
+      ],
+      [
+       "डेढ़",
+       "डेढ़ means “one and a half”, half past one, and it is not used before a number."
       ]
      ],
      "why": "सवा “plus a quarter”, साढ़े “plus a half” (from three upwards), पौने “less a quarter”. 1.30 is डेढ़, 2.30 is ढाई."
@@ -848,6 +1032,18 @@
       [
        "बजे",
        "बजे is not used here. Minutes to the hour use the oblique infinitive, बजने में."
+      ],
+      [
+       "बजना",
+       "बजना is the infinitive. Before में it becomes बजने."
+      ],
+      [
+       "बजा",
+       "बजा is used for one o'clock. Minutes to the hour need बजने में."
+      ],
+      [
+       "बजते",
+       "बजते is the imperfective participle. Minutes to the hour need बजने में."
       ]
      ],
      "why": "Minutes past the hour use बजकर (दो बजकर दस मिनट), minutes to the hour use बजने में (दो बजने में दस मिनट)."
@@ -872,6 +1068,14 @@
       [
        "बजेकर",
        "Not a word. कर goes on the bare stem of बजना, बजकर."
+      ],
+      [
+       "बजा",
+       "बजा is used for one o'clock. Minutes past the hour need बजकर."
+      ],
+      [
+       "बजने",
+       "बजने में is used for minutes to the hour. “Past” is बजकर."
       ]
      ],
      "why": "Minutes past the hour use बजकर (दो बजकर दस मिनट), minutes to the hour use बजने में (दो बजने में दस मिनट)."
@@ -892,6 +1096,18 @@
       [
        "बजकर",
        "बजकर adds minutes past the hour (एक बजकर दस मिनट)."
+      ],
+      [
+       "बजने",
+       "बजने में is used for minutes to the hour. “At one” is एक बजे."
+      ],
+      [
+       "बजेगा",
+       "बजेगा is the future: “it will strike one”. “At one” is एक बजे."
+      ],
+      [
+       "बजता",
+       "बजता is the imperfective participle. “At one” is एक बजे."
       ]
      ],
      "why": "Telling the time: एक बजा है, but दो बजे हैं and upwards. “At” a time is the oblique बजे, even for one o'clock."
@@ -912,6 +1128,18 @@
       [
        "रही",
        "रही is feminine. The time is told with masculine forms."
+      ],
+      [
+       "चुके",
+       "बज चुके हैं means “it has already struck five”. “Is striking” is बज रहे हैं."
+      ],
+      [
+       "सकते",
+       "बज सकते हैं means “it can strike”. “Is striking” is बज रहे हैं."
+      ],
+      [
+       "रहीं",
+       "रहीं is feminine plural. Time is masculine: बज रहे हैं."
       ]
      ],
      "why": "The continuous of बजना, बज रहे हैं, gives “it's just … o'clock”."
@@ -931,6 +1159,18 @@
       [
        "It's ten past twelve.",
        "That would be बारह बजकर दस मिनट हैं. Infinitive + वाला means “about to”."
+      ],
+      [
+       "It's twelve o'clock.",
+       "बजनेवाले हैं means “is about to strike”."
+      ],
+      [
+       "It's a quarter to twelve.",
+       "That would be पौने बारह बजे हैं."
+      ],
+      [
+       "It struck twelve a moment ago.",
+       "बजनेवाले हैं looks ahead: “is about to strike”."
       ]
      ],
      "why": "बजनेवाले हैं — “(the hour) is about to strike”."
@@ -948,6 +1188,18 @@
       [
        "at three o'clock",
        "पहर is a watch of about three hours, not an hour. Three o'clock is तीन बजे."
+      ],
+      [
+       "in the early morning",
+       "That is the first watch, पहले पहर. तीसरे पहर is the afternoon."
+      ],
+      [
+       "at night",
+       "तीसरे पहर is the third watch of the day, the afternoon."
+      ],
+      [
+       "on the third day",
+       "That would be तीसरे दिन. पहर is a watch of the day."
       ]
      ],
      "why": "पहर is one of the eight three-hour watches of the traditional day. It survives in दोपहर, तीसरे पहर and आठों पहर."
@@ -968,6 +1220,18 @@
       [
        "पौने",
        "पौने नौ is a quarter to nine."
+      ],
+      [
+       "डेढ़",
+       "डेढ़ means “one and a half”, and it is not used before another number."
+      ],
+      [
+       "ढाई",
+       "ढाई means “two and a half”, and it is not used before another number."
+      ],
+      [
+       "ठीक",
+       "ठीक नौ बजे means “at exactly nine”."
       ]
      ],
      "why": "सवा “plus a quarter”, साढ़े “plus a half” (from three upwards), पौने “less a quarter”. 1.30 is डेढ़, 2.30 is ढाई."
@@ -996,6 +1260,18 @@
       [
        "सकूँ",
        "सकूँ is the subjunctive, “that I may be able”. A plain statement “I can't” is सकता."
+      ],
+      [
+       "सकते",
+       "सकते is plural. मैं is singular: सकता."
+      ],
+      [
+       "चुका",
+       "नहीं आ चुका means “haven't already come”. “Can't” is नहीं आ सकता."
+      ],
+      [
+       "सकतीं",
+       "सकतीं is feminine plural. The speaker is one man: सकता."
       ]
      ],
      "why": "सकना follows the bare stem: आ सकता “can come”. In the negative the auxiliary हूँ is usually dropped."
@@ -1016,6 +1292,18 @@
       [
        "सीता को",
        "को does not mark the subject of सकना. The subject stays in the plain form."
+      ],
+      [
+       "सीता से",
+       "से means “from Sita” or “with Sita”. सकना never takes ने, so सीता stays direct, with no postposition."
+      ],
+      [
+       "सीता का",
+       "का means “Sita's”. सकना never takes ने, so सीता stays direct, with no postposition."
+      ],
+      [
+       "सीता में",
+       "में means “in Sita”. सकना never takes ने, so सीता stays direct, with no postposition."
       ]
      ],
      "why": "सकना “can”, पाना “manage to” and चुकना “have already” follow the bare stem of another verb, agree with the subject and never take ने."
@@ -1036,6 +1324,18 @@
       [
        "सकतीं",
        "With an auxiliary the feminine plural nasal goes on the last word only, and तुम … हो needs none: सकती हो."
+      ],
+      [
+       "सकता",
+       "सकता is masculine singular. तुम takes the plural, and this is asked of a woman: सकती."
+      ],
+      [
+       "चुकी",
+       "चल चुकी हो means “have already come”. “Can” is चल सकती हो."
+      ],
+      [
+       "सकी",
+       "सकी is past. With हो, the present needs सकती."
       ]
      ],
      "why": "सकना “can”, पाना “manage to” and चुकना “have already” follow the bare stem of another verb, agree with the subject and never take ने."
@@ -1056,6 +1356,18 @@
       [
        "सकेंगे",
        "सकेंगे is plural. Raj, spoken of plainly, takes the singular."
+      ],
+      [
+       "सका",
+       "सका is past: “couldn't get”. Here कल means “tomorrow”."
+      ],
+      [
+       "सकता",
+       "सकता needs an auxiliary, and here कल means “tomorrow”: सकेगा."
+      ],
+      [
+       "सकूँगा",
+       "सकूँगा goes with मैं. राज takes सकेगा."
       ]
      ],
      "why": "सकना has a future: सकेगा, सकेगी, सकेंगे “will be able”."
@@ -1076,6 +1388,18 @@
       [
        "पाईं",
        "पाईं is feminine plural, as if agreeing with कहानी. पाना agrees with the subject, बच्चे."
+      ],
+      [
+       "पाते",
+       "पाते is the imperfective: “don't manage”, as a habit. “Didn't manage” is पाए."
+      ],
+      [
+       "पाएँगे",
+       "पाएँगे is the future: “won't manage”."
+      ],
+      [
+       "चुके",
+       "नहीं सुन चुके means “haven't already heard”. “Didn't manage” is नहीं सुन पाए."
       ]
      ],
      "why": "सकना “can”, पाना “manage to” and चुकना “have already” follow the bare stem of another verb, agree with the subject and never take ने."
@@ -1093,6 +1417,18 @@
       [
        "मैं तुम्हारी आवाज़ नहीं सुनकर पा रहा हूँ ।",
        "पाना follows the bare stem (सुन), not the conjunctive participle."
+      ],
+      [
+       "मैं तुम्हारी आवाज़ नहीं सुन पा रही हूँ ।",
+       "रही is feminine. The speaker is a man."
+      ],
+      [
+       "मैं तुम्हारी आवाज़ नहीं सुन चुका हूँ ।",
+       "सुन चुका means “have already heard”. “Manage” is पाना."
+      ],
+      [
+       "मैं तुम्हारी आवाज़ नहीं सुन रहा हूँ ।",
+       "This says only “I'm not hearing it”. “Manage to” needs पा, सुन पा रहा हूँ."
       ]
      ],
      "why": "पाना “manage to” can be continuous, सकना cannot.",
@@ -1119,6 +1455,14 @@
       [
        "चुकया",
        "Not a word. The perfective of चुकना is चुका, with no -य-."
+      ],
+      [
+       "सकता",
+       "देख सकता हूँ means “I can see”. “Have already seen” is देख चुका हूँ."
+      ],
+      [
+       "रहा",
+       "देख रहा हूँ means “I am watching”. “Have already seen” is देख चुका हूँ."
       ]
      ],
      "why": "सकना “can”, पाना “manage to” and चुकना “have already” follow the bare stem of another verb, agree with the subject and never take ने."
@@ -1139,6 +1483,18 @@
       [
        "पिंकी को",
        "को does not mark the subject of चुकना. The subject stays in the plain form."
+      ],
+      [
+       "पिंकी से",
+       "से means “from Pinki” or “with Pinki”. चुकना never takes ने, so पिंकी stays direct, with no postposition."
+      ],
+      [
+       "पिंकी का",
+       "का means “Pinki's”. चुकना never takes ने, so पिंकी stays direct, with no postposition."
+      ],
+      [
+       "पिंकी में",
+       "में means “in Pinki”. चुकना never takes ने, so पिंकी stays direct, with no postposition."
       ]
      ],
      "why": "सकना “can”, पाना “manage to” and चुकना “have already” follow the bare stem of another verb, agree with the subject and never take ने."
@@ -1156,6 +1512,18 @@
       [
        "नहीं, उसने अभी पत्र नहीं पढ़ चुका है ।",
        "चुकना never takes ने, and in the negative the plain perfective is used instead: उसने … नहीं पढ़ा है."
+      ],
+      [
+       "नहीं, वह अभी पत्र नहीं पढ़ सकता है ।",
+       "पढ़ सकता means “can read”. “Hasn't read yet” is नहीं पढ़ा है."
+      ],
+      [
+       "नहीं, उसने अभी पत्र पढ़ा है ।",
+       "This says he has read it. The answer needs नहीं before the verb."
+      ],
+      [
+       "नहीं, उसने अभी पत्र नहीं पढ़ी है ।",
+       "पढ़ी is feminine. With ने the verb agrees with पत्र, which is masculine."
       ]
      ],
      "why": "चुकना is rarely negative. “Not yet” uses the plain perfective.",
@@ -1177,6 +1545,18 @@
       [
        "मैं हिन्दी बोलना सकता हूँ ।",
        "सकना follows the bare stem, not the infinitive, बोल सकता."
+      ],
+      [
+       "मैं हिन्दी बोलकर सकता हूँ ।",
+       "सकना follows the bare stem: बोल सकता."
+      ],
+      [
+       "मैं हिन्दी बोल सकता ।",
+       "A positive sentence keeps its auxiliary: बोल सकता हूँ."
+      ],
+      [
+       "मैं हिन्दी बोल चुका हूँ ।",
+       "बोल चुका means “have already spoken”. “Can speak” is बोल सकता."
       ]
      ],
      "why": "सकना, पाना and चुकना never stand alone: the stem of the main verb comes first.",
@@ -1199,6 +1579,18 @@
       [
        "चुके",
        "चुके is plural. दूधवाला is one man."
+      ],
+      [
+       "रहा",
+       "आ रहा होगा means “must be coming”. “Will have already come” is आ चुका होगा."
+      ],
+      [
+       "सकता",
+       "सकता does not fit with होगा here. “Will have already come” is आ चुका होगा."
+      ],
+      [
+       "पाया",
+       "आ पाया होगा means “must have managed to come”. “Already” is चुका."
       ]
      ],
      "why": "चुका होगा “will have already …, must have already …”."
@@ -1227,6 +1619,18 @@
       [
        "गए",
        "गए is plural. छोटा बच्चा is one child."
+      ],
+      [
+       "दिया",
+       "सोना does not take देना as a second verb. “Fell asleep” is सो गया."
+      ],
+      [
+       "लिया",
+       "सोना does not take लेना as a second verb. “Fell asleep” is सो गया."
+      ],
+      [
+       "सकता",
+       "सो सकता means “can sleep”. “Fell asleep” is सो गया."
       ]
      ],
      "why": "जाना as the second verb gives completeness or a change of state (सो जाना, बदल जाना, हो जाना)."
@@ -1247,6 +1651,18 @@
       [
        "मोहन को",
        "को does not mark the subject. The subject of पी जाना stays in the plain form."
+      ],
+      [
+       "मोहन से",
+       "से means “from Mohan” or “with Mohan”. जाना, the second verb, takes no ने, so मोहन stays direct, with no postposition."
+      ],
+      [
+       "मोहन का",
+       "का means “Mohan's”. जाना, the second verb, takes no ने, so मोहन stays direct, with no postposition."
+      ],
+      [
+       "मोहन में",
+       "में means “in Mohan”. जाना, the second verb, takes no ने, so मोहन stays direct, with no postposition."
       ]
      ],
      "why": "A compound verb takes ने only when both verbs are ने verbs (बेच दिया, खा लिया). With जाना as the second verb there is no ने."
@@ -1267,6 +1683,18 @@
       [
        "लिया",
        "लिया is singular. कपड़े is plural."
+      ],
+      [
+       "गए",
+       "ने cannot go with जाना as the second verb. Washing for oneself is धो लिए."
+      ],
+      [
+       "लीं",
+       "लीं is feminine plural. With ने the verb agrees with कपड़े, masculine plural: लिए."
+      ],
+      [
+       "लेगी",
+       "लेगी is the future, and it does not go with ने. The sentence needs लिए."
       ]
      ],
      "why": "A compound verb takes ने only when both verbs are ने verbs (बेच दिया, खा लिया). With जाना as the second verb there is no ने."
@@ -1287,6 +1715,18 @@
       [
        "राज को",
        "को does not mark the doer. The doer of a transitive perfective takes ने."
+      ],
+      [
+       "राज से",
+       "से means “from Raj” or “with Raj”. तोड़ देना takes ने in the perfective: राज ने."
+      ],
+      [
+       "राज का",
+       "का means “Raj's”. तोड़ देना takes ने in the perfective: राज ने."
+      ],
+      [
+       "राज में",
+       "में means “in Raj”. तोड़ देना takes ने in the perfective: राज ने."
       ]
      ],
      "why": "A compound verb takes ने only when both verbs are ने verbs (बेच दिया, खा लिया). With जाना as the second verb there is no ने."
@@ -1307,6 +1747,18 @@
       [
        "दीं",
        "दीं is plural. चाय is singular."
+      ],
+      [
+       "ली",
+       "बना ली means “made for herself”. Tea made for me is बना दी."
+      ],
+      [
+       "गई",
+       "ने cannot go with जाना as the second verb. Made for me is बना दी."
+      ],
+      [
+       "दे",
+       "दे is the stem. With ने the verb is perfective: बना दी."
       ]
      ],
      "why": "लेना as the second verb turns the benefit towards the doer, देना away from the doer. A compound verb takes ने only when both verbs are ने verbs (बेच दिया, खा लिया). With जाना as the second verb there is no ने."
@@ -1324,6 +1776,18 @@
       [
        "राज, दादी का पत्र पढ़कर दो ।",
        "पढ़कर दो is two actions, “read it and then hand it over”, not reading it out."
+      ],
+      [
+       "राज, दादी का पत्र सुन लो ।",
+       "सुन लो means “listen to”. Reading it out to her is पढ़कर सुना दो."
+      ],
+      [
+       "राज, दादी का पत्र लिख दो ।",
+       "लिख दो means “write it for her”. Reading it out to her is पढ़कर सुना दो."
+      ],
+      [
+       "राज, दादी का पत्र पढ़ गया ।",
+       "This is a statement in the past, not a request."
       ]
      ],
      "why": "लेना as the second verb turns the benefit towards the doer, देना away from the doer.",
@@ -1346,6 +1810,18 @@
       [
        "गया",
        "गया is masculine. चाबी is feminine."
+      ],
+      [
+       "गईं",
+       "गईं is plural. चाबी is singular: खो गई."
+      ],
+      [
+       "ली",
+       "खोना with लेना is not used. “Got lost” is खो गई."
+      ],
+      [
+       "चुकी",
+       "खो चुकी है means “has already been lost”. “Got lost” is खो गई."
       ]
      ],
      "why": "With verbs that can be transitive or intransitive (खोना, बदलना), जाना as the second verb makes the use intransitive."
@@ -1366,6 +1842,18 @@
       [
        "गई",
        "गई is feminine. शहर is masculine."
+      ],
+      [
+       "लिया",
+       "बदल लिया needs someone who changed something for himself. The town itself changed: बदल गया."
+      ],
+      [
+       "गए",
+       "गए is plural. शहर is singular: बदल गया."
+      ],
+      [
+       "सका",
+       "बदल सका means “managed to change”. The town has changed: बदल गया."
       ]
      ],
      "why": "With verbs that can be transitive or intransitive (खोना, बदलना), जाना as the second verb makes the use intransitive."
@@ -1386,6 +1874,18 @@
       [
        "गए",
        "गए is plural. मौसम is singular."
+      ],
+      [
+       "दिया",
+       "हो दिया is not used. “Turned cold” is हो गया."
+      ],
+      [
+       "लिया",
+       "हो लिया is not used here. “Turned cold” is हो गया."
+      ],
+      [
+       "सका",
+       "हो सका means “managed to be”. “Turned cold” is हो गया."
       ]
      ],
      "why": "जाना as the second verb gives completeness or a change of state (सो जाना, बदल जाना, हो जाना)."
@@ -1406,6 +1906,18 @@
       [
        "गईं",
        "गईं is plural, and before है there is no nasal. It is one bus."
+      ],
+      [
+       "गए",
+       "गए is masculine plural. बस is feminine singular: आ गई."
+      ],
+      [
+       "रही",
+       "आ रही है means “is coming”. “Has arrived” is आ गई है."
+      ],
+      [
+       "सकती",
+       "आ सकती है means “can come”. “Has arrived” is आ गई है."
       ]
      ],
      "why": "जाना as the second verb gives completeness or a change of state (सो जाना, बदल जाना, हो जाना)."
@@ -1423,6 +1935,18 @@
       [
        "आज राज ने अख़बार नहीं पढ़ दिया ।",
        "पढ़ देना is “read out for someone”, and a compound is out of place in a plain negative statement anyway."
+      ],
+      [
+       "आज राज ने अख़बार नहीं पढ़ गया ।",
+       "ने does not go with जाना as the second verb, and negatives rarely use compounds."
+      ],
+      [
+       "आज राज अख़बार नहीं पढ़ा ।",
+       "पढ़ना takes ने in the perfective: राज ने."
+      ],
+      [
+       "आज राज ने अख़बार नहीं पढ़ी ।",
+       "पढ़ी is feminine. With ने the verb agrees with अख़बार, which is masculine."
       ]
      ],
      "why": "Compound verbs are mostly used with completed actions and commands, much less with negatives.",
@@ -1453,6 +1977,18 @@
       [
        "आया",
        "आया is singular. पिता जी takes the respectful plural."
+      ],
+      [
+       "आई",
+       "आई is feminine. पिता जी is masculine plural: आए."
+      ],
+      [
+       "आएँगे",
+       "आएँगे is the future: “will come back”."
+      ],
+      [
+       "दिए",
+       "लौटना does not take देना. “Came back” is लौट आए."
       ]
      ],
      "why": "In लौट आना, ले जाना, निकल आना both verbs keep their meaning. The last verb is आना or जाना, so there is no ने."
@@ -1473,6 +2009,18 @@
       [
        "गए",
        "गए is the perfective, “took”. The cue is a command."
+      ],
+      [
+       "लीजिए",
+       "ले लीजिए means “take for yourself”. “Take them to school” is ले जाइए."
+      ],
+      [
+       "दीजिए",
+       "ले दीजिए is not used here. “Take them to school” is ले जाइए."
+      ],
+      [
+       "जाएँगे",
+       "जाएँगे is the future, not a request: ले जाइए."
       ]
      ],
      "why": "In लौट आना, ले जाना, निकल आना both verbs keep their meaning. The last verb is आना or जाना, so there is no ने."
@@ -1493,6 +2041,18 @@
       [
        "सीता को",
        "को does not mark the subject. The subject of ले आना stays in the plain form."
+      ],
+      [
+       "सीता से",
+       "से means “from Sita” or “with Sita”. ले आना takes no ने, so सीता stays direct, with no postposition."
+      ],
+      [
+       "सीता का",
+       "का means “Sita's”. ले आना takes no ने, so सीता stays direct, with no postposition."
+      ],
+      [
+       "सीता में",
+       "में means “in Sita”. ले आना takes no ने, so सीता stays direct, with no postposition."
       ]
      ],
      "why": "In लौट आना, ले जाना, निकल आना both verbs keep their meaning. The last verb is आना or जाना, so there is no ने."
@@ -1513,6 +2073,18 @@
       [
        "चले",
        "चले is plural. संगीता, spoken of plainly, takes चली."
+      ],
+      [
+       "चलीं",
+       "चलीं is plural. Sangeeta is one woman: चली गई."
+      ],
+      [
+       "चलती",
+       "चला जाना uses the perfective participle, not the imperfective: चली गई."
+      ],
+      [
+       "आ",
+       "आ गई means “came”. “Went away” is चली गई."
       ]
      ],
      "why": "In चला जाना “to go away” चला is a participle, not a stem, so it agrees with the subject: संगीता चली गई."
@@ -1533,6 +2105,18 @@
       [
        "आए",
        "आए is plural. There is one moon."
+      ],
+      [
+       "दिया",
+       "निकलना does not take देना. “Came out” is निकल आया."
+      ],
+      [
+       "लिया",
+       "निकलना does not take लेना. “Came out” is निकल आया."
+      ],
+      [
+       "आएगा",
+       "आएगा is the future. “Came out” is निकल आया."
       ]
      ],
      "why": "In लौट आना, ले जाना, निकल आना both verbs keep their meaning. The last verb is आना or जाना, so there is no ने."
@@ -1550,6 +2134,18 @@
       [
        "ले आना takes ने, ले जाना does not",
        "Neither takes ने. The last verb, आना or जाना, is intransitive."
+      ],
+      [
+       "ले आना and ले जाना mean the same",
+       "ले आना means “bring” and ले जाना means “take away”."
+      ],
+      [
+       "ले आना is for people, ले जाना for things",
+       "Both work for people and things. ले आना means “bring” and ले जाना “take away”."
+      ],
+      [
+       "ले जाना takes ने, ले आना does not",
+       "Neither takes ने. ले आना means “bring” and ले जाना “take away”."
       ]
      ],
      "why": "In लौट आना, ले जाना, निकल आना both verbs keep their meaning. The last verb is आना or जाना, so there is no ने."
@@ -1569,6 +2165,18 @@
       [
        "Usha bought her books.",
        "“Bought” would be ख़रीदीं. ले गई is “took away”."
+      ],
+      [
+       "Usha forgot her books.",
+       "ले गई means “took away”."
+      ],
+      [
+       "Usha took my books away.",
+       "अपनी means “her own”."
+      ],
+      [
+       "Usha took her book away.",
+       "किताबें is plural: “books”."
       ]
      ],
      "why": "In लौट आना, ले जाना, निकल आना both verbs keep their meaning. The last verb is आना or जाना, so there is no ने."
@@ -2014,6 +2622,18 @@
       [
        "Raj knew he would come late.",
        "जान-बूझकर is one adverb, “deliberately”, not a separate verb “knew”."
+      ],
+      [
+       "Raj came early on purpose.",
+       "देर से means “late”."
+      ],
+      [
+       "Raj will come late on purpose.",
+       "आया is past: “came”."
+      ],
+      [
+       "Raj came late with his friend.",
+       "जान-बूझकर means “on purpose”."
       ]
      ],
      "why": "जान-बूझकर is an adverb built like a conjunctive participle, meaning “deliberately, on purpose”."
@@ -2033,6 +2653,18 @@
       [
        "All the children went to sleep near Pinki.",
        "को छोड़कर means “except”, not “near” (के पास)."
+      ],
+      [
+       "All the children except Pinki went out.",
+       "सो गए means “went to sleep”."
+      ],
+      [
+       "All the children including Pinki went to sleep.",
+       "छोड़कर here means “except”."
+      ],
+      [
+       "All the children except Pinki are sleeping.",
+       "सो गए is past: “went to sleep”."
       ]
      ],
      "why": "छोड़कर means “having left”, and X को छोड़कर means “except X”."
@@ -2052,6 +2684,18 @@
       [
        "Did you come today or yesterday?",
        "आओगे is future, so कल here is “tomorrow”."
+      ],
+      [
+       "Will you come today or not?",
+       "कल means “tomorrow” here."
+      ],
+      [
+       "Will you go today or tomorrow?",
+       "आओगे means “will come”."
+      ],
+      [
+       "You will come today, not tomorrow.",
+       "This is a question, and कि here means “or”."
       ]
      ],
      "why": "Between two simple alternatives in a question, कि means “or”. आओगे is the तुम future, “will you come”."
@@ -2071,6 +2715,18 @@
       [
        "My little brother went to sleep at three.",
        "सो जाता है is the present habitual, and “at three” would be तीन बजे."
+      ],
+      [
+       "My little brother goes to sleep at night.",
+       "तीसरे पहर means “in the afternoon”."
+      ],
+      [
+       "My little brother went to sleep in the afternoon.",
+       "सो जाता है is a habit: “goes to sleep”."
+      ],
+      [
+       "My big brother goes to sleep in the afternoon.",
+       "छोटा means “little” or “younger”."
       ]
      ],
      "why": "तीसरे पहर is a fixed phrase meaning “in the afternoon”. सो जाता है is the present habitual of सो जाना “to go to sleep”."
@@ -2090,6 +2746,18 @@
       [
        "He understood you and left.",
        "समझ गया is one compound verb, “realized”. There is no leaving."
+      ],
+      [
+       "You realized what he meant.",
+       "वह means “he”, and तुम्हारी means “your”."
+      ],
+      [
+       "He will understand what you mean.",
+       "समझ गया is past: “understood”."
+      ],
+      [
+       "He told you what he meant.",
+       "समझ गया means “understood”."
       ]
      ],
      "why": "जाना as the second verb gives completeness or a change of state, so समझ जाना means “to realize, understand”."
@@ -2109,6 +2777,18 @@
       [
        "Sita left home at half past ten.",
        "That would be साढ़े दस बजे."
+      ],
+      [
+       "Sita reached home at twenty past ten.",
+       "निकली means “left”."
+      ],
+      [
+       "Sita left home at ten past ten.",
+       "बीस मिनट means “twenty minutes”."
+      ],
+      [
+       "Sita left home at twenty past nine.",
+       "दस means “ten”."
       ]
      ],
      "why": "Minutes past the hour use बजकर, as in दस बजकर बीस मिनट “twenty past ten”. पर after the time means “at”."
@@ -2128,6 +2808,18 @@
       [
        "You have already gone home.",
        "That would be चुकना, जा चुके हैं."
+      ],
+      [
+       "You must go home now.",
+       "सकते हैं means “can”."
+      ],
+      [
+       "You can come home now.",
+       "जा means “go”."
+      ],
+      [
+       "You could go home then.",
+       "अब means “now”, and सकते हैं is present."
       ]
      ],
      "why": "सकना after a verb stem means “can”, as in जा सकते हैं “can go”. सकते agrees with आप, which always takes the plural."
@@ -2153,6 +2845,18 @@
       [
        "Yes, an intransitive conjunctive participle removes ने",
        "No. In सीता ने बाज़ार जाकर साड़ी ख़रीदी the doer keeps ने."
+      ],
+      [
+       "Only when the participle is करके",
+       "करके is no different. Only the main verb decides about ने."
+      ],
+      [
+       "Yes, if the participle comes first, as in खाकर",
+       "Word order makes no difference. Only the main verb decides about ने."
+      ],
+      [
+       "Only in the future, as in जाएगा",
+       "ने is used only in the perfective, and only the main verb decides it."
       ]
      ],
      "why": "The conjunctive participle does not affect the main clause: whether the doer takes ने depends only on the main verb."
@@ -2170,6 +2874,18 @@
       [
        "Only the one meaning “have already”",
        "चुकना doesn't take ने either: पिंकी चिट्ठी लिख चुकी है."
+      ],
+      [
+       "Only सकना",
+       "सकना never takes ने, and nor do पाना and चुकना."
+      ],
+      [
+       "Only पाना",
+       "पाना never takes ने after a stem, and nor do सकना and चुकना."
+      ],
+      [
+       "Only when the object is feminine",
+       "The object makes no difference. None of them takes ने."
       ]
      ],
      "why": "सकना “can”, पाना “manage to” and चुकना “have already” follow the bare stem of another verb, agree with the subject and never take ने."
@@ -2187,6 +2903,18 @@
       [
        "होना",
        "होना has a continuous, हो रहा है."
+      ],
+      [
+       "जाना",
+       "जाना means “to go”. It is used in the continuous: जा रहा है."
+      ],
+      [
+       "लेना",
+       "लेना means “to take”. It is used in the continuous: ले रहा है."
+      ],
+      [
+       "सोना",
+       "सोना means “to sleep”. It is used in the continuous: सो रहा है."
       ]
      ],
      "why": "सकना is never continuous. To say “I can't … (right now)” use पाना, as in नहीं सुन पा रहा हूँ."
@@ -2204,6 +2932,18 @@
       [
        "Whenever the second verb is transitive (हँस दी)",
        "Not enough. हँसना is intransitive, so वह हँस दी has no ने."
+      ],
+      [
+       "Never: वह बेच दिया",
+       "When both verbs are ने verbs, the compound takes ने, उसने बेच दिया."
+      ],
+      [
+       "Always: उसने सो दिया",
+       "सोना is not a ने verb, and सो दिया is not used. Both verbs must be ने verbs."
+      ],
+      [
+       "Only when the object has को, उसने गिलास को तोड़ दिया",
+       "को on the object makes no difference. Both verbs must be ने verbs."
       ]
      ],
      "why": "A compound verb takes ने only when both verbs are ने verbs (बेच दिया, खा लिया). With जाना as the second verb there is no ने."
@@ -2221,6 +2961,18 @@
       [
        "The action is already finished",
        "That is चुकना."
+      ],
+      [
+       "The action is done carelessly",
+       "लेना suggests the benefit flows towards the doer."
+      ],
+      [
+       "The action is done for someone else",
+       "That is देना. लेना suggests the benefit flows towards the doer."
+      ],
+      [
+       "The action is repeated",
+       "लेना suggests the benefit flows towards the doer."
       ]
      ],
      "why": "लेना as the second verb turns the benefit towards the doer, देना away from the doer."
@@ -2238,6 +2990,18 @@
       [
        "Ability",
        "That is सकना."
+      ],
+      [
+       "Politeness",
+       "जाना adds completeness or a change of state."
+      ],
+      [
+       "Repetition",
+       "जाना adds completeness or a change of state."
+      ],
+      [
+       "The future",
+       "जाना adds completeness or a change of state, in any tense."
       ]
      ],
      "why": "जाना as the second verb gives completeness or a change of state (सो जाना, बदल जाना, हो जाना)."
@@ -2255,6 +3019,18 @@
       [
        "They cannot be used in the past",
        "They are mostly used with completed actions, as in खा लिया."
+      ],
+      [
+       "They sound rude",
+       "They express manner, and an action that didn't happen has no manner."
+      ],
+      [
+       "They are only used in commands",
+       "They are used in every tense. They express manner, which a negative lacks."
+      ],
+      [
+       "नहीं cannot go with them",
+       "It can, but rarely does: an action that didn't happen has no manner."
       ]
      ],
      "why": "Compound verbs are mostly used with completed actions and commands, much less with negatives, continuous tenses and conjunctive participles."
@@ -2272,6 +3048,18 @@
       [
        "Both लौट and चला are participles that agree",
        "लौट never changes, as in सीता लौट आई, वे लौट आए."
+      ],
+      [
+       "लौट agrees (लौटी आई) and चला does not",
+       "It is the other way round: लौट is a bare stem, and चला agrees, as in चली गई."
+      ],
+      [
+       "Both are infinitives: लौटना, चलना",
+       "Neither is an infinitive. लौट is a bare stem, and चला a participle that agrees."
+      ],
+      [
+       "चला is a command, like चलो",
+       "चला is a participle that agrees: चली गई."
       ]
      ],
      "why": "In लौट आना the first verb is a stem. In चला जाना, चला आना it is a participle that agrees with the subject."
@@ -2292,6 +3080,7 @@
  },
  "distractors": {
   "नहानाकर": "nahānākar",
+  "पहुँचनाकर": "pahũcnākar",
   "करकर": "karkar",
   "कियाकर": "kiyākar",
   "जानाकर": "jānākar",
@@ -2303,5 +3092,25 @@
   "बैठनाकर": "baiṭhnākar",
   "सकया": "sakyā",
   "पाआ": "pāā"
+ },
+ "untaught": {
+  "नहाएगा": "nahāegā",
+  "आकर": "ākar",
+  "चलकर": "calkar",
+  "दौड़ेंगे": "dauṛẽge",
+  "लेकर": "lekar",
+  "देखकर": "dekhkar",
+  "मिलकर": "milkar",
+  "बजेगा": "bajegā",
+  "बजी": "bajī",
+  "बजेंगे": "bajẽge",
+  "बजते": "bajte",
+  "रहीं": "rahī̃",
+  "सकूँगा": "sakū̃gā",
+  "पाते": "pāte",
+  "पाएँगे": "pāẽge",
+  "बोलकर": "bolkar",
+  "चलीं": "calī̃",
+  "चलती": "caltī"
  }
 }

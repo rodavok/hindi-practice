@@ -184,4 +184,5 @@ const unit = {
   ]
 };
 
-writeUnit(4, unit, {forms, fake});
+const M = require("./unit04.more");
+writeUnit(4, unit, {forms, fake: {...fake, ...M.fake}, later: M.later, more: M.more, few: M.few});

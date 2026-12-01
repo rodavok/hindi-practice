@@ -17,7 +17,7 @@ const warn = (u, where, msg) => { warnings++; console.log(`warn  unit${u.n} ${wh
 const allTr = {};
 for (const k of Object.keys(ledger)) Object.assign(allTr, ledger[k].forms);
 const ledgerForms = new Set(); for (const k of Object.keys(ledger)) Object.keys(ledger[k].forms).forEach(f => ledgerForms.add(f));
-for (const u of units) Object.assign(allTr, u.distractors || {});
+for (const u of units) Object.assign(allTr, u.distractors || {}, u.untaught || {});
 
 // Sound-colour glyph data (content/glyphs.json, from tools/glyphs.js) must cover every taught form.
 {
@@ -61,7 +61,8 @@ for (const u of units){
   const checkTr = (where, s) => { if (!s) return; hiTokens(s).forEach(t => { if (!hasTr(t)) err(u, where, `no romanisation for “${t}”`); });
     endingTokens(s).forEach(t => { if (ENDINGS[endingCore(t)] == null) err(u, where, `ending “${t}” is not in content/endings.json`); }); };
   const checkTaught = (where, s) => s && hiTokens(s).forEach(t => { if (!taught.has(t)) err(u, where, `“${t}” is not in the ledger for unit ${u.n} or earlier`); });
-  const checkWrongForm = (where, s) => s && hiTokens(s).forEach(t => { if (!taught.has(t) && !(t in dis)) err(u, where, `wrong choice “${t}” is neither taught nor declared in distractors`); });
+  const unt = u.untaught || {};
+  const checkWrongForm = (where, s) => s && hiTokens(s).forEach(t => { if (!taught.has(t) && !(t in dis) && !(t in unt)) err(u, where, `wrong choice “${t}” is neither taught nor declared in distractors or untaught`); });
   const checkAlign = (where, en, hiSentence) => {
     if (!en) return;
     const toks = words(hiSentence), tg = alignTargets(en);
@@ -80,6 +81,7 @@ for (const u of units){
     checkTr(w, v.hi); checkTaught(w, v.hi);
   });
   for (const t of Object.keys(dis)) if (!dis[t]) err(u, "distractors", `“${t}” has no romanisation`);
+  for (const t of Object.keys(unt)) { if (!unt[t]) err(u, "untaught", `“${t}” has no romanisation`); if (taught.has(t)) err(u, "untaught", `“${t}” is already taught`); }
 
   const ids = new Set(), lessonIds = new Set();
   let count = 0;
@@ -106,6 +108,7 @@ for (const u of units){
         const opts = [it.a, ...wrong.map(x => x[0])];
         if (new Set(opts).size !== opts.length) err(u, w, "choices contain duplicates (or the answer is also listed as wrong)");
         if (wrong.length < 2) err(u, w, "needs at least two wrong choices");
+        else if (wrong.length < 5 && !it.few) err(u, w, `has ${wrong.length} wrong choices: Hard shows five (mark it few if no more are plausible)`);
         if (!opts.includes(it.a)) err(u, w, "answer missing from choices");
         [it.hi, it.say, it.a].forEach(s => { checkTr(w, s); checkTaught(w, s); });
         if (hiPart(it.a) !== wrong.every(x => hiPart(x[0])) && wrong.length) warn(u, w, "answer and wrong choices mix scripts");

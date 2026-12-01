@@ -8,7 +8,7 @@ Object.keys(DATA.ledger).forEach(k => Object.assign(TR, DATA.ledger[k].forms));
 /* word endings named in explanations, written -े or -वा-: the core and its romanisation (content/endings.json) */
 const ENDINGS = DATA.endings || {};
 Object.entries(ENDINGS).forEach(([h, r]) => { TR["-" + h] = "-" + r; TR["-" + h + "-"] = "-" + r + "-"; });
-UNITS.forEach(u => Object.assign(TR, u.distractors || {}));
+UNITS.forEach(u => Object.assign(TR, u.distractors || {}, u.untaught || {}));
 const GLOSS = Object.assign({}, ...UNITS.map(u => u.gloss || {}));
 /* Optional pre-recorded clips: { "हिन्दी text": "data:audio/... or URL" }. Used first when present. */
 const AUDIO = DATA.audio || {};
@@ -496,7 +496,7 @@ function askPrompt(it, chosen){
 Explain in at most five short sentences why their answer is wrong and why the right answer is right. Name the specific rule. Give a romanisation after each Hindi word. Do not use grammar beyond what they have studied. Plain text only, no lists or headings.
 
 Question: ${it.q}${it.t === "tiles" ? `\nEnglish sentence: ${plainEn(it.en)}` : ""}${it.hi ? `\nHindi shown: ${it.hi}` : ""}${it.reveal ? `\nWord played aloud: ${it.reveal}` : ""}
-${it.opts ? `Choices: ${it.opts.join(" | ")}` : `Word tiles offered: ${[...it.ans, ...it.extra].join(" | ")}`}
+${it.opts ? `Choices: ${(it._opts || it.opts).join(" | ")}` : `Word tiles offered: ${[...it.ans, ...it.extra].join(" | ")}`}
 Learner's answer: ${mine}
 Right answer: ${right}${it.why ? `\nRule note: ${it.why}` : ""}`;
 }
@@ -587,7 +587,7 @@ function settingsHTML(){
   <h2>Difficulty</h2>
   <div class="levelrow">
     <div class="seg" role="group" aria-label="Difficulty">${LEVELS.map((l, i) => l.gone ? "" : `<button data-lv="${i}" aria-pressed="${i === app.level}">${l.name}</button>`).join("")}</div>
-    <span class="note">${lv.opts} choices per word, ${lv.pairs} pairs to match, up to ${lv.extra} extra tiles in sentence building.</span>
+    <span class="note">${lv.opts} choices per question, ${lv.pairs} pairs to match, up to ${lv.extra} extra tiles in sentence building.</span>
   </div>
   <h2>Units</h2>
   <label class="setchk"><input type="checkbox" id="unlock" ${app.unlockAll ? "checked" : ""}><span>Unlock every unit<small>Normally a unit opens when the previous unit's test is passed.</small></span></label>
@@ -713,7 +713,8 @@ function show(){
   const head = `<div class="runhead"><button class="navbtn" id="quit">${ICON.close}Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>`;
   let body = "";
   if (it.t === "mc" || it.t === "listen"){
-    it._opts = shuffle(it.opts);
+    // fixed items list their wrong choices strongest first: Standard shows the first three, Hard the first five
+    it._opts = shuffle(it.opts.slice(0, L().opts));
     if (it.t === "listen") body += `<div class="prompt" style="justify-content:center"><button class="spk big-spk" id="spk" aria-label="Play the word again">${SPK}</button></div>`;
     else if (it.hi) body += `<div class="prompt"><div class="txt"><div class="big" lang="hi">${esc(it.hi)}</div><div class="tr">${esc(tr(it.hi))}</div></div>${it.audio && hasAudio() ? `<button class="spk" id="spk" aria-label="Hear it">${SPK}</button>` : ""}</div>`;
     body += `<div class="opts">${it._opts.map((o, k) => `<button class="opt" data-k="${k}"><kbd>${k + 1}</kbd>${isHi(o) ? hiHTML(o) : `<span>${esc(o)}</span>`}</button>`).join("")}</div>`;

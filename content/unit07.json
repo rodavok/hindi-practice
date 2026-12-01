@@ -561,6 +561,18 @@
       [
        "था",
        "था is masculine singular. A respected woman takes the feminine plural थीं."
+      ],
+      [
+       "थी",
+       "थी is singular. दादी जी takes the plural of respect, थीं."
+      ],
+      [
+       "हैं",
+       "हैं is present: “she chats”. The sentence is about what used to happen."
+      ],
+      [
+       "है",
+       "है is present and singular."
       ]
      ],
      "why": "The past imperfective is the participle + था, थी, थे, थीं. Respect makes the auxiliary plural: दादी जी … करती थीं."
@@ -581,6 +593,18 @@
       [
        "करते",
        "करते is plural. Raj, spoken of plainly, is one person, as था shows."
+      ],
+      [
+       "करतीं",
+       "करतीं is feminine plural. Raj is a boy."
+      ],
+      [
+       "करना",
+       "करना is the infinitive. The sentence needs the participle, करता."
+      ],
+      [
+       "करो",
+       "करो is a command. The sentence needs the participle, करता."
       ]
      ],
      "why": "The participle agrees with the subject, and था follows it."
@@ -601,6 +625,18 @@
       [
        "थीं",
        "थीं is feminine plural, but the participle करते is masculine. The auxiliary agrees with the participle: -ता था, -ती थी, -ते थे, and -ती थीं for feminine plural."
+      ],
+      [
+       "थी",
+       "थी is feminine singular. तुम takes the plural, and this is said to a man."
+      ],
+      [
+       "हो",
+       "हो is present: “Where do you work?”. The sentence is about what used to happen."
+      ],
+      [
+       "हैं",
+       "हैं goes with आप, हम, ये and वे, and it is present."
       ]
      ],
      "why": "तुम … करते थे to a man; a woman would be asked तुम … करती थीं."
@@ -618,6 +654,18 @@
       [
        "मेरी बहिनें सुबह जल्दी उठती थी ।",
        "थी is singular. बहिनें is plural: थीं."
+      ],
+      [
+       "मेरी बहिनें सुबह जल्दी उठते थे ।",
+       "उठते थे is masculine. बहिनें is feminine plural."
+      ],
+      [
+       "मेरी बहिनें सुबह जल्दी उठती हैं ।",
+       "This is the sentence unchanged, in the present."
+      ],
+      [
+       "मेरी बहिनें सुबह जल्दी सोती थीं ।",
+       "सोती means “sleep”. The sentence needs “get up”, उठती."
       ]
      ],
      "why": "Replace हैं with थीं. The participle stays the same.",
@@ -642,6 +690,18 @@
       [
        "जाते",
        "जाते is masculine. लड़कियाँ are feminine."
+      ],
+      [
+       "जाता",
+       "जाता is masculine singular. लड़कियाँ is feminine plural."
+      ],
+      [
+       "जाना",
+       "जाना is the infinitive. The sentence needs the participle, जाती."
+      ],
+      [
+       "आती",
+       "आती means “come”. The sentence needs “go”, जाती."
       ]
      ],
      "why": "Feminine plural: -ती + थीं."
@@ -662,6 +722,18 @@
       [
        "था",
        "था is masculine. संस्कृत is feminine."
+      ],
+      [
+       "है",
+       "है is present: “Mother knows Sanskrit”. The sentence is about what used to happen."
+      ],
+      [
+       "थे",
+       "थे is masculine plural. With को the verb agrees with संस्कृत, feminine singular."
+      ],
+      [
+       "हैं",
+       "हैं is present and plural."
       ]
      ],
      "why": "X को (language) आना in the past: आती थी, agreeing with the language."
@@ -682,6 +754,18 @@
       [
        "खेलना",
        "खेलना is the infinitive. The tense uses the participle, stem + -ता, -ती, -ते."
+      ],
+      [
+       "सोते",
+       "सोते means “sleep”. The sentence needs “play”, खेलते."
+      ],
+      [
+       "हँसते",
+       "हँसते means “laugh”. The sentence needs “play”, खेलते."
+      ],
+      [
+       "खेलो",
+       "खेलो is a command. The sentence needs the participle, खेलते."
       ]
      ],
      "why": "हम takes the -ते participle and थे."
@@ -699,6 +783,18 @@
       [
        "Last summer we stayed in the mountains.",
        "A single past event needs the perfective, taught in Unit 11. The imperfective tells of a habit."
+      ],
+      [
+       "In the summer we will stay in the mountains.",
+       "Nothing here points to the future. Without an auxiliary, रहते here means “would stay”."
+      ],
+      [
+       "In the summer we don't stay in the mountains.",
+       "There is no नहीं in the sentence."
+      ],
+      [
+       "In the winter we would stay in the mountains.",
+       "गर्मियों means “summer”."
       ]
      ],
      "why": "The ‘routine imperfective’: the participle alone narrates past habits, like English “would”.",
@@ -723,6 +819,18 @@
       [
        "होते",
        "होते is masculine plural. हवा is feminine singular."
+      ],
+      [
+       "होतीं",
+       "होतीं is feminine plural. हवा is singular."
+      ],
+      [
+       "होना",
+       "होना is the infinitive. The sentence needs the participle, होती."
+      ],
+      [
+       "करती",
+       "साफ़ करती थी means “used to clean” something. The air itself was clean: साफ़ होती थी."
       ]
      ],
      "why": "होता था and होती थी mean “used to be”, for lasting states in the past."
@@ -740,6 +848,18 @@
       [
        "मेरा भाई दिल्ली में काम करते थे ।",
        "करते थे is plural. With मेरा the brother is spoken of plainly, so करता था."
+      ],
+      [
+       "मेरा भाई दिल्ली में काम करती थी ।",
+       "करती is feminine. भाई is masculine."
+      ],
+      [
+       "मेरा भाई दिल्ली में काम करता होगा ।",
+       "करता होगा means “must work”. “Used to work” is करता था."
+      ],
+      [
+       "मेरा भाई दिल्ली में काम नहीं करता था ।",
+       "नहीं makes it negative: “didn't use to work”."
       ]
      ],
      "why": "Participle + था gives करता था “used to do”."
@@ -760,6 +880,18 @@
       [
        "खाती",
        "खाती is feminine. लोग takes the masculine plural."
+      ],
+      [
+       "खातीं",
+       "खातीं is feminine plural. वे लोग is masculine, so खाते."
+      ],
+      [
+       "पीते",
+       "पीते means “drink”. The sentence needs “eat”, खाते."
+      ],
+      [
+       "खाना",
+       "खाना is the infinitive. The sentence needs the participle, खाते."
       ]
      ],
      "why": "नहीं goes before the participle: नहीं खाते थे."
@@ -788,6 +920,18 @@
       [
        "किसी",
        "किसी is the oblique of कोई, used before a postposition. Here कोई is the subject."
+      ],
+      [
+       "कौन",
+       "कौन asks “who?”. A statement needs कोई, “someone”."
+      ],
+      [
+       "हर कोई",
+       "हर कोई means “everyone”. The sentence needs “someone”, कोई."
+      ],
+      [
+       "सब कुछ",
+       "सब कुछ means “everything”. The sentence needs “someone”, कोई."
       ]
      ],
      "why": "As pronouns, कोई “someone” is for people and कुछ “something” for things."
@@ -808,6 +952,18 @@
       [
        "किसी",
        "किसी is the oblique of कोई, which is for people. “Nothing” is कुछ नहीं."
+      ],
+      [
+       "सब कुछ",
+       "सब कुछ नहीं जानता means “doesn't know everything”."
+      ],
+      [
+       "किसी को",
+       "किसी को नहीं जानता means “knows nobody”."
+      ],
+      [
+       "कुछ न कुछ",
+       "कुछ न कुछ means “something or other”. With नहीं, “nothing” is कुछ नहीं."
       ]
      ],
      "why": "कुछ नहीं “nothing”, कोई नहीं “nobody”; the two words may stand apart."
@@ -825,6 +981,18 @@
       [
        "सब कुछ",
        "सब कुछ means “everything”."
+      ],
+      [
+       "कोई",
+       "कोई means “someone”."
+      ],
+      [
+       "कुछ",
+       "कुछ means “something”."
+      ],
+      [
+       "हर",
+       "हर means “every” and needs a noun after it. “Everyone” is हर कोई."
       ]
      ],
      "why": "हर “each, every” + कोई “someone”."
@@ -845,6 +1013,18 @@
       [
        "कुछ न कुछ",
        "कुछ न कुछ means “something or other”."
+      ],
+      [
+       "कोई",
+       "कोई alone means “someone”: “Someone here speaks Hindi”."
+      ],
+      [
+       "कोई न कोई",
+       "कोई न कोई means “someone or other”. The sentence needs “everyone”, हर कोई."
+      ],
+      [
+       "किसी",
+       "किसी is oblique, used before a postposition. “Everyone” is हर कोई."
       ]
      ],
      "why": "हर कोई takes a singular verb: हर कोई … बोलता है."
@@ -865,6 +1045,18 @@
       [
        "कुछ न कुछ",
        "कुछ न कुछ means “something or other”."
+      ],
+      [
+       "कुछ",
+       "कुछ means “something”. The sentence needs “everything”, सब कुछ."
+      ],
+      [
+       "कुछ नहीं",
+       "कुछ नहीं means “nothing”."
+      ],
+      [
+       "कोई",
+       "कोई means “someone”. The sentence needs “everything”, सब कुछ."
       ]
      ],
      "why": "सब कुछ “everything”."
@@ -885,6 +1077,18 @@
       [
        "हर",
        "हर means “every”, and goes with a singular countable noun."
+      ],
+      [
+       "किसी",
+       "किसी is oblique, used before a postposition. “Some more” is कुछ और."
+      ],
+      [
+       "सब कुछ",
+       "सब कुछ means “everything”. “Some more” is कुछ और."
+      ],
+      [
+       "कोई न कोई",
+       "कोई न कोई means “someone or other”. “Some more” is कुछ और."
       ]
      ],
      "why": "कुछ और “something else, some more”."
@@ -905,6 +1109,18 @@
       [
        "किस",
        "किस is the oblique of कौन “who?”. किस की would ask “whose?”."
+      ],
+      [
+       "कुछ",
+       "कुछ और means “something else” or “some more”. “Someone else's” is किसी और का."
+      ],
+      [
+       "किन",
+       "किन is the plural oblique of कौन, “which?”. “Someone else's” is किसी और का."
+      ],
+      [
+       "हर",
+       "हर means “every”. “Someone else's” is किसी और का."
       ]
      ],
      "why": "कोई और “someone else”; oblique किसी और."
@@ -933,6 +1149,18 @@
       [
        "किसी",
        "किसी is the oblique form, used before a postposition. Here the noun is direct."
+      ],
+      [
+       "हर",
+       "हर means “every”. The sentence needs “some”, कोई."
+      ],
+      [
+       "कई",
+       "कई means “several”. कई needs a plural noun, and the sentence needs “some”, कोई."
+      ],
+      [
+       "कौनसी",
+       "कौनसी asks “which?”. The sentence is a statement: कोई चिट्ठी."
       ]
      ],
      "why": "कोई + singular noun: “some, a certain”."
@@ -953,6 +1181,18 @@
       [
        "किस",
        "किस is the oblique of कौन. किस अच्छे डाक्टर को would mean “which good doctor?”."
+      ],
+      [
+       "हर",
+       "हर means “every”. The sentence needs “a, any”, किसी."
+      ],
+      [
+       "कुछ",
+       "कुछ is plural, “some”. One doctor before को is किसी."
+      ],
+      [
+       "कई",
+       "कई means “several”. The sentence needs “a, any”, किसी."
       ]
      ],
      "why": "The oblique of कोई is किसी, both as pronoun and as adjective."
@@ -973,6 +1213,18 @@
       [
        "किसी",
        "किसी is the singular oblique. The plural of कोई is कुछ."
+      ],
+      [
+       "हर",
+       "हर means “every” and goes with a singular noun. The sentence needs “some”, कुछ."
+      ],
+      [
+       "सब",
+       "सब means “all”. The sentence needs “some”, कुछ."
+      ],
+      [
+       "किन",
+       "किन is the plural oblique of कौन, “which?”. The sentence needs “some”, कुछ."
       ]
      ],
      "why": "कोई लड़की, but कुछ लड़कियाँ."
@@ -993,6 +1245,18 @@
       [
        "किन",
        "किन is the plural oblique of कौन “who?”, not of कोई."
+      ],
+      [
+       "सब",
+       "सब means “all”. The sentence needs “some”, कुछ."
+      ],
+      [
+       "कोई",
+       "कोई is singular, and before को it would become किसी. With a plural noun, “some” is कुछ."
+      ],
+      [
+       "हर",
+       "हर means “every” and goes with a singular noun. The sentence needs “some”, कुछ."
       ]
      ],
      "why": "कुछ stays the same before a postposition: कुछ लड़कों के लिए."
@@ -1013,6 +1277,18 @@
       [
        "किसी",
        "किसी is the oblique of कोई, and there is no postposition after दाल."
+      ],
+      [
+       "सब",
+       "सब दाल means “all the daal”. The sentence needs “some”, कुछ."
+      ],
+      [
+       "बहुत",
+       "बहुत दाल means “a lot of daal”. The sentence needs “some”, कुछ."
+      ],
+      [
+       "हर",
+       "हर means “every”. The sentence needs “some”, कुछ."
       ]
      ],
      "why": "कुछ goes with substances, as in कुछ दूध, कुछ पैसा."
@@ -1033,6 +1309,18 @@
       [
        "कई",
        "कई means “several” and goes with plural nouns."
+      ],
+      [
+       "बहुत",
+       "बहुत छोटा means “very small”. “A bit” is कुछ."
+      ],
+      [
+       "सब से",
+       "सब से छोटा means “the smallest”. “A bit” is कुछ."
+      ],
+      [
+       "ज़्यादा",
+       "ज़्यादा छोटा means “smaller”. “A bit” is कुछ."
       ]
      ],
      "why": "कुछ before an adjective means “rather, somewhat”."
@@ -1053,6 +1341,18 @@
       [
        "किसी",
        "Before a number कोई means “about” and never becomes किसी."
+      ],
+      [
+       "कुछ",
+       "कुछ सौ means “a few hundred”. “About” before a number is कोई."
+      ],
+      [
+       "कई",
+       "कई सौ means “several hundred”. “About” before a number is कोई."
+      ],
+      [
+       "सब",
+       "सब means “all”. “About” before a number is कोई."
       ]
      ],
      "why": "कोई + number: “about, approximately”."
@@ -1073,6 +1373,18 @@
       [
        "कुछ",
        "Before a number, “about” is कोई."
+      ],
+      [
+       "कई",
+       "कई means “several”. “About” before a number is कोई."
+      ],
+      [
+       "हर",
+       "हर means “every”. “About” before a number is कोई."
+      ],
+      [
+       "सब",
+       "सब means “all”. “About” before a number is कोई."
       ]
      ],
      "why": "Compare कोई पाँच दिन में “in about five days”."
@@ -1093,6 +1405,18 @@
       [
        "कौनसा",
        "Before में, कौनसा becomes oblique: कौनसे."
+      ],
+      [
+       "किन",
+       "किन is plural. शहर here is one city, so किस."
+      ],
+      [
+       "कोई",
+       "कोई means “some”, and before में it would become किसी. The question needs “which”, किस."
+      ],
+      [
+       "इस",
+       "इस शहर means “this city”. The question needs “which”, किस."
       ]
      ],
      "why": "Don't confuse किसी (oblique of कोई) with किस (oblique of कौन)."
@@ -1113,6 +1437,18 @@
       [
        "कुछ",
        "कुछ कमरे would be “some rooms”, and they would be plural and oblique: कुछ कमरों में."
+      ],
+      [
+       "किसी",
+       "किसी कमरे में means “in some room”. “Every” is हर."
+      ],
+      [
+       "इस",
+       "इस कमरे में means “in this room”. “Every” is हर."
+      ],
+      [
+       "कोई",
+       "कोई means “some”, and before में it would become किसी. “Every” is हर."
       ]
      ],
      "why": "हर “each, every” + a singular noun."
@@ -1141,6 +1477,18 @@
       [
        "मेरा",
        "मेरा means “my”. The person who needs takes को, giving मुझे."
+      ],
+      [
+       "उसे",
+       "उसे means “to him” or “to her”: “He needs …”."
+      ],
+      [
+       "हमें",
+       "हमें means “to us”: “We need …”."
+      ],
+      [
+       "तुम्हें",
+       "तुम्हें means “to you”: “You need …”."
       ]
      ],
      "why": "चाहिए “is needed”: the person takes को, the thing is the subject."
@@ -1161,6 +1509,18 @@
       [
        "थीं",
        "थीं is feminine. समोसा is masculine."
+      ],
+      [
+       "थी",
+       "थी is feminine singular. The verb agrees with समोसे, masculine plural."
+      ],
+      [
+       "हैं",
+       "हैं is present: “The guests need more samosas”. The sentence is about what used to happen."
+      ],
+      [
+       "है",
+       "है is present and singular."
       ]
      ],
      "why": "For the past, add था, थी, थे, थीं to चाहिए."
@@ -1181,6 +1541,18 @@
       [
        "थीं",
        "थीं is plural. There is one book."
+      ],
+      [
+       "थे",
+       "थे is masculine plural. The verb agrees with किताब, feminine singular."
+      ],
+      [
+       "है",
+       "है is present: “Raj needs a new book”. The sentence is about what used to happen."
+      ],
+      [
+       "हैं",
+       "हैं is present and plural."
       ]
      ],
      "why": "चाहिए थी agrees with किताब."
@@ -1201,6 +1573,18 @@
       [
        "ज़रूर",
        "ज़रूर means “of course, certainly”."
+      ],
+      [
+       "वजह",
+       "वजह means “reason”. “Need” is ज़रूरत."
+      ],
+      [
+       "देर",
+       "देर means “delay”. “Need” is ज़रूरत."
+      ],
+      [
+       "फ़र्क़",
+       "फ़र्क़ means “difference”. “Need” is ज़रूरत."
       ]
      ],
      "why": "X को Y की ज़रूरत है “X needs Y”, literally “to X is a need of Y”."
@@ -1221,6 +1605,18 @@
       [
        "को",
        "Only the person takes को. The thing needed is linked by की."
+      ],
+      [
+       "के",
+       "के means “of”. ज़रूरत is feminine, so it takes की."
+      ],
+      [
+       "से",
+       "से means “from”. ज़रूरत is feminine, so it takes की."
+      ],
+      [
+       "में",
+       "में means “in”. ज़रूरत is feminine, so it takes की."
       ]
      ],
      "why": "ज़रूरत is a feminine noun: की ज़रूरत."
@@ -1238,6 +1634,18 @@
       [
        "मोहन को चप्पलों का ज़रूरत है ।",
        "ज़रूरत is feminine, so की, not का."
+      ],
+      [
+       "मोहन को चप्पलों की ज़रूरत थी ।",
+       "थी is past: “Mohan needed sandals”."
+      ],
+      [
+       "मोहन चप्पलों की ज़रूरत है ।",
+       "The one who needs takes को, मोहन को."
+      ],
+      [
+       "मोहन को जूतों की ज़रूरत है ।",
+       "जूतों means “shoes”. Sandals are चप्पलों."
       ]
      ],
      "why": "The thing needed becomes oblique before की ज़रूरत.",
@@ -1262,6 +1670,18 @@
       [
        "किस",
        "किस को चाय चाहिए ? asks “who wants tea?”. With क्या, a yes/no question, it is किसी."
+      ],
+      [
+       "उन",
+       "उन को means “to them”: “Do they want tea?”."
+      ],
+      [
+       "किन",
+       "किन is the plural oblique of कौन, “which?”. “Anyone” before को is किसी."
+      ],
+      [
+       "हर",
+       "हर needs a noun after it. “Anyone” before को is किसी."
       ]
      ],
      "why": "किसी को “to anyone”."
@@ -1279,6 +1699,18 @@
       [
        "कोई यह पुरानी गाड़ी नहीं चाहिए ।",
        "The person who needs must take को, as in किसी को."
+      ],
+      [
+       "किसी को यह पुरानी गाड़ी चाहिए ।",
+       "There is no नहीं, “Someone needs this old car”."
+      ],
+      [
+       "किसी को यह पुराना गाड़ी नहीं चाहिए ।",
+       "पुराना is masculine. गाड़ी is feminine, so पुरानी."
+      ],
+      [
+       "हर किसी को यह पुरानी गाड़ी नहीं चाहिए ।",
+       "हर किसी को … नहीं means “not everyone”. “Nobody” is किसी को … नहीं."
       ]
      ],
      "why": "किसी को … नहीं चाहिए “nobody needs”."
@@ -1307,6 +1739,18 @@
       [
        "पाँचवें",
        "पाँचवें is masculine plural or oblique. क्लास is feminine: पाँचवीं."
+      ],
+      [
+       "पाँच",
+       "पाँच means “five”. “Fifth” is पाँचवाँ, and with क्लास it is पाँचवीं."
+      ],
+      [
+       "चौथी",
+       "चौथी means “fourth”. The sentence needs “fifth”, पाँचवीं."
+      ],
+      [
+       "छठी",
+       "छठी means “sixth”. The sentence needs “fifth”, पाँचवीं."
       ]
      ],
      "why": "Ordinals inflect like adjectives, with nasal endings: पाँचवाँ, पाँचवीं, पाँचवें."
@@ -1327,6 +1771,18 @@
       [
        "तीसरी",
        "तीसरी is feminine. सवाल is masculine."
+      ],
+      [
+       "तीन",
+       "तीन means “three”. “Third” is तीसरा."
+      ],
+      [
+       "तीसरे",
+       "तीसरे is masculine plural or oblique. सवाल here is direct singular, so तीसरा."
+      ],
+      [
+       "दूसरा",
+       "दूसरा means “second”. The sentence needs “third”, तीसरा."
       ]
      ],
      "why": "पहला, दूसरा, तीसरा, चौथा, then पाँचवाँ, छठा, सातवाँ …"
@@ -1347,6 +1803,18 @@
       [
        "पहले",
        "पहले is masculine plural or oblique (and also the adverb “before”). छुट्टी is feminine."
+      ],
+      [
+       "दूसरी",
+       "दूसरी means “second”. The sentence needs “first”, पहली."
+      ],
+      [
+       "एक",
+       "एक means “one”. “First” is पहला, and with छुट्टी it is पहली."
+      ],
+      [
+       "तीसरी",
+       "तीसरी means “third”. The sentence needs “first”, पहली."
       ]
      ],
      "why": "पहला “first” agrees like an -ा adjective."
@@ -1367,6 +1835,18 @@
       [
        "चारवाँ",
        "Not a word: “fourth” is irregular, चौथा."
+      ],
+      [
+       "चार",
+       "चार means “four”. “Fourth” is चौथा, and before के साथ it is चौथे."
+      ],
+      [
+       "चौथी",
+       "चौथी is feminine. बेटे is masculine."
+      ],
+      [
+       "तीसरे",
+       "तीसरे means “third”. The sentence needs “fourth”, चौथे."
       ]
      ],
      "why": "Ordinals take the oblique like other -ा adjectives."
@@ -1384,6 +1864,18 @@
       [
        "छह",
        "छह is “six”, the cardinal number."
+      ],
+      [
+       "सातवाँ",
+       "सातवाँ means “seventh”."
+      ],
+      [
+       "पाँचवाँ",
+       "पाँचवाँ means “fifth”."
+      ],
+      [
+       "छहों",
+       "छहों means “all six”."
       ]
      ],
      "why": "छठा “sixth”, सातवाँ “seventh”."
@@ -1401,6 +1893,18 @@
       [
        "बारहों",
        "The ending -ों makes an aggregative, बारहों “all twelve”."
+      ],
+      [
+       "बारह",
+       "बारह means “twelve”. Ordinals add -वाँ: बारहवाँ."
+      ],
+      [
+       "दसवाँ",
+       "दसवाँ means “tenth”."
+      ],
+      [
+       "आठवाँ",
+       "आठवाँ means “eighth”."
       ]
      ],
      "why": "From “fifth” on, add the nasal ending -वाँ to the number."
@@ -1421,6 +1925,18 @@
       [
        "तीसरे",
        "तीसरे means “third”."
+      ],
+      [
+       "दोनों",
+       "दोनों means “both”. The sentence needs “all three”, तीनों."
+      ],
+      [
+       "चारों",
+       "चारों means “all four”. The sentence needs “all three”, तीनों."
+      ],
+      [
+       "तीसरा",
+       "तीसरा means “third”, and it is singular. The sentence needs “all three”, तीनों."
       ]
      ],
      "why": "Aggregatives add -ों to the number: तीनों, चारों."
@@ -1441,6 +1957,18 @@
       [
        "सौ",
        "सौ is “a hundred”. “Hundreds of” is सैकड़ों."
+      ],
+      [
+       "हज़ारों",
+       "हज़ारों means “thousands of”. The sentence needs “hundreds of”, सैकड़ों."
+      ],
+      [
+       "दर्जनों",
+       "दर्जनों means “dozens of”. The sentence needs “hundreds of”, सैकड़ों."
+      ],
+      [
+       "लाखों",
+       "लाखों means “hundreds of thousands of”. The sentence needs “hundreds of”, सैकड़ों."
       ]
      ],
      "why": "Aggregatives also give multiples: दर्जनों, सैकड़ों, हज़ारों."
@@ -1461,6 +1989,18 @@
       [
        "दो",
        "दो is just “two”. “Both” is दोनों."
+      ],
+      [
+       "तीनों",
+       "तीनों means “all three”. The sentence needs “both”, दोनों."
+      ],
+      [
+       "दूसरे",
+       "दूसरे means “other” or “second”. The sentence needs “both”, दोनों."
+      ],
+      [
+       "चारों",
+       "चारों means “all four”. The sentence needs “both”, दोनों."
       ]
      ],
      "why": "दोनों is the irregular aggregative of दो."
@@ -1481,6 +2021,18 @@
       [
        "सैकड़ों",
        "सैकड़ों means “hundreds of”."
+      ],
+      [
+       "लाखों",
+       "लाखों means “hundreds of thousands of”. The sentence needs “thousands of”, हज़ारों."
+      ],
+      [
+       "दर्जनों",
+       "दर्जनों means “dozens of”. The sentence needs “thousands of”, हज़ारों."
+      ],
+      [
+       "करोड़ों",
+       "करोड़ों means “tens of millions of”. The sentence needs “thousands of”, हज़ारों."
       ]
      ],
      "why": "हज़ार “thousand” → हज़ारों “thousands of”."
@@ -1509,6 +2061,18 @@
       [
        "होती",
        "होती is feminine. डाकघर is masculine."
+      ],
+      [
+       "होते",
+       "होते is plural. डाकघर is singular, so होता."
+      ],
+      [
+       "होना",
+       "होना is the infinitive. The sentence needs the participle, होता."
+      ],
+      [
+       "करते",
+       "बंद करना needs someone who closes something. The post office itself closes: बंद होता है."
       ]
      ],
      "why": "करना verbs are transitive; their होना partners are intransitive."
@@ -1529,6 +2093,18 @@
       [
        "करती",
        "करती is feminine. The speaker is a man."
+      ],
+      [
+       "करते",
+       "करते is plural. मैं is singular, so करता."
+      ],
+      [
+       "करना",
+       "करना is the infinitive. The sentence needs the participle, करता."
+      ],
+      [
+       "होते",
+       "शुरू होना means “to begin” by itself. I start something: शुरू करता हूँ."
       ]
      ],
      "why": "काम शुरू करना “to begin work”."
@@ -1549,6 +2125,18 @@
       [
        "होती",
        "होती is feminine. काम is masculine."
+      ],
+      [
+       "होते",
+       "होते is plural. काम is singular, so होता."
+      ],
+      [
+       "करते",
+       "शुरू करना needs someone who starts something. The work itself starts: शुरू होता है."
+      ],
+      [
+       "होना",
+       "होना is the infinitive. The sentence needs the participle, होता."
       ]
      ],
      "why": "शुरू होना “to begin” has no object."
@@ -1569,6 +2157,18 @@
       [
        "शुरू",
        "शुरू करना means “to begin”."
+      ],
+      [
+       "ठीक",
+       "ठीक करती है means “mends” or “fixes”. “Cleans” is साफ़ करती है."
+      ],
+      [
+       "पसंद",
+       "पसंद करती है means “likes”. “Cleans” is साफ़ करती है."
+      ],
+      [
+       "बंद",
+       "बंद करती है means “closes”. “Cleans” is साफ़ करती है."
       ]
      ],
      "why": "साफ़ “clean” + करना “to clean”."
@@ -1589,6 +2189,18 @@
       [
        "साफ़",
        "साफ़ करना means “to clean”."
+      ],
+      [
+       "पसंद",
+       "पसंद करता है means “likes”. “Finishes” is ख़त्म करता है."
+      ],
+      [
+       "ठीक",
+       "ठीक करता है means “mends” or “fixes”. “Finishes” is ख़त्म करता है."
+      ],
+      [
+       "महसूस",
+       "महसूस करता है means “feels”. “Finishes” is ख़त्म करता है."
       ]
      ],
      "why": "ख़त्म “finished” + करना “to finish”."
@@ -1606,6 +2218,18 @@
       [
        "मेरी छुट्टी शुक्रवार को ख़त्म होता है ।",
        "होता is masculine. छुट्टी is feminine."
+      ],
+      [
+       "मेरी छुट्टी शुक्रवार को शुरू होती है ।",
+       "शुरू होती है means “begins”. “Ends” is ख़त्म होती है."
+      ],
+      [
+       "मेरी छुट्टी शुक्रवार को ख़त्म होती थी ।",
+       "होती थी means “used to end”."
+      ],
+      [
+       "मेरी छुट्टी शुक्रवार को ख़त्म होते हैं ।",
+       "होते हैं is plural. छुट्टी is feminine singular, so होती है."
       ]
      ],
      "why": "The intransitive partner of ख़त्म करना is ख़त्म होना."
@@ -1626,6 +2250,18 @@
       [
        "होती",
        "होती is feminine. स्कूल is masculine."
+      ],
+      [
+       "होते",
+       "होते is plural. स्कूल is singular, so होता."
+      ],
+      [
+       "होना",
+       "होना is the infinitive. The sentence needs the participle, होता."
+      ],
+      [
+       "करते",
+       "शुरू करना needs someone who starts something. School itself started: शुरू होता था."
       ]
      ],
      "why": "होता था is the past imperfective of शुरू होना."
@@ -1993,6 +2629,18 @@
       [
        "I am very frightened at night.",
        "थी puts it in the past, and बचपन में means “in childhood”."
+      ],
+      [
+       "As a child I used to be very frightened in the morning.",
+       "रात को means “at night”."
+      ],
+      [
+       "As a child I was never frightened at night.",
+       "There is no कभी नहीं, बहुत डरती थी means “used to be very frightened”."
+      ],
+      [
+       "As a child I used to sleep a lot at night.",
+       "डरती means “be frightened”. “Sleep” is सोती."
       ]
      ],
      "why": "The past imperfective, participle + था, थी, थे or थीं, tells of a past habit: “used to …”. बचपन में means “in childhood”."
@@ -2012,6 +2660,18 @@
       [
        "Everyone is at home in the evening.",
        "“Everyone” would be हर कोई."
+      ],
+      [
+       "There is always something or other at home in the evening.",
+       "कोई न कोई means “someone or other”. “Something or other” is कुछ न कुछ."
+      ],
+      [
+       "There was always someone at home in the evening.",
+       "होता है is present: “there is”."
+      ],
+      [
+       "There is sometimes someone at home in the evening.",
+       "हमेशा means “always”."
       ]
      ],
      "why": "कोई न कोई means “someone or other”. हमेशा means “always”."
@@ -2031,6 +2691,18 @@
       [
        "Some weather is cold today.",
        "कुछ before an adjective is an adverb: “rather”."
+      ],
+      [
+       "The weather is rather hot today.",
+       "ठंडा means “cold”."
+      ],
+      [
+       "The weather was rather cold today.",
+       "है is present: “is”."
+      ],
+      [
+       "The weather is rather cold tomorrow.",
+       "आज means “today”."
       ]
      ],
      "why": "कुछ before an adjective is an adverb meaning “rather, somewhat”."
@@ -2050,6 +2722,18 @@
       [
        "Someone else needed it.",
        "“Someone else” would be कोई और. उसे is the person who needed."
+      ],
+      [
+       "He needs something else.",
+       "था is past: “needed”."
+      ],
+      [
+       "I needed something else.",
+       "उसे means “to him” or “to her”, not “to me”."
+      ],
+      [
+       "He had something else.",
+       "चाहिए means “needed” or “wanted”, not “had”."
       ]
      ],
      "why": "कुछ और means “something else, some more”. चाहिए था is the past of चाहिए, and उसे is the person who needed."
@@ -2069,6 +2753,18 @@
       [
        "Some student was sitting at the station for five hours.",
        "कोई before a number means “about”, and बैठे थे is plural."
+      ],
+      [
+       "About five students are sitting at the station.",
+       "थे is past: “were sitting”."
+      ],
+      [
+       "About five teachers were sitting at the station.",
+       "विद्यार्थी means “students”. A teacher is अध्यापक."
+      ],
+      [
+       "About five students were sitting at the hotel.",
+       "स्टेशन is the station. A hotel is होटल."
       ]
      ],
      "why": "Before a number, कोई means “about”. बैठे थे “were sitting” is plural, agreeing with the five students."
@@ -2088,6 +2784,18 @@
       [
        "All three of my sisters are doctors.",
        "“All three” would be the aggregative तीनों."
+      ],
+      [
+       "My second sister is a doctor.",
+       "तीसरी means “third”."
+      ],
+      [
+       "My third brother is a doctor.",
+       "बहिन means “sister”."
+      ],
+      [
+       "My third sister was a doctor.",
+       "है is present: “is”."
       ]
      ],
      "why": "तीसरी is the ordinal “third”, agreeing with बहिन, which is feminine. The aggregative “all three” would be तीनों."
@@ -2107,6 +2815,18 @@
       [
        "Thousands of letters come to the office.",
        "थीं puts it in the past: “used to come”."
+      ],
+      [
+       "Hundreds of letters used to come to the office.",
+       "हज़ारों means “thousands of”."
+      ],
+      [
+       "Thousands of letters used to go out from the office.",
+       "आती means “come”."
+      ],
+      [
+       "Thousands of newspapers used to come to the office.",
+       "चिट्ठियाँ means “letters”."
       ]
      ],
      "why": "हज़ारों is the aggregative “thousands of”. आती थीं is the past imperfective, “used to come”, agreeing with चिट्ठियाँ, which is feminine plural."
@@ -2126,6 +2846,18 @@
       [
        "My brother needs new shoes.",
        "थे puts it in the past: “needed”."
+      ],
+      [
+       "My brother needed new sandals.",
+       "जूते means “shoes”. Sandals are चप्पलें."
+      ],
+      [
+       "My brother needed old shoes.",
+       "नए means “new”."
+      ],
+      [
+       "My brothers needed new shoes.",
+       "भाई को is singular. “Brothers” would be भाइयों को."
       ]
      ],
      "why": "चाहिए means “is needed”, and the person who needs takes को. चाहिए थे is past and agrees with जूते, which is masculine plural."
@@ -2151,6 +2883,18 @@
       [
        "Yes, as long as कल is added",
        "कल does not change the meaning of the tense. A single event needs the perfective."
+      ],
+      [
+       "Yes, but only in the negative",
+       "Negative or not, a one-off past event needs the perfective."
+      ],
+      [
+       "Yes, if the speaker is a man",
+       "The speaker makes no difference. A one-off past event needs the perfective."
+      ],
+      [
+       "Yes, as long as it ends in था",
+       "था makes it “used to”. A one-off past event needs the perfective."
       ]
      ],
      "why": "The past imperfective always has the sense “used to …”."
@@ -2168,6 +2912,18 @@
       [
        "चाहिए",
        "चाहिए is the verb, “is needed”."
+      ],
+      [
+       "को",
+       "को is a postposition. The subject is थैला, which चाहिए goes with."
+      ],
+      [
+       "नया",
+       "नया describes the subject. The subject itself is थैला."
+      ],
+      [
+       "राज को",
+       "राज को is oblique, and an oblique phrase is never the subject. The subject is थैला."
       ]
      ],
      "why": "The thing needed is the subject; that is why चाहिए था or थी agrees with it."
@@ -2185,6 +2941,18 @@
       [
        "किसी is singular and किस is plural",
        "Both are singular. The plural obliques are कुछ (for कोई) and किन (for कौन)."
+      ],
+      [
+       "किस is polite and किसी is casual",
+       "Politeness has nothing to do with it. किसी comes from कोई, and किस from कौन."
+      ],
+      [
+       "किसी and किस mean the same",
+       "किसी means “some(one)” and किस asks “who?” or “which?”."
+      ],
+      [
+       "किसी is feminine and किस is masculine",
+       "Neither shows gender. किसी comes from कोई, and किस from कौन."
       ]
      ],
      "why": "किसी शहर में “in some city”, किस शहर में ? “in which city?”."
@@ -2202,6 +2970,18 @@
       [
        "Never: it always becomes किसी",
        "Before a number it stays कोई, as in कोई दस दिन से."
+      ],
+      [
+       "When it is plural",
+       "In the plural it becomes कुछ. It stays कोई only for “about” before a number."
+      ],
+      [
+       "When it means “someone”",
+       "Then it becomes किसी, as in किसी को."
+      ],
+      [
+       "After हर",
+       "हर कोई becomes हर किसी before a postposition."
       ]
      ],
      "why": "कोई दस दिन से “for about ten days”."
@@ -2219,6 +2999,18 @@
       [
        "They stay कोई and किसी",
        "कोई and किसी are singular. With plurals it is कुछ."
+      ],
+      [
+       "कई, in both",
+       "कई means “several”. The plural of कोई and किसी is कुछ."
+      ],
+      [
+       "सब, in both",
+       "सब means “all”. The plural of कोई and किसी is कुछ."
+      ],
+      [
+       "किन, in both",
+       "किन is the plural oblique of कौन. The plural of कोई and किसी is कुछ."
       ]
      ],
      "why": "कई “several” is another plural partner of कोई."
@@ -2236,6 +3028,18 @@
       [
        "Because होती है describes a habit",
        "Habits use the imperfective with both verbs: मोहन दुकान बंद करता है is also a habit."
+      ],
+      [
+       "Because someone closes the shop, and होना shows that",
+       "A person closing something takes बंद करना. होना is used when nothing is acted on."
+      ],
+      [
+       "Because बंद is a verb",
+       "बंद is an adjective, “closed”. होना or करना makes the verb."
+      ],
+      [
+       "Because होती है is more polite",
+       "Politeness has nothing to do with it. होना is used when nothing is acted on."
       ]
      ],
      "why": "करना verbs take an object (मोहन दुकान बंद करता है), but होना verbs do not."
@@ -2253,6 +3057,18 @@
       [
        "Like -ा adjectives, without the nasal: पाँचवी, पाँचवे",
        "The nasal stays in every form: पाँचवाँ, पाँचवीं, पाँचवें."
+      ],
+      [
+       "Like nouns, adding -एँ in the plural: पाँचवाएँ",
+       "Ordinals agree like -ा adjectives, with nasal endings: पाँचवीं, पाँचवें."
+      ],
+      [
+       "Only with feminine nouns, as in पाँचवीं",
+       "They agree with any noun, like -ा adjectives: पाँचवाँ, पाँचवें, पाँचवीं."
+      ],
+      [
+       "With -ों before a postposition: पाँचवों",
+       "Like any adjective before a noun, an ordinal never takes -ों: पाँचवें कमरे में."
       ]
      ],
      "why": "पहला, दूसरा, तीसरा, चौथा and छठा agree like ordinary -ा adjectives."
@@ -2281,9 +3097,21 @@
   "दोओं": "doõ",
   "पाँचवी": "pā̃cvī",
   "पाँचवे": "pā̃cve",
+  "पाँचवाएँ": "pā̃cvāẽ",
+  "पाँचवों": "pā̃cvõ",
   "उठतें": "uṭhtẽ",
   "जातें": "jātẽ",
   "बेटियें": "beṭiyẽ",
   "पहलें": "pahlẽ"
+ },
+ "untaught": {
+  "खेलो": "khelo",
+  "होतीं": "hotī̃",
+  "होगा": "hogā",
+  "खातीं": "khātī̃",
+  "जूतों": "jūtõ",
+  "चौथी": "cauthī",
+  "छठी": "chaṭhī",
+  "छहों": "chahõ"
  }
 }

@@ -385,6 +385,18 @@
       [
        "थीं",
        "थीं is plural. मैं is one person, so a woman says मैं थी."
+      ],
+      [
+       "थे",
+       "थे is masculine plural, for हम, आप, ये, वे and respected people."
+      ],
+      [
+       "हूँ",
+       "हूँ is present: “I am in the market”. The sentence is about the past."
+      ],
+      [
+       "है",
+       "है is present, and it goes with यह, वह and singular nouns, not मैं."
       ]
      ],
      "why": "Unlike है, the past tense shows gender: मैं था (man), मैं थी (woman)."
@@ -405,6 +417,18 @@
       [
        "थे",
        "थे is masculine plural (also used for आप, तुम, हम and respected people)."
+      ],
+      [
+       "थीं",
+       "थीं is feminine plural."
+      ],
+      [
+       "है",
+       "है is present: “Pinki is ill”. The sentence is about the past."
+      ],
+      [
+       "हैं",
+       "हैं is present and plural."
       ]
      ],
      "why": "One woman spoken of plainly takes थी."
@@ -425,6 +449,18 @@
       [
        "थे",
        "थे is masculine. दुकान is feminine."
+      ],
+      [
+       "था",
+       "था is masculine singular."
+      ],
+      [
+       "हैं",
+       "हैं is present: “Both shops are closed”. The sentence is about the past."
+      ],
+      [
+       "है",
+       "है is present and singular."
       ]
      ],
      "why": "दुकानें is feminine plural, so the verb is थीं."
@@ -445,6 +481,18 @@
       [
        "थीं",
        "थीं is feminine. समोसा is masculine."
+      ],
+      [
+       "थी",
+       "थी is feminine singular."
+      ],
+      [
+       "हैं",
+       "हैं is present: “The samosas are very hot”. The sentence is about the past."
+      ],
+      [
+       "है",
+       "है is present and singular."
       ]
      ],
      "why": "समोसे is masculine plural, so the verb is थे."
@@ -465,6 +513,18 @@
       [
        "थीं",
        "थीं is feminine plural (also used for आप, तुम, हम and respected women). Mr Sharma is a man."
+      ],
+      [
+       "थी",
+       "थी is feminine singular."
+      ],
+      [
+       "हैं",
+       "हैं is present: “Mr Sharma is in Varanasi”. The sentence is about the past."
+      ],
+      [
+       "है",
+       "है is present and singular, and शर्मा जी takes the plural of respect."
       ]
      ],
      "why": "Respect works in the past as in the present: शर्मा जी … थे."
@@ -485,6 +545,18 @@
       [
        "थे",
        "थे is right for a man. A woman is asked आप … थीं ?"
+      ],
+      [
+       "था",
+       "था is masculine singular."
+      ],
+      [
+       "हैं",
+       "हैं is present: “Where are you?”. The sentence is about the past."
+      ],
+      [
+       "हो",
+       "हो goes with तुम, and it is present."
       ]
      ],
      "why": "आप takes the plural: थे for a man, थीं for a woman."
@@ -505,6 +577,18 @@
       [
        "थीं",
        "थीं would be said by women. Men say हम थे."
+      ],
+      [
+       "थी",
+       "थी is feminine singular."
+      ],
+      [
+       "हैं",
+       "हैं is present: “We are out”. The sentence is about the past."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं, and it is present."
       ]
      ],
      "why": "हम is plural: थे for men or a mixed group, थीं for women."
@@ -525,6 +609,18 @@
       [
        "थे",
        "थे is plural, but here कमरा is one room."
+      ],
+      [
+       "थीं",
+       "थीं is feminine plural."
+      ],
+      [
+       "है",
+       "है is present: “The room is very dirty”. The sentence is about the past."
+      ],
+      [
+       "हैं",
+       "हैं is present and plural."
       ]
      ],
      "why": "कमरा is masculine singular, like गंदा, so the verb is था."
@@ -545,6 +641,18 @@
       [
        "थीं",
        "थीं is feminine. पहाड़ is masculine."
+      ],
+      [
+       "थी",
+       "थी is feminine singular."
+      ],
+      [
+       "हैं",
+       "हैं is present: “These mountains are very high”. The sentence is about the past."
+      ],
+      [
+       "है",
+       "है is present and singular."
       ]
      ],
      "why": "ये पहाड़ is masculine plural, so the verb is थे."
@@ -565,6 +673,18 @@
       [
        "थे",
        "थे is masculine. किताब is feminine."
+      ],
+      [
+       "था",
+       "था is masculine singular."
+      ],
+      [
+       "हैं",
+       "हैं is present: “Where are the books?”. The sentence is about the past."
+      ],
+      [
+       "है",
+       "है is present and singular."
       ]
      ],
      "why": "किताबें is feminine plural, so the verb is थीं."
@@ -585,6 +705,18 @@
       [
        "थीं",
        "थीं is feminine plural (also used for आप, तुम, हम and respected women)."
+      ],
+      [
+       "है",
+       "है is present: “Prakash is abroad”. The sentence is about the past."
+      ],
+      [
+       "हो",
+       "हो goes with तुम, and it is present."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं, and it is present."
       ]
      ],
      "why": "Prakash spoken of plainly takes था. विदेश में means “abroad”."
@@ -605,6 +737,18 @@
       [
        "थी",
        "थी is feminine singular."
+      ],
+      [
+       "थीं",
+       "थीं is feminine plural."
+      ],
+      [
+       "है",
+       "है is present: “Mohan isn't at the shop”. The sentence is about the past."
+      ],
+      [
+       "हो",
+       "हो goes with तुम, and it is present."
       ]
      ],
      "why": "नहीं comes before the verb, as in the present: नहीं था."
@@ -622,6 +766,18 @@
       [
        "लड़कियाँ बाहर थे ।",
        "थे is masculine. लड़की is feminine."
+      ],
+      [
+       "लड़कियाँ बाहर था ।",
+       "था is masculine singular. लड़कियाँ is feminine plural."
+      ],
+      [
+       "लड़कियाँ बाहर हैं ।",
+       "This is the sentence unchanged, in the present."
+      ],
+      [
+       "लड़कियाँ बाहर होंगी ।",
+       "होंगी means “will be”. The past is थीं."
       ]
      ],
      "why": "हैं becomes थीं for a feminine plural subject.",
@@ -651,6 +807,18 @@
       [
        "It makes आप oblique",
        "तो is not a postposition, so it never changes the case of the word before it."
+      ],
+      [
+       "It means “too”, like भी",
+       "“Too” is भी. तो at the start of a sentence means “so” or “then”."
+      ],
+      [
+       "It makes the sentence negative, like नहीं",
+       "Negatives use नहीं. तो at the start means “so” or “then”."
+      ],
+      [
+       "It means “that”, like कि",
+       "“That” joining a clause is कि. तो at the start means “so” or “then”."
       ]
      ],
      "why": "At the beginning of a sentence or phrase, तो means “so” or “then”.",
@@ -672,6 +840,18 @@
       [
        "It makes मैं oblique",
        "तो is not a postposition, so it never changes the case of the word before it."
+      ],
+      [
+       "It means “too”: “I was at college too”",
+       "“Too” would be भी. तो after a word contrasts it with someone else."
+      ],
+      [
+       "It means “that”, like कि",
+       "“That” joining a clause is कि. तो after a word contrasts it with someone else."
+      ],
+      [
+       "It makes the sentence a question",
+       "Questions use क्या or a question word. तो after a word contrasts it with someone else."
       ]
      ],
      "why": "After a word or phrase, तो sets it against something else in the same context.",
@@ -696,6 +876,18 @@
       [
        "से",
        "से is a postposition (“from, than”). It would need the oblique कमरे and makes no sense here."
+      ],
+      [
+       "कि",
+       "कि means “that” and starts a clause. The contrast with पर needs तो."
+      ],
+      [
+       "और",
+       "और बड़ा means “bigger”. The sentence says the room was big, with तो for contrast."
+      ],
+      [
+       "बहुत",
+       "बहुत बड़ा means “very big”. The sentence says only “big”, with तो for contrast."
       ]
      ],
      "why": "तो after कमरा contrasts the room with the garden. तो is not a postposition, so it never changes the case of the word before it."
@@ -713,6 +905,18 @@
       [
        "Only when it comes first in the sentence",
        "At the start तो means “so”. It never works as a postposition."
+      ],
+      [
+       "Yes, but the word before it stays direct",
+       "तो is not a postposition at all. That is why the word before it stays direct."
+      ],
+      [
+       "Only after a pronoun",
+       "तो is never a postposition, whatever comes before it."
+      ],
+      [
+       "Only in the past tense",
+       "तो is never a postposition, in any tense."
       ]
      ],
      "why": "तो is not a postposition, so it never changes the case of the word before it."
@@ -732,6 +936,18 @@
       [
        "The weather is good today too.",
        "“Too” is भी. तो sets today against other days."
+      ],
+      [
+       "Today the weather is bad (on other days it isn't).",
+       "अच्छा means “good”."
+      ],
+      [
+       "The weather was good today.",
+       "है is present: “is”, not “was”."
+      ],
+      [
+       "Is the weather good today?",
+       "There is no क्या, and the sentence ends in a full stop. तो after आज contrasts today with other days."
       ]
      ],
      "why": "तो after आज contrasts today with other days."
@@ -752,6 +968,18 @@
       [
        "कि",
        "कि (“that”) joins a clause to words like मालूम है. It does not open a question."
+      ],
+      [
+       "पर",
+       "पर at the start means “but”. “So” is तो."
+      ],
+      [
+       "और",
+       "और at the start means “and”. “So” is तो."
+      ],
+      [
+       "क्या",
+       "The sentence already asks with कहाँ, so it needs no क्या. “So” is तो."
       ]
      ],
      "why": "At the start of a sentence तो means “so, then”."
@@ -769,6 +997,18 @@
       [
        "था — he was, but no longer is",
        "तो points back at what comes just before it, here मोहन, not the verb था."
+      ],
+      [
+       "में — in the market, rather than near it",
+       "तो follows the word it contrasts, and here that word is मोहन."
+      ],
+      [
+       "None: तो here means “so”",
+       "तो means “so” only at the start of a sentence. After a word it contrasts that word."
+      ],
+      [
+       "All three: मोहन, बाज़ार and था",
+       "तो contrasts only the word just before it, मोहन."
       ]
      ],
      "why": "तो contrasts the word or phrase just before it."
@@ -797,6 +1037,18 @@
       [
        "तक",
        "तक means “up to, as far as”. “Than” is से."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”. In a comparison, “than” is से."
+      ],
+      [
+       "को",
+       "को means “to”. In a comparison, “than” is से."
+      ],
+      [
+       "का",
+       "का means “of”. In a comparison, “than” is से."
       ]
      ],
      "why": "Comparisons use से “than” after the thing compared against, and an ordinary adjective."
@@ -817,6 +1069,18 @@
       [
        "कमरों",
        "कमरों is the oblique plural, “rooms”. The English says one room."
+      ],
+      [
+       "कमरें",
+       "Not a word: -ें is a feminine plural ending. Before से, कमरा becomes कमरे."
+      ],
+      [
+       "घर",
+       "घर means “house”. The sentence needs “room”, कमरे."
+      ],
+      [
+       "बग़ीचे",
+       "बग़ीचे means “garden”. The sentence needs “room”, कमरे."
       ]
      ],
      "why": "The noun before से is oblique, like any noun before a postposition."
@@ -837,6 +1101,18 @@
       [
        "छोटे",
        "छोटे would be plural or respectful. Pinki spoken of plainly takes the singular."
+      ],
+      [
+       "बड़ी",
+       "बड़ी means “bigger” or “older”. The sentence needs “younger”, छोटी."
+      ],
+      [
+       "लंबी",
+       "लंबी means “taller”. The sentence needs “younger”, छोटी."
+      ],
+      [
+       "होशियार",
+       "होशियार means “cleverer”. The sentence needs “younger”, छोटी."
       ]
      ],
      "why": "The adjective agrees with the subject of the sentence. Of people, छोटा and बड़ा mean “younger” and “older”."
@@ -857,6 +1133,18 @@
       [
        "और",
        "और before an adjective means “more”, the opposite of “less”."
+      ],
+      [
+       "बहुत",
+       "बहुत गरम means “very hot”. “Less hot” is कम गरम."
+      ],
+      [
+       "सब",
+       "सब से गरम means “the hottest”. “Less hot” is कम गरम."
+      ],
+      [
+       "एकदम",
+       "एकदम means “completely”. “Less hot” is कम गरम."
       ]
      ],
      "why": "कम “less” before the adjective gives “less … than”."
@@ -877,9 +1165,18 @@
       [
        "तक",
        "तक means “up to”. The superlative uses सब से."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”. In a comparison, “than” is से."
+      ],
+      [
+       "का",
+       "का means “of”. In a comparison, “than” is से."
       ]
      ],
-     "why": "सब से “than all” before an adjective makes the superlative."
+     "why": "सब से “than all” before an adjective makes the superlative.",
+     "few": true
     },
     {
      "id": "cm:5",
@@ -897,6 +1194,18 @@
       [
        "मेरा",
        "मेरा means “my”. Before से you need the pronoun itself, मुझ."
+      ],
+      [
+       "तुझ",
+       "तुझ से means “than you”, from तू."
+      ],
+      [
+       "उस",
+       "उस से means “than him” or “than her”."
+      ],
+      [
+       "हम",
+       "हम से means “than us”."
       ]
      ],
      "why": "मैं becomes मुझ before a postposition, also before से “than”."
@@ -917,6 +1226,18 @@
       [
        "गाड़ी",
        "उन is plural, so the noun must be plural too."
+      ],
+      [
+       "गाड़ियो",
+       "गाड़ियो is the form for calling out. Before से, the plural is गाड़ियों."
+      ],
+      [
+       "दुकानों",
+       "दुकानों means “shops”. The sentence needs “cars”, गाड़ियों."
+      ],
+      [
+       "साइकिलों",
+       "साइकिलों means “bicycles”. The sentence needs “cars”, गाड़ियों."
       ]
      ],
      "why": "The noun compared against is oblique before से — गाड़ियों."
@@ -937,6 +1258,18 @@
       [
        "लंबों",
        "Adjectives never take -ों. Their -े form serves for the oblique plural."
+      ],
+      [
+       "लंबी",
+       "लंबी is feminine. लड़कों is masculine."
+      ],
+      [
+       "छोटे",
+       "छोटे means “short”. The sentence needs “tall”, लंबे."
+      ],
+      [
+       "मोटे",
+       "मोटे means “fat”. The sentence needs “tall”, लंबे."
       ]
      ],
      "why": "An -ा adjective before an oblique noun takes -े."
@@ -957,6 +1290,18 @@
       [
        "ठंडा",
        "ठंडा is singular, but समोसे is plural."
+      ],
+      [
+       "गरम",
+       "गरम means “hot”. The sentence needs “cold”, ठंडे."
+      ],
+      [
+       "अच्छे",
+       "अच्छे means “good”. The sentence needs “cold”, ठंडे."
+      ],
+      [
+       "सस्ते",
+       "सस्ते means “cheap”. The sentence needs “cold”, ठंडे."
       ]
      ],
      "why": "The adjective agrees with the subject, here masculine plural समोसे."
@@ -977,6 +1322,18 @@
       [
        "तुम्हारा",
        "तुम्हारा is masculine, but किताब is feminine."
+      ],
+      [
+       "आपकी",
+       "आपकी is “your” for आप. This is said to तुम."
+      ],
+      [
+       "उस",
+       "उस किताब means “that book”. The sentence needs “your”, तुम्हारी."
+      ],
+      [
+       "मेरी",
+       "मेरी means “my”. The sentence needs “your”, तुम्हारी."
       ]
      ],
      "why": "The possessive agrees with किताब, feminine; -ी forms stay -ी in the oblique."
@@ -997,6 +1354,18 @@
       [
        "प्यारे",
        "प्यारे is plural or oblique. शहर here is singular and direct."
+      ],
+      [
+       "बड़ा",
+       "बड़ा means “big”. सब से बड़ा is “the biggest”. The sentence needs “dearest”, प्यारा."
+      ],
+      [
+       "ख़ूबसूरत",
+       "ख़ूबसूरत means “beautiful”. The sentence needs “dearest”, प्यारा."
+      ],
+      [
+       "पुराना",
+       "पुराना means “old”. The sentence needs “dearest”, प्यारा."
       ]
      ],
      "why": "In सब से प्यारा शहर the adjective agrees with शहर."
@@ -1025,6 +1394,18 @@
       [
        "थी",
        "थी is feminine. बुख़ार is masculine."
+      ],
+      [
+       "थीं",
+       "थीं is feminine plural."
+      ],
+      [
+       "है",
+       "है is present: “Uncle has a fever”. The sentence is about the past."
+      ],
+      [
+       "हैं",
+       "हैं is present and plural. The verb agrees with बुख़ार."
       ]
      ],
      "why": "In X को बुख़ार है the subject is बुख़ार, not the sufferer, so the verb agrees with बुख़ार."
@@ -1045,6 +1426,18 @@
       [
        "हूँ",
        "हूँ goes only with मैं."
+      ],
+      [
+       "थी",
+       "थी is past: “Mother hoped”."
+      ],
+      [
+       "हो",
+       "हो goes with तुम. The verb agrees with आशा."
+      ],
+      [
+       "था",
+       "था is masculine and past. आशा is feminine."
       ]
      ],
      "why": "In X को आशा है the subject is आशा."
@@ -1065,6 +1458,18 @@
       [
        "हो",
        "हो goes only with तुम."
+      ],
+      [
+       "थी",
+       "थी is past: “Pinki liked tea”."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं. The verb agrees with चाय."
+      ],
+      [
+       "था",
+       "था is past and masculine. The verb agrees with चाय, which is feminine."
       ]
      ],
      "why": "X को Y पसंद है is literally “Y is pleasing to X”: the verb agrees with Y."
@@ -1085,6 +1490,18 @@
       [
        "हो",
        "हो goes only with तुम."
+      ],
+      [
+       "थीं",
+       "थीं is past: “Sita liked these old cars”."
+      ],
+      [
+       "थी",
+       "थी is past and singular. The verb agrees with गाड़ियाँ, which is plural."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं. The verb agrees with गाड़ियाँ."
       ]
      ],
      "why": "With पसंद the verb agrees with the thing liked."
@@ -1105,6 +1522,18 @@
       [
        "मेरा",
        "मेरा means “my”. Before को you need the pronoun itself, मुझ."
+      ],
+      [
+       "तुझ",
+       "तुझ को means “you” in the को construction, from तू."
+      ],
+      [
+       "उस",
+       "उस को means “him” or “her”: “He likes this city”."
+      ],
+      [
+       "हम",
+       "हम को means “we”: “We like this city”."
       ]
      ],
      "why": "The person who likes something is marked with को, so मैं becomes मुझ."
@@ -1125,6 +1554,18 @@
       [
        "आशा",
        "आशा is “hope”: पिंकी को आशा है means “Pinki hopes”."
+      ],
+      [
+       "मालूम",
+       "मालूम means “known”. The sentence needs “sorry”, अफ़सोस."
+      ],
+      [
+       "पसंद",
+       "पसंद means “liked”. The sentence needs “sorry”, अफ़सोस."
+      ],
+      [
+       "बुख़ार",
+       "बुख़ार means “fever”. The sentence needs “sorry”, अफ़सोस."
       ]
      ],
      "why": "X को अफ़सोस है is “X is sorry”, literally “to X there is regret”."
@@ -1145,6 +1586,18 @@
       [
        "ज़ुकाम",
        "ज़ुकाम is “a cold”: सीता को ज़ुकाम है means “Sita has a cold”, and a cold cannot be about something."
+      ],
+      [
+       "आशा",
+       "आशा means “hope”. The sentence needs “glad”, ख़ुशी."
+      ],
+      [
+       "मालूम",
+       "मालूम means “known”. The sentence needs “glad”, ख़ुशी."
+      ],
+      [
+       "पसंद",
+       "पसंद means “liked”. The sentence needs “glad”, ख़ुशी."
       ]
      ],
      "why": "X को ख़ुशी है कि … is “X is glad that …”. With a present-tense verb, कल means “tomorrow”."
@@ -1165,6 +1618,18 @@
       [
        "ख़ुशी",
        "ख़ुशी means “happiness”. “Know” is मालूम."
+      ],
+      [
+       "अफ़सोस",
+       "अफ़सोस means “sorrow” or “regret”. The sentence needs “known”, मालूम."
+      ],
+      [
+       "आशा",
+       "आशा means “hope”. The sentence needs “known”, मालूम."
+      ],
+      [
+       "बुख़ार",
+       "बुख़ार means “fever”. The sentence needs “known”, मालूम."
       ]
      ],
      "why": "X को मालूम है is “X knows”, literally “to X it is known”."
@@ -1185,6 +1650,18 @@
       [
        "मेरी",
        "मेरी is feminine, but भाई is masculine."
+      ],
+      [
+       "तुम्हारे",
+       "तुम्हारे means “your”. The sentence needs “my”, मेरे."
+      ],
+      [
+       "आपके",
+       "आपके means “your”. The sentence needs “my”, मेरे."
+      ],
+      [
+       "मुझ",
+       "मुझ is the form of मैं before a postposition. “My” is मेरा, मेरे, मेरी."
       ]
      ],
      "why": "को is a postposition, so the sufferer and its possessive are oblique."
@@ -1205,6 +1682,18 @@
       [
        "लड़की",
        "इन is plural, so the noun must be plural too."
+      ],
+      [
+       "लड़कियो",
+       "लड़कियो is the form for calling out. Before को, the plural is लड़कियों."
+      ],
+      [
+       "लड़कों",
+       "लड़कों means “boys”. The sentence needs “girls”, लड़कियों."
+      ],
+      [
+       "बच्चों",
+       "बच्चों means “children”. The sentence needs “girls”, लड़कियों."
       ]
      ],
      "why": "The person who likes takes को, so the noun is oblique: लड़कियों को."
@@ -1222,6 +1711,18 @@
       [
        "पसंद",
        "पसंद is an adjective, “pleasing”. It describes the subject, समोसे."
+      ],
+      [
+       "हैं",
+       "हैं is the verb. It agrees with the subject, समोसे."
+      ],
+      [
+       "को",
+       "को is a postposition. It makes मोहन oblique, and an oblique word is never the subject."
+      ],
+      [
+       "मोहन को",
+       "को makes मोहन oblique, and an oblique phrase is never the subject. The verb हैं agrees with समोसे."
       ]
      ],
      "why": "With पसंद the thing liked is the subject; the person is oblique with को."
@@ -1239,6 +1740,18 @@
       [
        "बच्चों को बुख़ार थी ।",
        "थी is feminine. बुख़ार is masculine."
+      ],
+      [
+       "बच्चों को बुख़ार थीं ।",
+       "थीं is feminine plural. The verb agrees with बुख़ार, which is masculine singular."
+      ],
+      [
+       "बच्चे को बुख़ार था ।",
+       "बच्चे को is singular: “The child had a fever”."
+      ],
+      [
+       "बच्चों को बुख़ार है ।",
+       "This is the sentence unchanged, in the present."
       ]
      ],
      "why": "The verb agrees with बुख़ार, so है becomes था.",
@@ -1260,6 +1773,18 @@
       [
        "माँ को चाँदी पसंद हैं ।",
        "The verb agrees with चाँदी, which is singular. Respect for माँ does not change it."
+      ],
+      [
+       "माँ को चाँदी पसंद थी ।",
+       "थी is past: “Mother liked silver”."
+      ],
+      [
+       "माँ को सोना पसंद है ।",
+       "सोना means “gold”. Silver is चाँदी."
+      ],
+      [
+       "माँ को चाँदी पसंद नहीं है ।",
+       "नहीं makes it negative: “Mother doesn't like silver”."
       ]
      ],
      "why": "X को Y पसंद है — Y is the subject, and the verb agrees with it."
@@ -1285,6 +1810,18 @@
       [
        "क्या आप मालूम हैं कि मेरा चश्मा कहाँ है ?",
        "The person who knows takes को — आप को मालूम है."
+      ],
+      [
+       "क्या आप को मालूम है कि मेरा चश्मा कहाँ था ?",
+       "था is past: “where my glasses were”."
+      ],
+      [
+       "क्या आप को मालूम है कि मेरा चश्मा यहाँ है ?",
+       "यहाँ means “here”, not “where”."
+      ],
+      [
+       "क्या आप को पसंद है कि मेरा चश्मा कहाँ है ?",
+       "पसंद means “liked”. “Know” is मालूम."
       ]
      ],
      "why": "The core question मेरा चश्मा कहाँ है ? stays unchanged after कि."
@@ -1305,6 +1842,18 @@
       [
        "और",
        "और means “and”. A clause after मालूम है is joined with कि."
+      ],
+      [
+       "को",
+       "को is a postposition. The words after मालूम है are joined with कि, “that”."
+      ],
+      [
+       "से",
+       "से is a postposition. The words after मालूम है are joined with कि, “that”."
+      ],
+      [
+       "भी",
+       "भी means “too”. The words after मालूम है are joined with कि, “that”."
       ]
      ],
      "why": "कि “that” introduces the clause after मालूम है. English often leaves it out."
@@ -1322,6 +1871,18 @@
       [
        "lose their verb",
        "The verb थी stays. The words after कि are a full question."
+      ],
+      [
+       "move the verb to the front",
+       "Hindi keeps the order of a plain question after कि, as in पिंकी कल कहाँ थी."
+      ],
+      [
+       "change their verb to the present",
+       "The verb keeps its tense: थी stays थी."
+      ],
+      [
+       "put the question word last",
+       "The question word stays where it is in a plain question: पिंकी कल कहाँ थी."
       ]
      ],
      "why": "The words after कि are the core question, unchanged.",
@@ -1345,6 +1906,18 @@
       [
        "Does Uncle know that we were in Varanasi?",
        "हम को मालूम है says “we know”. There is no क्या, and चाचा जी is the one in Varanasi."
+      ],
+      [
+       "We know that Uncle was in Varanasi before.",
+       "कल means “yesterday” here. “Before” is पहले."
+      ],
+      [
+       "We don't know whether Uncle was in Varanasi yesterday.",
+       "There is no नहीं in the sentence."
+      ],
+      [
+       "We know that Uncle was in Delhi yesterday.",
+       "वाराणसी is Varanasi, not Delhi."
       ]
      ],
      "why": "कल means “yesterday” or “tomorrow”; the tense shows which."
@@ -1373,6 +1946,18 @@
       [
        "बच्चे",
        "बच्चे is the direct plural. When you address people, the vocative is used."
+      ],
+      [
+       "बच्चा",
+       "बच्चा is the plain singular. Calling out to children uses बच्चो."
+      ],
+      [
+       "बच्चें",
+       "Not a word: -ें is a feminine plural ending. बच्चा is masculine."
+      ],
+      [
+       "लड़को",
+       "लड़को calls out to boys. The sentence calls out to children."
       ]
      ],
      "why": "The vocative is like the oblique, except that the plural ending -ो has no nasal."
@@ -1393,6 +1978,18 @@
       [
        "बेटो",
        "बेटो is the vocative plural, for several sons."
+      ],
+      [
+       "बेटों",
+       "बेटों is the plural before a postposition. Calling out to one son uses बेटे."
+      ],
+      [
+       "बेटी",
+       "बेटी means “daughter”. The sentence calls out to a son."
+      ],
+      [
+       "भाई",
+       "भाई means “brother”. The sentence calls out to a son."
       ]
      ],
      "why": "A masculine noun in -ा takes -े in the vocative singular, as in the oblique."
@@ -1413,6 +2010,18 @@
       [
        "लड़के",
        "लड़के is the direct plural, or the vocative of one boy."
+      ],
+      [
+       "लड़कियो",
+       "लड़कियो calls out to girls. The sentence calls out to boys."
+      ],
+      [
+       "लड़का",
+       "लड़का is the plain singular. Calling out to boys uses लड़को."
+      ],
+      [
+       "बच्चो",
+       "बच्चो calls out to children. The sentence calls out to boys."
       ]
      ],
      "why": "The vocative is like the oblique, except that the plural ending -ो has no nasal."
@@ -1433,6 +2042,18 @@
       [
        "लड़कियाँ",
        "लड़कियाँ is the direct plural. When you address people, the vocative is used."
+      ],
+      [
+       "लड़को",
+       "लड़को calls out to boys. The sentence calls out to girls."
+      ],
+      [
+       "लड़की",
+       "लड़की is the plain singular. Calling out to girls uses लड़कियो."
+      ],
+      [
+       "बच्चो",
+       "बच्चो calls out to children. The sentence calls out to girls."
       ]
      ],
      "why": "Nouns in -ी take -ियो in the vocative plural."
@@ -1453,6 +2074,18 @@
       [
        "दोस्त",
        "दोस्त is singular, “friend”. The English addresses several."
+      ],
+      [
+       "भाइयो",
+       "भाइयो calls out to brothers. The sentence calls out to friends."
+      ],
+      [
+       "दोस्ते",
+       "Not a word: a masculine noun ending in a consonant does not take -े. Calling out to friends uses दोस्तो."
+      ],
+      [
+       "बच्चो",
+       "बच्चो calls out to children. The sentence calls out to friends."
       ]
      ],
      "why": "The vocative is like the oblique, except that the plural ending -ो has no nasal."
@@ -1473,6 +2106,18 @@
       [
        "भाई",
        "भाई is the direct form. The vocative plural is भाइयो."
+      ],
+      [
+       "दोस्तो",
+       "दोस्तो calls out to friends. The sentence calls out to brothers."
+      ],
+      [
+       "भाईओ",
+       "Not a word: the -ई shortens before the ending: भाइयो."
+      ],
+      [
+       "लड़को",
+       "लड़को calls out to boys. The sentence calls out to brothers."
       ]
      ],
      "why": "In the vocative plural भाई becomes भाइयो. The -ई shortens, as in the oblique."
@@ -1490,6 +2135,18 @@
       [
        "Like the oblique, with the plural in -ों",
        "-ों with a nasal is the oblique plural. The vocative plural has a plain -ो: बच्चो, not बच्चों."
+      ],
+      [
+       "Like the direct case, but with a nasal in the plural",
+       "The plural vocative has no nasal: लड़को, दोस्तो."
+      ],
+      [
+       "By putting ओ before the noun",
+       "ओ is a separate call, “oh”, as in ओ दोस्तो. The noun itself changes like the oblique."
+      ],
+      [
+       "Like the oblique, but the singular ends in -ो",
+       "Only the plural ends in -ो. The singular is like the oblique: लड़के."
       ]
      ],
      "why": "The vocative is like the oblique, except that the plural ending -ो has no nasal."
@@ -1808,6 +2465,18 @@
       [
        "My friend is very clever, like me.",
        "मुझ से ज़्यादा means “more than me”."
+      ],
+      [
+       "My friend is cleverer than you.",
+       "मुझ से means “than me”."
+      ],
+      [
+       "My friend is less clever than me.",
+       "ज़्यादा means “more”. “Less” is कम."
+      ],
+      [
+       "My friend is the cleverest of all.",
+       "“Of all” would be सब से. मुझ से means “than me”."
       ]
      ],
      "why": "In a comparison the one compared against is followed by से. मुझ से ज़्यादा होशियार means “cleverer than me”."
@@ -1827,6 +2496,18 @@
       [
        "It was very hot outside.",
        "ठंडा means “cold”. “Hot” is गरम."
+      ],
+      [
+       "It was very cold inside.",
+       "बाहर means “outside”."
+      ],
+      [
+       "It was a little cold outside.",
+       "बहुत means “very”."
+      ],
+      [
+       "It will be very cold outside.",
+       "था is past: “was”."
       ]
      ],
      "why": "था means “was” and is masculine singular. बाहर means “outside”."
@@ -1846,6 +2527,18 @@
       [
        "Several of my friends were in Varanasi before.",
        "रिश्तेदार means “relative”. “Friend” is दोस्त."
+      ],
+      [
+       "I used to have one relative in Varanasi.",
+       "कई means “several”."
+      ],
+      [
+       "I used to have several relatives in Delhi.",
+       "वाराणसी is Varanasi, not Delhi."
+      ],
+      [
+       "All my relatives used to be in Varanasi.",
+       "कई means “several”, not “all”."
       ]
      ],
      "why": "पहले means “before”, and थे puts the sentence in the past. मेरे कई रिश्तेदार थे means “I had several relatives”."
@@ -1865,6 +2558,18 @@
       [
        "Sita had a cold yesterday, but today she is fine.",
        "बुख़ार is “fever”. “A cold” is ज़ुकाम."
+      ],
+      [
+       "Sita had a fever yesterday, and she still has one today.",
+       "पर आज वह ठीक है says she is fine today."
+      ],
+      [
+       "Sita was angry yesterday, but today she is fine.",
+       "बुख़ार means “fever”. Angry is नाराज़."
+      ],
+      [
+       "Sita had a fever yesterday, but today she is at college.",
+       "ठीक means “fine”, not “at college”."
       ]
      ],
      "why": "In a को construction the thing is the subject, so था agrees with बुख़ार, which is masculine singular. कल with a past verb means “yesterday”."
@@ -1884,6 +2589,18 @@
       [
        "Oh friend, all the markets are cheap!",
        "दोस्तो is plural, and यह बाज़ार is one market. सब से सस्ता means “cheapest of all”."
+      ],
+      [
+       "Oh friends, this market is the most expensive!",
+       "सस्ता means “cheap”."
+      ],
+      [
+       "Oh friends, this shop is the cheapest!",
+       "बाज़ार means “market”. A shop is दुकान."
+      ],
+      [
+       "Oh friends, that market is the cheapest!",
+       "यह means “this”. “That” is वह."
       ]
      ],
      "why": "सब से before an adjective makes the superlative, so सब से सस्ता is “the cheapest”. दोस्तो is the plural vocative, used for calling out."
@@ -1903,6 +2620,18 @@
       [
        "Don't you know this food?",
        "मालूम means “known”. पसंद means “liked”."
+      ],
+      [
+       "Didn't you like this food?",
+       "है is present: “don't you like”."
+      ],
+      [
+       "Don't you like that food?",
+       "यह means “this”. “That” is वह."
+      ],
+      [
+       "Don't you like this tea?",
+       "खाना means “food”. Tea is चाय."
       ]
      ],
      "why": "With पसंद the person takes को and the thing liked is the subject. नहीं before the verb makes the question negative."
@@ -1922,6 +2651,18 @@
       [
        "This mountain is a hundred years old.",
        "महल is “palace”. “Mountain” is पहाड़."
+      ],
+      [
+       "That palace is a hundred years old.",
+       "यह means “this”. “That” is वह."
+      ],
+      [
+       "This palace is a thousand years old.",
+       "सौ means “a hundred”."
+      ],
+      [
+       "This market is a hundred years old.",
+       "महल means “palace”. A market is बाज़ार."
       ]
      ],
      "why": "सौ साल पुराना means “a hundred years old”. पुराना agrees with महल, which is masculine singular."
@@ -1941,6 +2682,18 @@
       [
        "Do you know why the shop was closed yesterday?",
        "There is no क्यों “why” here. कि just means “that”."
+      ],
+      [
+       "Do you know that the shop was open yesterday?",
+       "बंद means “closed”."
+      ],
+      [
+       "Do you know that the market was closed yesterday?",
+       "दुकान means “shop”. A market is बाज़ार."
+      ],
+      [
+       "I know that the shop was closed yesterday.",
+       "क्या तुम को मालूम है asks “do you know”."
       ]
      ],
      "why": "कि means “that” and joins the two parts of the sentence. थी agrees with दुकान, which is feminine, and the past tense makes कल “yesterday”."
@@ -1966,6 +2719,18 @@
       [
        "with",
        "से can mean “with”, but in a comparison it means “than”."
+      ],
+      [
+       "since",
+       "से can mean “since” with a time, as in सुबह से. Between two things compared, it means “than”."
+      ],
+      [
+       "until",
+       "“Until” is तक. In a comparison से means “than”."
+      ],
+      [
+       "in",
+       "“In” is में. In a comparison से means “than”."
       ]
      ],
      "why": "Comparisons use से “than”. The adjective itself does not change."
@@ -1983,6 +2748,18 @@
       [
        "only बहुत",
        "बहुत means “very”. “More” is ज़्यादा or और."
+      ],
+      [
+       "only और",
+       "ज़्यादा works too."
+      ],
+      [
+       "only कम",
+       "कम means “less”, not “more”."
+      ],
+      [
+       "only सब से",
+       "सब से makes a superlative: “most”, “of all”."
       ]
      ],
      "why": "ज़्यादा or और before the adjective makes a comparison more specific; it is also used when “than whom” is not stated."
@@ -2000,6 +2777,18 @@
       [
        "Both tenses show gender in the same way",
        "है and हैं are the same for men and women. Only the past shows gender."
+      ],
+      [
+       "It shows respect",
+       "Both tenses show respect in the same way, with the plural."
+      ],
+      [
+       "It changes the word order",
+       "The order stays the same: subject first, verb last."
+      ],
+      [
+       "It has a different form for each person",
+       "The past has only four forms, था, थे, थी, थीं, chosen by gender and number."
       ]
      ],
      "why": "Unlike है, the past tense distinguishes masculine and feminine: था, थी, थे, थीं."
@@ -2017,6 +2806,18 @@
       [
        "सब तक",
        "तक means “up to”. The superlative uses सब से."
+      ],
+      [
+       "सब पर",
+       "पर means “on”. “Of all” in a superlative is सब से."
+      ],
+      [
+       "सब का",
+       "सब का means “everyone's”. “Of all” in a superlative is सब से."
+      ],
+      [
+       "सब भी",
+       "सब भी means “all too”. “Of all” in a superlative is सब से."
       ]
      ],
      "why": "सब से अच्छा, literally “better than all”, is “best”."
@@ -2034,6 +2835,18 @@
       [
        "today",
        "“Today” is आज."
+      ],
+      [
+       "before",
+       "“Before” is पहले. With थी, कल means “yesterday”."
+      ],
+      [
+       "now",
+       "“Now” is अभी. With थी, कल means “yesterday”."
+      ],
+      [
+       "at night",
+       "“At night” is रात को. With थी, कल means “yesterday”."
       ]
      ],
      "why": "कल is “yesterday” or “tomorrow”; the tense of the verb shows which."
@@ -2051,6 +2864,18 @@
       [
        "Nowhere else: क्या must always come first",
        "In casual speech the yes/no क्या is often put at the very end instead."
+      ],
+      [
+       "Twice: क्या वह घर पर है क्या ?",
+       "One क्या is enough: at the start, or casually at the end."
+      ],
+      [
+       "Between घर and पर, as in वह घर क्या पर है ?",
+       "Nothing comes between a noun and its postposition."
+      ],
+      [
+       "Between नहीं and the verb: वह घर पर नहीं क्या है ?",
+       "Nothing comes between नहीं and the verb. In casual speech क्या can go at the very end."
       ]
      ],
      "why": "क्या normally starts a yes/no question, but in casual speech it is often added at the end."
@@ -2071,7 +2896,11 @@
   "usage": 1
  },
  "distractors": {
+  "कमरें": "kamrẽ",
   "लंबों": "lambõ",
+  "बच्चें": "baccẽ",
+  "दोस्ते": "doste",
+  "भाईओ": "bhāīo",
   "बच्चाओ": "baccāo",
   "लड़काओ": "laṛkāo",
   "दोस्तें": "dostẽ",
@@ -2082,5 +2911,13 @@
   "ठंडें": "ṭhaṇḍẽ",
   "मेहनते": "mehnate",
   "पड़ोसियें": "paṛosiyẽ"
+ },
+ "untaught": {
+  "होंगी": "hõgī",
+  "का": "kā",
+  "गाड़ियो": "gāṛiyo",
+  "दुकानों": "dukānõ",
+  "साइकिलों": "sāikilõ",
+  "बेटों": "beṭõ"
  }
 }

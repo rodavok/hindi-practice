@@ -27,16 +27,32 @@ function agreeWhy(chosen){
   return `${chosen} is not the right form here.`;
 }
 
-function writeUnit(n, unit, {forms, fake = {}}){
+// more: {item id: [[choice, explanation], …]} extra wrong choices appended to fixed mc items, strongest first
+// (Standard shows the answer and the first three wrong choices, Hard the first five).
+// few: ids of mc items that have fewer than five plausible wrong choices (listed in PROGRESS.md).
+// later: {form: romanisation} real forms not taught by this unit and not in any unit's ledger, allowed only in
+// wrong choices and their explanations. Forms a later unit teaches are allowed there automatically.
+// Both go to unit.untaught, which never pads tile banks (unlike fake → distractors).
+function writeUnit(n, unit, {forms, fake = {}, later = {}, more = {}, few = []}){
   const ledgerPath = path.join(ROOT, "content/ledger.json");
   const ledger = loadLedger();
-  const earlier = new Set();
+  const earlier = new Set(), laterTr = {};
   Object.keys(ledger).filter(k => +k < n).forEach(k => Object.keys(ledger[k].forms).forEach(f => earlier.add(f)));
-  const used = {}, distractors = {}, problems = [];
+  Object.keys(ledger).filter(k => +k > n).forEach(k => Object.assign(laterTr, ledger[k].forms));
+  const used = {}, distractors = {}, untaught = {}, problems = [];
+  const byId = {}; unit.lessons.forEach(l => l.items.forEach(it => byId[it.id] = it));
+  for (const [id, add] of Object.entries(more)){
+    const it = byId[id];
+    if (!it || it.t !== "mc") { problems.push(`more: “${id}” is not a multiple-choice item`); continue; }
+    it.wrong = [...it.wrong, ...add];
+  }
+  few.forEach(id => { if (byId[id]) byId[id].few = true; else problems.push(`few: no item “${id}”`); });
   const take = (s, where, wrongOnly) => hiTokens(s || "").forEach(t => {
     if (earlier.has(t)) return;
     if (forms[t] != null) { used[t] = forms[t]; return; }
     if (fake[t] != null) { if (!wrongOnly) problems.push(`${where}: “${t}” is a distractor form but appears outside a wrong choice/explanation`); distractors[t] = fake[t]; return; }
+    const lt = later[t] ?? laterTr[t];
+    if (lt != null) { if (!wrongOnly) problems.push(`${where}: “${t}” is not taught yet but appears outside a wrong choice/explanation`); untaught[t] = lt; return; }
     problems.push(`${where}: “${t}” is neither taught nor declared`);
   });
   unit.vocab.forEach(v => take(v.hi, "vocab"));
@@ -53,6 +69,7 @@ function writeUnit(n, unit, {forms, fake = {}}){
   // Declared fakes are kept even when no item uses them: Hard level pads sentence building with them.
   Object.keys(fake).forEach(t => { if (!earlier.has(t) && forms[t] == null) distractors[t] = fake[t]; });
   unit.distractors = distractors;
+  if (Object.keys(untaught).length) unit.untaught = untaught; else delete unit.untaught;
   const prev = ledger[String(n)] || {};
   ledger[String(n)] = {forms: used, grammar: unit._grammar || prev.grammar || []};
   delete unit._grammar;
@@ -63,7 +80,9 @@ function writeUnit(n, unit, {forms, fake = {}}){
   fs.writeFileSync(file, JSON.stringify(unit, null, 1) + "\n");
   const unusedForms = Object.keys(forms).filter(f => !used[f] && !earlier.has(f));
   const count = unit.lessons.reduce((a, l) => a + l.items.length, 0);
-  console.log(`unit${n}: ${count} items, ${Object.keys(used).length} new ledger forms, ${Object.keys(distractors).length} distractors` + (unusedForms.length ? `\n  declared but unused: ${unusedForms.join(" ")}` : ""));
+  const short = unit.lessons.flatMap(l => l.items).filter(it => it.t === "mc" && it.wrong.length < 5 && !it.few).map(it => it.id);
+  console.log(`unit${n}: ${count} items, ${Object.keys(used).length} new ledger forms, ${Object.keys(distractors).length} distractors, ${Object.keys(untaught).length} untaught wrong-only forms` +
+    (short.length ? `\n  mc items with fewer than 5 wrong choices: ${short.join(" ")}` : "") + (unusedForms.length ? `\n  declared but unused: ${unusedForms.join(" ")}` : ""));
 }
 
 module.exports = {gap, meaning, mc, tiles, agreeWhy, writeUnit, plainEn};

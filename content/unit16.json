@@ -538,6 +538,14 @@
       [
        "मददा",
        "Not a word. मदद is a noun and never takes -ा."
+      ],
+      [
+       "मेरे",
+       "मेरे is masculine plural or oblique. मदद is feminine: मेरी मदद."
+      ],
+      [
+       "उसकी",
+       "उसकी means “his” or “her”. The sentence needs “my”, मेरी."
       ]
      ],
      "why": "In conjunct verbs such as की मदद करना, का इंतज़ार करना, the base noun (मदद, इंतज़ार) is “possessed” by the object, so का or की agrees with the base noun's gender, not with the object."
@@ -558,6 +566,18 @@
       [
        "को",
        "इंतज़ार करना takes a possessive — बस का इंतज़ार."
+      ],
+      [
+       "के",
+       "के is plural or oblique. The postposition agrees with the base noun इंतज़ार, masculine singular: का."
+      ],
+      [
+       "से",
+       "से means “from”. “Wait for” is का इंतज़ार."
+      ],
+      [
+       "में",
+       "में means “in”. “Wait for” is का इंतज़ार."
       ]
      ],
      "why": "In conjunct verbs such as की मदद करना, का इंतज़ार करना, the base noun (मदद, इंतज़ार) is “possessed” by the object, so का or की agrees with the base noun's gender, not with the object."
@@ -582,6 +602,14 @@
       [
        "देखभाला",
        "Not a word. देखभाल is a noun and never takes -ा."
+      ],
+      [
+       "के",
+       "के is plural or oblique. The postposition agrees with the base noun देखभाल, feminine: की."
+      ],
+      [
+       "से",
+       "से means “from”. “Look after” is की देखभाल."
       ]
      ],
      "why": "In conjunct verbs such as की मदद करना, का इंतज़ार करना, the base noun (मदद, इंतज़ार) is “possessed” by the object, so का or की agrees with the base noun's gender, not with the object."
@@ -606,6 +634,14 @@
       [
        "तारीफ़ा",
        "Not a word. तारीफ़ is a noun and never takes -ा."
+      ],
+      [
+       "किए",
+       "किए is masculine plural. With ने the verb agrees with तारीफ़, feminine singular: की."
+      ],
+      [
+       "करता",
+       "करता is the imperfective participle and needs an auxiliary. “Praised” is की."
       ]
      ],
      "why": "With ने, a conjunct verb agrees with its own base noun (बच्चों की देखभाल की, साइकिल का इस्तेमाल किया)."
@@ -630,6 +666,14 @@
       [
        "इस्तेमाला",
        "Not a word. इस्तेमाल is a noun and never takes -ा."
+      ],
+      [
+       "किए",
+       "किए is plural. With ने the verb agrees with इस्तेमाल, masculine singular: किया."
+      ],
+      [
+       "करती",
+       "करती is the imperfective participle and needs an auxiliary. “Used” is किया."
       ]
      ],
      "why": "With ने, a conjunct verb agrees with its own base noun (बच्चों की देखभाल की, साइकिल का इस्तेमाल किया)."
@@ -654,6 +698,14 @@
       [
        "कोशिशा",
        "Not a word. कोशिश is a noun and never takes -ा."
+      ],
+      [
+       "खाकर",
+       "खाकर means “having eaten”. Before की the infinitive is oblique: खाने."
+      ],
+      [
+       "खाया",
+       "खाया is the perfective. Before की the infinitive is oblique: खाने."
       ]
      ],
      "why": "की कोशिश करना “to try” follows an oblique infinitive, because of की — समझने की कोशिश."
@@ -674,6 +726,18 @@
       [
        "किए",
        "किए would agree with चोरों. The subject is the base noun तलाश."
+      ],
+      [
+       "कीं",
+       "कीं is plural. The passive agrees with तलाश, feminine singular: की."
+      ],
+      [
+       "करती",
+       "The passive uses the perfective participle: की जा रही है."
+      ],
+      [
+       "करनी",
+       "करनी is the infinitive. The passive uses the perfective participle: की."
       ]
      ],
      "why": "In the passive, the subject of a conjunct verb is the base noun itself (… की तलाश की जा रही है)."
@@ -691,6 +755,18 @@
       [
        "सीता चोर का पीछा किया ।",
        "With करना in the perfective the doer takes ने — सीता ने."
+      ],
+      [
+       "चोर ने सीता का पीछा किया ।",
+       "This turns it round: “The thief followed Sita”."
+      ],
+      [
+       "सीता ने चोर की तलाश की ।",
+       "तलाश करना means “search for”. “Follow” is पीछा करना."
+      ],
+      [
+       "सीता ने चोर का पीछा की ।",
+       "की is feminine. With ने the verb agrees with पीछा, masculine: किया."
       ]
      ],
      "why": "In conjunct verbs such as की मदद करना, का इंतज़ार करना, the base noun (मदद, इंतज़ार) is “possessed” by the object, so का or की agrees with the base noun's gender, not with the object.",
@@ -713,6 +789,18 @@
       [
        "हुआ",
        "कम होना is intransitive (“go down”) and takes no ने."
+      ],
+      [
+       "किए",
+       "किए is plural. With ने the verb agrees with किराया, masculine singular: किया."
+      ],
+      [
+       "करती",
+       "करती is the imperfective participle. “Has reduced” is किया है."
+      ],
+      [
+       "करे",
+       "करे is the subjunctive, and it does not go with है. The sentence needs किया."
       ]
      ],
      "why": "Conjunct verbs of the first type are adjective or noun + करना (कम करना “reduce”), with intransitive होना (कम होना)."
@@ -732,6 +820,18 @@
       [
        "You need our help.",
        "हमें is the one in need."
+      ],
+      [
+       "We needed your help.",
+       "है is present: “need”."
+      ],
+      [
+       "We need their help.",
+       "आपकी means “your”."
+      ],
+      [
+       "We don't need your help.",
+       "There is no नहीं in the sentence."
       ]
      ],
      "why": "In conjunct verbs such as की मदद करना, का इंतज़ार करना, the base noun (मदद, इंतज़ार) is “possessed” by the object, so का or की agrees with the base noun's gender, not with the object."
@@ -756,6 +856,14 @@
       [
        "इंतज़ारा",
        "Not a word. The noun is इंतज़ार."
+      ],
+      [
+       "इस्तेमाल",
+       "इस्तेमाल किया means “used”. “Waited” is इंतज़ार किया."
+      ],
+      [
+       "पीछा",
+       "पीछा किया means “followed”. “Waited” is इंतज़ार किया."
       ]
      ],
      "why": "In conjunct verbs such as की मदद करना, का इंतज़ार करना, the base noun (मदद, इंतज़ार) is “possessed” by the object, so का or की agrees with the base noun's gender, not with the object."
@@ -780,6 +888,14 @@
       [
        "इंतज़ामा",
        "Not a word. The noun is इंतज़ाम."
+      ],
+      [
+       "तलाश",
+       "तलाश करना means “to search for”. “Arrange” is इंतज़ाम करना."
+      ],
+      [
+       "देखभाल",
+       "देखभाल करना means “to look after”. “Arrange” is इंतज़ाम करना."
       ]
      ],
      "why": "In conjunct verbs such as की मदद करना, का इंतज़ार करना, the base noun (मदद, इंतज़ार) is “possessed” by the object, so का or की agrees with the base noun's gender, not with the object."
@@ -808,6 +924,18 @@
       [
        "ने",
        "शादी होना is intransitive. The event, शादी, is the subject, and there is no ने."
+      ],
+      [
+       "के",
+       "के is plural or oblique. शादी is feminine singular: की."
+      ],
+      [
+       "को",
+       "को does not go here. “My brother's wedding” is मेरे भाई की शादी."
+      ],
+      [
+       "से",
+       "से means “from” or “with”. “My brother's wedding” is मेरे भाई की शादी."
       ]
      ],
      "why": "Intransitive conjunct verbs describe events, and the event itself is the subject: का जन्म होना, की शादी होना, का देहान्त होना, का उद्घाटन होना."
@@ -828,6 +956,18 @@
       [
        "किया",
        "जन्म होना is intransitive — हुआ."
+      ],
+      [
+       "हुए",
+       "हुए is plural. जन्म is masculine singular: हुआ."
+      ],
+      [
+       "होगा",
+       "होगा is the future: “will be born”."
+      ],
+      [
+       "गया",
+       "गया means “went”. “Was born” is जन्म हुआ."
       ]
      ],
      "why": "Intransitive conjunct verbs describe events, and the event itself is the subject: का जन्म होना, की शादी होना, का देहान्त होना, का उद्घाटन होना."
@@ -848,6 +988,18 @@
       [
        "गए",
        "गए would be a respectful plural. The subject is देहान्त, masculine singular — हो गया."
+      ],
+      [
+       "जाएगा",
+       "जाएगा is the future. Here the event is past: हो गया."
+      ],
+      [
+       "जाता",
+       "हो जाता needs an auxiliary and means a habit. “Passed away” is हो गया."
+      ],
+      [
+       "दिया",
+       "होना does not take देना. “Passed away” is देहान्त हो गया."
       ]
      ],
      "why": "Intransitive conjunct verbs describe events, and the event itself is the subject: का जन्म होना, की शादी होना, का देहान्त होना, का उद्घाटन होना."
@@ -868,6 +1020,18 @@
       [
        "को",
        "उद्घाटन होना takes a possessive — अस्पताल का उद्घाटन."
+      ],
+      [
+       "के",
+       "के is plural or oblique. उद्घाटन is masculine singular: का."
+      ],
+      [
+       "से",
+       "से means “from”. “The hospital's opening” is अस्पताल का उद्घाटन."
+      ],
+      [
+       "में",
+       "में means “in”. “The hospital's opening” is अस्पताल का उद्घाटन."
       ]
      ],
      "why": "Intransitive conjunct verbs describe events, and the event itself is the subject: का जन्म होना, की शादी होना, का देहान्त होना, का उद्घाटन होना."
@@ -888,6 +1052,18 @@
       [
        "हैं",
        "हैं is plural. It is one song."
+      ],
+      [
+       "था",
+       "था is past: “Did you remember?”. अब भी means “still”, now."
+      ],
+      [
+       "थी",
+       "थी is past and feminine. गाना is masculine, and अब भी means now."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं. The verb agrees with गाना, है."
       ]
      ],
      "why": "याद “memory” makes several verbs: याद करना “remember, think of”, याद होना “be remembered”, याद आना “come to mind, be missed”, याद दिलाना “remind”, याद रखना “keep in mind”, याद रहना “remain remembered”."
@@ -908,6 +1084,18 @@
       [
        "आते",
        "आते is plural. याद is singular."
+      ],
+      [
+       "आई",
+       "आई is past: “I missed my village”, once. A present feeling is आती है."
+      ],
+      [
+       "आतीं",
+       "Only हैं takes the plural nasal, and याद is singular: आती है."
+      ],
+      [
+       "आएगी",
+       "आएगी is the future, and it does not go with है."
       ]
      ],
      "why": "याद “memory” makes several verbs: याद करना “remember, think of”, याद होना “be remembered”, याद आना “come to mind, be missed”, याद दिलाना “remind”, याद रखना “keep in mind”, याद रहना “remain remembered”."
@@ -928,6 +1116,18 @@
       [
        "आना",
        "याद आना is “to come to mind”. “Remind” is याद दिलाना."
+      ],
+      [
+       "करना",
+       "याद करना means “to remember” or “to miss”. “Remind” is याद दिलाना."
+      ],
+      [
+       "दिलाया",
+       "दिलाया is the perfective. The command for later is the infinitive: दिलाना."
+      ],
+      [
+       "दिलाता",
+       "दिलाता is the imperfective participle. The command for later is the infinitive: दिलाना."
       ]
      ],
      "why": "याद “memory” makes several verbs: याद करना “remember, think of”, याद होना “be remembered”, याद आना “come to mind, be missed”, याद दिलाना “remind”, याद रखना “keep in mind”, याद रहना “remain remembered”."
@@ -948,6 +1148,18 @@
       [
        "आना",
        "याद आना is “to come to mind”. “Keep in mind” is याद रखना."
+      ],
+      [
+       "करना",
+       "याद करना means “to remember” or “to learn by heart”. “Keep in mind” is याद रखना."
+      ],
+      [
+       "रखा",
+       "रखा is the perfective. The command is the infinitive: याद रखना."
+      ],
+      [
+       "रखता",
+       "रखता is the imperfective participle. The command is the infinitive: याद रखना."
       ]
      ],
      "why": "याद “memory” makes several verbs: याद करना “remember, think of”, याद होना “be remembered”, याद आना “come to mind, be missed”, याद दिलाना “remind”, याद रखना “keep in mind”, याद रहना “remain remembered”."
@@ -972,6 +1184,14 @@
       [
        "दिखाईया",
        "Not a word. The fixed form is दिखाई देना."
+      ],
+      [
+       "हमारा",
+       "हमारा means “our”. With दिखाई देना the one who sees takes को, हमें."
+      ],
+      [
+       "हमसे",
+       "हमसे means “from us”. With दिखाई देना the one who sees takes को, हमें."
       ]
      ],
      "why": "दिखाई देना “be visible” and सुनाई देना “be audible” do not take ने. The person who sees or hears takes को."
@@ -992,6 +1212,18 @@
       [
        "सुनाईया",
        "Not a word. The fixed form is सुनाई देना."
+      ],
+      [
+       "सुन",
+       "सुन is the stem. “Hear” here is सुनाई देना."
+      ],
+      [
+       "सुनना",
+       "सुनना is the infinitive. “Can't hear” is सुनाई नहीं देता."
+      ],
+      [
+       "याद",
+       "याद देना is not used. “Hear” is सुनाई देना."
       ]
      ],
      "why": "दिखाई देना “be visible” and सुनाई देना “be audible” do not take ने. The person who sees or hears takes को."
@@ -1011,6 +1243,18 @@
       [
        "You remember Mother a lot.",
        "माँ is the subject: she thinks of you."
+      ],
+      [
+       "Mother missed you a lot.",
+       "करती हैं is present: “misses”."
+      ],
+      [
+       "Father misses you a lot.",
+       "माँ means “Mother”."
+      ],
+      [
+       "Mother doesn't miss you at all.",
+       "There is no नहीं in the sentence."
       ]
      ],
      "why": "याद “memory” makes several verbs: याद करना “remember, think of”, याद होना “be remembered”, याद आना “come to mind, be missed”, याद दिलाना “remind”, याद रखना “keep in mind”, याद रहना “remain remembered”."
@@ -1043,6 +1287,14 @@
       [
        "कहींओं",
        "Not a word. कहीं never changes."
+      ],
+      [
+       "कोई",
+       "कोई means “someone”. “Anywhere” is कहीं."
+      ],
+      [
+       "यहाँ",
+       "यहाँ means “here”. “Anywhere” is कहीं."
       ]
      ],
      "why": "कहीं “somewhere, anywhere”: कहीं और “somewhere else”, कहीं नहीं “nowhere”, कहीं भी “anywhere at all”, कहीं न कहीं “somewhere or other”; also “much” (कहीं ज़्यादा), “lest” (कहीं … न + subjunctive), and an anxious or rhetorical question."
@@ -1063,6 +1315,18 @@
       [
        "कोई",
        "कोई और is “someone else”. “Somewhere else” is कहीं और."
+      ],
+      [
+       "कुछ",
+       "कुछ और means “something else”. “Somewhere else” is कहीं और."
+      ],
+      [
+       "कभी",
+       "कभी और means “some other time”. “Somewhere else” is कहीं और."
+      ],
+      [
+       "वहीं",
+       "वहीं means “right there”. “Somewhere else” is कहीं और."
       ]
      ],
      "why": "कहीं “somewhere, anywhere”: कहीं और “somewhere else”, कहीं नहीं “nowhere”, कहीं भी “anywhere at all”, कहीं न कहीं “somewhere or other”; also “much” (कहीं ज़्यादा), “lest” (कहीं … न + subjunctive), and an anxious or rhetorical question."
@@ -1083,6 +1347,18 @@
       [
        "कोई",
        "कोई न कोई is “someone or other”."
+      ],
+      [
+       "कुछ",
+       "कुछ न कुछ means “something or other”. “Somewhere or other” is कहीं न कहीं."
+      ],
+      [
+       "कहाँ",
+       "कहाँ asks “where?”. “Somewhere or other” is कहीं न कहीं."
+      ],
+      [
+       "यहीं",
+       "यहीं means “right here”. “Somewhere or other” is कहीं न कहीं."
       ]
      ],
      "why": "कहीं “somewhere, anywhere”: कहीं और “somewhere else”, कहीं नहीं “nowhere”, कहीं भी “anywhere at all”, कहीं न कहीं “somewhere or other”; also “much” (कहीं ज़्यादा), “lest” (कहीं … न + subjunctive), and an anxious or rhetorical question."
@@ -1103,6 +1379,18 @@
       [
        "कभी",
        "कभी is “ever, sometime”. “Much (more)” is कहीं ज़्यादा."
+      ],
+      [
+       "कोई",
+       "कोई before a number means “about”. “Much” before ज़्यादा is कहीं."
+      ],
+      [
+       "कुछ",
+       "कुछ ज़्यादा means “a bit more”. “Much” is कहीं ज़्यादा."
+      ],
+      [
+       "यहाँ",
+       "यहाँ means “here”. “Much” is कहीं ज़्यादा."
       ]
      ],
      "why": "कहीं “somewhere, anywhere”: कहीं और “somewhere else”, कहीं नहीं “nowhere”, कहीं भी “anywhere at all”, कहीं न कहीं “somewhere or other”; also “much” (कहीं ज़्यादा), “lest” (कहीं … न + subjunctive), and an anxious or rhetorical question."
@@ -1123,6 +1411,18 @@
       [
        "भी",
        "कहीं भी is “anywhere at all”. “In case, lest” is कहीं … न."
+      ],
+      [
+       "तो",
+       "तो does not fit here. “In case” is कहीं … न."
+      ],
+      [
+       "ही",
+       "ही means “only”. “In case” is कहीं … न."
+      ],
+      [
+       "कि",
+       "कि means “that”. “In case” is कहीं … न."
       ]
      ],
      "why": "कहीं “somewhere, anywhere”: कहीं और “somewhere else”, कहीं नहीं “nowhere”, कहीं भी “anywhere at all”, कहीं न कहीं “somewhere or other”; also “much” (कहीं ज़्यादा), “lest” (कहीं … न + subjunctive), and an anxious or rhetorical question."
@@ -1142,6 +1442,18 @@
       [
        "You've forgotten me somewhere.",
        "कहीं … तो नहीं is a worried question: “surely you haven't …?”."
+      ],
+      [
+       "You've definitely forgotten me.",
+       "कहीं … तो नहीं asks hopefully: “You haven't …, have you?”."
+      ],
+      [
+       "Have I forgotten you?",
+       "तुम means “you”: you are the one who might have forgotten."
+      ],
+      [
+       "When did you forget me?",
+       "कहीं here does not ask “when”. It asks hopefully: “You haven't …, have you?”."
       ]
      ],
      "why": "कहीं “somewhere, anywhere”: कहीं और “somewhere else”, कहीं नहीं “nowhere”, कहीं भी “anywhere at all”, कहीं न कहीं “somewhere or other”; also “much” (कहीं ज़्यादा), “lest” (कहीं … न + subjunctive), and an anxious or rhetorical question."
@@ -1162,6 +1474,18 @@
       [
        "कोई",
        "कोई is “someone”. The insult formula is कहीं का."
+      ],
+      [
+       "कभी",
+       "कभी means “ever”. “Utter fool” is मूर्ख कहीं का."
+      ],
+      [
+       "कुछ",
+       "कुछ means “something”. “Utter fool” is मूर्ख कहीं का."
+      ],
+      [
+       "सब",
+       "सब means “all”. “Utter fool” is मूर्ख कहीं का."
       ]
      ],
      "why": "कहीं का “of somewhere” sharpens an insult."
@@ -1179,6 +1503,18 @@
       [
        "कहीं और",
        "कहीं और is “somewhere else”."
+      ],
+      [
+       "कभी नहीं",
+       "कभी नहीं means “never”."
+      ],
+      [
+       "कोई नहीं",
+       "कोई नहीं means “nobody”."
+      ],
+      [
+       "कुछ नहीं",
+       "कुछ नहीं means “nothing”."
       ]
      ],
      "why": "कहीं “somewhere, anywhere”: कहीं और “somewhere else”, कहीं नहीं “nowhere”, कहीं भी “anywhere at all”, कहीं न कहीं “somewhere or other”; also “much” (कहीं ज़्यादा), “lest” (कहीं … न + subjunctive), and an anxious or rhetorical question."
@@ -1204,6 +1540,18 @@
       [
        "हम सबने दस रुपये दिए ।",
        "Without the repetition it is ten rupees altogether, not ten each."
+      ],
+      [
+       "हम सबने दो दो रुपये दिए ।",
+       "दो means “two”."
+      ],
+      [
+       "हम सबने दस दस रुपये लिए ।",
+       "लिए means “took”."
+      ],
+      [
+       "हम सबने सौ सौ रुपये दिए ।",
+       "सौ means “a hundred”."
       ]
      ],
      "why": "Repeating a word can show distribution (दो दो “two each”), variety (तरह तरह के “of various kinds”) or emphasis (गरम गरम “piping hot”).",
@@ -1226,6 +1574,18 @@
       [
        "उस",
        "उस तरह के is “of that kind”."
+      ],
+      [
+       "इस",
+       "इस तरह के means “of this kind”. “All kinds” is तरह तरह के."
+      ],
+      [
+       "किसी",
+       "किसी तरह के means “of some kind”. “All kinds” is तरह तरह के."
+      ],
+      [
+       "जिस",
+       "जिस तरह के means “of the kind that”. “All kinds” is तरह तरह के."
       ]
      ],
      "why": "Repeating a word can show distribution (दो दो “two each”), variety (तरह तरह के “of various kinds”) or emphasis (गरम गरम “piping hot”)."
@@ -1245,6 +1605,18 @@
       [
        "He told me a story like that one.",
        "तरह तरह की is “of various kinds”, not “like that”."
+      ],
+      [
+       "I told him all sorts of stories.",
+       "उसने means “he”, and मुझे means “me”."
+      ],
+      [
+       "He told me all sorts of lies.",
+       "कहानियाँ means “stories”."
+      ],
+      [
+       "He will tell me all sorts of stories.",
+       "सुनाईं is past: “told”."
       ]
      ],
      "why": "Repeating a word can show distribution (दो दो “two each”), variety (तरह तरह के “of various kinds”) or emphasis (गरम गरम “piping hot”)."
@@ -1265,6 +1637,18 @@
       [
        "छोटी",
        "छोटी is feminine. बच्चे is masculine."
+      ],
+      [
+       "बड़े",
+       "बड़े means “big”. “Lots of little” is छोटे छोटे."
+      ],
+      [
+       "छोटों",
+       "Not a word: an adjective never takes -ों: छोटे छोटे."
+      ],
+      [
+       "सब",
+       "सब बच्चे means “all the children”. “Lots of little” is छोटे छोटे."
       ]
      ],
      "why": "Repeating a word can show distribution (दो दो “two each”), variety (तरह तरह के “of various kinds”) or emphasis (गरम गरम “piping hot”)."
@@ -1284,6 +1668,18 @@
       [
        "Make the guests a big breakfast.",
        "The echo word makes it vague: “snacks or something”."
+      ],
+      [
+       "Make some tea or something for the guests.",
+       "नाश्ता means “snack” or “breakfast”. Tea is चाय."
+      ],
+      [
+       "Make some snacks or something for the children.",
+       "मेहमानों means “guests”."
+      ],
+      [
+       "Buy some snacks or something for the guests.",
+       "बनाओ means “make”."
       ]
      ],
      "why": "An echo word (चाय-वाय “tea or something”) generalizes the word it echoes. Some pairs are fixed (गप-शप, ठीक-ठाक, भीड़-भाड़), and some join two words of similar meaning (नौकर-चाकर)."
@@ -1304,6 +1700,18 @@
       [
        "भीड़-भाड़",
        "भीड़-भाड़ is “hustle and bustle”."
+      ],
+      [
+       "चाय-वाय",
+       "चाय-वाय means “tea or something”. “Fine” is ठीक-ठाक."
+      ],
+      [
+       "नाश्ता-वाश्ता",
+       "नाश्ता-वाश्ता means “snacks or something”. “Fine” is ठीक-ठाक."
+      ],
+      [
+       "नौकर-चाकर",
+       "नौकर-चाकर means “servants”. “Fine” is ठीक-ठाक."
       ]
      ],
      "why": "An echo word (चाय-वाय “tea or something”) generalizes the word it echoes. Some pairs are fixed (गप-शप, ठीक-ठाक, भीड़-भाड़), and some join two words of similar meaning (नौकर-चाकर)."
@@ -1323,6 +1731,18 @@
       [
        "The crowds have left the town for a little village.",
        "Nobody leaves: भीड़-भाड़ से दूर is “far from the bustle”."
+      ],
+      [
+       "Far from the hustle and bustle of the village there's a little town.",
+       "शहर means “town” and गाँव means “village”."
+      ],
+      [
+       "In the middle of the hustle and bustle of the town there's a little village.",
+       "दूर means “far”."
+      ],
+      [
+       "Far from the hustle and bustle of the town there's a big village.",
+       "छोटा-सा means “little”."
       ]
      ],
      "why": "An echo word (चाय-वाय “tea or something”) generalizes the word it echoes. Some pairs are fixed (गप-शप, ठीक-ठाक, भीड़-भाड़), and some join two words of similar meaning (नौकर-चाकर)."
@@ -1343,6 +1763,18 @@
       [
        "दूसरी",
        "दूसरी is “second, other”."
+      ],
+      [
+       "तीन",
+       "दो तीन means “two or three”. “Two each” is दो दो."
+      ],
+      [
+       "दोओं",
+       "Not a word: “Both” is दोनों, and “two each” is दो दो."
+      ],
+      [
+       "चार",
+       "दो चार means “a few”. “Two each” is दो दो."
       ]
      ],
      "why": "Repeating a word can show distribution (दो दो “two each”), variety (तरह तरह के “of various kinds”) or emphasis (गरम गरम “piping hot”)."
@@ -1371,6 +1803,18 @@
       [
        "कि",
        "“Either … or” is या तो … या."
+      ],
+      [
+       "चाहे",
+       "चाहे means “whether”, and it pairs with चाहे or या. “Either … or” is या तो … या."
+      ],
+      [
+       "जब",
+       "जब means “when”. “Either … or” is या तो … या."
+      ],
+      [
+       "अगर",
+       "अगर means “if”. “Either … or” is या तो … या."
       ]
      ],
      "why": "या (तो) … या “either … or”, न … न “neither … nor”, चाहे … चाहे (or चाहे … या) “whether … or”, and चाहे … क्यों न हो “no matter how/what”."
@@ -1391,6 +1835,18 @@
       [
        "और",
        "और is “and”. “Neither … nor” is न … न."
+      ],
+      [
+       "पर",
+       "न बड़ा है पर साफ़ means “not big but clean”. “Neither … nor” is न … न."
+      ],
+      [
+       "तो",
+       "तो does not fit here. “Neither … nor” is न … न."
+      ],
+      [
+       "नहीं",
+       "नहीं does not pair with न. “Neither … nor” is न … न."
       ]
      ],
      "why": "या (तो) … या “either … or”, न … न “neither … nor”, चाहे … चाहे (or चाहे … या) “whether … or”, and चाहे … क्यों न हो “no matter how/what”."
@@ -1411,6 +1867,18 @@
       [
        "तो",
        "“Whether … or” is चाहे … चाहे (or चाहे … या)."
+      ],
+      [
+       "या",
+       "या pairs with या. With चाहे the sentence needs चाहे … चाहे."
+      ],
+      [
+       "अगर",
+       "अगर means “if”. “Whether … or” is चाहे … चाहे."
+      ],
+      [
+       "जब",
+       "जब means “when”. “Whether … or” is चाहे … चाहे."
       ]
      ],
      "why": "या (तो) … या “either … or”, न … न “neither … nor”, चाहे … चाहे (or चाहे … या) “whether … or”, and चाहे … क्यों न हो “no matter how/what”."
@@ -1431,6 +1899,18 @@
       [
        "तो",
        "The formula is चाहे … क्यों न + subjunctive."
+      ],
+      [
+       "ही",
+       "ही means “only”. “No matter what” is क्यों न."
+      ],
+      [
+       "कि",
+       "कि means “that”. “No matter what” is क्यों न."
+      ],
+      [
+       "मत",
+       "मत goes with commands. “No matter what” is क्यों न."
       ]
      ],
      "why": "या (तो) … या “either … or”, न … न “neither … nor”, चाहे … चाहे (or चाहे … या) “whether … or”, and चाहे … क्यों न हो “no matter how/what”."
@@ -1450,6 +1930,18 @@
       [
        "Keep quiet and stay in the room.",
        "या तो … या offers a choice: keep quiet, or go out."
+      ],
+      [
+       "Either keep quiet or come into the room.",
+       "बाहर जाओ means “go out”."
+      ],
+      [
+       "Both keep quiet and leave the room.",
+       "या तो … या means “either … or”."
+      ],
+      [
+       "Either keep quiet or leave the house.",
+       "कमरे means “room”."
       ]
      ],
      "why": "या (तो) … या “either … or”, न … न “neither … nor”, चाहे … चाहे (or चाहे … या) “whether … or”, and चाहे … क्यों न हो “no matter how/what”."
@@ -1467,6 +1959,18 @@
       [
        "न तुम आओ न आओ, मैं जाऊँगा ।",
        "न … न is “neither … nor”."
+      ],
+      [
+       "चाहे तुम आओ या न आओ, मैं नहीं जाऊँगा ।",
+       "नहीं makes it “I won't go”."
+      ],
+      [
+       "चाहे तुम आओ या न आओ, मैं जाऊँगी ।",
+       "जाऊँगी is feminine. The speaker is a man."
+      ],
+      [
+       "अगर तुम आओ या न आओ, मैं जाऊँगा ।",
+       "अगर means “if”. “Whether … or not” is चाहे … या न."
       ]
      ],
      "why": "या (तो) … या “either … or”, न … न “neither … nor”, चाहे … चाहे (or चाहे … या) “whether … or”, and चाहे … क्यों न हो “no matter how/what”.",
@@ -1488,6 +1992,18 @@
       [
        "He came, but didn't phone.",
        "Both are negative: he didn't come and didn't phone."
+      ],
+      [
+       "He both came and phoned.",
+       "न … न means “neither … nor”."
+      ],
+      [
+       "He didn't come, but he phoned.",
+       "न उसका फ़ोन आया means he didn't phone either."
+      ],
+      [
+       "He neither came nor wrote.",
+       "फ़ोन means “phone”."
       ]
      ],
      "why": "या (तो) … या “either … or”, न … न “neither … nor”, चाहे … चाहे (or चाहे … या) “whether … or”, and चाहे … क्यों न हो “no matter how/what”."
@@ -1907,6 +2423,18 @@
       [
        "The police were waiting for the thief.",
        "“Wait for” would be का इंतज़ार करना."
+      ],
+      [
+       "The police were searching for the thief.",
+       "पीछा करना means “to chase”. Searching is तलाश."
+      ],
+      [
+       "The police are chasing the thief.",
+       "थी is past: “were chasing”."
+      ],
+      [
+       "The police caught the thief.",
+       "पीछा कर रही थी means “were chasing”."
       ]
      ],
      "why": "का पीछा करना is “to follow, chase”, and the one followed takes का. पुलिस is feminine, so the verb is कर रही थी."
@@ -1926,6 +2454,18 @@
       [
        "We were looking for you.",
        "“Look for” would be की तलाश करना."
+      ],
+      [
+       "We are waiting for you.",
+       "थे is past: “were waiting”."
+      ],
+      [
+       "We were waiting for them.",
+       "आपका means “your”."
+      ],
+      [
+       "We were making arrangements for you.",
+       "इंतज़ार means “waiting”. Arrangements are इंतज़ाम."
       ]
      ],
      "why": "का इंतज़ार करना is “to wait for”, and the one waited for takes का. आपका agrees with इंतज़ार, which is masculine."
@@ -1945,6 +2485,18 @@
       [
        "Grandma reminds us of her childhood.",
        "“Remind” would be याद दिलाना."
+      ],
+      [
+       "Grandma remembers a few things from her childhood.",
+       "बहुत सारी means “lots of”."
+      ],
+      [
+       "Grandpa remembers lots of things from his childhood.",
+       "दादी means “Grandma”."
+      ],
+      [
+       "Grandma remembered lots of things from her childhood.",
+       "हैं is present: “remembers”."
       ]
      ],
      "why": "With याद होना the person who remembers takes को. The verb agrees with the things remembered, बातें, so it is plural हैं."
@@ -1964,6 +2516,18 @@
       [
        "My grandfather died when I was born.",
        "से पहले is “before”."
+      ],
+      [
+       "My grandmother died before I was born.",
+       "दादा जी means “grandfather”."
+      ],
+      [
+       "My grandfather died after I was born.",
+       "पहले means “before”."
+      ],
+      [
+       "My grandfather was ill before I was born.",
+       "देहान्त means “death”."
       ]
      ],
      "why": "का देहान्त होना is “to die, pass away”, with देहान्त as the subject. से पहले is “before”, so मेरे जन्म से पहले is “before my birth”."
@@ -1983,6 +2547,18 @@
       [
        "The school no longer uses this building.",
        "अब … किया जाता है is “is now used”."
+      ],
+      [
+       "This building used to be used as a school.",
+       "अब means “now”, and किया जाता है is present."
+      ],
+      [
+       "This building is now used as a hospital.",
+       "स्कूल is a school."
+      ],
+      [
+       "This building will be used as a school.",
+       "किया जाता है is present: “is used”."
       ]
      ],
      "why": "का इस्तेमाल करना is “to use”. In the passive the subject is इस्तेमाल, which is masculine, so the verb is किया जाता है “is used”."
@@ -2002,6 +2578,18 @@
       [
        "From far away someone was seen singing.",
        "सुनाई देना is “to be heard”. “Seen” would be दिखाई देना."
+      ],
+      [
+       "From far away came the sound of someone crying.",
+       "गाने means “singing”."
+      ],
+      [
+       "From nearby came the sound of someone singing.",
+       "दूर means “far”."
+      ],
+      [
+       "From far away comes the sound of someone singing.",
+       "दी is past: “came”."
       ]
      ],
      "why": "सुनाई देना is “to be heard”, and the thing heard is its subject. आवाज़ is feminine, so the verb is सुनाई दी."
@@ -2021,6 +2609,18 @@
       [
        "This work is giving him a lot of trouble.",
        "अनुभव is “experience”, not “trouble”."
+      ],
+      [
+       "He has no experience of this work.",
+       "There is no नहीं in the sentence."
+      ],
+      [
+       "He has a lot of experience of that work.",
+       "इस means “this”."
+      ],
+      [
+       "I have a lot of experience of this work.",
+       "उसे means “to him”: he has it."
       ]
      ],
      "why": "अनुभव is “experience”, and the work it is experience of takes का, as in इस काम का. The person who has the experience takes को, as in उसे, and अनुभव is the subject of है."
@@ -2046,6 +2646,18 @@
       [
        "सीता, the doer",
        "With ने the verb never agrees with the doer."
+      ],
+      [
+       "ने, the marker of the doer",
+       "Nothing agrees with ने. With ने the verb agrees with the base noun, इस्तेमाल."
+      ],
+      [
+       "nothing: किया never changes",
+       "It would change with a feminine base noun, as in तारीफ़ की."
+      ],
+      [
+       "का, the postposition before it",
+       "का itself agrees with इस्तेमाल. So does किया."
       ]
      ],
      "why": "With ने, a conjunct verb agrees with its own base noun (बच्चों की देखभाल की, साइकिल का इस्तेमाल किया)."
@@ -2063,6 +2675,18 @@
       [
        "इंतज़ार never takes की with vehicles",
        "It is about gender only: इंतज़ार is masculine, so का."
+      ],
+      [
+       "का shows respect, like जी",
+       "Respect has nothing to do with it. का agrees with इंतज़ार, which is masculine."
+      ],
+      [
+       "बस का means the bus is the one waiting",
+       "बस का इंतज़ार means “waiting for the bus”. का agrees with इंतज़ार."
+      ],
+      [
+       "इंतज़ार is feminine, but का is used before vehicles",
+       "इंतज़ार is masculine, and that is why का is used."
       ]
      ],
      "why": "In conjunct verbs such as की मदद करना, का इंतज़ार करना, the base noun (मदद, इंतज़ार) is “possessed” by the object, so का or की agrees with the base noun's gender, not with the object."
@@ -2080,6 +2704,18 @@
       [
        "the place, दिल्ली",
        "दिल्ली takes में. The subject is जन्म."
+      ],
+      [
+       "हुआ itself",
+       "हुआ is the verb. Its subject is the event, जन्म."
+      ],
+      [
+       "मेरी, the possessive",
+       "मेरी goes with बेटी. The subject is the event, जन्म."
+      ],
+      [
+       "में, the postposition",
+       "A postposition is never the subject. The subject is जन्म."
       ]
      ],
      "why": "Intransitive conjunct verbs describe events, and the event itself is the subject: का जन्म होना, की शादी होना, का देहान्त होना, का उद्घाटन होना."
@@ -2097,6 +2733,18 @@
       [
        "की कोशिश करना",
        "कोशिश करना takes ने — मैंने कोशिश की."
+      ],
+      [
+       "देखभाल करना",
+       "देखभाल करना takes ने in the perfective. दिखाई देना and सुनाई देना do not."
+      ],
+      [
+       "इंतज़ार करना",
+       "इंतज़ार करना takes ने in the perfective. दिखाई देना and सुनाई देना do not."
+      ],
+      [
+       "इस्तेमाल करना",
+       "इस्तेमाल करना takes ने in the perfective. दिखाई देना and सुनाई देना do not."
       ]
      ],
      "why": "दिखाई देना “be visible” and सुनाई देना “be audible” do not take ने. The person who sees or hears takes को."
@@ -2114,6 +2762,18 @@
       [
        "“very hot”",
        "“Piping hot” would be the repetition गरम गरम."
+      ],
+      [
+       "“please”",
+       "The echo word adds “or something like that”."
+      ],
+      [
+       "“not”",
+       "The echo word adds “or something like that”."
+      ],
+      [
+       "“only”",
+       "The echo word adds “or something like that”."
       ]
      ],
      "why": "An echo word (चाय-वाय “tea or something”) generalizes the word it echoes. Some pairs are fixed (गप-शप, ठीक-ठाक, भीड़-भाड़), and some join two words of similar meaning (नौकर-चाकर)."
@@ -2131,6 +2791,18 @@
       [
        "भीड़-भाड़",
        "The second half just echoes भीड़."
+      ],
+      [
+       "नाश्ता-वाश्ता",
+       "वाश्ता is an echo of नाश्ता, with no meaning of its own."
+      ],
+      [
+       "ठीक-ठाक",
+       "ठाक is an echo of ठीक, with no meaning of its own."
+      ],
+      [
+       "गप-शप",
+       "शप is an echo of गप, with no meaning of its own."
       ]
      ],
      "why": "An echo word (चाय-वाय “tea or something”) generalizes the word it echoes. Some pairs are fixed (गप-शप, ठीक-ठाक, भीड़-भाड़), and some join two words of similar meaning (नौकर-चाकर)."
@@ -2148,6 +2820,18 @@
       [
        "the past tense",
        "Repetition has nothing to do with tense."
+      ],
+      [
+       "a command",
+       "Repetition can show distribution: “each”, “separately”."
+      ],
+      [
+       "politeness",
+       "Repetition can show distribution: “each”, “separately”."
+      ],
+      [
+       "the plural only",
+       "It shows more than plural: “each”, “separately”."
       ]
      ],
      "why": "Repeating a word can show distribution (दो दो “two each”), variety (तरह तरह के “of various kinds”) or emphasis (गरम गरम “piping hot”)."
@@ -2176,6 +2860,17 @@
   "इंतज़ामा": "intazāmā",
   "दिखाईया": "dikhāīyā",
   "सुनाईया": "sunāīyā",
-  "कहींओं": "kahī̃õ"
+  "कहींओं": "kahī̃õ",
+  "छोटों": "choṭõ",
+  "दोओं": "doõ"
+ },
+ "untaught": {
+  "करनी": "karnī",
+  "आतीं": "ātī̃",
+  "दिलाया": "dilāyā",
+  "दिलाता": "dilātā",
+  "वाश्ता": "vāśtā",
+  "ठाक": "ṭhāk",
+  "शप": "śap"
  }
 }

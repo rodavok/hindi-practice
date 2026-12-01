@@ -474,6 +474,18 @@
       [
        "पहुँचीं",
        "पहुँचीं is plural. Sita, spoken of plainly, takes the singular: पहुँची."
+      ],
+      [
+       "पहुँचे",
+       "पहुँचे is masculine plural. Sita is one woman: पहुँची."
+      ],
+      [
+       "पहुँचती",
+       "पहुँचती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, पहुँची."
+      ],
+      [
+       "पहुँचेगी",
+       "पहुँचेगी is the future. The sentence needs the perfective, पहुँची."
       ]
      ],
      "why": "Intransitive verbs agree with the subject in the perfective: stem + -ा, -े, -ी, -ीं (उठा, उठे, उठी, उठीं)."
@@ -494,6 +506,18 @@
       [
        "लौटीं",
        "लौटीं is feminine plural. मेरे दोस्त is masculine plural."
+      ],
+      [
+       "लौटी",
+       "लौटी is feminine. मेरे दोस्त is masculine plural: लौटे."
+      ],
+      [
+       "लौटेंगे",
+       "लौटेंगे is the future. The sentence needs the perfective, लौटे."
+      ],
+      [
+       "लौटते",
+       "लौटते is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, लौटे."
       ]
      ],
      "why": "Intransitive verbs agree with the subject in the perfective: stem + -ा, -े, -ी, -ीं (उठा, उठे, उठी, उठीं)."
@@ -514,6 +538,18 @@
       [
        "गईं",
        "गईं is plural. Pinki, spoken of plainly, takes the singular: गई."
+      ],
+      [
+       "गए",
+       "गए is masculine plural. Pinki is one girl: गई."
+      ],
+      [
+       "जाएगी",
+       "जाएगी is the future. The sentence needs the perfective, गई."
+      ],
+      [
+       "आई",
+       "आई means “came”. The sentence needs “went”, गई."
       ]
      ],
      "why": "After a vowel stem the masculine singular inserts -य- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
@@ -534,6 +570,18 @@
       [
        "थी",
        "थी “was” describes a state. An event that took place is हुआ, हुई “happened”."
+      ],
+      [
+       "हुईं",
+       "हुईं is plural. एक दुर्घटना is singular: हुई."
+      ],
+      [
+       "हुए",
+       "हुए is masculine plural. दुर्घटना is feminine singular: हुई."
+      ],
+      [
+       "होती",
+       "होती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, हुई."
       ]
      ],
      "why": "होना has an irregular perfective: हुआ, हुए, हुई, हुईं — “happened”."
@@ -554,6 +602,18 @@
       [
        "आआ",
        "Not a word: after a vowel stem the masculine singular inserts -य- (आया), and the plural is आए."
+      ],
+      [
+       "आई",
+       "आई is feminine. Father is a man, and takes the plural of respect: आए."
+      ],
+      [
+       "आएँगे",
+       "आएँगे is the future. The sentence needs the perfective, आए."
+      ],
+      [
+       "गए",
+       "गए means “went”. The sentence needs “came”, आए."
       ]
      ],
      "why": "पिता जी takes the respectful plural. After a vowel stem the masculine singular inserts -य- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
@@ -574,6 +634,18 @@
       [
        "गई",
        "गई is feminine. The cue is to a man."
+      ],
+      [
+       "गईं",
+       "गईं is feminine plural. This is asked of a man."
+      ],
+      [
+       "जाते",
+       "जाते हो means “Do you go?”, a habit. “Have you been?” is गए हो."
+      ],
+      [
+       "गएँ",
+       "Not a word: the masculine plural has no nasal: गए."
       ]
      ],
      "why": "Perfective + हो, है, हैं — “has, have …”. तुम takes the -े form."
@@ -594,6 +666,18 @@
       [
        "गए",
        "गए is masculine. माँ and दादी are women."
+      ],
+      [
+       "गया",
+       "गया is masculine singular. माँ और दादी are feminine plural."
+      ],
+      [
+       "जाती",
+       "जाती हैं means “go”, as a habit. “Have gone” is गई हैं."
+      ],
+      [
+       "आई",
+       "आई means “come”. The sentence needs “gone”, गई."
       ]
      ],
      "why": "With an auxiliary, the feminine plural nasal goes only on the last word: उठी हैं, उठी थीं (the book's rule)."
@@ -614,6 +698,18 @@
       [
        "रोई",
        "रोई is feminine. The child is a boy (छोटा बच्चा)."
+      ],
+      [
+       "रोए",
+       "रोए is plural. The child is one boy: रोया."
+      ],
+      [
+       "रोता",
+       "रोता is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, रोया."
+      ],
+      [
+       "हँसा",
+       "हँसा means “laughed”. The sentence needs “cried”, रोया."
       ]
      ],
      "why": "After a vowel stem the masculine singular inserts -य- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
@@ -634,6 +730,18 @@
       [
        "मिलीं",
        "मिलीं is plural. मैं takes the singular."
+      ],
+      [
+       "मिले",
+       "मिले is masculine plural. The speaker is a woman: मिली."
+      ],
+      [
+       "मिलूँगी",
+       "मिलूँगी is the future. The sentence needs the perfective, मिली."
+      ],
+      [
+       "मिलती",
+       "मिलती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, मिली."
       ]
      ],
      "why": "मिलना “to meet” is intransitive: X से मिलना, and the verb agrees with the subject."
@@ -654,6 +762,18 @@
       [
        "आई",
        "आई is feminine. मज़ा is masculine."
+      ],
+      [
+       "आईं",
+       "आईं is feminine plural. मज़ा is masculine singular: आया."
+      ],
+      [
+       "आता",
+       "आता is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, आया."
+      ],
+      [
+       "हुआ",
+       "मज़ा goes with आना, मज़ा आया."
       ]
      ],
      "why": "In मज़ा आना, आनंद आना and नींद आना the person takes को and आना agrees with मज़ा, आनंद or नींद."
@@ -674,6 +794,18 @@
       [
        "आईं",
        "आईं is plural, as if agreeing with a respected दादी. आना agrees with नींद, one thing: आई."
+      ],
+      [
+       "आए",
+       "आए is masculine plural. नींद is feminine singular: आई."
+      ],
+      [
+       "आती",
+       "आती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, आई."
+      ],
+      [
+       "हुई",
+       "नींद goes with आना, नींद आई."
       ]
      ],
      "why": "In मज़ा आना, आनंद आना and नींद आना the person takes को and आना agrees with मज़ा, आनंद or नींद."
@@ -694,6 +826,18 @@
       [
        "लाई",
        "लाई is feminine. Pratap is a man."
+      ],
+      [
+       "लाता",
+       "लाता is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, लाया."
+      ],
+      [
+       "लाएगा",
+       "लाएगा is the future. The sentence needs the perfective, लाया."
+      ],
+      [
+       "लिया",
+       "लिया is from लेना, “took”. “Brought” is लाया."
       ]
      ],
      "why": "लाना “to bring” is transitive but never takes ने — it agrees with its subject like आना."
@@ -722,6 +866,18 @@
       [
        "बेचे",
        "बेचे is masculine plural. साड़ियाँ is feminine."
+      ],
+      [
+       "बेचा",
+       "बेचा is masculine singular. With ने, the verb agrees with the object. साड़ियाँ is feminine plural: बेचीं."
+      ],
+      [
+       "बेचती",
+       "बेचती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, बेचीं."
+      ],
+      [
+       "ख़रीदीं",
+       "ख़रीदीं means “bought”. The sentence needs “sold”, बेचीं."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -742,6 +898,18 @@
       [
        "गाए",
        "गाए is plural. Pinki sang one song."
+      ],
+      [
+       "गाती",
+       "गाती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, गाया."
+      ],
+      [
+       "गाईं",
+       "गाईं is feminine plural. With ने, the verb agrees with the object. गीत is masculine singular: गाया."
+      ],
+      [
+       "सुना",
+       "सुना means “heard”. The sentence needs “sang”, गाया."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -762,6 +930,18 @@
       [
        "भेजीं",
        "भेजीं is plural. Raj sent one sari."
+      ],
+      [
+       "भेजे",
+       "भेजे is masculine plural. With ने, the verb agrees with the object. साड़ी is feminine singular: भेजी."
+      ],
+      [
+       "भेजता",
+       "भेजता is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, भेजी."
+      ],
+      [
+       "दी",
+       "दी means “gave”. The sentence needs “sent”, भेजी."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -782,6 +962,18 @@
       [
        "देखी",
        "देखी is singular. फ़िल्में is plural, so the verb takes the nasal."
+      ],
+      [
+       "देखा",
+       "देखा is masculine singular. With ने, the verb agrees with the object. फ़िल्में is feminine plural: देखीं."
+      ],
+      [
+       "देखतीं",
+       "देखतीं is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, देखीं."
+      ],
+      [
+       "बनाईं",
+       "बनाईं means “made”. The sentence needs “saw”, देखीं."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -802,6 +994,18 @@
       [
        "हो",
        "हो goes with तुम."
+      ],
+      [
+       "थे",
+       "बेचे थे means “had sold”. “Has sold” is बेचे हैं."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं. With ने the auxiliary agrees with कैमरे, हैं."
+      ],
+      [
+       "होंगे",
+       "बेचे होंगे means “must have sold”. “Has sold” is बेचे हैं."
       ]
      ],
      "why": "Perfective + है “has …”, + था “had …”, + होगा “will have, must have …”, + हो “may have …”. The auxiliary agrees like the participle."
@@ -822,6 +1026,18 @@
       [
        "बनाईं",
        "बनाईं is plural. चाय is singular."
+      ],
+      [
+       "बनाए",
+       "बनाए is masculine plural. With ने, the verb agrees with the object. चाय is feminine singular: बनाई."
+      ],
+      [
+       "बनाती",
+       "बनाती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, बनाई."
+      ],
+      [
+       "पी",
+       "पी means “drank”. The sentence needs “made”, बनाई."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -842,6 +1058,18 @@
       [
        "थे",
        "थे is plural. कैमरा is singular."
+      ],
+      [
+       "है",
+       "उठाया है means “has picked up”. “Had picked up” is उठाया था."
+      ],
+      [
+       "हो",
+       "उठाया हो means “may have picked up”."
+      ],
+      [
+       "होगा",
+       "उठाया होगा means “must have picked up”."
       ]
      ],
      "why": "Perfective + है “has …”, + था “had …”, + होगा “will have, must have …”, + हो “may have …”. The auxiliary agrees like the participle."
@@ -862,6 +1090,18 @@
       [
        "सुनाए",
        "सुनाए is plural. गीत here is one song (एक पुराना गीत)."
+      ],
+      [
+       "सुना",
+       "सुना means “heard”. “Sang to” someone is सुनाया."
+      ],
+      [
+       "सुनाती",
+       "सुनाती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, सुनाया."
+      ],
+      [
+       "सुनाईं",
+       "सुनाईं is feminine plural. With ने, the verb agrees with the object. गीत is masculine singular: सुनाया."
       ]
      ],
      "why": "सुनाना “to relate, recite” — of a song, “to sing to someone”. Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -882,6 +1122,18 @@
       [
        "कहे",
        "कहे is plural. कुछ takes the masculine singular: कहा."
+      ],
+      [
+       "पूछा",
+       "पूछा means “asked”. The sentence needs “said”, कहा."
+      ],
+      [
+       "कहती",
+       "कहती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, कहा."
+      ],
+      [
+       "कहेगी",
+       "कहेगी is the future. The sentence needs the perfective, कहा."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -902,6 +1154,18 @@
       [
        "पहनीं",
        "पहनीं is plural. साड़ी is singular."
+      ],
+      [
+       "पहने",
+       "पहने is masculine plural. With ने, the verb agrees with the object. साड़ी is feminine singular: पहनी."
+      ],
+      [
+       "पहनती",
+       "पहनती है means “wears”, as a habit. “Has put on” is पहनी है."
+      ],
+      [
+       "ख़रीदी",
+       "ख़रीदी means “bought”. The sentence needs “put on”, पहनी."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -930,6 +1194,18 @@
       [
        "किए",
        "किए is plural. काम is singular here."
+      ],
+      [
+       "करता",
+       "करता is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, किया."
+      ],
+      [
+       "हुआ",
+       "ख़त्म हुआ means the work finished by itself. With ने, Mohan finished it: ख़त्म किया."
+      ],
+      [
+       "कीं",
+       "कीं is feminine plural. With ने, the verb agrees with the object. काम is masculine singular: किया."
       ]
      ],
      "why": "करना, लेना, देना and पीना have irregular participles: किया, किए, की, कीं — लिया, लिए, ली, लीं — दिया, दिए, दी, दीं — पिया, पिए, पी, पीं."
@@ -950,6 +1226,18 @@
       [
        "दी",
        "दी is feminine. तोहफ़ा is masculine."
+      ],
+      [
+       "दिए",
+       "दिए is plural. With ने, the verb agrees with the object. तोहफ़ा is singular: दिया."
+      ],
+      [
+       "लिया",
+       "लिया means “took”. The sentence needs “gave”, दिया."
+      ],
+      [
+       "देता",
+       "देता is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, दिया."
       ]
      ],
      "why": "करना, लेना, देना and पीना have irregular participles: किया, किए, की, कीं — लिया, लिए, ली, लीं — दिया, दिए, दी, दीं — पिया, पिए, पी, पीं."
@@ -970,6 +1258,18 @@
       [
        "लेया",
        "Not a word: लेना is irregular. Its participle is लिया, लिए, ली, लीं."
+      ],
+      [
+       "लीं",
+       "लीं is plural. With ने, the verb agrees with the object. किताब is singular: ली."
+      ],
+      [
+       "दी",
+       "उधार दी means “lent”. “Borrowed” is उधार ली."
+      ],
+      [
+       "लेती",
+       "लेती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, ली."
       ]
      ],
      "why": "उधार लेना “to borrow”: the verb agrees with the thing borrowed. करना, लेना, देना and पीना have irregular participles: किया, किए, की, कीं — लिया, लिए, ली, लीं — दिया, दिए, दी, दीं — पिया, पिए, पी, पीं."
@@ -990,6 +1290,18 @@
       [
        "पी",
        "पी is feminine. दूध is masculine."
+      ],
+      [
+       "पीते",
+       "पीते is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, पिया."
+      ],
+      [
+       "खाया",
+       "खाया means “ate”. The sentence needs “drank”, पिया."
+      ],
+      [
+       "पीं",
+       "पीं is feminine plural. With ने, the verb agrees with the object. दूध is masculine singular: पिया."
       ]
      ],
      "why": "करना, लेना, देना and पीना have irregular participles: किया, किए, की, कीं — लिया, लिए, ली, लीं — दिया, दिए, दी, दीं — पिया, पिए, पी, पीं."
@@ -1010,6 +1322,18 @@
       [
        "कीं",
        "कीं is plural. शिकायत is singular here."
+      ],
+      [
+       "किए",
+       "किए is masculine plural. With ने, the verb agrees with the object. शिकायत is feminine singular: की."
+      ],
+      [
+       "करते",
+       "करते is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, की."
+      ],
+      [
+       "हुई",
+       "शिकायत हुई means “a complaint was made”, with no one doing it. With ने, शिकायत की."
       ]
      ],
      "why": "शिकायत करना “to complain”: X की शिकायत करना “to complain about X”. करना, लेना, देना and पीना have irregular participles: किया, किए, की, कीं — लिया, लिए, ली, लीं — दिया, दिए, दी, दीं — पिया, पिए, पी, पीं."
@@ -1027,6 +1351,18 @@
       [
        "लड़कियाँ ठंडा पानी पीं ।",
        "पीना is transitive, so in the perfective the subject takes ने (लड़कियों ने) and the verb agrees with पानी."
+      ],
+      [
+       "लड़कियों ने ठंडी पानी पी ।",
+       "पानी is masculine. With ने the verb agrees with पानी, ठंडा पानी पिया."
+      ],
+      [
+       "लड़कियाँ ने ठंडा पानी पिया ।",
+       "A noun before ने is oblique: लड़कियों ने."
+      ],
+      [
+       "लड़कियों ने ठंडा पानी पिए ।",
+       "पिए is plural. पानी is singular: पिया."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer.",
@@ -1046,6 +1382,18 @@
       [
        "लेता, लेते, लेती, लेतीं",
        "Those are the imperfective participles, “taking”."
+      ],
+      [
+       "लेया, लेए, लेई, लेईं",
+       "लेना is irregular: लिया, लिए, ली, लीं."
+      ],
+      [
+       "दिया, दिए, दी, दीं",
+       "These are from देना, “to give”."
+      ],
+      [
+       "लूँ, ले, लें, लो",
+       "These are subjunctive forms of लेना."
       ]
      ],
      "why": "करना, लेना, देना and पीना have irregular participles: किया, किए, की, कीं — लिया, लिए, ली, लीं — दिया, दिए, दी, दीं — पिया, पिए, पी, पीं."
@@ -1074,6 +1422,18 @@
       [
        "तुम्हें",
        "तुम्हें is तुम + को. The doer of a transitive perfective takes ने — तुमने."
+      ],
+      [
+       "आपने",
+       "आपने is for आप. This is said to तुम."
+      ],
+      [
+       "मैंने",
+       "मैंने means “I” before ने, “Where did I buy this book?”."
+      ],
+      [
+       "तुम्हारे",
+       "तुम्हारे means “your”. Before ने, तुम stays तुम, तुमने."
       ]
      ],
      "why": "Before ने — मैंने, तूने, इसने, उसने, हमने, तुमने, आपने, इन्होंने, उन्होंने, किसने, किन्होंने, किसीने."
@@ -1094,6 +1454,18 @@
       [
        "उसे",
        "उसे is वह + को. The doer takes ने — उसने."
+      ],
+      [
+       "मैंने",
+       "मैंने means “I”: “I heard a good song”."
+      ],
+      [
+       "उसका",
+       "उसका means “his” or “her”. Before ने, वह becomes उस, उसने."
+      ],
+      [
+       "हमने",
+       "हमने means “we”: “We heard a good song”."
       ]
      ],
      "why": "Before ने — मैंने, तूने, इसने, उसने, हमने, तुमने, आपने, इन्होंने, उन्होंने, किसने, किन्होंने, किसीने."
@@ -1114,6 +1486,18 @@
       [
        "उसने",
        "उसने is singular, “he” or “she”. “They” is उन्होंने."
+      ],
+      [
+       "उन्हें",
+       "उन्हें means “to them” or “them”. Before ने, वे becomes उन्होंने."
+      ],
+      [
+       "उनका",
+       "उनका means “their”. Before ने, वे becomes उन्होंने."
+      ],
+      [
+       "तुमने",
+       "तुमने means “you”. The sentence needs “they”, उन्होंने."
       ]
      ],
      "why": "Before ने — मैंने, तूने, इसने, उसने, हमने, तुमने, आपने, इन्होंने, उन्होंने, किसने, किन्होंने, किसीने."
@@ -1134,6 +1518,18 @@
       [
        "कौन",
        "कौन is the direct form. खोलना is transitive, so “who” takes ने — किसने."
+      ],
+      [
+       "किसे",
+       "किसे means “to whom” or “whom”. Before ने, कौन becomes किसने."
+      ],
+      [
+       "किसका",
+       "किसका means “whose”. Before ने, कौन becomes किसने."
+      ],
+      [
+       "किसीने",
+       "किसीने means “someone”: “Did someone open this door?”."
       ]
      ],
      "why": "Before ने — मैंने, तूने, इसने, उसने, हमने, तुमने, आपने, इन्होंने, उन्होंने, किसने, किन्होंने, किसीने."
@@ -1154,6 +1550,18 @@
       [
        "तुमने",
        "तुमने is the तुम form. The cue is to आप."
+      ],
+      [
+       "आपको",
+       "आपको means “to you”. Before ने, आपने."
+      ],
+      [
+       "आपका",
+       "आपका means “your”. Before ने, आप stays आप, आपने."
+      ],
+      [
+       "उन्होंने",
+       "उन्होंने means “they”, or “he” with respect. The question is to you: आपने."
       ]
      ],
      "why": "Before ने — मैंने, तूने, इसने, उसने, हमने, तुमने, आपने, इन्होंने, उन्होंने, किसने, किन्होंने, किसीने."
@@ -1174,6 +1582,18 @@
       [
        "मुझे",
        "मुझे is मैं + को. The doer takes ने — मैंने."
+      ],
+      [
+       "मैं",
+       "मैं is direct. Before ने it is मैंने."
+      ],
+      [
+       "मेरा",
+       "मेरा means “my”. Before ने, मैं becomes मैंने."
+      ],
+      [
+       "हमने",
+       "हमने means “we”: “We did a lot of work”."
       ]
      ],
      "why": "Before ने — मैंने, तूने, इसने, उसने, हमने, तुमने, आपने, इन्होंने, उन्होंने, किसने, किन्होंने, किसीने."
@@ -1194,6 +1614,18 @@
       [
        "इसे",
        "इसे is यह + को. The doer takes ने — इसने."
+      ],
+      [
+       "इसका",
+       "इसका means “his” or “its”. Before ने, यह becomes इसने."
+      ],
+      [
+       "उसने",
+       "उसने is “that person”. The sentence needs “this person”, इसने."
+      ],
+      [
+       "यह",
+       "यह is direct. Before ने it becomes इसने."
       ]
      ],
      "why": "मदद करना — the verb agrees with मदद, feminine: की. Before ने — मैंने, तूने, इसने, उसने, हमने, तुमने, आपने, इन्होंने, उन्होंने, किसने, किन्होंने, किसीने."
@@ -1222,6 +1654,18 @@
       [
        "बुलाए",
        "बुलाए is plural. With को on the object the verb is masculine singular."
+      ],
+      [
+       "बुलाती",
+       "बुलाती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, बुलाया."
+      ],
+      [
+       "बुलाईं",
+       "बुलाईं is feminine plural. When the object has को, the verb is masculine singular: बुलाया."
+      ],
+      [
+       "बताया",
+       "बताया means “told”. The sentence needs “called”, बुलाया."
       ]
      ],
      "why": "When the object takes को, or there is no object, the verb with ने is masculine singular."
@@ -1242,6 +1686,18 @@
       [
        "देखे",
        "देखे is plural. With को on the object the verb is masculine singular."
+      ],
+      [
+       "देखी",
+       "देखी is feminine. When the object has को, the verb is masculine singular: देखा."
+      ],
+      [
+       "देखते",
+       "देखते is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, देखा."
+      ],
+      [
+       "सुना",
+       "सुना means “heard”. The sentence needs “saw”, देखा."
       ]
      ],
      "why": "When the object takes को, or there is no object, the verb with ने is masculine singular."
@@ -1259,6 +1715,18 @@
       [
        "राज ने दोनों गाड़ियाँ को चलाया ।",
        "Before को the noun is oblique: गाड़ियों."
+      ],
+      [
+       "राज ने दोनों गाड़ियों को चलाए ।",
+       "चलाए is plural. When the object has को, the verb is masculine singular: चलाया."
+      ],
+      [
+       "राज दोनों गाड़ियों को चलाया ।",
+       "चलाना takes ने in the perfective: राज ने."
+      ],
+      [
+       "राज ने दोनों गाड़ियों को चलाई ।",
+       "चलाई is feminine. When the object has को, the verb is masculine singular: चलाया."
       ]
      ],
      "why": "When the object takes को, or there is no object, the verb with ने is masculine singular.",
@@ -1283,6 +1751,18 @@
       [
        "लिखे",
        "लिखे is plural. With ने and no object the verb is masculine singular."
+      ],
+      [
+       "लिखीं",
+       "लिखीं is feminine plural. With no object, the verb is masculine singular: लिखा."
+      ],
+      [
+       "लिखती",
+       "लिखती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, लिखा."
+      ],
+      [
+       "पढ़ा",
+       "पढ़ा means “read”. The sentence needs “wrote”, लिखा."
       ]
      ],
      "why": "When the object takes को, or there is no object, the verb with ने is masculine singular."
@@ -1300,6 +1780,18 @@
       [
        "मोहन मेरे लिए एक तोहफ़ा लाई ।",
        "लाई is feminine. Mohan is a man."
+      ],
+      [
+       "मोहन मेरे लिए एक तोहफ़ा लाता ।",
+       "लाता is the imperfective participle and needs an auxiliary. “Brought” is लाया."
+      ],
+      [
+       "मोहन मेरा एक तोहफ़ा लाया ।",
+       "मेरा एक तोहफ़ा means “a present of mine”. “For me” is मेरे लिए."
+      ],
+      [
+       "मोहन मेरे लिए एक तोहफ़ा दिया ।",
+       "दिया means “gave”, and देना takes ने. “Brought” is लाया."
       ]
      ],
      "why": "लाना “to bring” is transitive but never takes ने — it agrees with its subject like आना.",
@@ -1322,6 +1814,18 @@
       [
        "थी",
        "थी is feminine singular. राज और प्रताप are two men."
+      ],
+      [
+       "हैं",
+       "लाए हैं means “have brought”. “Had brought” is लाए थे."
+      ],
+      [
+       "हों",
+       "लाए हों means “may have brought”."
+      ],
+      [
+       "थीं",
+       "थीं is feminine plural. लाना takes no ने, so the verb agrees with राज और प्रताप, थे."
       ]
      ],
      "why": "लाना “to bring” is transitive but never takes ने — it agrees with its subject like आना."
@@ -1342,6 +1846,18 @@
       [
        "समझे",
        "समझे is plural. सवाल is singular."
+      ],
+      [
+       "समझीं",
+       "समझीं is feminine plural. With ने, the verb agrees with the object. सवाल is masculine singular: समझा."
+      ],
+      [
+       "समझती",
+       "समझती is the imperfective participle, for habits, and it needs an auxiliary. The sentence needs the perfective, समझा."
+      ],
+      [
+       "पूछा",
+       "पूछा means “asked”. The sentence needs “understood”, समझा."
       ]
      ],
      "why": "समझना takes ने when it has an object. Here ने is used, so the verb agrees with the object."
@@ -1359,6 +1875,18 @@
       [
        "औरतें कल शाम को लौटे ।",
        "लौटे is masculine. औरतें is feminine."
+      ],
+      [
+       "औरतें कल शाम को लौटी ।",
+       "लौटी is singular. औरतें is plural: लौटीं."
+      ],
+      [
+       "औरतें कल शाम को लौटेंगी ।",
+       "लौटेंगी is the future: “will return”."
+      ],
+      [
+       "औरतें कल शाम को लौटती थीं ।",
+       "लौटती थीं means “used to return”."
       ]
      ],
      "why": "Intransitive verbs agree with the subject in the perfective: stem + -ा, -े, -ी, -ीं (उठा, उठे, उठी, उठीं).",
@@ -1386,6 +1914,18 @@
       [
        "उषा बनारस जाती थी ।",
        "जाती थी is the imperfective, “used to go”."
+      ],
+      [
+       "उषा बनारस गई होगी ।",
+       "गई होगी means “must have gone”. “Had gone” is गई थी."
+      ],
+      [
+       "उषा बनारस गया था ।",
+       "गया is masculine. Usha is a woman."
+      ],
+      [
+       "उषा बनारस जा रही थी ।",
+       "जा रही थी means “was going”."
       ]
      ],
      "why": "Perfective + है “has …”, + था “had …”, + होगा “will have, must have …”, + हो “may have …”. The auxiliary agrees like the participle.",
@@ -1410,6 +1950,18 @@
       [
        "हूँ",
        "हूँ goes only with मैं."
+      ],
+      [
+       "है",
+       "पहुँचा है means “has reached”, a fact. “May have” is पहुँचा हो."
+      ],
+      [
+       "था",
+       "पहुँचा था means “had reached”."
+      ],
+      [
+       "होगी",
+       "होगी is feminine. Mohan is a man."
       ]
      ],
      "why": "Perfective + subjunctive हो — “may have …”."
@@ -1430,6 +1982,18 @@
       [
        "होंगी",
        "होंगी is plural. रेलगाड़ी is singular."
+      ],
+      [
+       "है",
+       "पहुँची है means “has reached”, a fact. “Will have” is पहुँची होगी."
+      ],
+      [
+       "थी",
+       "पहुँची थी means “had reached”."
+      ],
+      [
+       "हो",
+       "पहुँची हो means “may have reached”. “Will have” is होगी."
       ]
      ],
      "why": "Perfective + होगा — “will have …, must have …”."
@@ -1447,6 +2011,18 @@
       [
        "They may have come.",
        "“May have” takes the subjunctive: वे आए हों."
+      ],
+      [
+       "They had come.",
+       "That would be आए थे. आए होंगे means “must have come”."
+      ],
+      [
+       "They have come.",
+       "That would be आए हैं. आए होंगे means “must have come”."
+      ],
+      [
+       "They were coming.",
+       "That would be आ रहे थे. आए होंगे means “must have come”."
       ]
      ],
      "why": "Perfective + है “has …”, + था “had …”, + होगा “will have, must have …”, + हो “may have …”. The auxiliary agrees like the participle."
@@ -1467,6 +2043,18 @@
       [
        "थी",
        "थी is feminine singular. हम takes the plural."
+      ],
+      [
+       "हैं",
+       "गए हैं means “have gone”. “Had gone” is गए थे."
+      ],
+      [
+       "हों",
+       "गए हों means “may have gone”."
+      ],
+      [
+       "थीं",
+       "थीं is feminine plural. हम here takes the masculine plural: थे."
       ]
      ],
      "why": "Perfective + है “has …”, + था “had …”, + होगा “will have, must have …”, + हो “may have …”. The auxiliary agrees like the participle."
@@ -1484,6 +2072,18 @@
       [
        "मेरी बहिनें स्कूल से लौटती हैं ।",
        "लौटती हैं is the imperfective, “return (regularly)”."
+      ],
+      [
+       "मेरी बहिनें स्कूल से लौटी थीं ।",
+       "लौटी थीं means “had returned”. “Have returned” is लौटी हैं."
+      ],
+      [
+       "मेरी बहिनें स्कूल से लौटा है ।",
+       "लौटा है is masculine singular. बहिनें is feminine plural."
+      ],
+      [
+       "मेरी बहिनें स्कूल से लौटी होंगी ।",
+       "लौटी होंगी means “must have returned”."
       ]
      ],
      "why": "With an auxiliary, the feminine plural nasal goes only on the last word: उठी हैं, उठी थीं (the book's rule).",
@@ -1508,6 +2108,18 @@
       [
        "थी",
        "थी is feminine. मौसम is masculine."
+      ],
+      [
+       "है",
+       "है is present: “The weather is very good”."
+      ],
+      [
+       "होगा",
+       "होगा means “will be”. Here कल means “yesterday”."
+      ],
+      [
+       "थे",
+       "थे is plural. मौसम is singular: था."
       ]
      ],
      "why": "हुआ “happened” describes an action. था “was” describes a state."
@@ -1525,6 +2137,18 @@
       [
        "दादा जी ने अख़बार पढ़ता हो ।",
        "पढ़ता is the imperfective participle. ने goes only with perfective verbs: पढ़ा हो."
+      ],
+      [
+       "दादा जी ने अख़बार पढ़ा था ।",
+       "पढ़ा था means “had read”. “May have” is पढ़ा हो."
+      ],
+      [
+       "दादा जी ने अख़बार पढ़ा होगा ।",
+       "This is the sentence unchanged: “must have read”."
+      ],
+      [
+       "दादा जी ने अख़बार पढ़ी हो ।",
+       "पढ़ी is feminine. With ने the verb agrees with अख़बार, which is masculine."
       ]
      ],
      "why": "Perfective + है “has …”, + था “had …”, + होगा “will have, must have …”, + हो “may have …”. The auxiliary agrees like the participle.",
@@ -1884,6 +2508,18 @@
       [
        "Raj had gone there.",
        "“Had gone” would be गया था. होगा makes it “must have”."
+      ],
+      [
+       "Raj may have gone there.",
+       "“May have” would be गया हो. गया होगा means “must have gone”."
+      ],
+      [
+       "Raj has gone there.",
+       "“Has gone” would be गया है. गया होगा means “must have gone”."
+      ],
+      [
+       "Raj must have come here.",
+       "गया means “gone”, and वहाँ means “there”."
       ]
      ],
      "why": "Perfective + होगा means “must have …”, as in गया होगा “must have gone”."
@@ -1903,6 +2539,18 @@
       [
        "Someone used to put fruit on the table.",
        "That would be the imperfective: रखता था."
+      ],
+      [
+       "Someone has put fruit on the table.",
+       "रखे थे means “had put”."
+      ],
+      [
+       "Someone had put fruit under the table.",
+       "पर means “on”. Under is के नीचे."
+      ],
+      [
+       "Someone had eaten the fruit on the table.",
+       "रखे means “put”. “Eaten” is खाए."
       ]
      ],
      "why": "Perfective + था means “had …”, as in रखे थे “had put”. With ने the verb agrees with the object फल, masculine plural here."
@@ -1922,6 +2570,18 @@
       [
        "Mohan borrowed some money from his son.",
        "Borrowing would be उधार लेना with से. दिए is “gave”."
+      ],
+      [
+       "Mohan gave his daughter some money.",
+       "बेटे means “son”. A daughter is बेटी."
+      ],
+      [
+       "Mohan gave my son some money.",
+       "अपने means “his own”."
+      ],
+      [
+       "Mohan gave his son a lot of money.",
+       "कुछ means “some”."
       ]
      ],
      "why": "In the perfective the doer of a transitive verb takes ने, here मोहन ने. को marks the one who receives, here बेटे को."
@@ -1941,6 +2601,18 @@
       [
        "They don't see me.",
        "That would be the imperfective, देखते. देखा is perfective."
+      ],
+      [
+       "He didn't see you.",
+       "मुझे means “me”, not “you”."
+      ],
+      [
+       "They didn't hear me.",
+       "देखा means “saw”. “Heard” is सुना."
+      ],
+      [
+       "They saw me.",
+       "नहीं makes it negative: “didn't see”."
       ]
      ],
      "why": "उन्होंने is the form वे takes before ने, which marks the doer. नहीं before the verb makes it negative, नहीं देखा “didn't see”."
@@ -1960,6 +2632,18 @@
       [
        "Sita may see this film.",
        "That would be the plain subjunctive, देखे. देखी हो is “may have seen”."
+      ],
+      [
+       "Sita had seen this film.",
+       "देखी हो means “may have seen”."
+      ],
+      [
+       "Sita may have seen that film.",
+       "यह means “this”."
+      ],
+      [
+       "Sita may not have seen this film.",
+       "There is no न in the sentence."
       ]
      ],
      "why": "Perfective + हो means “may have …”, as in देखी हो “may have seen”. With ने the participle agrees with फ़िल्म, feminine."
@@ -1979,6 +2663,18 @@
       [
        "Grandpa came late to the film.",
        "आई goes with नींद — नींद आना “to feel sleepy”."
+      ],
+      [
+       "Grandma felt sleepy during the film.",
+       "दादा जी means “Grandpa”."
+      ],
+      [
+       "Grandpa enjoyed the film.",
+       "नींद means “sleep”. Enjoyment is मज़ा."
+      ],
+      [
+       "Grandpa fell asleep at home.",
+       "फ़िल्म में means “during the film”."
       ]
      ],
      "why": "In नींद आना the person takes को and आना agrees with नींद, feminine, so नींद आई means “felt sleepy”."
@@ -1998,6 +2694,18 @@
       [
        "The gardener forgave me.",
        "“To forgive” is माफ़ करना. माफ़ी माँगना is “to apologize”."
+      ],
+      [
+       "The gardener asked me for money.",
+       "माफ़ी means “forgiveness”. Money is पैसे."
+      ],
+      [
+       "The gardener apologized to my brother.",
+       "मुझसे means “to me” here."
+      ],
+      [
+       "The gardener will apologize to me.",
+       "माँगी is past: “apologized”."
       ]
      ],
      "why": "माफ़ी माँगना means “to apologize”, with से for the person apologized to. माली ने marks the gardener as the doer."
@@ -2023,6 +2731,18 @@
       [
        "Intransitive verbs",
        "It is the other way round: ने goes with transitive verbs."
+      ],
+      [
+       "Only verbs whose object is feminine",
+       "The object's gender decides the verb's ending, not whether ने is used. Most transitive verbs take ने."
+      ],
+      [
+       "Only verbs whose object takes को",
+       "Most transitive verbs take ने, with को on the object or without it."
+      ],
+      [
+       "Verbs of motion such as जाना",
+       "जाना is intransitive: वह गया, with no ने."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer."
@@ -2040,6 +2760,18 @@
       [
        "Always the masculine singular (देखा, किया)",
        "Only when there is no object, or when the object takes को."
+      ],
+      [
+       "The word with को",
+       "When the object has को, the verb does not agree with it. It is masculine singular."
+      ],
+      [
+       "Always the feminine (देखी, की)",
+       "The verb agrees with the object, masculine or feminine."
+      ],
+      [
+       "The subject, as in वह गया",
+       "That is how verbs without ने agree. With ने, the verb agrees with the object."
       ]
      ],
      "why": "Transitive verbs in the perfective take ने after the doer, and the verb agrees with the direct object, not with the doer. When the object takes को, or there is no object, the verb with ने is masculine singular."
@@ -2057,6 +2789,18 @@
       [
        "Only with a feminine object (उसने साड़ी लाई)",
        "There is no such rule. लाना never takes ने."
+      ],
+      [
+       "Yes, but only in the plural: उन्होंने किताबें लाईं",
+       "लाना never takes ने, वे किताबें लाए."
+      ],
+      [
+       "Only with को, उसने किताब को लाया",
+       "लाना never takes ने, वह किताब लाया."
+      ],
+      [
+       "Yes: उसने किताब लाया",
+       "लाना never takes ने, वह किताब लाया."
       ]
      ],
      "why": "लाना “to bring” is transitive but never takes ने — it agrees with its subject like आना."
@@ -2074,6 +2818,18 @@
       [
        "लिखना",
        "लिखना takes ने in the perfective with or without an object."
+      ],
+      [
+       "आना",
+       "आना is intransitive. It never takes ने."
+      ],
+      [
+       "जाना",
+       "जाना is intransitive. It never takes ने."
+      ],
+      [
+       "देना",
+       "देना is transitive and always takes ने in the perfective."
       ]
      ],
      "why": "A few verbs, such as समझना, take ने only when a direct object is expressed: हम समझे, but हमने बात समझी."
@@ -2091,6 +2847,18 @@
       [
        "खाता",
        "खाता is the imperfective participle, “eats, eating”."
+      ],
+      [
+       "खाए",
+       "खाए is masculine plural."
+      ],
+      [
+       "खाई",
+       "खाई is feminine singular."
+      ],
+      [
+       "खाना",
+       "खाना is the infinitive."
       ]
      ],
      "why": "After a vowel stem the masculine singular inserts -य- — आया, लाया, रोया. जाना and होना are irregular: गया, गए, गई, गईं and हुआ, हुए, हुई, हुईं."
@@ -2108,6 +2876,18 @@
       [
        "हुआ is present, था past",
        "Both refer to the past."
+      ],
+      [
+       "हुआ and था mean the same",
+       "हुआ means “happened”, an event. था means “was”, a state."
+      ],
+      [
+       "हुआ is polite, था casual",
+       "Politeness has nothing to do with it. हुआ is an event, था a state."
+      ],
+      [
+       "हुआ is plural, था singular",
+       "Both are masculine singular. हुआ is an event, था a state."
       ]
      ],
      "why": "हुआ “happened” describes an action. था “was” describes a state."
@@ -2125,6 +2905,18 @@
       [
        "“had …”",
        "That is perfective + था — आया था."
+      ],
+      [
+       "“has …”",
+       "That is the perfective + है. With होगा it means “will have” or “must have”."
+      ],
+      [
+       "“used to …”",
+       "That is the imperfective + था."
+      ],
+      [
+       "“was …ing”",
+       "That is the continuous + था."
       ]
      ],
      "why": "Perfective + है “has …”, + था “had …”, + होगा “will have, must have …”, + हो “may have …”. The auxiliary agrees like the participle."
@@ -2142,6 +2934,18 @@
       [
        "Only the participle: उठीं है",
        "है is singular. The plural must show on the auxiliary: उठी हैं."
+      ],
+      [
+       "Neither: उठी है, उठी थी",
+       "The plural auxiliary keeps its nasal: हैं, थीं."
+      ],
+      [
+       "Only in questions: उठीं हैं ?",
+       "Questions change nothing. Only the auxiliary has the nasal."
+      ],
+      [
+       "The subject only: लड़कियाँ उठी है",
+       "The plural auxiliary needs its nasal: लड़कियाँ उठी हैं."
       ]
      ],
      "why": "With an auxiliary, the feminine plural nasal goes only on the last word: उठी हैं, उठी थीं (the book's rule)."
@@ -2163,15 +2967,60 @@
  },
  "distractors": {
   "आआ": "āā",
+  "गएँ": "gaẽ",
   "रोआ": "roā",
   "लाआ": "lāā",
   "देया": "deyā",
   "लेया": "leyā",
+  "लेए": "lee",
+  "लेई": "leī",
+  "लेईं": "leī̃",
   "वहने": "vahne",
   "वेने": "vene",
   "कौनने": "kaunne",
   "मुझने": "mujhne",
   "यहने": "yahne",
   "खाआ": "khāā"
+ },
+ "untaught": {
+  "पहुँचे": "pahũce",
+  "पहुँचती": "pahũctī",
+  "पहुँचेगी": "pahũcegī",
+  "लौटते": "lauṭte",
+  "रोए": "roe",
+  "रोता": "rotā",
+  "हँसा": "hãsā",
+  "मिलूँगी": "milū̃gī",
+  "मिलती": "miltī",
+  "लाएगा": "lāegā",
+  "बेचा": "becā",
+  "बेचती": "bectī",
+  "ख़रीदीं": "kharīdī̃",
+  "गाती": "gātī",
+  "गाईं": "gāī̃",
+  "भेजे": "bheje",
+  "भेजता": "bhejtā",
+  "देखतीं": "dekhtī̃",
+  "बनाती": "banātī",
+  "सुनाती": "sunātī",
+  "सुनाईं": "sunāī̃",
+  "पूछा": "pūchā",
+  "कहती": "kahtī",
+  "कहेगी": "kahegī",
+  "पहने": "pahne",
+  "पहनती": "pahantī",
+  "देता": "detā",
+  "आपको": "āpko",
+  "बुलाती": "bulātī",
+  "बुलाईं": "bulāī̃",
+  "बताया": "batāyā",
+  "चलाए": "calāe",
+  "चलाई": "calāī",
+  "लिखीं": "likhī̃",
+  "लिखती": "likhtī",
+  "समझीं": "samjhī̃",
+  "लौटेंगी": "lauṭẽgī",
+  "लाईं": "lāī̃",
+  "खाई": "khāī"
  }
 }

@@ -478,6 +478,18 @@
       [
        "तब",
        "तब is the correlative “then”, which opens the second clause."
+      ],
+      [
+       "अगर",
+       "अगर means “if”, and it goes with तो. “When … then” is जब … तब."
+      ],
+      [
+       "जैसे",
+       "जैसे means “as” or “like”. “When” is जब."
+      ],
+      [
+       "जो",
+       "जो means “who” or “which”. “When” is जब."
       ]
      ],
      "why": "Relative and correlative: the जब clause (“when”, starting with j-) usually comes first, and the correlative तब (“then”) picks it up. तब is often replaced by तो."
@@ -498,6 +510,18 @@
       [
        "जब",
        "जब opens the first clause. The second clause takes the correlative तब."
+      ],
+      [
+       "तक",
+       "तक means “until”. The correlative of जब is तब."
+      ],
+      [
+       "भी",
+       "भी means “too”. The correlative of जब is तब."
+      ],
+      [
+       "वह",
+       "वह means “he” or “that”. The correlative of जब is तब."
       ]
      ],
      "why": "Relative and correlative: the जब clause (“when”, starting with j-) usually comes first, and the correlative तब (“then”) picks it up. तब is often replaced by तो."
@@ -518,6 +542,18 @@
       [
        "कब से",
        "कब से is the question “since when?”. The correlative begins with t-, तब से."
+      ],
+      [
+       "जब से",
+       "जब से starts the relative clause. Its correlative is तब से."
+      ],
+      [
+       "तभी",
+       "तभी means “just then”. The correlative of जब से is तब से."
+      ],
+      [
+       "तब",
+       "तब alone means “then”. The correlative of जब से is तब से."
       ]
      ],
      "why": "The pairs are जब … तब “when … then”, जब से … तब से “since … since then”, जब तक … तब तक “as long as … for that long”, जब तक … नहीं … तब तक “until”, जैसे ही … वैसे ही “as soon as”."
@@ -538,6 +574,18 @@
       [
        "कब तक",
        "कब तक is the question “until when?”. The correlative begins with t-, तब तक."
+      ],
+      [
+       "जब तक",
+       "जब तक starts the relative clause. Its correlative is तब तक."
+      ],
+      [
+       "तभी",
+       "तभी means “just then”. The correlative of जब तक is तब तक."
+      ],
+      [
+       "तब",
+       "तब alone means “then”. The correlative of जब तक is तब तक."
       ]
      ],
      "why": "The pairs are जब … तब “when … then”, जब से … तब से “since … since then”, जब तक … तब तक “as long as … for that long”, जब तक … नहीं … तब तक “until”, जैसे ही … वैसे ही “as soon as”."
@@ -557,6 +605,18 @@
       [
        "Sita will go to the child when the doctor comes.",
        "That would be जब … तब. जब तक … नहीं … तब तक is “until … until then”."
+      ],
+      [
+       "Sita will stay with the child after the doctor comes.",
+       "जब तक … नहीं … तब तक means “until”."
+      ],
+      [
+       "The doctor will stay with the child until Sita comes.",
+       "सीता is the one who stays: सीता … रहेगी."
+      ],
+      [
+       "Sita stayed with the child until the doctor came.",
+       "रहेगी is the future: “will stay”."
       ]
      ],
      "why": "जब तक … नहीं … तब तक “until … until then”, literally “as long as … not …”."
@@ -577,6 +637,18 @@
       [
        "जैसे ही",
        "जैसे ही opens the first clause. The second takes the correlative वैसे ही."
+      ],
+      [
+       "तब तक",
+       "तब तक means “until then”. The correlative of जैसे ही is वैसे ही."
+      ],
+      [
+       "जब",
+       "जब starts a relative clause. The correlative of जैसे ही is वैसे ही."
+      ],
+      [
+       "कैसे",
+       "कैसे means “how”. The correlative of जैसे ही is वैसे ही."
       ]
      ],
      "why": "जैसे ही … वैसे ही, or ज्योंही … त्योंही, “as soon as … then”."
@@ -597,6 +669,18 @@
       [
        "से",
        "जब से is “since”. “Whenever” is जब भी."
+      ],
+      [
+       "ही",
+       "जब ही is not used. “Whenever” is जब भी."
+      ],
+      [
+       "तो",
+       "तो does not follow जब. “Whenever” is जब भी."
+      ],
+      [
+       "कि",
+       "कि means “that”. “Whenever” is जब भी."
       ]
      ],
      "why": "जब भी “whenever” is the emphatic form of जब."
@@ -614,6 +698,18 @@
       [
        "since then",
        "“Since then” is तब से."
+      ],
+      [
+       "until then",
+       "That is तब तक. तभी means “just then”."
+      ],
+      [
+       "sometimes",
+       "That is कभी कभी. तभी means “just then”."
+      ],
+      [
+       "never",
+       "That is कभी नहीं. तभी means “just then”."
       ]
      ],
      "why": "तभी is तब + ही, “at that very time”, as अभी is अब + ही."
@@ -631,6 +727,18 @@
       [
        "जब माँ फ़ोन करेंगी जब मैं उन्हें सब कुछ बताऊँगा ।",
        "The second clause takes the correlative तब, not जब."
+      ],
+      [
+       "जब माँ फ़ोन करेंगी तब मैं उन्हें सब कुछ बताऊँगी ।",
+       "बताऊँगी is feminine. The speaker is a man."
+      ],
+      [
+       "जब माँ फ़ोन करेंगी तब मैं उन्हें सब कुछ बताता हूँ ।",
+       "बताता हूँ is a present habit. The second sentence is in the future: बताऊँगा."
+      ],
+      [
+       "तब माँ फ़ोन करेंगी जब मैं उन्हें सब कुछ बताऊँगा ।",
+       "This turns it round: “Mother will phone when I tell her everything”."
       ]
      ],
      "why": "Relative and correlative: the जब clause (“when”, starting with j-) usually comes first, and the correlative तब (“then”) picks it up. तब is often replaced by तो.",
@@ -654,6 +762,18 @@
       [
        "As long as I am little, we will live in a village.",
        "That would be जब तक … तब तक, with future verbs."
+      ],
+      [
+       "When I was little, we lived in a city.",
+       "गाँव means “village”."
+      ],
+      [
+       "When I was ill, we lived in a village.",
+       "छोटा means “little”."
+      ],
+      [
+       "When I was little, they lived in a village.",
+       "हम means “we”."
       ]
      ],
      "why": "Relative and correlative: the जब clause (“when”, starting with j-) usually comes first, and the correlative तब (“then”) picks it up. तब is often replaced by तो."
@@ -682,6 +802,18 @@
       [
        "मोहन ने",
        "ने marks the doer of a transitive verb in the perfective. With चाहिए the person takes को."
+      ],
+      [
+       "मोहन से",
+       "से means “from Mohan” or “with Mohan”. With चाहिए the person takes को."
+      ],
+      [
+       "मोहन का",
+       "का means “Mohan's”. With चाहिए the person takes को."
+      ],
+      [
+       "मोहन में",
+       "में means “in Mohan”. With चाहिए the person takes को."
       ]
      ],
      "why": "Infinitive + चाहिए “should, ought”: the person under the obligation takes को, and the infinitive agrees with a direct object (हिन्दी सीखनी, कपड़े धोने). In the past था, थी, थे or थीं is added, agreeing in the same way."
@@ -702,6 +834,18 @@
       [
        "धोते",
        "धोते is the imperfective participle. चाहिए “should” follows the infinitive."
+      ],
+      [
+       "धोए",
+       "धोए is the perfective. चाहिए follows the infinitive."
+      ],
+      [
+       "धोता",
+       "धोता is the imperfective participle. चाहिए follows the infinitive."
+      ],
+      [
+       "धोओ",
+       "धोओ is a command. चाहिए follows the infinitive."
       ]
      ],
      "why": "Infinitive + चाहिए “should, ought”: the person under the obligation takes को, and the infinitive agrees with a direct object (हिन्दी सीखनी, कपड़े धोने). In the past था, थी, थे or थीं is added, agreeing in the same way."
@@ -722,6 +866,18 @@
       [
        "सुनती",
        "सुनती is the imperfective participle. चाहिए “should” follows the infinitive."
+      ],
+      [
+       "सुनी",
+       "सुनी is the perfective. चाहिए follows the infinitive."
+      ],
+      [
+       "सुनो",
+       "सुनो is a command. चाहिए follows the infinitive."
+      ],
+      [
+       "सुनानी",
+       "सुनाना means “to tell” or “to recite”. “Listen to” is सुनना."
       ]
      ],
      "why": "Infinitive + चाहिए “should, ought”: the person under the obligation takes को, and the infinitive agrees with a direct object (हिन्दी सीखनी, कपड़े धोने). In the past था, थी, थे or थीं is added, agreeing in the same way."
@@ -742,6 +898,18 @@
       [
        "थे",
        "थे is masculine plural. फ़िल्म is feminine singular."
+      ],
+      [
+       "है",
+       "है is present. “Should have” is चाहिए था, here थी."
+      ],
+      [
+       "थीं",
+       "थीं is plural. It agrees with फ़िल्म, which is singular: थी."
+      ],
+      [
+       "हो",
+       "हो does not follow चाहिए. “Should have” is चाहिए था, here थी."
       ]
      ],
      "why": "Infinitive + चाहिए “should, ought”: the person under the obligation takes को, and the infinitive agrees with a direct object (हिन्दी सीखनी, कपड़े धोने). In the past था, थी, थे or थीं is added, agreeing in the same way."
@@ -762,6 +930,18 @@
       [
        "लाया",
        "लाया is the perfective participle. चाहिए follows the infinitive."
+      ],
+      [
+       "लाते",
+       "लाते is the imperfective participle. चाहिए follows the infinitive."
+      ],
+      [
+       "लाओ",
+       "लाओ is a command. चाहिए follows the infinitive."
+      ],
+      [
+       "लानी",
+       "लानी is feminine. With को on the object, the infinitive is masculine: लाना."
       ]
      ],
      "why": "If the direct object takes को, the infinitive does not agree: it stays in -ना, and the past auxiliary is always था."
@@ -782,6 +962,18 @@
       [
        "थीं",
        "थीं is feminine plural. With को on the object the auxiliary is always था."
+      ],
+      [
+       "थे",
+       "थे is plural. With को on the object, it is masculine singular: था."
+      ],
+      [
+       "है",
+       "है is present. “Should have” is चाहिए था."
+      ],
+      [
+       "हो",
+       "हो does not follow चाहिए. “Should have” is चाहिए था."
       ]
      ],
      "why": "If the direct object takes को, the infinitive does not agree: it stays in -ना, and the past auxiliary is always था."
@@ -802,6 +994,18 @@
       [
        "रहती",
        "रहती is the imperfective participle. चाहिए “should” follows the infinitive."
+      ],
+      [
+       "रहो",
+       "रहो is a command. चाहिए follows the infinitive."
+      ],
+      [
+       "रहीं",
+       "रहीं is the perfective. चाहिए follows the infinitive."
+      ],
+      [
+       "रहेंगी",
+       "रहेंगी is the future. चाहिए follows the infinitive."
       ]
      ],
      "why": "With intransitive verbs such as होना and रहना the infinitive can agree with a subject, without को — things are under no moral compulsion."
@@ -823,6 +1027,14 @@
       [
        "सीता को नई साड़ी ख़रीदनी चाहिती है ।",
        "Not a word. चाहिए never changes for gender or person, and it takes no है. चाहती, from चाहना, means “wants”."
+      ],
+      [
+       "सीता को नई साड़ी ख़रीदनी चाहिए थी ।",
+       "चाहिए थी means “should have bought”."
+      ],
+      [
+       "सीता ने नई साड़ी ख़रीदनी चाहिए ।",
+       "With चाहिए the person takes को, not ने."
       ]
      ],
      "why": "चाहिए with a noun is “is needed”, with an infinitive “should”. चाहना is “to want”.",
@@ -846,6 +1058,14 @@
       [
        "आप को डाक्टर से मिलना चाहिया ।",
        "Not a word. चाहिए is fixed in form and does not change to -या."
+      ],
+      [
+       "आप को डाक्टर से मिलना चाहिए था ।",
+       "चाहिए था means “should have seen”."
+      ],
+      [
+       "आप को डाक्टर से मिलना पड़ेगा ।",
+       "पड़ेगा means “will have to”, a compulsion. “Should” is चाहिए."
       ]
      ],
      "why": "Infinitive + चाहिए “should, ought”: the person under the obligation takes को, and the infinitive agrees with a direct object (हिन्दी सीखनी, कपड़े धोने). In the past था, थी, थे or थीं is added, agreeing in the same way.",
@@ -870,6 +1090,18 @@
       [
        "था",
        "था is used only when there is no direct object or the object takes को. बातें is a feminine plural object."
+      ],
+      [
+       "थे",
+       "थे is masculine. It agrees with बातें, feminine plural: थीं."
+      ],
+      [
+       "हैं",
+       "हैं is present. “Should have” is चाहिए थीं."
+      ],
+      [
+       "हों",
+       "हों does not follow चाहिए. “Should have” is चाहिए थीं."
       ]
      ],
      "why": "Infinitive + चाहिए “should, ought”: the person under the obligation takes को, and the infinitive agrees with a direct object (हिन्दी सीखनी, कपड़े धोने). In the past था, थी, थे or थीं is added, agreeing in the same way."
@@ -898,6 +1130,18 @@
       [
        "मिलने",
        "मिलने is the oblique or plural form. मिलना has no direct object here (डाक्टर takes से), so it stays मिलना."
+      ],
+      [
+       "मिली",
+       "मिली is the perfective. “Have to” is the infinitive + है, मिलना है."
+      ],
+      [
+       "मिलो",
+       "मिलो is a command. “Have to” is the infinitive + है, मिलना है."
+      ],
+      [
+       "मिलूँ",
+       "मिलूँ is the subjunctive. “Have to” is the infinitive + है, मिलना है."
       ]
      ],
      "why": "Infinitive + होना (है, था, होगा) “am to, have to” is a mild, matter-of-course compulsion. Infinitive + पड़ना is an outside compulsion. The person takes को, and agreement works as with चाहिए."
@@ -922,6 +1166,14 @@
       [
        "पड़या",
        "Not a word. पड़ना has a consonant stem, so its perfective is पड़ा, with no -य-."
+      ],
+      [
+       "पड़ेगा",
+       "पड़ेगा is the future: “will have to”. “Had to” is पड़ा."
+      ],
+      [
+       "पड़ना",
+       "पड़ना is the infinitive. “Had to” is पड़ा."
       ]
      ],
      "why": "पड़ा is an unplanned or unwelcome compulsion in the past, पड़ता है a regular one, पड़ेगा a strong one in the future."
@@ -942,6 +1194,18 @@
       [
        "पड़े",
        "पड़े is masculine plural. साड़ी is feminine singular."
+      ],
+      [
+       "पड़ेगी",
+       "पड़ेगी is the future: “will have to”. “Had to” is पड़ी."
+      ],
+      [
+       "पड़ती",
+       "पड़ती needs an auxiliary and means a regular compulsion. “Had to” is पड़ी."
+      ],
+      [
+       "पड़ीं",
+       "पड़ीं is plural. It agrees with साड़ी, which is singular: पड़ी."
       ]
      ],
      "why": "Infinitive + होना (है, था, होगा) “am to, have to” is a mild, matter-of-course compulsion. Infinitive + पड़ना is an outside compulsion. The person takes को, and agreement works as with चाहिए."
@@ -962,6 +1226,18 @@
       [
        "पड़ते",
        "पड़ते is plural. With no object पड़ना is masculine singular."
+      ],
+      [
+       "पड़ा",
+       "पड़ा is the perfective, and पड़ा है means “has had to”. A daily habit is पड़ता है."
+      ],
+      [
+       "पड़ रहा",
+       "पड़ रहा है means “is having to” now. A daily habit is पड़ता है."
+      ],
+      [
+       "पड़ना",
+       "पड़ना is the infinitive. A daily habit is पड़ता है."
       ]
      ],
      "why": "पड़ा is an unplanned or unwelcome compulsion in the past, पड़ता है a regular one, पड़ेगा a strong one in the future."
@@ -986,6 +1262,14 @@
       [
        "पड़नेगा",
        "Not a word. The future is built on the stem, not the oblique infinitive, giving पड़ेगा."
+      ],
+      [
+       "पड़ा",
+       "पड़ा is past: “had to”. The sentence needs “will have to”, पड़ेगा."
+      ],
+      [
+       "पड़ता",
+       "पड़ता is a regular compulsion and needs an auxiliary. The sentence needs “will have to”, पड़ेगा."
       ]
      ],
      "why": "पड़ा is an unplanned or unwelcome compulsion in the past, पड़ता है a regular one, पड़ेगा a strong one in the future."
@@ -1003,6 +1287,18 @@
       [
        "उसे लौटना है ।",
        "होना is a neutral, matter-of-course “is to”: “He is to go back”."
+      ],
+      [
+       "उसे लौटना पड़ा था ।",
+       "पड़ा था is past: “had had to”. The sentence needs “will have to”."
+      ],
+      [
+       "वह लौटना चाहता है ।",
+       "चाहता है means “wants”. It is not a compulsion."
+      ],
+      [
+       "उसे लौटना चाहिए था ।",
+       "चाहिए था means “should have”, a duty that was not done."
       ]
      ],
      "why": "चाहिए “should” (moral), है “is to” (neutral), पड़ेगा “will have to” (strong, from outside).",
@@ -1024,6 +1320,18 @@
       [
        "Can you buy something?",
        "That would be सकना — क्या तुम कुछ ख़रीद सकते हो ?"
+      ],
+      [
+       "Is there something you need to sell?",
+       "ख़रीदना means “to buy”."
+      ],
+      [
+       "Did you have to buy something?",
+       "है is present: “Is there something you need to …?”."
+      ],
+      [
+       "Do you have something to eat?",
+       "ख़रीदना means “to buy”, not “to eat”."
       ]
      ],
      "why": "Infinitive + है can express simple intention or a planned task: “Are you to buy something?”"
@@ -1044,6 +1352,18 @@
       [
        "मोहन",
        "The person who has to do something takes को, so मोहन को."
+      ],
+      [
+       "मोहन से",
+       "से means “from Mohan” or “with Mohan”. With an infinitive + होना or पड़ना, the person takes को."
+      ],
+      [
+       "मोहन का",
+       "का means “Mohan's”. With an infinitive + होना or पड़ना, the person takes को."
+      ],
+      [
+       "मोहन में",
+       "में means “in Mohan”. With an infinitive + होना or पड़ना, the person takes को."
       ]
      ],
      "why": "Infinitive + होना (है, था, होगा) “am to, have to” is a mild, matter-of-course compulsion. Infinitive + पड़ना is an outside compulsion. The person takes को, and agreement works as with चाहिए."
@@ -1064,6 +1384,18 @@
       [
        "पड़े",
        "पड़े is masculine plural. चिट्ठियाँ is feminine."
+      ],
+      [
+       "पड़ा",
+       "पड़ा is masculine singular. It agrees with चिट्ठियाँ, feminine plural: पड़ीं."
+      ],
+      [
+       "पड़ेंगी",
+       "पड़ेंगी is the future: “will have to”."
+      ],
+      [
+       "पड़तीं",
+       "पड़तीं is a regular compulsion and needs an auxiliary. “Had to” is पड़ीं."
       ]
      ],
      "why": "Infinitive + होना (है, था, होगा) “am to, have to” is a mild, matter-of-course compulsion. Infinitive + पड़ना is an outside compulsion. The person takes को, and agreement works as with चाहिए."
@@ -1081,6 +1413,18 @@
       [
        "राज चलकर दफ़्तर जाना पड़ा ।",
        "The person who has to do something takes को — राज को."
+      ],
+      [
+       "राज को चलकर दफ़्तर जाना है ।",
+       "जाना है means “has to go”, as planned. पड़ा says he had to, unwillingly."
+      ],
+      [
+       "राज को चलकर दफ़्तर जाना पड़ेगा ।",
+       "पड़ेगा is the future: “will have to”."
+      ],
+      [
+       "राज ने चलकर दफ़्तर जाना पड़ा ।",
+       "With पड़ना the person takes को, not ने."
       ]
      ],
      "why": "पड़ा is an unplanned or unwelcome compulsion in the past, पड़ता है a regular one, पड़ेगा a strong one in the future.",
@@ -1111,6 +1455,18 @@
       [
        "जिस",
        "जिस is the oblique form, used before a postposition. Nothing follows लड़की here, so जो."
+      ],
+      [
+       "वह",
+       "वह लड़की means “that girl”, and makes a plain sentence. A relative clause starts with जो."
+      ],
+      [
+       "जिसने",
+       "जिसने needs a verb that takes ने. गा रही है takes none: जो."
+      ],
+      [
+       "कोई",
+       "कोई लड़की means “some girl”. A relative clause starts with जो."
       ]
      ],
      "why": "जो “(the one) who, which” opens the relative clause, and वह (plural वे) picks it up in the correlative clause."
@@ -1131,6 +1487,18 @@
       [
        "उसने",
        "ने is used only with a transitive verb in the perfective. The correlative is the subject of है — वह."
+      ],
+      [
+       "उसे",
+       "उसे means “to him” or “him”. The correlative here is the subject: वह."
+      ],
+      [
+       "उसका",
+       "उसका means “his”. The correlative here is the subject: वह."
+      ],
+      [
+       "वे",
+       "वे is plural. The boy is one person: वह."
       ]
      ],
      "why": "जो “(the one) who, which” opens the relative clause, and वह (plural वे) picks it up in the correlative clause."
@@ -1151,6 +1519,18 @@
       [
        "किस",
        "किस is the oblique of the question word कौन. The relative is जिस."
+      ],
+      [
+       "उस",
+       "उस आदमी ने makes a plain sentence. A relative clause needs जिस."
+      ],
+      [
+       "जिन",
+       "जिन is plural. आदमी here is one man: जिस."
+      ],
+      [
+       "जिसे",
+       "जिसे means “to whom” or “whom”. Before आदमी ने, the relative is जिस."
       ]
      ],
      "why": "Before a postposition जो becomes जिस (singular) or जिन (plural): जिसने, जिसे, जिन्होंने, जिन्हें. These match उसने, उसे, उन्होंने, उन्हें."
@@ -1175,6 +1555,14 @@
       [
        "जोने",
        "Not a word. Before ने the relative is oblique, जिसने."
+      ],
+      [
+       "जिन्होंने",
+       "जिन्होंने is plural. The correlative उसे is singular: जिसने."
+      ],
+      [
+       "उसने",
+       "उसने makes a plain sentence. A relative clause needs जिसने."
       ]
      ],
      "why": "Before a postposition जो becomes जिस (singular) or जिन (plural): जिसने, जिसे, जिन्होंने, जिन्हें. These match उसने, उसे, उन्होंने, उन्हें."
@@ -1195,6 +1583,18 @@
       [
        "जिन्हें",
        "जिन्हें is a relative. The correlative begins with u-, उन्हें."
+      ],
+      [
+       "उनका",
+       "उनका means “their”. With मिलना the receiver takes को, उन्हें."
+      ],
+      [
+       "उन्होंने",
+       "उन्होंने has ने, but मिलना takes को, उन्हें."
+      ],
+      [
+       "उसे",
+       "उसे is singular. जो लोग is plural: उन्हें."
       ]
      ],
      "why": "The relative and the correlative each take the case their own clause needs. मिलना “to be got, be available”: the thing received is the subject and the verb agrees with it. The receiver takes को, never ने."
@@ -1219,6 +1619,14 @@
       [
        "जिसों",
        "Not a word. The plural oblique of जो is जिन."
+      ],
+      [
+       "उन",
+       "उन बच्चों को makes a plain sentence. A relative clause needs जिन."
+      ],
+      [
+       "जिन्हें",
+       "जिन्हें already contains को, and को follows बच्चों. Before a noun the relative is जिन."
       ]
      ],
      "why": "Before a postposition जो becomes जिस (singular) or जिन (plural): जिसने, जिसे, जिन्होंने, जिन्हें. These match उसने, उसे, उन्होंने, उन्हें."
@@ -1243,6 +1651,14 @@
       [
        "जोओं",
        "Not a word. जो does not take the noun ending -ों. Its plural oblique is जिन, and before ने जिन्होंने."
+      ],
+      [
+       "उन्होंने",
+       "उन्होंने makes a plain sentence. A relative clause needs जिन्होंने."
+      ],
+      [
+       "जिन्हें",
+       "जिन्हें means “to whom”. मदद की takes ने, so जिन्होंने."
       ]
      ],
      "why": "Before a postposition जो becomes जिस (singular) or जिन (plural): जिसने, जिसे, जिन्होंने, जिन्हें. These match उसने, उसे, उन्होंने, उन्हें."
@@ -1263,6 +1679,18 @@
       [
        "उसने",
        "ने is used only in the perfective. पहनूँगी is future, so there is no ने."
+      ],
+      [
+       "उसका",
+       "उसका means “its”. The sari is the object: उसे."
+      ],
+      [
+       "उन्हें",
+       "उन्हें is plural. The sari is one thing: उसे."
+      ],
+      [
+       "उससे",
+       "उससे means “from it”. The sari is the object: उसे."
       ]
      ],
      "why": "The relative and the correlative each take the case their own clause needs."
@@ -1283,6 +1711,18 @@
       [
        "किसी",
        "किसी is the oblique of कोई. Nothing follows here, and the subject of करेगा is direct: जो कोई."
+      ],
+      [
+       "सब",
+       "जो सब is not used. “Whoever” is जो कोई."
+      ],
+      [
+       "हर",
+       "हर needs a noun after it. “Whoever” is जो कोई."
+      ],
+      [
+       "कौन",
+       "कौन asks a question. “Whoever” is जो कोई."
       ]
      ],
      "why": "जो कोई “whoever, anyone who”, जो कुछ “whatever”, जो भी “whoever, whatever (emphatic)”."
@@ -1302,6 +1742,18 @@
       [
        "You have never forgotten anything you learned.",
        "मत भूलना is a command, “don't forget”, with the infinitive."
+      ],
+      [
+       "Never forget whatever I have taught you.",
+       "तुमने सीखा means “you have learned”."
+      ],
+      [
+       "Never forget whatever you have read.",
+       "सीखा means “learned”. “Read” is पढ़ा."
+      ],
+      [
+       "Forget whatever you have learned.",
+       "कभी मत means “never”."
       ]
      ],
      "why": "जो कुछ “whatever”, picked up by वह."
@@ -1319,6 +1771,18 @@
       [
        "जो किताब मैंने ख़रीदी, जो बहुत महँगी थी ।",
        "The second clause takes the correlative वह."
+      ],
+      [
+       "जो किताब मैंने ख़रीदा, वह बहुत महँगी थी ।",
+       "ख़रीदा is masculine. With ने the verb agrees with किताब, which is feminine: ख़रीदी."
+      ],
+      [
+       "जो किताब मैंने ख़रीदी, उसने बहुत महँगी थी ।",
+       "उसने has ने, but होना takes none: वह."
+      ],
+      [
+       "जो किताब मैं ख़रीदी, वह बहुत महँगी थी ।",
+       "ख़रीदना takes ने in the perfective: मैंने."
       ]
      ],
      "why": "जो “(the one) who, which” opens the relative clause, and वह (plural वे) picks it up in the correlative clause.",
@@ -1355,6 +1819,14 @@
       [
        "मिलया",
        "Not a word. मिलना has a consonant stem, so its perfective is मिला, मिली, with no -य-."
+      ],
+      [
+       "मिलेगी",
+       "मिलेगी is the future: “will get”. “Got” is मिली."
+      ],
+      [
+       "मिलती",
+       "मिलती needs an auxiliary and means a habit. “Got” is मिली."
       ]
      ],
      "why": "मिलना “to be got, be available”: the thing received is the subject and the verb agrees with it. The receiver takes को, never ने."
@@ -1375,6 +1847,18 @@
       [
        "मिलती",
        "मिलती is feminine. दूध is masculine."
+      ],
+      [
+       "मिला",
+       "मिला है means “has been found”. “Is to be had” is मिलता है."
+      ],
+      [
+       "मिलतीं",
+       "मिलतीं is feminine plural. It agrees with दूध, masculine singular: मिलता."
+      ],
+      [
+       "मिलना",
+       "मिलना is the infinitive. “Is to be had” is मिलता है."
       ]
      ],
      "why": "मिलना can mean “to be available” without naming the receiver. मिलना “to be got, be available”: the thing received is the subject and the verb agrees with it. The receiver takes को, never ने."
@@ -1395,6 +1879,18 @@
       [
        "राज",
        "The receiver takes को — राज को. The book is the subject."
+      ],
+      [
+       "राज से",
+       "से means “from Raj” or “with Raj”. With मिलना “to get”, the receiver takes को."
+      ],
+      [
+       "राज का",
+       "का means “Raj's”. With मिलना “to get”, the receiver takes को."
+      ],
+      [
+       "राज में",
+       "में means “in Raj”. With मिलना “to get”, the receiver takes को."
       ]
      ],
      "why": "मिलना “to be got, be available”: the thing received is the subject and the verb agrees with it. The receiver takes को, never ने."
@@ -1412,6 +1908,18 @@
       [
        "बाज़ार में मुझे उषा मिला ।",
        "मिलना agrees with उषा, the person met, who is a woman: मिली."
+      ],
+      [
+       "बाज़ार में मुझे उषा मिलेगी ।",
+       "मिलेगी is the future: “I will run into Usha”."
+      ],
+      [
+       "बाज़ार में मैंने उषा मिली ।",
+       "मिलना takes no ने. The one who meets by chance takes को, मुझे."
+      ],
+      [
+       "बाज़ार में मुझसे उषा मिली ।",
+       "मुझसे मिली means Usha met me on purpose. By chance is मुझे उषा मिली."
       ]
      ],
      "why": "X को Y मिलना is an unplanned meeting, X Y से मिलना a planned one.",
@@ -1433,6 +1941,18 @@
       [
        "Raj gets on well with his father.",
        "मिलना-जुलना means “to resemble”."
+      ],
+      [
+       "Raj looks very much like my father.",
+       "अपने means “his own”."
+      ],
+      [
+       "Raj looked very much like his father.",
+       "है is present: “looks”."
+      ],
+      [
+       "Raj looks very much like his brother.",
+       "पिता means “father”."
       ]
      ],
      "why": "मिलना-जुलना “to resemble”, with से."
@@ -1453,6 +1973,18 @@
       [
        "जान-बूझकर",
        "जान-बूझकर is “deliberately”. “Together” is मिल-जुलकर."
+      ],
+      [
+       "जल्दी",
+       "जल्दी means “quickly”. “Together” is मिल-जुलकर."
+      ],
+      [
+       "छोड़कर",
+       "छोड़कर means “except” or “leaving”. “Together” is मिल-जुलकर."
+      ],
+      [
+       "दौड़कर",
+       "दौड़कर means “running”. “Together” is मिल-जुलकर."
       ]
      ],
      "why": "मिल-जुलकर (or मिलकर), “having met and joined”, means “together”."
@@ -1473,6 +2005,18 @@
       [
        "लगीं",
        "लगीं is plural. It is one sari."
+      ],
+      [
+       "लगती",
+       "लगती है means “do you like”, now. “Did you like” is लगी."
+      ],
+      [
+       "लगेगी",
+       "लगेगी is the future: “will you like”."
+      ],
+      [
+       "मिली",
+       "मिली means “got”. “Like, seem” is लगना."
       ]
      ],
      "why": "With लगना the person affected takes को, and the verb agrees with the thing felt or the thing that strikes them (भूख लगी, डर लगता है, फ़िल्म अच्छी लगी)."
@@ -1493,6 +2037,18 @@
       [
        "लगे",
        "लगे is plural. The subject is भूख, not बच्चों."
+      ],
+      [
+       "लगीं",
+       "लगीं is plural. It agrees with भूख, which is singular: लगी."
+      ],
+      [
+       "लगती",
+       "लगती है means “gets hungry”, as a habit. “Are hungry now” is लगी है."
+      ],
+      [
+       "मिली",
+       "मिली means “got”. Hunger “strikes”: भूख लगी है."
       ]
      ],
      "why": "With लगना the person affected takes को, and the verb agrees with the thing felt or the thing that strikes them (भूख लगी, डर लगता है, फ़िल्म अच्छी लगी)."
@@ -1513,6 +2069,18 @@
       [
        "लगते",
        "लगते is plural. The subject is डर, not कुत्तों."
+      ],
+      [
+       "लगा",
+       "लगा है means “has struck” once. Being afraid of dogs in general is डर लगता है."
+      ],
+      [
+       "लगतीं",
+       "लगतीं is feminine plural. It agrees with डर, masculine singular: लगता."
+      ],
+      [
+       "लगना",
+       "लगना is the infinitive. The sentence needs लगता है."
       ]
      ],
      "why": "With लगना the person affected takes को, and the verb agrees with the thing felt or the thing that strikes them (भूख लगी, डर लगता है, फ़िल्म अच्छी लगी)."
@@ -1537,6 +2105,14 @@
       [
        "लगनेगा",
        "Not a word. The future of लगना is built on the stem, लगेगा. Here the present लगते हैं is needed anyway."
+      ],
+      [
+       "लगे थे",
+       "लगे थे is past: “it had taken”. A general fact is लगते हैं."
+      ],
+      [
+       "लगा है",
+       "लगा है is singular and means “has taken”. A general fact about घंटे is लगते हैं."
       ]
      ],
      "why": "Time taken: the oblique infinitive (-ने) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
@@ -1557,6 +2133,18 @@
       [
        "लिखनी",
        "लिखनी is the agreeing form used with चाहिए and पड़ना. Before में the infinitive is the oblique लिखने."
+      ],
+      [
+       "लिखती",
+       "लिखती is the imperfective participle. Before में the infinitive is oblique: लिखने."
+      ],
+      [
+       "लिखी",
+       "लिखी is the perfective. Before में the infinitive is oblique: लिखने."
+      ],
+      [
+       "लिखो",
+       "लिखो is a command. Before में the infinitive is oblique: लिखने."
       ]
      ],
      "why": "Time taken: the oblique infinitive (-ने) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
@@ -1576,6 +2164,18 @@
       [
        "This question isn't easy for me to ask.",
        "लगना means “to seem”: the question seems hard."
+      ],
+      [
+       "This question seems easy to me.",
+       "नहीं makes it negative: “doesn't seem easy”."
+      ],
+      [
+       "That question doesn't seem easy to me.",
+       "यह means “this”."
+      ],
+      [
+       "This question didn't seem easy to me.",
+       "लगता, with है dropped, is present: “doesn't seem”."
       ]
      ],
      "why": "लगना also means “to seem”."
@@ -1600,6 +2200,14 @@
       [
        "लगया",
        "Not a word. लगना has a consonant stem, so its perfective is लगा, लगी, with no -य-."
+      ],
+      [
+       "लगेगी",
+       "लगेगी is the future: “will get hurt”. Here कल means “yesterday”: लगी."
+      ],
+      [
+       "लगती",
+       "लगती needs an auxiliary and means a habit. “Got hurt” is लगी."
       ]
      ],
      "why": "With लगना the person affected takes को, and the verb agrees with the thing felt or the thing that strikes them (भूख लगी, डर लगता है, फ़िल्म अच्छी लगी)."
@@ -2159,6 +2767,18 @@
       [
        "Since I phoned him, he hasn't been at home.",
        "“Since” would be जब से … तब से."
+      ],
+      [
+       "Whenever he phones me, I'm not at home.",
+       "मैं उसे फ़ोन करता हूँ means “I phone him”."
+      ],
+      [
+       "Whenever I phone him, he is at home.",
+       "नहीं makes it negative: “isn't at home”."
+      ],
+      [
+       "Whenever I visit him, he isn't at home.",
+       "फ़ोन करता हूँ means “phone”."
       ]
      ],
      "why": "जब भी means “whenever”. करता हूँ and होता are habitual, for something that happens again and again."
@@ -2178,6 +2798,18 @@
       [
        "We stayed in Allahabad for two days.",
        "पड़ेगा is future: “will have to”."
+      ],
+      [
+       "We'll have to stay in Allahabad for three days.",
+       "दो means “two”."
+      ],
+      [
+       "We had to stay in Allahabad for two days.",
+       "पड़ेगा is the future: “will have to”."
+      ],
+      [
+       "We want to stay in Allahabad for two days.",
+       "पड़ेगा means “will have to”, a compulsion."
       ]
      ],
      "why": "Infinitive + पड़ना is an outside compulsion, “have to”. पड़ेगा is future, “will have to”."
@@ -2197,6 +2829,18 @@
       [
        "That poor dog is hungry.",
        "“Hungry” would be भूख लगी है. चोट is “injury”."
+      ],
+      [
+       "This poor dog is hurt.",
+       "उस means “that”."
+      ],
+      [
+       "That poor dog is frightened.",
+       "चोट means “injury”. Fear is डर."
+      ],
+      [
+       "That poor dog will get hurt.",
+       "लगी है means “has got”: the dog is hurt."
       ]
      ],
      "why": "चोट लगना means “to get hurt”. The one hurt takes को, and लगी agrees with चोट, feminine."
@@ -2216,6 +2860,18 @@
       [
        "The day before we reached Delhi, it rained a lot.",
        "उसी दिन is “that very day”."
+      ],
+      [
+       "The day after we reached Delhi, it rained a lot.",
+       "उसी दिन means “that very day”."
+      ],
+      [
+       "The very day we left Delhi, it rained a lot.",
+       "पहुँचे means “reached”."
+      ],
+      [
+       "The very day we reached Delhi, it was very hot.",
+       "बारिश means “rain”."
       ]
      ],
      "why": "जिस दिन … उसी दिन means “on the very day that”. उसी is उस + ही, “that very”."
@@ -2235,6 +2891,18 @@
       [
        "Last night a shop in our village closed.",
        "आग is “fire”. आग लग गई is “caught fire”."
+      ],
+      [
+       "Last night a shop in their village caught fire.",
+       "हमारे means “our”."
+      ],
+      [
+       "Last night a house in our village caught fire.",
+       "दुकान means “shop”."
+      ],
+      [
+       "Last night a shop in our village opened.",
+       "आग लग गई means “caught fire”."
       ]
      ],
      "why": "आग लगना means “to catch fire”, literally “fire strikes”. गई agrees with आग, feminine."
@@ -2254,6 +2922,18 @@
       [
        "Raj likes sweets, but he doesn't eat them.",
        "नहीं खानी चाहिए is “shouldn't eat”, not a plain “doesn't eat”."
+      ],
+      [
+       "Raj doesn't like sweets, but he should eat them.",
+       "अच्छी लगती है means “likes”, and नहीं goes with खानी चाहिए."
+      ],
+      [
+       "Raj likes sweets, but he must not buy them.",
+       "खानी means “to eat”."
+      ],
+      [
+       "Raj liked sweets, but he shouldn't eat them.",
+       "लगती है is present: “likes”."
       ]
      ],
      "why": "अच्छा लगना is “to like”, and the person who likes takes को. Infinitive + चाहिए is “should”, and खानी agrees with मिठाई, feminine."
@@ -2273,6 +2953,18 @@
       [
        "I should live in the village.",
        "“Should” would be रहना चाहिए."
+      ],
+      [
+       "I don't like living in the village.",
+       "There is no नहीं in the sentence."
+      ],
+      [
+       "I like living in the city.",
+       "गाँव means “village”."
+      ],
+      [
+       "I liked living in the village.",
+       "लगता है is present: “like”."
       ]
      ],
      "why": "अच्छा लगना is “to like”, and the person who likes takes को. The infinitive रहना is the thing liked, so अच्छा and लगता are masculine singular."
@@ -2298,6 +2990,18 @@
       [
        "t- or v- (तब, वह, वैसे)",
        "Those are the correlatives that pick up the relative clause."
+      ],
+      [
+       "y- (यह, यहाँ)",
+       "Those are the “this, here” words. Relative words begin with j-: जो, जब, जैसे."
+      ],
+      [
+       "m- (मैं, मेरा)",
+       "Those are the “I, my” words. Relative words begin with j-: जो, जब, जैसे."
+      ],
+      [
+       "s- (सब, से)",
+       "Relative words begin with j-: जो, जब, जैसे."
       ]
      ],
      "why": "Relative words begin with j- (जो, जब), question words with k- (कौन, कब). English “wh-” words do both jobs."
@@ -2315,6 +3019,18 @@
       [
        "चाहिए, the word after it",
        "चाहिए never changes. The infinitive agrees with a direct object without को, and हिन्दी is feminine, so सीखनी."
+      ],
+      [
+       "nothing: सीखनी never changes",
+       "It changes to agree with the object: सीखना, सीखनी."
+      ],
+      [
+       "the feminine word चाहिए",
+       "चाहिए never changes. सीखनी agrees with हिन्दी."
+      ],
+      [
+       "वह, the person behind उसे",
+       "उसे has को, so the infinitive cannot agree with it. It agrees with हिन्दी."
       ]
      ],
      "why": "Infinitive + चाहिए “should, ought”: the person under the obligation takes को, and the infinitive agrees with a direct object (हिन्दी सीखनी, कपड़े धोने). In the past था, थी, थे or थीं is added, agreeing in the same way."
@@ -2332,6 +3048,18 @@
       [
        "A regular compulsion",
        "That is the imperfective, जाना पड़ता था."
+      ],
+      [
+       "A wish",
+       "A wish is चाहना. पड़ा suggests an unplanned or unwelcome compulsion."
+      ],
+      [
+       "A plan made in advance",
+       "That is the infinitive + है. पड़ा suggests an unplanned or unwelcome compulsion."
+      ],
+      [
+       "Ability",
+       "That is सकना. पड़ा suggests an unplanned or unwelcome compulsion."
       ]
      ],
      "why": "पड़ा is an unplanned or unwelcome compulsion in the past, पड़ता है a regular one, पड़ेगा a strong one in the future."
@@ -2349,6 +3077,18 @@
       [
        "वह never takes ने",
        "वह can take ने (उसने) when its own clause has a transitive perfective verb."
+      ],
+      [
+       "उसने would be more polite",
+       "Politeness has nothing to do with it. Each pronoun takes the case its own clause needs."
+      ],
+      [
+       "वह is the relative pronoun",
+       "The relative is जिस. वह is the correlative, and रहता takes no ने."
+      ],
+      [
+       "Because the subject is plural",
+       "आदमी here is singular. Each pronoun takes the case its own clause needs."
       ]
      ],
      "why": "The relative and the correlative each take the case their own clause needs."
@@ -2366,6 +3106,18 @@
       [
        "Nothing: मिलना has no subject",
        "It has one, the thing received, and the verb agrees with it."
+      ],
+      [
+       "The giver",
+       "The giver need not be mentioned. The subject is the thing received."
+      ],
+      [
+       "The place",
+       "The place is not the subject. The subject is the thing received."
+      ],
+      [
+       "The verb मिलना itself",
+       "A verb is not its own subject. The subject is the thing received."
       ]
      ],
      "why": "मिलना “to be got, be available”: the thing received is the subject and the verb agrees with it. The receiver takes को, never ने."
@@ -2383,6 +3135,18 @@
       [
        "लिखने",
        "लिखने is the oblique infinitive before में. The time taken is the subject."
+      ],
+      [
+       "में, the postposition",
+       "A postposition is never the subject. The subject is दो घंटे."
+      ],
+      [
+       "लगे itself",
+       "लगे is the verb. Its subject is दो घंटे."
+      ],
+      [
+       "मैं, the writer, understood",
+       "The writer is not the subject of लगना here. The subject is दो घंटे."
       ]
      ],
      "why": "Time taken: the oblique infinitive (-ने) + में, with the amount of time as the subject of लगना (दो घंटे लगते हैं)."
@@ -2400,6 +3164,18 @@
       [
        "since … since then",
        "That is जब से … तब से."
+      ],
+      [
+       "when … then",
+       "That is जब … तब, without नहीं and तक."
+      ],
+      [
+       "as soon as … just then",
+       "That is जैसे ही … वैसे ही."
+      ],
+      [
+       "whenever … every time",
+       "That is जब भी."
       ]
      ],
      "why": "The pairs are जब … तब “when … then”, जब से … तब से “since … since then”, जब तक … तब तक “as long as … for that long”, जब तक … नहीं … तब तक “until”, जैसे ही … वैसे ही “as soon as”."
@@ -2430,5 +3206,24 @@
   "लगनेगा": "lagnegā",
   "लगया": "lagyā",
   "चाहिता": "cāhitā"
+ },
+ "untaught": {
+  "बताऊँगी": "batāū̃gī",
+  "बताता": "batātā",
+  "धोए": "dhoe",
+  "सुनी": "sunī",
+  "सुनानी": "sunānī",
+  "लानी": "lānī",
+  "रहीं": "rahī̃",
+  "रहेंगी": "rahẽgī",
+  "मिलूँ": "milū̃",
+  "पड़": "paṛ",
+  "पड़ेंगी": "paṛẽgī",
+  "पड़तीं": "paṛtī̃",
+  "उससे": "usse",
+  "मिलतीं": "miltī̃",
+  "लगेगी": "lagegī",
+  "लगतीं": "lagtī̃",
+  "लिखती": "likhtī"
  }
 }

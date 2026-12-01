@@ -400,6 +400,18 @@
       [
        "क्यों",
        "क्यों asks “why?”."
+      ],
+      [
+       "कैसा",
+       "कैसा asks “what kind of” or “how”: यह कैसा है ? is “What is this like?”."
+      ],
+      [
+       "कितना",
+       "कितना means “how much”."
+      ],
+      [
+       "कैसी",
+       "कैसी is feminine and asks “what kind of”."
       ]
      ],
      "why": "The question is about a thing, so it takes क्या."
@@ -420,6 +432,18 @@
       [
        "कितनी",
        "कितनी is the -ी form of कितना, for feminine words."
+      ],
+      [
+       "कैसी",
+       "कैसी asks “how” or “what kind of”: वह लड़की कैसी है ? is “How is that girl?”."
+      ],
+      [
+       "क्यों",
+       "क्यों means “why”."
+      ],
+      [
+       "कैसा",
+       "कैसा asks “what kind of”, and it is masculine. लड़की is feminine."
       ]
      ],
      "why": "The question is about a person, so it takes कौन."
@@ -440,6 +464,18 @@
       [
        "कौन",
        "कौन asks “who?”, about a person."
+      ],
+      [
+       "कैसी",
+       "कैसी is feminine. This is asked of a man."
+      ],
+      [
+       "कितने",
+       "कितने means “how many”."
+      ],
+      [
+       "क्यों",
+       "क्यों means “why”."
       ]
      ],
      "why": "आप is grammatically plural, so कैसा takes its -े form, कैसे."
@@ -460,6 +496,18 @@
       [
        "कैसे",
        "कैसे is the -े form of कैसा, for masculine plurals and for आप and तुम."
+      ],
+      [
+       "कितना",
+       "कितना means “how much”."
+      ],
+      [
+       "कौन",
+       "कौन asks “who”."
+      ],
+      [
+       "क्यों",
+       "क्यों means “why”."
       ]
      ],
      "why": "मौसम is masculine singular, so कैसा keeps its -ा form."
@@ -480,6 +528,18 @@
       [
        "कितना",
        "कितना (“how much”) in its -ा form goes with a masculine singular word."
+      ],
+      [
+       "कैसी",
+       "कैसी asks “what kind of”: “What kind of female students are here?”."
+      ],
+      [
+       "कौन",
+       "कौन asks “who” or “which”, not “how many”."
+      ],
+      [
+       "कैसे",
+       "कैसे is masculine plural and asks “what kind of”."
       ]
      ],
      "why": "छात्राएँ is feminine, so it takes कितनी."
@@ -500,6 +560,18 @@
       [
        "कैसी",
        "कैसी is the -ी form of कैसा, for feminine words."
+      ],
+      [
+       "कितनी",
+       "कितनी asks “how much”: “How upset is Sangeeta?”."
+      ],
+      [
+       "क्या",
+       "क्या here makes a yes-or-no question: “Is Sangeeta upset?”."
+      ],
+      [
+       "कितना",
+       "कितना asks “how much”, and it is masculine. संगीता is a woman."
       ]
      ],
      "why": "Asking for a reason needs क्यों."
@@ -520,6 +592,18 @@
       [
        "कितनी",
        "कितनी is the -ी form of कितना, for feminine words."
+      ],
+      [
+       "कैसी",
+       "कैसी asks “what kind of”: “What is that thick book like?”."
+      ],
+      [
+       "क्यों",
+       "क्यों means “why”."
+      ],
+      [
+       "कितना",
+       "कितना asks “how much”, and it is masculine. किताब is feminine."
       ]
      ],
      "why": "The question is about a thing, so it takes क्या."
@@ -540,6 +624,18 @@
       [
        "कैसा",
        "कैसा (“what kind of, how”) in its -ा form goes only with a masculine singular word."
+      ],
+      [
+       "कितने",
+       "कितने asks “how many”: “How many shoes are these?”."
+      ],
+      [
+       "कौन",
+       "कौन asks “who” or “which”, not “what kind of”."
+      ],
+      [
+       "कितना",
+       "कितना asks “how much”, and it is singular. जूते is plural."
       ]
      ],
      "why": "जूते is masculine plural, so it takes कैसे."
@@ -560,6 +656,18 @@
       [
        "कैसे",
        "कैसे is the -े form of कैसा, for masculine plurals and for आप and तुम."
+      ],
+      [
+       "कितनी",
+       "कितनी asks “how many” or “how much”."
+      ],
+      [
+       "कौन",
+       "कौन asks “who” or “which”, not “what kind of”."
+      ],
+      [
+       "कितना",
+       "कितना asks “how much”, and it is masculine. चिट्ठी is feminine."
       ]
      ],
      "why": "चिट्ठी is feminine, so it takes कैसी."
@@ -580,6 +688,18 @@
       [
        "कितने",
        "कितने (“how many”) is the -े form of कितना, for masculine plurals."
+      ],
+      [
+       "क्यों",
+       "क्यों asks “why”: “Why is the dictionary expensive?”."
+      ],
+      [
+       "कैसा",
+       "कैसा asks “what kind of”. Before an adjective, “how” is कितना, as in कितना महँगा."
+      ],
+      [
+       "कौन",
+       "कौन asks “who”."
       ]
      ],
      "why": "शब्दकोश is masculine singular, so it takes कितना, just like महँगा."
@@ -600,6 +720,18 @@
       [
        "कितनी",
        "कितनी is the -ी form of कितना, for feminine words."
+      ],
+      [
+       "कैसे",
+       "कैसे asks “what kind of”: “What kind of students are there today?”."
+      ],
+      [
+       "कौन",
+       "कौन asks “who” or “which”, not “how many”."
+      ],
+      [
+       "क्यों",
+       "क्यों means “why”."
       ]
      ],
      "why": "A count of students (a group, or male students) takes the masculine plural कितने."
@@ -620,6 +752,18 @@
       [
        "क्यों",
        "क्यों asks “why?”."
+      ],
+      [
+       "कैसे",
+       "कैसे asks “how”: तुम कैसे हो ? is “How are you?”."
+      ],
+      [
+       "कैसी",
+       "कैसी asks “how” and is feminine: “How are you?” to a woman."
+      ],
+      [
+       "कितने",
+       "कितने means “how many”."
       ]
      ],
      "why": "The question is about a person, so it takes कौन."
@@ -648,6 +792,18 @@
       [
        "लंबा",
        "लंबा is masculine singular, but the subject is two people."
+      ],
+      [
+       "मोटे",
+       "मोटे means “fat”. The sentence needs “tall”, लंबे."
+      ],
+      [
+       "छोटे",
+       "छोटे means “small” or “short”. The sentence needs “tall”, लंबे."
+      ],
+      [
+       "पतले",
+       "पतले means “thin”. The sentence needs “tall”, लंबे."
       ]
      ],
      "why": "A group of people of mixed gender takes the masculine plural."
@@ -668,6 +824,18 @@
       [
        "नया",
        "नया is masculine singular, but the subject is plural."
+      ],
+      [
+       "पुरानी",
+       "पुरानी means “old”. The sentence needs “new”, नई."
+      ],
+      [
+       "छोटी",
+       "छोटी means “small”. The sentence needs “new”, नई."
+      ],
+      [
+       "गंदी",
+       "गंदी means “dirty”. The sentence needs “new”, नई."
       ]
      ],
      "why": "With things of mixed gender, the adjective agrees with the nearest noun. चप्पलें is feminine."
@@ -688,6 +856,18 @@
       [
        "पुराना",
        "पुराना is masculine singular, but there are several newspapers."
+      ],
+      [
+       "नए",
+       "नए means “new”. The sentence needs “old”, पुराने."
+      ],
+      [
+       "गंदे",
+       "गंदे means “dirty”. The sentence needs “old”, पुराने."
+      ],
+      [
+       "छोटे",
+       "छोटे means “small”. The sentence needs “old”, पुराने."
       ]
      ],
      "why": "With things of mixed gender, the adjective agrees with the nearest noun. अख़बार here is masculine plural."
@@ -708,6 +888,18 @@
       [
        "लंबी",
        "लंबी would suit a woman, but this is said to a man."
+      ],
+      [
+       "मोटे",
+       "मोटे means “fat”. The sentence needs “tall”, लंबे."
+      ],
+      [
+       "पतले",
+       "पतले means “thin”. The sentence needs “tall”, लंबे."
+      ],
+      [
+       "छोटे",
+       "छोटे means “small” or “short”. The sentence needs “tall”, लंबे."
       ]
      ],
      "why": "आप is grammatically plural, so the adjective is plural too."
@@ -728,6 +920,18 @@
       [
        "कैसा",
        "कैसा is masculine singular, and आप is grammatically plural in any case."
+      ],
+      [
+       "कौन",
+       "कौन asks “who”: आप कौन हैं ? is “Who are you?”."
+      ],
+      [
+       "कितनी",
+       "कितनी means “how many” or “how much”."
+      ],
+      [
+       "क्यों",
+       "क्यों means “why”."
       ]
      ],
      "why": "Feminine forms stay -ी in the plural, so a woman is asked आप कैसी हैं ?"
@@ -748,6 +952,18 @@
       [
        "अच्छा",
        "अच्छा is the -ā form, which goes only with a masculine singular noun."
+      ],
+      [
+       "बुरी",
+       "बुरी means “bad”. The sentence needs “good”, अच्छी."
+      ],
+      [
+       "बड़ी",
+       "बड़ी means “big” or “older”. The sentence needs “good”, अच्छी."
+      ],
+      [
+       "छोटी",
+       "छोटी means “small” or “younger”. The sentence needs “good”, अच्छी."
       ]
      ],
      "why": "बेटी is feminine, so the adjective takes -ी."
@@ -768,6 +984,18 @@
       [
        "बेटी",
        "बेटी means “daughter”."
+      ],
+      [
+       "बेटियाँ",
+       "बेटियाँ means “daughters”, and it is feminine. अच्छे needs a masculine noun."
+      ],
+      [
+       "भाई",
+       "भाई means “brother”. The sentence needs “son”, बेटे."
+      ],
+      [
+       "लड़के",
+       "लड़के means “boy” here, not “son”. A son is बेटा, and after तुम the noun takes the plural form बेटे."
       ]
      ],
      "why": "तुम is grammatically plural, so बेटा becomes बेटे, as in तुम लड़के."
@@ -788,6 +1016,18 @@
       [
        "बेटे",
        "बेटे means “son” or “sons”."
+      ],
+      [
+       "बहिनें",
+       "बहिनें means “sisters”. The sentence needs “daughters”, बेटियाँ."
+      ],
+      [
+       "लड़कियाँ",
+       "लड़कियाँ means “girls”. The sentence needs “daughters”, बेटियाँ."
+      ],
+      [
+       "छात्राएँ",
+       "छात्राएँ means “female students”. The sentence needs “daughters”, बेटियाँ."
       ]
      ],
      "why": "There are several daughters, so the numerical plural बेटियाँ is needed."
@@ -808,6 +1048,18 @@
       [
        "महँगे",
        "महँगे is the -e form, which goes with masculine plural nouns and with आप, तुम and respected people."
+      ],
+      [
+       "सस्ती",
+       "सस्ती means “cheap”. The sentence needs “expensive”, महँगी."
+      ],
+      [
+       "पुरानी",
+       "पुरानी means “old”. The sentence needs “expensive”, महँगी."
+      ],
+      [
+       "मोटी",
+       "मोटी means “thick” or “fat”. The sentence needs “expensive”, महँगी."
       ]
      ],
      "why": "किताब is feminine."
@@ -828,6 +1080,18 @@
       [
        "सस्ते",
        "सस्ते is the -e form, which goes with masculine plural nouns and with आप, तुम and respected people."
+      ],
+      [
+       "महँगा",
+       "महँगा means “expensive”. The sentence needs “cheap”, सस्ता."
+      ],
+      [
+       "नया",
+       "नया means “new”. The sentence needs “cheap”, सस्ता."
+      ],
+      [
+       "पुराना",
+       "पुराना means “old”. The sentence needs “cheap”, सस्ता."
       ]
      ],
      "why": "शब्दकोश is masculine singular."
@@ -848,6 +1112,18 @@
       [
        "गंदे",
        "गंदे is the -e form, which goes with masculine plural nouns and with आप, तुम and respected people."
+      ],
+      [
+       "साफ़",
+       "साफ़ means “clean”. The sentence needs “dirty”, गंदी."
+      ],
+      [
+       "ख़राब",
+       "ख़राब means “bad”. The sentence needs “dirty”, गंदी."
+      ],
+      [
+       "अच्छी",
+       "अच्छी means “good”. The sentence needs “dirty”, गंदी."
       ]
      ],
      "why": "हवा ends in -ा but is feminine, so the adjective takes -ी."
@@ -868,6 +1144,18 @@
       [
        "ख़ुशा",
        "ख़ुश never changes, so this is not a real form."
+      ],
+      [
+       "नाराज़",
+       "नाराज़ means “angry”. The sentence needs “happy”, ख़ुश."
+      ],
+      [
+       "परेशान",
+       "परेशान means “upset” or “worried”. The sentence needs “happy”, ख़ुश."
+      ],
+      [
+       "बीमार",
+       "बीमार means “ill”. The sentence needs “happy”, ख़ुश."
       ]
      ],
      "why": "Adjectives that do not end in -ा, like ख़ुश, never change."
@@ -888,6 +1176,18 @@
       [
        "नए",
        "नए is the -e form, which goes with masculine plural nouns and with आप, तुम and respected people."
+      ],
+      [
+       "पुराना",
+       "पुराना means “old”. The sentence needs “new”, नया."
+      ],
+      [
+       "सस्ता",
+       "सस्ता means “cheap”. The sentence needs “new”, नया."
+      ],
+      [
+       "अच्छा",
+       "अच्छा means “good”. The sentence needs “new”, नया."
       ]
      ],
      "why": "अख़बार is masculine singular."
@@ -908,6 +1208,18 @@
       [
        "गंदी",
        "गंदी is the -ī form, which goes with feminine nouns, singular or plural."
+      ],
+      [
+       "साफ़",
+       "साफ़ means “clean”. The phrase needs “dirty”, गंदे."
+      ],
+      [
+       "नए",
+       "नए means “new”. The phrase needs “dirty”, गंदे."
+      ],
+      [
+       "पुराने",
+       "पुराने means “old”. The phrase needs “dirty”, गंदे."
       ]
      ],
      "why": "जूते is masculine plural."
@@ -928,6 +1240,18 @@
       [
        "सख़्ते",
        "सख़्त never changes, so this is not a real form."
+      ],
+      [
+       "नाराज़",
+       "नाराज़ means “angry”. The sentence needs “strict”, सख़्त."
+      ],
+      [
+       "बीमार",
+       "बीमार means “ill”. The sentence needs “strict”, सख़्त."
+      ],
+      [
+       "ख़ुश",
+       "ख़ुश means “happy”. The sentence needs “strict”, सख़्त."
       ]
      ],
      "why": "Adjectives that do not end in -ा, like सख़्त, never change."
@@ -957,6 +1281,14 @@
       [
        "छात्रा",
        "This is the singular. Feminine nouns change in the plural."
+      ],
+      [
+       "छात्र",
+       "छात्र is a masculine noun, “male student”, and its plural is also छात्र."
+      ],
+      [
+       "छात्राओं",
+       "छात्राओं is a special plural form used before words for “in”, “on” and the like. On its own the plural is छात्राएँ."
       ]
      ],
      "why": "Feminine nouns that do not end in -ी add -ें, which after -ा is written -एँ: माताएँ.",
@@ -976,6 +1308,18 @@
       [
        "बेटे",
        "बेटे is the plural of बेटा, “son”."
+      ],
+      [
+       "बेटी",
+       "बेटी is the singular. A feminine noun in -ी makes its plural with -ियाँ."
+      ],
+      [
+       "बेटियों",
+       "बेटियों is a special plural form used before words for “in”, “on” and the like. On its own the plural is बेटियाँ."
+      ],
+      [
+       "बेटीयाँ",
+       "Not a word: the -ी shortens before the plural ending, -ियाँ: बेटियाँ."
       ]
      ],
      "why": "Feminine nouns ending in -ी change it to -ियाँ.",
@@ -995,6 +1339,18 @@
       [
        "चिट्ठे",
        "The -े plural is for masculine nouns in -ा."
+      ],
+      [
+       "चिट्ठी",
+       "चिट्ठी is the singular. A feminine noun in -ी makes its plural with -ियाँ."
+      ],
+      [
+       "चिट्ठियों",
+       "चिट्ठियों is a special plural form used before words for “in”, “on” and the like. On its own the plural is चिट्ठियाँ."
+      ],
+      [
+       "चिट्ठीयाँ",
+       "Not a word: the -ी shortens before the plural ending, -ियाँ: चिट्ठियाँ."
       ]
      ],
      "why": "Feminine nouns ending in -ी change it to -ियाँ.",
@@ -1014,6 +1370,18 @@
       [
        "चप्पले",
        "The -े plural is for masculine nouns in -ा."
+      ],
+      [
+       "चप्पल",
+       "चप्पल is the singular. A feminine noun ending in a consonant adds -ें in the plural."
+      ],
+      [
+       "चप्पलों",
+       "चप्पलों is a special plural form used before words for “in”, “on” and the like. On its own the plural is चप्पलें."
+      ],
+      [
+       "चप्पलाएँ",
+       "Not a word: -एँ follows nouns in -ा, as in छात्राएँ. चप्पल ends in a consonant, so it adds -ें."
       ]
      ],
      "why": "Feminine nouns that do not end in -ी add -ें.",
@@ -1033,6 +1401,18 @@
       [
        "बहिने",
        "The -े plural is for masculine nouns in -ा."
+      ],
+      [
+       "बहिन",
+       "बहिन is the singular. A feminine noun ending in a consonant adds -ें in the plural."
+      ],
+      [
+       "बहिनों",
+       "बहिनों is a special plural form used before words for “in”, “on” and the like. On its own the plural is बहिनें."
+      ],
+      [
+       "बहिनाएँ",
+       "Not a word: -एँ follows nouns in -ा, as in छात्राएँ. बहिन ends in a consonant, so it adds -ें."
       ]
      ],
      "why": "Feminine nouns that do not end in -ी add -ें.",
@@ -1052,6 +1432,18 @@
       [
        "जूता",
        "This is the singular. Masculine nouns in -ा change."
+      ],
+      [
+       "जूतों",
+       "जूतों is a special plural form used before words for “in”, “on” and the like. On its own the plural is जूते."
+      ],
+      [
+       "जूतें",
+       "Not a word: -ें is a feminine plural ending. जूता is masculine, so -ा changes to -े."
+      ],
+      [
+       "चप्पलें",
+       "चप्पलें means “sandals”. The plural of जूता is जूते."
       ]
      ],
      "why": "Masculine nouns ending in -ा change it to -े.",
@@ -1071,6 +1463,18 @@
       [
        "बेटियाँ",
        "बेटियाँ means “daughters”."
+      ],
+      [
+       "बेटा",
+       "बेटा is the singular. A masculine noun in -ा changes -ा to -े in the plural."
+      ],
+      [
+       "बेटों",
+       "बेटों is a special plural form used before words for “in”, “on” and the like. On its own the plural is बेटे."
+      ],
+      [
+       "बेटें",
+       "Not a word: -ें is a feminine plural ending. बेटा is masculine, so -ा changes to -े."
       ]
      ],
      "why": "Masculine nouns ending in -ा change it to -े.",
@@ -1090,6 +1494,18 @@
       [
        "भाये",
        "Only masculine nouns ending in -ा take -े."
+      ],
+      [
+       "भाइयों",
+       "भाइयों is a special plural form used before words for “in”, “on” and the like. On its own the plural is भाई."
+      ],
+      [
+       "भाइयाँ",
+       "Not a word: -ियाँ is a feminine plural ending. भाई is masculine and stays भाई."
+      ],
+      [
+       "बहिनें",
+       "बहिनें means “sisters”. The plural of भाई is भाई."
       ]
      ],
      "why": "Masculine nouns that do not end in -ा stay the same in the plural.",
@@ -1109,6 +1525,18 @@
       [
        "अख़बारे",
        "Only masculine nouns ending in -ा take -े."
+      ],
+      [
+       "अख़बारों",
+       "अख़बारों is a special plural form used before words for “in”, “on” and the like. On its own the plural is अख़बार."
+      ],
+      [
+       "अख़बारियाँ",
+       "Not a word: -ियाँ is a feminine plural ending. अख़बार is masculine and stays अख़बार."
+      ],
+      [
+       "अख़बारा",
+       "Not a word: a masculine noun ending in a consonant does not change in the plural."
       ]
      ],
      "why": "Masculine nouns that do not end in -ा stay the same in the plural.",
@@ -1128,6 +1556,18 @@
       [
        "सवाले",
        "Only masculine nouns ending in -ा take -े."
+      ],
+      [
+       "सवालों",
+       "सवालों is a special plural form used before words for “in”, “on” and the like. On its own the plural is सवाल."
+      ],
+      [
+       "सवालियाँ",
+       "Not a word: -ियाँ is a feminine plural ending. सवाल is masculine and stays सवाल."
+      ],
+      [
+       "सवाला",
+       "Not a word: a masculine noun ending in a consonant does not change in the plural."
       ]
      ],
      "why": "Masculine nouns that do not end in -ा stay the same in the plural.",
@@ -1147,6 +1587,18 @@
       [
        "only “You are a good son”",
        "बेटे is also the ordinary plural, so the sentence fits several sons too."
+      ],
+      [
+       "“You are a good daughter” or “You are good daughters”",
+       "बेटे is masculine. A daughter is बेटी."
+      ],
+      [
+       "“Are you a good son?”",
+       "The sentence ends in a full stop and has no क्या, so it is a statement, not a question."
+      ],
+      [
+       "“You are a good brother”",
+       "बेटे means “son” or “sons”. A brother is भाई."
       ]
      ],
      "why": "With तुम, masculine nouns in -ा show -े for one person as well as for several. लोग can be added to make a plural clear.",
@@ -1166,6 +1618,18 @@
       [
        "either one daughter or several",
        "Feminine nouns show the plural only when there really are several, so बेटी means one."
+      ],
+      [
+       "only “You are a good son”",
+       "बेटी is feminine, “daughter”. A son is बेटा."
+      ],
+      [
+       "“You are a good sister”",
+       "बेटी means “daughter”. A sister is बहिन."
+      ],
+      [
+       "“She is a good daughter”",
+       "तुम means “you”, and हो goes with तुम. “She is” would be वह … है."
       ]
      ],
      "why": "Feminine nouns change only for a real (numerical) plural.",
@@ -1489,6 +1953,18 @@
       [
        "The dictionary and the book are both cheap.",
        "लेकिन means “but”, and महँगी means “expensive”."
+      ],
+      [
+       "The book is cheap, but the dictionary is expensive.",
+       "शब्दकोश is the dictionary, and it is सस्ता, “cheap”. किताब, the book, is महँगी, “expensive”."
+      ],
+      [
+       "The newspaper is cheap, but the book is expensive.",
+       "शब्दकोश means “dictionary”. A newspaper is अख़बार."
+      ],
+      [
+       "The dictionary is new, but the book is old.",
+       "सस्ता means “cheap” and महँगी means “expensive”. “New” and “old” are नया and पुराना."
       ]
      ],
      "why": "सस्ता agrees with the masculine noun शब्दकोश, and महँगी with the feminine noun किताब. लेकिन means “but”."
@@ -1508,6 +1984,18 @@
       [
        "Are the boys ill?",
        "A plain yes/no question would start with क्या. कितने asks for a number."
+      ],
+      [
+       "How many girls are ill?",
+       "लड़के means “boys”. Girls are लड़कियाँ."
+      ],
+      [
+       "Which boys are ill?",
+       "कितने asks “how many”, not “which”."
+      ],
+      [
+       "How ill are the boys?",
+       "कितने stands before लड़के, so it asks how many boys, not how ill they are."
       ]
      ],
      "why": "कितने asks “how many?” and agrees with the masculine plural लड़के."
@@ -1527,6 +2015,18 @@
       [
        "Is everything fine now?",
        "There is no क्या or question mark, so this is a statement."
+      ],
+      [
+       "Nothing is fine at the moment.",
+       "There is no नहीं in the sentence: सब ठीक है is “everything is fine”."
+      ],
+      [
+       "Everything is fine here.",
+       "अभी means “now” or “at the moment”. “Here” is यहाँ."
+      ],
+      [
+       "Everything was fine a moment ago.",
+       "है is present: “is”, not “was”."
       ]
      ],
      "why": "अभी means “right now, at the moment”. सब ठीक है means “everything is fine”."
@@ -1546,6 +2046,18 @@
       [
        "Is the brother ill too?",
        "This is a statement, and भी follows बहिन, not भाई."
+      ],
+      [
+       "The brother is ill and the sister is upset too.",
+       "बीमार means “ill”. Upset is परेशान."
+      ],
+      [
+       "The brother and the sister are both well.",
+       "बीमार means “ill”, not “well”."
+      ],
+      [
+       "The son is ill and the daughter is ill too.",
+       "भाई means “brother” and बहिन means “sister”."
       ]
      ],
      "why": "भी follows the word it qualifies, so बहिन भी means “the sister too”. और means “and”."
@@ -1565,6 +2077,18 @@
       [
        "This answer is not right at all.",
        "बिलकुल नहीं would mean “not at all”. Here बिलकुल means “completely”."
+      ],
+      [
+       "That answer is completely right.",
+       "यह means “this”. “That” is वह."
+      ],
+      [
+       "These answers are completely right.",
+       "यह and है are singular: one answer."
+      ],
+      [
+       "Is this answer completely right?",
+       "The sentence ends in a full stop and has no क्या, so it is a statement, not a question."
       ]
      ],
      "why": "बिलकुल before ठीक means “completely”. जवाब means “answer” and सवाल means “question”."
@@ -1584,6 +2108,18 @@
       [
        "Most of the boys are Japanese.",
        "छात्राएँ are female students."
+      ],
+      [
+       "Most of the female students are Indian.",
+       "जापानी means “Japanese”. Indian is हिन्दुस्तानी."
+      ],
+      [
+       "A few of the female students are Japanese.",
+       "ज़्यादातर means “most”, not “a few”."
+      ],
+      [
+       "The female student is Japanese.",
+       "छात्राएँ is plural, and ज़्यादातर means “most of”."
       ]
      ],
      "why": "ज़्यादातर means “mostly, most”. छात्राएँ is the plural of छात्रा, “female student”."
@@ -1603,6 +2139,18 @@
       [
        "Is the pollution bad today?",
        "This is a statement, not a question."
+      ],
+      [
+       "Pollution is very bad, but the weather is fine today.",
+       "हवा means “air”. Weather is मौसम."
+      ],
+      [
+       "Pollution is not very bad, and the air is clean today.",
+       "There is no नहीं in the sentence: प्रदूषण बहुत ख़राब है means pollution is very bad."
+      ],
+      [
+       "Pollution is very bad, but the air is clean now.",
+       "आज means “today”. “Now” is अभी."
       ]
      ],
      "why": "पर, like लेकिन, means “but”. ख़राब means “bad” and साफ़ means “clean”."
@@ -1622,6 +2170,18 @@
       [
        "What is this, sir?",
        "That would be यह क्या है ? आप means “you”."
+      ],
+      [
+       "Who is he, sir?",
+       "आप means “you”, not “he”."
+      ],
+      [
+       "How many of you are there, sir?",
+       "कौन asks “who”, not “how many”."
+      ],
+      [
+       "Why are you here, sir?",
+       "कौन asks “who”, not “why”. There is no word for “here” in the sentence."
       ]
      ],
      "why": "कौन asks “who?”, about a person. साहब at the end politely addresses the listener as “sir”."
@@ -1647,6 +2207,18 @@
       [
        "भी ऋषि बीमार है ।",
        "भी never comes first. It follows the word it qualifies."
+      ],
+      [
+       "ऋषि बीमार है भी ।",
+       "भी follows the word it adds to. After the verb it adds to nothing."
+      ],
+      [
+       "ऋषि बीमार नहीं है ।",
+       "नहीं makes the sentence negative: “Rishi is not ill”."
+      ],
+      [
+       "ऋषि भी ठीक है ।",
+       "ठीक means “fine”: “Rishi is fine too”."
       ]
      ],
      "why": "भी (“also, too”) qualifies the word immediately before it."
@@ -1664,6 +2236,18 @@
       [
        "भी किताब सस्ती है ।",
        "भी never comes first. It follows the word it qualifies."
+      ],
+      [
+       "किताब महँगी भी है ।",
+       "महँगी means “expensive”: “The book is expensive too”."
+      ],
+      [
+       "किताब सस्ता भी है ।",
+       "सस्ता is masculine. किताब is feminine, so सस्ती."
+      ],
+      [
+       "किताब सस्ती नहीं है ।",
+       "नहीं makes the sentence negative: “The book is not cheap”."
       ]
      ],
      "why": "भी (“also, too”) qualifies the word immediately before it."
@@ -1681,6 +2265,18 @@
       [
        "It turns it into a plain yes/no question, like क्या",
        "A plain yes/no question starts with क्या. न at the end expects the answer “yes”."
+      ],
+      [
+       "It means “or”, offering a choice",
+       "“Or” is या. न at the end of a sentence asks the listener to agree."
+      ],
+      [
+       "It adds respect, like जी",
+       "Respect comes from जी and from आप. न at the end asks the listener to agree."
+      ],
+      [
+       "It means “now”, like अभी",
+       "“Now” is अभी. न at the end of a sentence asks the listener to agree."
       ]
      ],
      "why": "After a statement, न works like “isn't it?” or the French “n'est-ce pas?”.",
@@ -1700,6 +2296,18 @@
       [
        "What is the weather like?",
        "That would be मौसम कैसा है ?"
+      ],
+      [
+       "Who is this?",
+       "“Who” is कौन. हाल means “state” or “condition”, so क्या हाल है ? asks how things are."
+      ],
+      [
+       "Why are you upset?",
+       "“Why” is क्यों and “upset” is परेशान. हाल means “state” or “condition”."
+      ],
+      [
+       "How much is it?",
+       "“How much” is कितना. हाल means “state” or “condition”, so क्या हाल है ? asks how things are."
       ]
      ],
      "why": "क्या हाल है ? is literally “what is the condition?”, a casual “how are things?”.",
@@ -1723,6 +2331,14 @@
       [
        "शुक्रिया",
        "शुक्रिया is a colloquial “thanks”."
+      ],
+      [
+       "नमस्कार",
+       "नमस्कार is a formal greeting, “hello”."
+      ],
+      [
+       "जी",
+       "जी adds respect after a name, or with हाँ and नहीं. It does not mean “please”."
       ]
      ],
      "why": "कृपया is the formal word for “please”."
@@ -1740,6 +2356,18 @@
       [
        "धन्यवाद",
        "धन्यवाद means “thank you”, not “hello”."
+      ],
+      [
+       "नमस्ते",
+       "नमस्ते is the everyday greeting. The book gives नमस्कार as the more formal one."
+      ],
+      [
+       "शुक्रिया",
+       "शुक्रिया means “thank you”. It is not a greeting."
+      ],
+      [
+       "कृपया",
+       "कृपया means “please”. It is not a greeting."
       ]
      ],
      "why": "नमस्ते and नमस्कार are the formal greetings, usually said with the hands folded."
@@ -1757,6 +2385,18 @@
       [
        "It turns the sentence into a question",
        "Nothing here is a question. A question would need क्या or a question word."
+      ],
+      [
+       "It makes the sentence negative",
+       "Negative sentences use नहीं. लोग makes clear that several people are meant."
+      ],
+      [
+       "It means “all”, like सब",
+       "“All” is सब. लोग only makes clear that several people are meant."
+      ],
+      [
+       "It shows that the people are all men",
+       "लोग means “people”: men, women or a mixed group."
       ]
      ],
      "why": "Since वे can be a respectful way to refer to one person, adding लोग makes the number clear.",
@@ -1776,6 +2416,18 @@
       [
        "only a woman",
        "A woman is asked आप कैसी हैं ?"
+      ],
+      [
+       "one woman, or a group of women",
+       "Said to women, the adjective is feminine: आप कैसी हैं ?"
+      ],
+      [
+       "only one man",
+       "आप takes plural agreement, so कैसे fits one man or a group."
+      ],
+      [
+       "anyone at all, man or woman",
+       "A woman is asked आप कैसी हैं ? with the feminine कैसी."
       ]
      ],
      "why": "आप is grammatically plural, so its adjective is plural whether one or many are meant."
@@ -1793,6 +2445,18 @@
       [
        "No, thank you",
        "That would need धन्यवाद or शुक्रिया."
+      ],
+      [
+       "It's not fine",
+       "“Not fine” is ठीक नहीं. मालूम means “known”, so मालूम नहीं is “I don't know”."
+      ],
+      [
+       "Not now",
+       "“Now” is अभी. मालूम means “known”, so मालूम नहीं is “I don't know”."
+      ],
+      [
+       "Not very much",
+       "“Very” is बहुत. मालूम means “known”, so मालूम नहीं is “I don't know”."
       ]
      ],
      "why": "मालूम नहीं is literally “not known”."
@@ -1810,6 +2474,18 @@
       [
        "It means “Sharma's son”",
        "जी adds respect; it says nothing about family."
+      ],
+      [
+       "It means “Sharma's daughter”",
+       "जी after a name adds respect. It says nothing about family."
+      ],
+      [
+       "It means the whole Sharma family",
+       "जी does not make a name plural. It adds respect."
+      ],
+      [
+       "It turns the name into a question: “Sharma?”",
+       "Questions use क्या or a rising voice. जी after a name adds respect."
       ]
      ],
      "why": "जी after a name is polite and cordial, about as formal as आप."
@@ -1834,19 +2510,42 @@
   "छात्रें": "chātrẽ",
   "छात्रियाँ": "chātriyā̃",
   "बेटीएँ": "beṭīẽ",
+  "बेटीयाँ": "beṭīyā̃",
   "चिट्ठीएँ": "ciṭṭhīẽ",
   "चिट्ठे": "ciṭṭhe",
+  "चिट्ठीयाँ": "ciṭṭhīyā̃",
   "चप्पलियाँ": "cappaliyā̃",
   "चप्पले": "cappale",
+  "चप्पलाएँ": "cappalāẽ",
   "बहिनियाँ": "bahiniyā̃",
   "बहिने": "bahine",
+  "बहिनाएँ": "bahināẽ",
   "जूताएँ": "jūtāẽ",
+  "जूतें": "jūtẽ",
   "बेटाएँ": "beṭāẽ",
+  "बेटें": "beṭẽ",
   "भाईएँ": "bhāīẽ",
   "भाये": "bhāye",
+  "भाइयाँ": "bhāiyā̃",
   "अख़बारें": "akhbārẽ",
   "अख़बारे": "akhbāre",
+  "अख़बारियाँ": "akhbāriyā̃",
+  "अख़बारा": "akhbārā",
   "सवालें": "savālẽ",
-  "सवाले": "savāle"
+  "सवाले": "savāle",
+  "सवालियाँ": "savāliyā̃",
+  "सवाला": "savālā"
+ },
+ "untaught": {
+  "छात्राओं": "chātrāõ",
+  "बेटियों": "beṭiyõ",
+  "चिट्ठियों": "ciṭṭhiyõ",
+  "चप्पलों": "cappalõ",
+  "बहिनों": "bahinõ",
+  "जूतों": "jūtõ",
+  "बेटों": "beṭõ",
+  "भाइयों": "bhāiyõ",
+  "अख़बारों": "akhbārõ",
+  "सवालों": "savālõ"
  }
 }

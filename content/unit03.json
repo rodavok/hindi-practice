@@ -373,6 +373,18 @@
       [
        "से",
        "से means “from, by, with, since”."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”."
+      ],
+      [
+       "को",
+       "को marks a time, as in रात को “at night”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "Inside a cupboard is में. Like every postposition, it follows its noun: अलमारी में."
@@ -393,6 +405,18 @@
       [
        "तक",
        "तक means “up to, as far as, until”."
+      ],
+      [
+       "से",
+       "से means “from”, “since” or “with”."
+      ],
+      [
+       "को",
+       "को marks a time, as in रात को “at night”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "On a surface is पर, placed after the noun."
@@ -413,6 +437,18 @@
       [
        "तक",
        "कहाँ तक asks “how far?”, not “where from?”."
+      ],
+      [
+       "पर",
+       "कहाँ पर asks “where”: “Where are you?”. “Where from” is कहाँ से."
+      ],
+      [
+       "को",
+       "को marks a time, as in रात को “at night”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "“From” is से, so आप कहाँ से हैं ? asks where someone comes from."
@@ -433,6 +469,18 @@
       [
        "पर",
        "पर means “on” a surface, or “at” a place or time (घर पर “at home”, समय पर “on time”)."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”."
+      ],
+      [
+       "को",
+       "को marks a time, as in रात को “at night”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "Where someone comes from takes से."
@@ -453,6 +501,18 @@
       [
        "को",
        "को means “to”, and with a few time words “at” (रात को “at night”). “Until” is तक."
+      ],
+      [
+       "में",
+       "में means “in”."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "“Until” is तक, after the time word."
@@ -473,9 +533,18 @@
       [
        "से",
        "रात से would mean “since last night”."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”."
+      ],
+      [
+       "और",
+       "और means “and”: “The night and the garden …”. “At night” is रात को."
       ]
      ],
-     "why": "रात को is the set phrase for “at night”."
+     "why": "रात को is the set phrase for “at night”.",
+     "few": true
     },
     {
      "id": "pp:6",
@@ -493,6 +562,18 @@
       [
        "को",
        "को means “to”, and with a few time words “at” (रात को “at night”). “Since” is से."
+      ],
+      [
+       "में",
+       "सुबह में would mean “in the morning”, not “since the morning”."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "“Since” a time is से. Hindi uses the present tense for a state that has lasted since then."
@@ -513,6 +594,18 @@
       [
        "से",
        "से means “from, by, with, since”."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”."
+      ],
+      [
+       "को",
+       "को marks a time, as in रात को “at night”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "On a surface is पर."
@@ -533,6 +626,18 @@
       [
        "को",
        "को means “to”, and with a few time words “at” (रात को “at night”)."
+      ],
+      [
+       "से",
+       "से means “from”, “since” or “with”."
+      ],
+      [
+       "तक",
+       "तक means “up to” or “until”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "Inside something is में."
@@ -553,6 +658,18 @@
       [
        "को",
        "को marks “to”, but the starting point of a stretch is से."
+      ],
+      [
+       "पर",
+       "पर means “on” or “at”."
+      ],
+      [
+       "तक",
+       "तक means “up to”, and it already ends the phrase: वहाँ तक. The start needs से, “from”."
+      ],
+      [
+       "का",
+       "का means “of” or “'s”, as in “Sita's”."
       ]
      ],
      "why": "से … तक is “from … to, as far as”."
@@ -581,6 +698,18 @@
       [
        "कमरों",
        "कमरों is the oblique plural, “in the rooms”, but the sentence is about one room."
+      ],
+      [
+       "कमरें",
+       "Not a word: -ें is a feminine plural ending. कमरा is masculine, and before में it becomes कमरे."
+      ],
+      [
+       "रसोईघर",
+       "रसोईघर means “kitchen”. The sentence needs “room”, कमरे."
+      ],
+      [
+       "घर",
+       "घर means “house” or “home”. The sentence needs “room”, कमरे."
       ]
      ],
      "why": "Before a postposition a noun is oblique. Masculine nouns in -ा change it to -े in the oblique singular."
@@ -601,6 +730,18 @@
       [
        "बग़ीचों",
        "बग़ीचों is the oblique plural, “in the gardens”."
+      ],
+      [
+       "बग़ीचें",
+       "Not a word: -ें is a feminine plural ending. बग़ीचा is masculine, and before में it becomes बग़ीचे."
+      ],
+      [
+       "कमरे",
+       "कमरे means “room”. The sentence needs “garden”, बग़ीचे."
+      ],
+      [
+       "रसोईघर",
+       "रसोईघर means “kitchen”. The sentence needs “garden”, बग़ीचे."
       ]
      ],
      "why": "Before a postposition a noun is oblique. Masculine nouns in -ा change it to -े in the oblique singular."
@@ -621,6 +762,18 @@
       [
        "घरें",
        "-ें is a feminine direct plural ending. घर is masculine, and before में it needs the oblique plural -ों."
+      ],
+      [
+       "घरे",
+       "Not a word: a masculine noun ending in a consonant does not change in the oblique singular, and its oblique plural is घरों."
+      ],
+      [
+       "कमरों",
+       "कमरों means “rooms”. The sentence needs “houses”, घरों."
+      ],
+      [
+       "शहरों",
+       "शहरों means “towns”. The sentence needs “houses”, घरों."
       ]
      ],
      "why": "Every noun takes -ों in the oblique plural."
@@ -641,6 +794,18 @@
       [
        "मेज़",
        "मेज़ is singular, but there are two tables."
+      ],
+      [
+       "मेज़े",
+       "Not a word: मेज़ is feminine. Its oblique plural, before पर, is मेज़ों."
+      ],
+      [
+       "पलंगों",
+       "पलंगों means “beds”. The sentence needs “tables”, मेज़ों."
+      ],
+      [
+       "अलमारियों",
+       "अलमारियों means “cupboards”. The sentence needs “tables”, मेज़ों."
       ]
      ],
      "why": "Every noun takes -ों in the oblique plural."
@@ -661,6 +826,18 @@
       [
        "कमरा",
        "कमरा is the direct singular."
+      ],
+      [
+       "कमराओं",
+       "Not a word: -ओं follows feminine nouns in -ा, as in माताओं. कमरा drops its -ा: कमरों."
+      ],
+      [
+       "घरों",
+       "घरों means “houses”. The sentence needs “rooms”, कमरों."
+      ],
+      [
+       "रसोईघरों",
+       "रसोईघरों means “kitchens”. The sentence needs “rooms”, कमरों."
       ]
      ],
      "why": "Every noun takes -ों in the oblique plural."
@@ -681,6 +858,18 @@
       [
        "लड़कीयों",
        "Before -ों, a final -ी shortens to -िय-: लड़कियों."
+      ],
+      [
+       "लड़की",
+       "लड़की is singular. उन is plural, “those”, so the noun is the oblique plural, लड़कियों."
+      ],
+      [
+       "लड़कों",
+       "लड़कों means “boys”. Sangeeta is one of the girls, लड़कियों."
+      ],
+      [
+       "छात्राओं",
+       "छात्राओं means “female students”. The sentence needs “girls”, लड़कियों."
       ]
      ],
      "why": "Feminine nouns in -ी take -ियों in the oblique plural. में here means “among”."
@@ -701,6 +890,18 @@
       [
        "आदमीयों",
        "Before -ों, a final -ी shortens to -िय-: आदमियों."
+      ],
+      [
+       "आदमियाँ",
+       "Not a word: -ियाँ is a feminine plural ending. आदमी is masculine, and before में its plural is आदमियों."
+      ],
+      [
+       "लड़कों",
+       "लड़कों means “boys”. The sentence needs “men”, आदमियों."
+      ],
+      [
+       "आदमीओं",
+       "Not a word: the -ी shortens before the ending: आदमियों."
       ]
      ],
      "why": "Masculine nouns in -ी change to -िय- before the oblique plural -ों."
@@ -721,6 +922,18 @@
       [
        "रसोईघरों",
        "रसोईघरों is the oblique plural, “in the kitchens”."
+      ],
+      [
+       "बाथरूम",
+       "बाथरूम means “bathroom”. The sentence needs “kitchen”, रसोईघर."
+      ],
+      [
+       "बग़ीचे",
+       "बग़ीचे means “garden”. The sentence needs “kitchen”, रसोईघर."
+      ],
+      [
+       "कमरे",
+       "कमरे means “room”. The sentence needs “kitchen”, रसोईघर."
       ]
      ],
      "why": "Masculine nouns that do not end in -ा, and all feminine nouns, look the same in the oblique singular as in the direct."
@@ -741,6 +954,18 @@
       [
        "दरवाज़ा",
        "दरवाज़ा is the direct singular."
+      ],
+      [
+       "दरवाज़ें",
+       "Not a word: -ें is a feminine plural ending. दरवाज़ा is masculine, and before पर its plural is दरवाज़ों."
+      ],
+      [
+       "खिड़कियों",
+       "खिड़कियों means “windows”. The sentence needs “doors”, दरवाज़ों."
+      ],
+      [
+       "दीवारों",
+       "दीवारों means “walls”. The sentence needs “doors”, दरवाज़ों."
       ]
      ],
      "why": "Every noun takes -ों in the oblique plural."
@@ -761,6 +986,18 @@
       [
        "शहरे",
        "Only masculine nouns ending in -ा change to -े."
+      ],
+      [
+       "शहरें",
+       "Not a word: -ें is a feminine plural ending. शहर is masculine and stays शहर in the oblique singular."
+      ],
+      [
+       "गाँव",
+       "गाँव means “village”. The sentence needs “town”, शहर."
+      ],
+      [
+       "परिवार",
+       "परिवार means “family”. The sentence needs “town”, शहर."
       ]
      ],
      "why": "Masculine nouns that do not end in -ा, and all feminine nouns, look the same in the oblique singular as in the direct."
@@ -781,6 +1018,18 @@
       [
        "दराज़ें",
        "दराज़ें is the direct plural. Feminine nouns do not change in the oblique singular."
+      ],
+      [
+       "दराज़े",
+       "Not a word: a feminine noun ending in a consonant does not change in the oblique singular: दराज़ में."
+      ],
+      [
+       "अलमारी",
+       "अलमारी means “cupboard”. The sentence needs “drawer”, दराज़."
+      ],
+      [
+       "कमरे",
+       "कमरे means “room”. The sentence needs “drawer”, दराज़."
       ]
      ],
      "why": "Masculine nouns that do not end in -ा, and all feminine nouns, look the same in the oblique singular as in the direct."
@@ -806,6 +1055,18 @@
       [
        "कमराओं",
        "The final -ा of a masculine noun drops before -ों."
+      ],
+      [
+       "कमरा",
+       "कमरा is the plain singular, used when no postposition follows."
+      ],
+      [
+       "कमरें",
+       "Not a word: -ें is a feminine plural ending. The oblique plural of कमरा is कमरों."
+      ],
+      [
+       "कमरो",
+       "Not a word: the oblique plural ends in -ों, with the nasal sign: कमरों."
       ]
      ],
      "why": "Masculine nouns in -ा replace it with -ों.",
@@ -825,6 +1086,18 @@
       [
        "लड़कीयों",
        "Before -ों, a final -ी shortens to -िय-."
+      ],
+      [
+       "लड़की",
+       "लड़की is the singular, the same before a postposition or not."
+      ],
+      [
+       "लड़कों",
+       "लड़कों is the oblique plural of लड़का, “boy”."
+      ],
+      [
+       "लड़कियो",
+       "Not a word: the oblique plural ends in -ियों, with the nasal sign: लड़कियों."
       ]
      ],
      "why": "Nouns in -ी take -ियों.",
@@ -844,6 +1117,18 @@
       [
        "आदमीओं",
        "A final -ी becomes -िय- before -ों."
+      ],
+      [
+       "आदमियाँ",
+       "Not a word: -ियाँ is a feminine plural ending. The oblique plural of आदमी is आदमियों."
+      ],
+      [
+       "आदमीयों",
+       "Not a word: the -ी shortens before the ending: आदमियों."
+      ],
+      [
+       "लोगों",
+       "लोगों is the oblique plural of लोग, “people”."
       ]
      ],
      "why": "Nouns in -ी take -ियों, masculine or feminine.",
@@ -863,6 +1148,18 @@
       [
        "हिन्दुयों",
        "-िय- is for nouns in -ी. Nouns in -ू just shorten the vowel."
+      ],
+      [
+       "हिन्दू",
+       "हिन्दू is the plain form, singular or plural, used when no postposition follows."
+      ],
+      [
+       "हिन्दुएँ",
+       "Not a word: -एँ is a feminine plural ending. हिन्दू is masculine."
+      ],
+      [
+       "हिन्दुओ",
+       "Not a word: the oblique plural ends in -ओं, with the nasal sign: हिन्दुओं."
       ]
      ],
      "why": "A final -ू shortens to -ु- before the -ों ending.",
@@ -882,6 +1179,18 @@
       [
        "मातों",
        "Only masculine nouns lose their -ा. Feminine माता keeps it and adds -ओं: माताओं."
+      ],
+      [
+       "माता",
+       "माता is the singular."
+      ],
+      [
+       "पिताओं",
+       "पिताओं is the oblique plural of पिता, “father”."
+      ],
+      [
+       "मातायों",
+       "Not a word: a feminine noun in -ा keeps the -ा and adds -ओं: माताओं."
       ]
      ],
      "why": "Feminine nouns in -ा keep the -ा and add -ों.",
@@ -901,6 +1210,18 @@
       [
        "चिड़ियाओं",
        "Nouns in -िया behave like nouns in -ी and take -ियों."
+      ],
+      [
+       "चिड़िया",
+       "चिड़िया is the singular."
+      ],
+      [
+       "चिड़ियें",
+       "Not a word: a feminine noun in -िया adds only the nasal sign in the plain plural, चिड़ियाँ, and -ों before a postposition, चिड़ियों."
+      ],
+      [
+       "चिड़ियो",
+       "Not a word: the oblique plural ends in -ों, with the nasal sign: चिड़ियों."
       ]
      ],
      "why": "Feminine nouns in -िया take -ियों.",
@@ -920,6 +1241,18 @@
       [
        "कपड़ों",
        "कपड़ों is the oblique plural."
+      ],
+      [
+       "कपड़ें",
+       "Not a word: -ें is a feminine plural ending. कपड़ा is masculine: कपड़े before a postposition."
+      ],
+      [
+       "पर्दे",
+       "पर्दे is the oblique singular of पर्दा, “curtain”."
+      ],
+      [
+       "कपड़ाओं",
+       "Not a word: a masculine noun in -ा drops the -ा before -ों: कपड़ों, and that is the plural anyway."
       ]
      ],
      "why": "Masculine nouns in -ा change it to -े in the oblique singular.",
@@ -939,6 +1272,18 @@
       [
        "दीवारे",
        "-े belongs to masculine nouns in -ा."
+      ],
+      [
+       "दीवारों",
+       "दीवारों is the oblique plural. In the singular a feminine noun ending in a consonant does not change."
+      ],
+      [
+       "दीवारी",
+       "Not a word: a feminine noun ending in a consonant does not change in the oblique singular."
+      ],
+      [
+       "दीवारा",
+       "Not a word: a feminine noun ending in a consonant does not change in the oblique singular."
       ]
      ],
      "why": "Feminine nouns look the same in the oblique singular as in the direct.",
@@ -958,6 +1303,18 @@
       [
        "पर्दा",
        "Masculine nouns in -ा change in the oblique singular."
+      ],
+      [
+       "पर्दें",
+       "Not a word: -ें is a feminine plural ending. पर्दा is masculine: पर्दे before a postposition."
+      ],
+      [
+       "पर्दी",
+       "Not a word: पर्दा is masculine, so -ा changes to -े before a postposition, never to -ी."
+      ],
+      [
+       "कपड़े",
+       "कपड़े is the oblique singular of कपड़ा, “garment”."
       ]
      ],
      "why": "Masculine nouns in -ा change it to -े in the oblique singular.",
@@ -988,6 +1345,18 @@
       [
        "बड़ी",
        "बड़ी is feminine, but कमरा is masculine."
+      ],
+      [
+       "छोटे",
+       "छोटे means “small”. The sentence needs “big”, बड़े."
+      ],
+      [
+       "बड़ों",
+       "An adjective never takes -ों. Before कमरे it takes -े: बड़े."
+      ],
+      [
+       "साफ़",
+       "साफ़ means “clean”. The sentence needs “big”, बड़े."
       ]
      ],
      "why": "कमरे is oblique before में, so the adjective is oblique too: बड़े."
@@ -1008,6 +1377,18 @@
       [
        "काला",
        "काला is masculine, but कुरसी is feminine."
+      ],
+      [
+       "लाल",
+       "लाल means “red”. The sentence needs “black”, काली."
+      ],
+      [
+       "सफ़ेद",
+       "सफ़ेद means “white”. The sentence needs “black”, काली."
+      ],
+      [
+       "छोटी",
+       "छोटी means “small”. The sentence needs “black”, काली."
       ]
      ],
      "why": "Feminine -ी adjectives stay -ी in the oblique."
@@ -1028,6 +1409,18 @@
       [
        "मेरा",
        "मेरा is masculine, but अलमारी is feminine."
+      ],
+      [
+       "तुम्हारी",
+       "तुम्हारी means “your”. The sentence needs “my”, मेरी."
+      ],
+      [
+       "आपकी",
+       "आपकी means “your”. The sentence needs “my”, मेरी."
+      ],
+      [
+       "मुझ",
+       "मुझ is the form of मैं used before a postposition, as in मुझ से. “My” is मेरा, मेरे, मेरी."
       ]
      ],
      "why": "मेरा agrees like an adjective with the thing possessed."
@@ -1048,6 +1441,18 @@
       [
        "आपकी",
        "आपकी is feminine, but घर is masculine."
+      ],
+      [
+       "मेरे",
+       "मेरे means “my”. The sentence needs “your”, आपके."
+      ],
+      [
+       "आप",
+       "आप means “you”. “Your” is आपका, आपके, आपकी."
+      ],
+      [
+       "उस",
+       "उस घर means “that house”. The sentence needs “your”, आपके."
       ]
      ],
      "why": "आपका works like an -ा adjective: -े before an oblique masculine noun."
@@ -1068,6 +1473,18 @@
       [
        "छोटी",
        "छोटी is feminine. The adjective agrees with गाँव, not with grandmother."
+      ],
+      [
+       "बड़े",
+       "बड़े means “big”. The sentence needs “small”, छोटे."
+      ],
+      [
+       "सुन्दर",
+       "सुन्दर means “beautiful”. The sentence needs “small”, छोटे."
+      ],
+      [
+       "पुराने",
+       "पुराने means “old”. The sentence needs “small”, छोटे."
       ]
      ],
      "why": "The adjective agrees with its own noun, गाँव, which is oblique before से."
@@ -1088,6 +1505,18 @@
       [
        "छोटा",
        "छोटा is the direct singular."
+      ],
+      [
+       "छोटी",
+       "छोटी is feminine. कमरा is masculine."
+      ],
+      [
+       "बड़े",
+       "बड़े means “big”. The sentence needs “small”, छोटे."
+      ],
+      [
+       "ख़ाली",
+       "ख़ाली means “empty”. The sentence needs “small”, छोटे."
       ]
      ],
      "why": "In the oblique plural, the noun takes -ों but the adjective only -े."
@@ -1108,6 +1537,18 @@
       [
        "तुम्हारी",
        "तुम्हारी is feminine, but कमरा is masculine."
+      ],
+      [
+       "आपके",
+       "आपके is “your” for आप. This is said to तुम."
+      ],
+      [
+       "मेरे",
+       "मेरे means “my”. The sentence needs “your”, तुम्हारे."
+      ],
+      [
+       "तुम",
+       "तुम means “you”. “Your” is तुम्हारा, तुम्हारे, तुम्हारी."
       ]
      ],
      "why": "तुम्हारा works like an -ा adjective."
@@ -1128,6 +1569,18 @@
       [
        "मेरा",
        "मेरा is the direct form. परिवार is oblique before में."
+      ],
+      [
+       "तुम्हारे",
+       "तुम्हारे means “your”. The sentence needs “my”, मेरे."
+      ],
+      [
+       "आपके",
+       "आपके means “your”. The sentence needs “my”, मेरे."
+      ],
+      [
+       "मुझ",
+       "मुझ is the form of मैं used before a postposition, as in मुझ से. “My” is मेरा, मेरे, मेरी."
       ]
      ],
      "why": "मेरा agrees with परिवार, masculine and oblique here."
@@ -1148,6 +1601,18 @@
       [
        "सफ़ेदा",
        "सफ़ेद never changes, so this is not a real form."
+      ],
+      [
+       "काली",
+       "काली means “black”. The sentence needs “white”, सफ़ेद."
+      ],
+      [
+       "लाल",
+       "लाल means “red”. The sentence needs “white”, सफ़ेद."
+      ],
+      [
+       "छोटी",
+       "छोटी means “small”. The sentence needs “white”, सफ़ेद."
       ]
      ],
      "why": "Adjectives that do not end in -ा never change, in the oblique too."
@@ -1168,6 +1633,18 @@
       [
        "तुम्हारे",
        "-े is for masculine nouns, oblique or plural. साइकिल is feminine."
+      ],
+      [
+       "आपकी",
+       "आपकी is “your” for आप. This is said to तुम."
+      ],
+      [
+       "मेरी",
+       "मेरी means “my”. The sentence needs “your”, तुम्हारी."
+      ],
+      [
+       "तुम",
+       "तुम means “you”. “Your” is तुम्हारा, तुम्हारे, तुम्हारी."
       ]
      ],
      "why": "The possessive agrees with the thing possessed, साइकिल."
@@ -1188,6 +1665,18 @@
       [
        "मेरी",
        "मेरी is feminine, but कपड़े is masculine."
+      ],
+      [
+       "तुम्हारे",
+       "तुम्हारे means “your”. The sentence needs “my”, मेरे."
+      ],
+      [
+       "आपके",
+       "आपके means “your”. The sentence needs “my”, मेरे."
+      ],
+      [
+       "मुझ",
+       "मुझ is the form of मैं used before a postposition, as in मुझ से. “My” is मेरा, मेरे, मेरी."
       ]
      ],
      "why": "Here कपड़े is the subject, in the direct plural, and मेरे agrees with it."
@@ -1216,6 +1705,18 @@
       [
        "इन",
        "इन is the oblique plural, but कमरे here is one room."
+      ],
+      [
+       "उस",
+       "उस means “that”. The sentence needs “this”, इस."
+      ],
+      [
+       "ये",
+       "ये is plural, “these”, and it changes to इन before a postposition."
+      ],
+      [
+       "किस",
+       "किस means “which”. The sentence needs “this”, इस."
       ]
      ],
      "why": "यह becomes इस in the oblique singular."
@@ -1236,6 +1737,18 @@
       [
        "उस",
        "उस is singular, but गाड़ियों is plural."
+      ],
+      [
+       "इन",
+       "इन means “these”. The sentence needs “those”, उन."
+      ],
+      [
+       "किन",
+       "किन means “which”. The sentence needs “those”, उन."
+      ],
+      [
+       "वह",
+       "वह is singular, and it changes to उस before a postposition."
       ]
      ],
      "why": "वे becomes उन in the oblique."
@@ -1256,6 +1769,18 @@
       [
        "किन",
        "किन is plural, but the question asks about one room."
+      ],
+      [
+       "इस",
+       "इस means “this”. The sentence asks “which”, किस."
+      ],
+      [
+       "उस",
+       "उस means “that”. The sentence asks “which”, किस."
+      ],
+      [
+       "क्या",
+       "क्या asks “what”. Before a noun with a postposition, “which” is किस."
       ]
      ],
      "why": "कौन and क्या both become किस in the oblique singular."
@@ -1276,6 +1801,18 @@
       [
        "मेरा",
        "मेरा means “my”. After a postposition you need the pronoun itself, मुझ."
+      ],
+      [
+       "तुझ",
+       "तुझ is the form of तू before a postposition. तुझ से means “from you”."
+      ],
+      [
+       "उस",
+       "उस से means “from him” or “from her”."
+      ],
+      [
+       "हम",
+       "हम से means “from us”."
       ]
      ],
      "why": "मैं becomes मुझ before a postposition."
@@ -1296,6 +1833,18 @@
       [
        "उन",
        "उन is the oblique plural, “in those”."
+      ],
+      [
+       "इस",
+       "इस में means “in this”."
+      ],
+      [
+       "किस",
+       "किस में asks “in which” or “in what”."
+      ],
+      [
+       "वे",
+       "वे is plural, and it changes to उन before a postposition."
       ]
      ],
      "why": "वह becomes उस in the oblique singular."
@@ -1316,6 +1865,18 @@
       [
        "कौन",
        "कौन is the direct form."
+      ],
+      [
+       "इन",
+       "इन means “these”. The sentence asks “which”, किन."
+      ],
+      [
+       "उन",
+       "उन means “those”. The sentence asks “which”, किन."
+      ],
+      [
+       "क्या",
+       "क्या asks “what”. Before a plural noun with a postposition, “which” is किन."
       ]
      ],
      "why": "कौन and क्या become किन in the oblique plural."
@@ -1336,6 +1897,18 @@
       [
        "इस",
        "इस is singular, but अलमारियों is plural."
+      ],
+      [
+       "उन",
+       "उन means “those”. The sentence needs “these”, इन."
+      ],
+      [
+       "किन",
+       "किन means “which”. The sentence needs “these”, इन."
+      ],
+      [
+       "उस",
+       "उस is singular, “that”. अलमारियों is plural."
       ]
      ],
      "why": "ये becomes इन in the oblique."
@@ -1356,6 +1929,18 @@
       [
        "क्या",
        "क्या is a direct form, and it asks about things, not people."
+      ],
+      [
+       "मुझ",
+       "मुझ से नाराज़ means “angry with me”."
+      ],
+      [
+       "उस",
+       "उस से नाराज़ means “angry with him” or “angry with her”."
+      ],
+      [
+       "उन",
+       "उन से नाराज़ means “angry with them”."
       ]
      ],
      "why": "कौन becomes किस before a postposition."
@@ -1376,6 +1961,18 @@
       [
        "मेरे",
        "मेरे means “my”. After से you need the pronoun itself, मुझ."
+      ],
+      [
+       "तुझ",
+       "तुझ से means “with you”, from तू."
+      ],
+      [
+       "उस",
+       "उस से means “with him” or “with her”."
+      ],
+      [
+       "हम",
+       "हम से means “with us”."
       ]
      ],
      "why": "मैं becomes मुझ before a postposition."
@@ -1396,6 +1993,18 @@
       [
        "उस",
        "उस is singular, “him” or “her”."
+      ],
+      [
+       "मुझ",
+       "मुझ से means “with me”."
+      ],
+      [
+       "हम",
+       "हम से means “with us”."
+      ],
+      [
+       "तुम",
+       "तुम से means “with you”."
       ]
      ],
      "why": "वे becomes उन before a postposition."
@@ -1721,6 +2330,18 @@
       [
        "There are two birds at the window.",
        "एक means “one”. Two would be दो चिड़ियाँ."
+      ],
+      [
+       "There is a bird on the stone.",
+       "खिड़की means “window”. A stone is पत्थर."
+      ],
+      [
+       "There is a bird at the door.",
+       "खिड़की means “window”. A door is दरवाज़ा."
+      ],
+      [
+       "Is there a bird at the window?",
+       "The sentence ends in a full stop and has no क्या, so it is a statement."
       ]
      ],
      "why": "With the place phrase first, the sentence means “there is …”. एक means “one” or “a”."
@@ -1740,6 +2361,18 @@
       [
        "Where is the bird?",
        "There is no कहाँ and no question mark. This is the answer to that question."
+      ],
+      [
+       "The bird is not at the window.",
+       "There is no नहीं in the sentence."
+      ],
+      [
+       "The birds are at the window.",
+       "चिड़िया and है are singular: one bird."
+      ],
+      [
+       "The bird is at the door.",
+       "खिड़की means “window”. A door is दरवाज़ा."
       ]
      ],
      "why": "With the thing first and the place phrase after, the sentence says where that known thing is."
@@ -1759,6 +2392,18 @@
       [
        "Those people are from here.",
        "That would be वे लोग यहाँ से हैं. Here से follows सुबह, “since the morning”."
+      ],
+      [
+       "Those people are here in the morning.",
+       "से here means “since”: सुबह से is “since the morning”."
+      ],
+      [
+       "Those people have been there since the morning.",
+       "यहाँ means “here”. “There” is वहाँ."
+      ],
+      [
+       "That man has been here since the morning.",
+       "वे लोग is plural, “those people”."
       ]
      ],
      "why": "से after a time word means “since”, so सुबह से is “since the morning”. English says “have been” here, where Hindi uses the present हैं."
@@ -1778,6 +2423,18 @@
       [
        "My sister is in London and my brother is in India.",
        "भाई (brother) goes with लंदन, बहिन (sister) with भारत."
+      ],
+      [
+       "My father is in London and my mother is in India.",
+       "भाई means “brother” and बहिन means “sister”."
+      ],
+      [
+       "My brother and my sister are both in London.",
+       "मेरी बहिन भारत में says the sister is in India."
+      ],
+      [
+       "Your brother is in London and your sister is in India.",
+       "मेरा and मेरी mean “my”."
       ]
      ],
      "why": "मेरा agrees with masculine भाई and मेरी with feminine बहिन. में after a place means “in”."
@@ -1797,6 +2454,18 @@
       [
        "All the furniture in this house is new.",
        "उस means “that”, and पुराना means “old”."
+      ],
+      [
+       "All the furniture in that house is new.",
+       "पुराना means “old”. New is नया."
+      ],
+      [
+       "Some of the furniture in that house is old.",
+       "सारा means “all”."
+      ],
+      [
+       "All the furniture in that room is old.",
+       "घर means “house”. A room is कमरा."
       ]
      ],
      "why": "उस is the oblique singular of वह, used before घर में. पुराना agrees with सामान, which is masculine singular."
@@ -1816,6 +2485,18 @@
       [
        "Who are you angry with?",
        "There is no नाराज़ here. किस शहर means “which city”."
+      ],
+      [
+       "Which village are you from?",
+       "शहर means “town” or “city”. A village is गाँव."
+      ],
+      [
+       "Which city is he from?",
+       "आप means “you”."
+      ],
+      [
+       "Are you from this city?",
+       "किस asks “which”. “This” is इस."
       ]
      ],
      "why": "किस is the oblique form of क्या and कौन, so किस शहर से means “from which city”. से after a place means “from”."
@@ -1835,6 +2516,18 @@
       [
        "This village is very beautiful in the morning.",
        "“Morning” is सुबह. रात means “night”."
+      ],
+      [
+       "That village is very beautiful at night.",
+       "यह means “this”. “That” is वह."
+      ],
+      [
+       "This town is very beautiful at night.",
+       "गाँव means “village”. A town is शहर."
+      ],
+      [
+       "This village is not very beautiful at night.",
+       "There is no नहीं in the sentence."
       ]
      ],
      "why": "रात को is the set phrase for “at night”. यह गाँव means “this village”."
@@ -1854,6 +2547,18 @@
       [
        "Well, perhaps he is happy today.",
        "बीमार means “ill”. “Happy” is ख़ुश."
+      ],
+      [
+       "Well, perhaps he is not ill today.",
+       "There is no नहीं in the sentence."
+      ],
+      [
+       "Well, perhaps he is angry today.",
+       "बीमार means “ill”. Angry is नाराज़."
+      ],
+      [
+       "Well, perhaps he was ill today.",
+       "है is present: “is”, not “was”."
       ]
      ],
      "why": "शायद means “perhaps”. ख़ैर at the start means “well” or “anyway”."
@@ -1879,6 +2584,18 @@
       [
        "कुरसी अख़बार पर है ।",
        "This says the chair is on the newspaper. पर follows the word it relates to."
+      ],
+      [
+       "कुरसी पर अख़बार हैं ।",
+       "हैं makes अख़बार plural: “There are newspapers on the chair”."
+      ],
+      [
+       "कुरसी में अख़बार है ।",
+       "में means “in”. “On” is पर."
+      ],
+      [
+       "कुरसी से अख़बार है ।",
+       "से means “from”. “On” is पर."
       ]
      ],
      "why": "For “there is …”, the place phrase comes first and the thing after it."
@@ -1896,6 +2613,18 @@
       [
        "अख़बार कैसा है ?",
        "कैसा asks what something is like. The answer would describe the paper."
+      ],
+      [
+       "कुरसी कहाँ है ?",
+       "The sentence says where the newspaper is, not where the chair is."
+      ],
+      [
+       "कितने अख़बार हैं ?",
+       "The sentence does not count the newspapers. It says where one is."
+      ],
+      [
+       "कुरसी कैसी है ?",
+       "The sentence says where the newspaper is, not what the chair is like."
       ]
      ],
      "why": "In an answer, the answer words take the place of the question word: कुरसी पर replaces कहाँ.",
@@ -1915,6 +2644,18 @@
       [
        "Whenever it is plural",
        "Plural subjects are direct too. Only a following postposition makes a noun oblique."
+      ],
+      [
+       "When an adjective comes before it",
+       "An adjective before a noun does not make it oblique. A postposition after it does."
+      ],
+      [
+       "When the sentence is a question",
+       "A question does not change the case. A postposition after the noun does."
+      ],
+      [
+       "When it comes first in the sentence",
+       "Word order does not change the case. A postposition after the noun does."
       ]
      ],
      "why": "Any noun, pronoun or adjective before a postposition is oblique, even when its form does not change."
@@ -1932,6 +2673,18 @@
       [
        "वह, वे, कौन",
        "These change: उस, उन, and किस or किन."
+      ],
+      [
+       "मैं, हम, आप",
+       "मैं changes to मुझ before a postposition, as in मुझ से."
+      ],
+      [
+       "तू, तुम, आप",
+       "तू changes to तुझ before a postposition, as in तुझ से."
+      ],
+      [
+       "हम, तुम, ये",
+       "ये changes to इन before a postposition, as in इन में."
       ]
      ],
      "why": "हम, तुम and आप are the same in the direct and oblique cases."
@@ -1949,6 +2702,18 @@
       [
        "only यह",
        "यह becomes इस."
+      ],
+      [
+       "only क्या",
+       "किस serves both: किस से “from whom”, किस में “in what”."
+      ],
+      [
+       "only वह",
+       "The oblique of वह is उस."
+      ],
+      [
+       "only ये",
+       "The oblique of ये is इन."
       ]
      ],
      "why": "किस (singular) and किन (plural) are the oblique forms of both कौन and क्या."
@@ -1966,6 +2731,18 @@
       [
        "मेरा से",
        "मेरा means “my”. After a postposition you need the pronoun itself."
+      ],
+      [
+       "तुझसे",
+       "तुझसे means “from you”, from तू."
+      ],
+      [
+       "मुझे से",
+       "मुझे is a different form of मैं, and it is never followed by से."
+      ],
+      [
+       "मुझ",
+       "मुझ alone leaves out से, “from”."
       ]
      ],
      "why": "A postposition after a pronoun may be written separately or joined to it as one word."
@@ -1983,6 +2760,18 @@
       [
        "Oblique plural",
        "The oblique plural would be मेज़ों."
+      ],
+      [
+       "Direct, because पर never changes a noun",
+       "पर is a postposition, so मेज़ is oblique. A feminine noun just looks the same in the oblique singular."
+      ],
+      [
+       "Direct plural",
+       "मेज़ is singular here. Before पर its plural would be मेज़ों."
+      ],
+      [
+       "Neither, because पर makes no difference to a noun",
+       "Before a postposition every noun is oblique, even when its form does not change."
       ]
      ],
      "why": "A noun before a postposition is oblique even when it looks like the direct form."
@@ -2000,6 +2789,18 @@
       [
        "सफ़ेदे दीवारों पर",
        "सफ़ेद does not end in -ा, so it never changes."
+      ],
+      [
+       "सफ़ेद दीवार पर",
+       "दीवार is singular: “on the white wall”."
+      ],
+      [
+       "सफ़ेद दीवारों में",
+       "में means “in”. “On” is पर."
+      ],
+      [
+       "सफ़ेदों दीवारों पर",
+       "Not a word: an adjective never takes -ों, and सफ़ेद never changes."
       ]
      ],
      "why": "The noun takes the oblique plural -ों; an adjective not ending in -ा stays the same."
@@ -2019,27 +2820,58 @@
   "usage": 1
  },
  "distractors": {
+  "कमरें": "kamrẽ",
+  "बग़ीचें": "bagīcẽ",
   "घरें": "gharẽ",
+  "घरे": "ghare",
+  "मेज़े": "meze",
+  "कमराओं": "kamrāõ",
   "लड़कीयों": "laṛkīyõ",
   "आदमीयों": "ādmīyõ",
-  "रसोईघरे": "rasoīghare",
-  "शहरे": "śahare",
-  "कमराओं": "kamrāõ",
+  "आदमियाँ": "ādmiyā̃",
   "आदमीओं": "ādmīõ",
+  "रसोईघरे": "rasoīghare",
+  "दरवाज़ें": "darvāzẽ",
+  "शहरे": "śahare",
+  "शहरें": "śahrẽ",
+  "दराज़े": "darāze",
+  "कमरो": "kamro",
+  "लड़कियो": "laṛkiyo",
   "हिन्दूओं": "hindūõ",
   "हिन्दुयों": "hinduyõ",
+  "हिन्दुएँ": "hinduẽ",
+  "हिन्दुओ": "hinduo",
   "मातों": "mātõ",
+  "मातायों": "mātāyõ",
   "चिड़ियाओं": "ciṛiyāõ",
+  "चिड़ियें": "ciṛiyẽ",
+  "चिड़ियो": "ciṛiyo",
+  "कपड़ें": "kapṛẽ",
+  "कपड़ाओं": "kapṛāõ",
   "दीवारे": "dīvāre",
+  "दीवारी": "dīvārī",
+  "दीवारा": "dīvārā",
+  "पर्दें": "pardẽ",
+  "पर्दी": "pardī",
   "छोटों": "choṭõ",
   "सफ़ेदे": "safede",
   "सफ़ेदा": "safedā",
+  "सफ़ेदों": "safedõ",
   "मेज़ियों": "meziyõ",
-  "घरे": "ghare",
   "गाँवें": "gā̃vẽ",
   "गाँवे": "gā̃ve",
   "बाथरूमे": "bāthrūme",
-  "कपड़ाओं": "kapṛāõ",
   "पर्दाओं": "pardāõ"
+ },
+ "untaught": {
+  "का": "kā",
+  "पलंगों": "palangõ",
+  "छात्राओं": "chātrāõ",
+  "खिड़कियों": "khiṛkiyõ",
+  "लोगों": "logõ",
+  "पिताओं": "pitāõ",
+  "बड़ों": "baṛõ",
+  "तुझसे": "tujhse",
+  "मुझे": "mujhe"
  }
 }

@@ -6,7 +6,7 @@ A personal, Duolingo-style practice app for Snell & Weightman, *Complete Hindi* 
 
 - `content/unitNN.json` — one unit's content. Schema: `content/SCHEMA.md`.
 - `content/ledger.json` — cumulative word forms and grammar points by unit. Enforces "only use what has been taught".
-- `content/authoring/unitNN.js` — the script that generates `unitNN.json` and the unit's ledger entry. Edit this, not the JSON. Run `node content/authoring/unitNN.js`. Helpers in `tools/author.js` (`gap`, `meaning`, `mc`, `tiles`, `agreeWhy`, `writeUnit`).
+- `content/authoring/unitNN.js` — the script that generates `unitNN.json` and the unit's ledger entry. Edit this, not the JSON. Run `node content/authoring/unitNN.js`. Helpers in `tools/author.js` (`gap`, `meaning`, `mc`, `tiles`, `agreeWhy`, `writeUnit`). `unitNN.more.js` beside it holds the extra wrong choices that bring every multiple-choice item to five (`more`, keyed by item id, appended by `writeUnit`), with their `fake` and `later` forms. Unit 1's items came from the pilot: `unit01.js` reads them from `unit01.base.json` (frozen) and adds `unit01.more.js`.
 - `src/engine.js`, `src/style.css`, `src/shell.html` — the shared engine, split out of `pilot/index.html` (kept for reference).
 - `tools/validate.js` — must pass before anything is committed: `node tools/validate.js [unit]`.
 - `tools/glyphs.js` — writes `content/glyphs.json`: every ledger form drawn glyph by glyph (HarfBuzz + Noto Sans Devanagari, font in `tools/fonts/`) with one colour per sound, plus matching romanisation spans. The app shows it under “Sounds” in the answer panel. Needs `npm install` (harfbuzzjs, dev only). Re-run it whenever a unit adds words; `tools/validate.js` fails if a ledger form is missing. Forms it can only colour as one shape are listed on each run and in `PROGRESS.md`.
@@ -33,7 +33,8 @@ A personal, Duolingo-style practice app for Snell & Weightman, *Complete Hindi* 
 - Record the unit's vocabulary (Hindi, romanisation, English, part of speech, gender) and grammar points. Follow the book's spellings (कुरसी, बहिन, हिन्दी…).
 - Compose every sentence yourself. Do not transcribe the book's dialogues, reading passages or exercise text. Individual words and grammar facts are fine. Use the key to exercises only to confirm a grammar point.
 - Use only words and grammar from the ledger up to and including the unit. `writeUnit` refuses undeclared tokens; declare only forms the book has taught by then.
-- Wrong choices must be plausible: other forms of the same word, or same-type words from the unit. Deliberately invalid forms go in `fake` (→ `distractors`). Hard level pads sentence building with these, so a `fake` entry must never be a word that could fit any of the unit's tile sentences.
+- Every multiple-choice item has five wrong choices, strongest first (Standard shows three, Hard five). If fewer are plausible, stop short and list the item in `few` and in `PROGRESS.md`.
+- Wrong choices must be plausible: other forms of the same word, or same-type words from the unit. Deliberately invalid forms go in `fake` (→ `distractors`). Hard level pads sentence building with these, so a `fake` entry must never be a word that could fit any of the unit's tile sentences. Real forms the book hasn't taught yet may be wrong choices: declare them in `later` (→ `untaught`), never in `fake`.
 - Every sentence item gets alignment marks; every wrong choice and extra tile gets an explanation.
 - Aim for 60–80 fixed items per unit across the skills the unit teaches, and a `test` spec of about 22 items.
 - Romanisation style: as the book (ā ī ū ṛ ṭ ḍ ṇ ś ṣ, nasal vowels ã ā̃ ĩ ī̃ ũ ū̃ ẽ õ, nukta letters as kh g z f without underline).

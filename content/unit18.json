@@ -736,6 +736,14 @@
       [
        "टूटाई",
        "Not a word. The participle of टूटना is टूटा, टूटी, टूटे."
+      ],
+      [
+       "तोड़ा",
+       "तोड़ा comes from तोड़ना, “to break” something. The cup is in a broken state: टूटा हुआ. A state is the perfective participle + हुआ, agreeing like an adjective."
+      ],
+      [
+       "टूटता",
+       "टूटता हुआ means “breaking”, in progress. “Broken” is टूटा हुआ."
       ]
      ],
      "why": "Used as an adjective, a participle (imperfective बीतता, perfective बीता) agrees with its noun. हुआ, agreeing too, can be added to stress an ongoing or a completed state (रोती हुई लड़की, टूटा हुआ प्याला)."
@@ -756,6 +764,18 @@
       [
        "बैठे",
        "बैठे is masculine plural or oblique. लड़की is feminine."
+      ],
+      [
+       "खड़ी",
+       "खड़ी means “standing”. The sentence needs “sitting”, बैठी."
+      ],
+      [
+       "बैठती",
+       "बैठती हुई means “in the act of sitting down”. A state is बैठी हुई."
+      ],
+      [
+       "बैठीं",
+       "बैठीं is plural. लड़की is singular: बैठी."
       ]
      ],
      "why": "Used as an adjective, a participle (imperfective बीतता, perfective बीता) agrees with its noun. हुआ, agreeing too, can be added to stress an ongoing or a completed state (रोती हुई लड़की, टूटा हुआ प्याला)."
@@ -776,6 +796,18 @@
       [
        "गिरी",
        "गिरी is feminine. आदमी is masculine."
+      ],
+      [
+       "गिराए",
+       "गिराए comes from गिराना, “to knock down”. The man had fallen: गिरे हुए."
+      ],
+      [
+       "गिरते",
+       "गिरते हुए means “falling”, in progress. “Fallen” is गिरे हुए."
+      ],
+      [
+       "गिरों",
+       "Not a word: a participle never takes -ों: गिरे हुए."
       ]
      ],
      "why": "Used as an adjective, a participle (imperfective बीतता, perfective बीता) agrees with its noun. हुआ, agreeing too, can be added to stress an ongoing or a completed state (रोती हुई लड़की, टूटा हुआ प्याला)."
@@ -796,6 +828,18 @@
       [
        "लेता",
        "लेता is the imperfective. “Holding” is the state after taking: लिए हुए."
+      ],
+      [
+       "दिए",
+       "दिए हुए means “having given”. “Holding” is लिए हुए."
+      ],
+      [
+       "ली",
+       "ली is feminine. As an adverb the participle ends in -े: लिए हुए."
+      ],
+      [
+       "लेते",
+       "लेते हुए means “while taking”. “Holding” is लिए हुए."
       ]
      ],
      "why": "Used as an adverb, the participle (+ हुए) has the invariable -े ending (हँसते हुए, पकड़े हुए, लिए हुए)."
@@ -815,6 +859,18 @@
       [
        "I asked her to sing a song.",
        "सुना is “heard”, and गाते हुए “singing”."
+      ],
+      [
+       "I saw her singing a song.",
+       "सुना means “heard”."
+      ],
+      [
+       "I sang her a song.",
+       "गाते हुए means she was singing."
+      ],
+      [
+       "I heard her laughing.",
+       "गाना गाते हुए means “singing a song”."
       ]
      ],
      "why": "With verbs of seeing and hearing, the participle describes the person seen or heard."
@@ -839,6 +895,14 @@
       [
        "हुआए",
        "Not a word. The form is हुए."
+      ],
+      [
+       "ही",
+       "गाते ही means “as soon as she sang”. “Singing” is गाते हुए."
+      ],
+      [
+       "थी",
+       "थी does not fit here. “Singing” as an adverb is गाते हुए."
       ]
      ],
      "why": "Used as an adverb, the participle (+ हुए) has the invariable -े ending (हँसते हुए, पकड़े हुए, लिए हुए)."
@@ -859,6 +923,18 @@
       [
        "बने",
        "बने is plural. It is one kurta."
+      ],
+      [
+       "बनता",
+       "बनता हुआ means “being made”. A finished state is बना हुआ."
+      ],
+      [
+       "बनना",
+       "बनना is the infinitive. A finished state is बना हुआ."
+      ],
+      [
+       "टूटा",
+       "टूटा means “broken”. The sentence needs “made”, बना."
       ]
      ],
      "why": "Used as an adjective, a participle (imperfective बीतता, perfective बीता) agrees with its noun. हुआ, agreeing too, can be added to stress an ongoing or a completed state (रोती हुई लड़की, टूटा हुआ प्याला)."
@@ -876,6 +952,18 @@
       [
        "खिड़की तोड़ी गई थी ।",
        "This is the passive: “the window had been broken (by someone)”."
+      ],
+      [
+       "खिड़की टूटी हुई है ।",
+       "है is present: “is broken”."
+      ],
+      [
+       "खिड़की टूटा हुआ था ।",
+       "टूटा हुआ is masculine. खिड़की is feminine."
+      ],
+      [
+       "खिड़की टूट रही थी ।",
+       "टूट रही थी means “was breaking”."
       ]
      ],
      "why": "A perfective participle with हुआ describes a state resulting from an earlier action: खिड़की टूटी हुई थी “was broken” (state), but खिड़की टूट गई थी “had broken” (event).",
@@ -898,6 +986,18 @@
       [
        "खड़े",
        "खड़े is masculine plural or oblique. गाड़ी is feminine."
+      ],
+      [
+       "बैठी",
+       "बैठी means “sitting”. A parked car is खड़ी, “standing”."
+      ],
+      [
+       "खड़ीं",
+       "खड़ीं is plural. गाड़ी is singular: खड़ी."
+      ],
+      [
+       "चलती",
+       "चलती हुई गाड़ी means “a moving car”. “Standing” is खड़ी."
       ]
      ],
      "why": "खड़ा “standing” is an adjective, but behaves like बैठा and पड़ा and can take हुआ. Used as an adjective, a participle (imperfective बीतता, perfective बीता) agrees with its noun. हुआ, agreeing too, can be added to stress an ongoing or a completed state (रोती हुई लड़की, टूटा हुआ प्याला)."
@@ -926,6 +1026,18 @@
       [
        "लिखना",
        "The repetition uses the participle, not the infinitive — लिखते लिखते."
+      ],
+      [
+       "लिखे",
+       "लिखे is the perfective. “Writing all day long” repeats the imperfective: लिखते लिखते."
+      ],
+      [
+       "लिखकर",
+       "लिखकर means “having written”. “Writing all day long” is लिखते लिखते."
+      ],
+      [
+       "लिखो",
+       "लिखो is a command. “Writing all day long” is लिखते लिखते."
       ]
      ],
      "why": "A repeated imperfective participle in -े, without हुए, shows an action repeated over time or running alongside the main verb (चलते चलते थक गए)."
@@ -946,6 +1058,18 @@
       [
        "बाद",
        "“After” would be जाने के बाद, with the oblique infinitive."
+      ],
+      [
+       "से",
+       "जाते से is not used. “On your way” is जाते समय."
+      ],
+      [
+       "तक",
+       "जाते तक is not used. “On your way” is जाते समय."
+      ],
+      [
+       "बिना",
+       "बिना comes before the verb, and it needs the perfective: बिना जाए."
       ]
      ],
      "why": "Imperfective participle in -े + समय or वक़्त means “at the time of doing, while doing”."
@@ -966,6 +1090,18 @@
       [
        "भी",
        "भी is “also, even”. “As soon as” is उतरते ही."
+      ],
+      [
+       "हुए",
+       "उतरते हुए means “while getting off”. “As soon as” is उतरते ही."
+      ],
+      [
+       "बाद",
+       "उतरते बाद is not used. “As soon as” is उतरते ही."
+      ],
+      [
+       "तक",
+       "उतरते तक is not used. “As soon as” is उतरते ही."
       ]
      ],
      "why": "Imperfective participle in -े + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
@@ -986,6 +1122,18 @@
       [
        "को",
        "With two subjects the participle is “possessed” — माँ के आते ही."
+      ],
+      [
+       "की",
+       "की is feminine. Before आते ही the subject takes के, माँ के आते ही."
+      ],
+      [
+       "से",
+       "से means “from”. Before आते ही the subject takes के."
+      ],
+      [
+       "ने",
+       "ने goes with the perfective. Before आते ही the subject takes के."
       ]
      ],
      "why": "Imperfective participle in -े + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
@@ -1006,6 +1154,18 @@
       [
        "बचाई",
        "बचाना is transitive, “to save (something)”. The car escaped — बची."
+      ],
+      [
+       "बचीं",
+       "बचीं is plural. गाड़ी is singular: बची."
+      ],
+      [
+       "बचे",
+       "बचे is masculine plural. गाड़ी is feminine singular: बची."
+      ],
+      [
+       "बचाया",
+       "बचाया means someone saved it, and needs ने. The car itself escaped: बची."
       ]
      ],
      "why": "A repeated imperfective participle in -े followed by बचना describes a narrow escape (गिरते गिरते बचा “nearly fell”)."
@@ -1026,6 +1186,18 @@
       [
        "पूछना",
        "बिना takes the perfective participle in -े, not the infinitive."
+      ],
+      [
+       "पूछकर",
+       "पूछकर means “having asked”. “Without asking” is बिना पूछे."
+      ],
+      [
+       "पूछते",
+       "पूछते is the imperfective. बिना takes the perfective in -े: पूछे."
+      ],
+      [
+       "पूछो",
+       "पूछो is a command. “Without asking” is बिना पूछे."
       ]
      ],
      "why": "बिना + perfective participle in -े means “without doing” (बिना पूछे, बिना सोचे). The order खाए बिना is also used."
@@ -1045,6 +1217,18 @@
       [
        "Grandpa listens to the radio every night before sleeping.",
        "सो गए is a single past event."
+      ],
+      [
+       "Grandpa woke up listening to the radio.",
+       "सो गए means “fell asleep”."
+      ],
+      [
+       "Grandma fell asleep listening to the radio.",
+       "दादा जी means “Grandpa”."
+      ],
+      [
+       "Grandpa fell asleep listening to music.",
+       "रेडियो is the radio."
       ]
      ],
      "why": "A repeated imperfective participle in -े, without हुए, shows an action repeated over time or running alongside the main verb (चलते चलते थक गए)."
@@ -1062,6 +1246,18 @@
       [
        "सोचते समय",
        "सोचते समय is “while thinking”."
+      ],
+      [
+       "सोचकर",
+       "सोचकर means “after thinking”."
+      ],
+      [
+       "सोचते ही",
+       "सोचते ही means “as soon as one thinks”."
+      ],
+      [
+       "बिना सोचना",
+       "बिना takes the perfective in -े: बिना सोचे."
       ]
      ],
      "why": "बिना + perfective participle in -े means “without doing” (बिना पूछे, बिना सोचे). The order खाए बिना is also used."
@@ -1082,6 +1278,18 @@
       [
        "बिना",
        "बिना takes the perfective participle — बिना खाए “without eating”."
+      ],
+      [
+       "बाद",
+       "खाते बाद is not used. “While eating” is खाते समय."
+      ],
+      [
+       "तक",
+       "खाते तक is not used. “While eating” is खाते समय."
+      ],
+      [
+       "से",
+       "खाते से is not used. “While eating” is खाते समय."
       ]
      ],
      "why": "Imperfective participle in -े + समय or वक़्त means “at the time of doing, while doing”."
@@ -1101,6 +1309,18 @@
       [
        "He laughed before he heard what I said.",
        "सुनते ही is “immediately on hearing”."
+      ],
+      [
+       "As soon as he heard what I said, he burst into tears.",
+       "हँस पड़ा means “burst out laughing”."
+      ],
+      [
+       "As soon as I heard what he said, I burst out laughing.",
+       "मेरी बात means “what I said”, and वह is the one who laughed."
+      ],
+      [
+       "When he heard what I said, he didn't laugh.",
+       "There is no नहीं in the sentence."
       ]
      ],
      "why": "Imperfective participle in -े + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
@@ -1129,6 +1349,18 @@
       [
        "गई",
        "गई is feminine. घंटा is masculine."
+      ],
+      [
+       "जाएगा",
+       "जाएगा is the future. “It's an hour since” is हो गया."
+      ],
+      [
+       "रहा",
+       "हो रहा means “is becoming”. “It's an hour since” is हो गया."
+      ],
+      [
+       "सकता",
+       "हो सकता means “can be”. “It's an hour since” is हो गया."
       ]
      ],
      "why": "Time since a completed event: perfective participle (+ हुए) with the time as subject (उसे गए दो घंटे हो गए). Time since a current situation began: imperfective participle + हुए (यहाँ रहते हुए दो साल हुए)."
@@ -1149,6 +1381,18 @@
       [
        "करती",
        "In this construction the participle is in -े — करते हुए."
+      ],
+      [
+       "करना",
+       "करना is the infinitive. “Has been working” is करते हुए."
+      ],
+      [
+       "कर",
+       "कर is the stem. “Has been working” is करते हुए."
+      ],
+      [
+       "करके",
+       "करके means “having done”. “Has been working” is करते हुए."
       ]
      ],
      "why": "Time since a completed event: perfective participle (+ हुए) with the time as subject (उसे गए दो घंटे हो गए). Time since a current situation began: imperfective participle + हुए (यहाँ रहते हुए दो साल हुए)."
@@ -1169,6 +1413,18 @@
       [
        "बनाता",
        "The possessed participle here is perfective — माँ का बनाया खाना."
+      ],
+      [
+       "बनाए",
+       "बनाए is plural. खाना is masculine singular: बनाया."
+      ],
+      [
+       "बनी",
+       "बनी comes from बनना and is feminine. “The food Mother makes” is माँ का बनाया खाना."
+      ],
+      [
+       "बनाना",
+       "बनाना is the infinitive. “The food Mother makes” is माँ का बनाया खाना."
       ]
      ],
      "why": "Participles can be “possessed” like nouns: माँ का बनाया खाना “food made by Mother”, आपके रहते “while you're here”. A possessed transitive with an intransitive shows a failed attempt (मेरे उठाए भी वह नहीं उठा)."
@@ -1189,6 +1445,18 @@
       [
        "रहना",
        "The possessed form uses the participle — आपके रहते."
+      ],
+      [
+       "रहकर",
+       "रहकर means “having stayed”. “While you're around” is आपके रहते."
+      ],
+      [
+       "रहो",
+       "रहो is a command. “While you're around” is आपके रहते."
+      ],
+      [
+       "रहता",
+       "रहता is singular and agrees. Used this way the participle is रहते."
       ]
      ],
      "why": "Participles can be “possessed” like nouns: माँ का बनाया खाना “food made by Mother”, आपके रहते “while you're here”. A possessed transitive with an intransitive shows a failed attempt (मेरे उठाए भी वह नहीं उठा)."
@@ -1209,6 +1477,18 @@
       [
        "उठे",
        "उठना is intransitive. The trying is transitive — उठाना, मेरे उठाए."
+      ],
+      [
+       "उठाते",
+       "उठाते is the imperfective. “Despite my trying” is मेरे उठाए भी."
+      ],
+      [
+       "उठाकर",
+       "उठाकर means “having lifted”. “Despite my trying” is मेरे उठाए भी."
+      ],
+      [
+       "उठाना",
+       "उठाना is the infinitive. “Despite my trying” is मेरे उठाए भी."
       ]
      ],
      "why": "Participles can be “possessed” like nouns: माँ का बनाया खाना “food made by Mother”, आपके रहते “while you're here”. A possessed transitive with an intransitive shows a failed attempt (मेरे उठाए भी वह नहीं उठा)."
@@ -1228,6 +1508,18 @@
       [
        "He left ten minutes after coming back.",
        "The order is the other way round: he left, and soon came back."
+      ],
+      [
+       "He'd been gone barely an hour when he came back.",
+       "दस मिनट means “ten minutes”."
+      ],
+      [
+       "He'd been gone barely ten days when he came back.",
+       "मिनट means “minutes”."
+      ],
+      [
+       "He'll be gone ten minutes and then come back.",
+       "हुए थे and लौट आया are past."
       ]
      ],
      "why": "Time since a completed event: perfective participle (+ हुए) with the time as subject (उसे गए दो घंटे हो गए). Time since a current situation began: imperfective participle + हुए (यहाँ रहते हुए दो साल हुए)."
@@ -1245,6 +1537,18 @@
       [
        "मैंने एक घंटे इंतज़ार किया ।",
        "This is “I waited for an hour”, and the wait is over."
+      ],
+      [
+       "मुझे इंतज़ार करते हुए एक घंटा हो गया था ।",
+       "हो गया था is past: “I had been waiting”."
+      ],
+      [
+       "मुझे इंतज़ार करते हुए एक दिन हो गया है ।",
+       "दिन means “day”. The sentence needs “an hour”, एक घंटा."
+      ],
+      [
+       "मैं इंतज़ार करते हुए एक घंटा हो गया है ।",
+       "The person takes को, मुझे."
       ]
      ],
      "why": "Time since a completed event: perfective participle (+ हुए) with the time as subject (उसे गए दो घंटे हो गए). Time since a current situation began: imperfective participle + हुए (यहाँ रहते हुए दो साल हुए).",
@@ -1272,6 +1576,18 @@
       [
        "समझाना",
        "समझाना “to explain” pairs with समझना “to understand”."
+      ],
+      [
+       "पहुँचवाना",
+       "पहुँचवाना means “to have something delivered” by someone."
+      ],
+      [
+       "पढ़ाना",
+       "पढ़ाना is the transitive partner of पढ़ना, “to teach”."
+      ],
+      [
+       "बनाना",
+       "बनाना is the transitive partner of बनना, “to make”."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1292,6 +1608,18 @@
       [
        "बचाई",
        "With को on the object the verb is masculine singular — बचाया."
+      ],
+      [
+       "बचे",
+       "बचे comes from बचना, “to escape”, and is plural. The police saved him: बचाया."
+      ],
+      [
+       "बचाए",
+       "बचाए is plural. With को on the object the verb is masculine singular: बचाया."
+      ],
+      [
+       "बचवाया",
+       "बचवाया means “had him saved” by someone else."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1316,6 +1644,14 @@
       [
        "सोवाया",
        "Not a word. The transitive of सोना is सुलाना."
+      ],
+      [
+       "सुलाया",
+       "सुलाया is the perfective. Before दिया the compound uses the stem: सुला."
+      ],
+      [
+       "सुलाकर",
+       "सुलाकर means “having put to sleep”. Before दिया the compound uses the stem: सुला."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1336,6 +1672,18 @@
       [
        "खिलाई",
        "खिलाई is feminine. खाना is masculine."
+      ],
+      [
+       "खिलाए",
+       "खिलाए is plural. With ने the verb agrees with खाना, singular: खिलाया."
+      ],
+      [
+       "खिलवाया",
+       "खिलवाया means “had someone serve”."
+      ],
+      [
+       "दिखाया",
+       "दिखाया means “showed”. “Served” is खिलाया."
       ]
      ],
      "why": "Some transitives have a second transitive: खाना “to eat”, खिलाना “to serve, feed”. Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1356,6 +1704,18 @@
       [
        "दिखाया",
        "दिखाया is masculine. With ने the verb agrees with गाड़ी, feminine."
+      ],
+      [
+       "दिखाईं",
+       "दिखाईं is plural. With ने the verb agrees with गाड़ी, singular: दिखाई."
+      ],
+      [
+       "देखी",
+       "देखी means “saw”. “Showed” is दिखाई."
+      ],
+      [
+       "दिखवाई",
+       "दिखवाई means “had someone show”."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1373,6 +1733,18 @@
       [
        "by adding -वा- to the stem",
        "-वा- makes a causative (बनवाना)."
+      ],
+      [
+       "by shortening the vowel of the first syllable",
+       "It is lengthened: मरना, मारना."
+      ],
+      [
+       "by doubling the consonant",
+       "Nothing is doubled. The first vowel is lengthened: मरना, मारना."
+      ],
+      [
+       "it is irregular, with no pattern",
+       "There is a pattern: the first vowel is lengthened."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1397,6 +1769,14 @@
       [
        "उड़ावा",
        "Not a word. The transitive of उड़ना is उड़ाना."
+      ],
+      [
+       "उड़ाते",
+       "उड़ाते is the imperfective participle. The continuous uses the stem: उड़ा रहे हैं."
+      ],
+      [
+       "उड़ाना",
+       "उड़ाना is the infinitive. The continuous uses the stem: उड़ा रहे हैं."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1417,6 +1797,18 @@
       [
        "लादना",
        "The compound verb needs the stem of लदना — लद गया."
+      ],
+      [
+       "लदा",
+       "लदा is the perfective. Before गया the compound uses the stem: लद."
+      ],
+      [
+       "लादा",
+       "लादा comes from लादना, “to load” something, and needs a doer."
+      ],
+      [
+       "लदते",
+       "लदते is the imperfective. Before गया the compound uses the stem: लद."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1436,6 +1828,18 @@
       [
        "Ask me this question.",
        "“Ask” would be पूछना."
+      ],
+      [
+       "Explain this question to him.",
+       "मुझे means “to me”."
+      ],
+      [
+       "Explain that question to me.",
+       "यह means “this”."
+      ],
+      [
+       "Answer this question for me.",
+       "समझाओ means “explain”."
       ]
      ],
      "why": "Transitive verbs are often made from intransitives by lengthening the stem (बचना → बचाना, सोना → सुलाना) or the first syllable (मरना → मारना, कटना → काटना)."
@@ -1453,6 +1857,18 @@
       [
        "टूटना",
        "टूटना is “to be broken, break”."
+      ],
+      [
+       "तोड़ देना",
+       "तोड़ देना means “to break” it oneself."
+      ],
+      [
+       "बनवाना",
+       "बनवाना means “to have something made”."
+      ],
+      [
+       "टूट जाना",
+       "टूट जाना means “to get broken” by itself."
       ]
      ],
      "why": "Some verbs form a three-way series: intransitive टूटना, transitive तोड़ना, and a second transitive तुड़ाना."
@@ -1481,6 +1897,18 @@
       [
        "हो",
        "ठीक हो रहे हैं is intransitive, “getting better”."
+      ],
+      [
+       "करवाया",
+       "करवाया is the perfective. The continuous uses the stem: करवा रहे हैं."
+      ],
+      [
+       "करते",
+       "करते is the imperfective participle. The continuous uses the stem: करवा रहे हैं."
+      ],
+      [
+       "करने",
+       "करने is the oblique infinitive. The continuous uses the stem: करवा रहे हैं."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -1505,6 +1933,14 @@
       [
        "लिखावाई",
        "Not a word. The causative is लिखवाना, लिखवाई."
+      ],
+      [
+       "लिखवाईं",
+       "लिखवाईं is plural. With ने the verb agrees with चिट्ठी, singular: लिखवाई."
+      ],
+      [
+       "लिखवाती",
+       "लिखवाती is the imperfective participle and needs an auxiliary. “Had written” is लिखवाई."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -1525,6 +1961,18 @@
       [
        "का",
        "का would make it “my friend's poem”. The person made to read takes से."
+      ],
+      [
+       "में",
+       "में means “in”. In a causative sentence, the person made to do the work takes से."
+      ],
+      [
+       "पर",
+       "पर means “on”. In a causative sentence, the person made to do the work takes से."
+      ],
+      [
+       "के लिए",
+       "के लिए means “for”. In a causative sentence, the person made to do the work takes से."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -1546,6 +1994,14 @@
       [
        "बनावाया",
        "Not a word. The causative is बनवाना."
+      ],
+      [
+       "बनवाया",
+       "बनवाया is the perfective. The infinitive is बनवाना."
+      ],
+      [
+       "बनाया",
+       "बनाया is the perfective of बनाना, “made”."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -1565,6 +2021,18 @@
       [
        "My room needs cleaning.",
        "करवाई is a past act: the cleaning was done."
+      ],
+      [
+       "I had my room painted.",
+       "सफ़ाई means “cleaning”."
+      ],
+      [
+       "I had his room cleaned.",
+       "अपने means “my own”."
+      ],
+      [
+       "I'll have my room cleaned.",
+       "करवाई is past: “had cleaned”."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -1589,6 +2057,14 @@
       [
        "धोलवाए",
        "Not a word. The causative of धोना is धुलवाना."
+      ],
+      [
+       "धुले",
+       "धुले comes from धुलना, “got washed”, and takes no ने. “Had washed” is धुलवाए."
+      ],
+      [
+       "धुलवाती",
+       "धुलवाती is the imperfective participle and needs an auxiliary. “Had washed” is धुलवाए."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -1613,6 +2089,14 @@
       [
        "कटावा",
        "Not a word. The causative is कटवाना."
+      ],
+      [
+       "कटवाओ",
+       "कटवाओ is a command. Before दो the compound uses the stem: कटवा."
+      ],
+      [
+       "कटवाना",
+       "कटवाना is the infinitive. Before दो the compound uses the stem: कटवा."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -1630,6 +2114,18 @@
       [
        "का",
        "का makes a possessive. The person made to do the work takes से."
+      ],
+      [
+       "में",
+       "में means “in”. In a causative sentence, the person made to do the work takes से."
+      ],
+      [
+       "पर",
+       "पर means “on”. In a causative sentence, the person made to do the work takes से."
+      ],
+      [
+       "तक",
+       "तक means “until”. In a causative sentence, the person made to do the work takes से."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -1649,6 +2145,18 @@
       [
        "Raj's old house fell down and he built a new one.",
        "बेच दिया is “sold”."
+      ],
+      [
+       "Raj sold his old house and bought a new one.",
+       "बनवाया means “had built”."
+      ],
+      [
+       "Raj had his old house sold and built a new one.",
+       "बेच दिया means he sold it himself."
+      ],
+      [
+       "Raj sold my old house and had a new one built.",
+       "अपना means “his own”."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -2145,6 +2653,18 @@
       [
        "The people stood the bridge over the river.",
        "खड़े हुए लोग is “people (who were) standing”."
+      ],
+      [
+       "The people sitting on the bridge were looking at the river.",
+       "खड़े means “standing”."
+      ],
+      [
+       "The people standing on the bridge were looking at the train.",
+       "नदी means “river”."
+      ],
+      [
+       "The people standing on the bridge are looking at the river.",
+       "थे is past: “were looking”."
       ]
      ],
      "why": "खड़े हुए “standing” describes लोग and agrees with it, masculine plural. लोग takes the plural verb देख रहे थे."
@@ -2164,6 +2684,18 @@
       [
        "I came here a week ago and then left.",
        "The time is counted up to now: I'm still here."
+      ],
+      [
+       "I've only been here a month.",
+       "हफ़्ता means “week”."
+      ],
+      [
+       "I've been here for years.",
+       "एक ही हफ़्ता means “only a week”."
+      ],
+      [
+       "He's only been here a week.",
+       "मुझे means “I”."
       ]
      ],
      "why": "Time since a completed event uses the perfective participle, आए हुए, with the time as subject. एक ही हफ़्ता is the subject, so the verb is singular हुआ है."
@@ -2183,6 +2715,18 @@
       [
        "He left home to tell someone.",
        "बिना is “without”."
+      ],
+      [
+       "He left home without eating.",
+       "बताए means “telling”."
+      ],
+      [
+       "He came home without telling anyone.",
+       "चला गया means “left”."
+      ],
+      [
+       "He will leave home without telling anyone.",
+       "चला गया is past: “left”."
       ]
      ],
      "why": "बिना + perfective participle in -े (-ए after a vowel) means “without doing”, as in बिना बताए. चला गया is “went away, left”."
@@ -2202,6 +2746,18 @@
       [
        "He did all his work with others.",
        "करवाया is “had done”: he did none of it himself."
+      ],
+      [
+       "He did all his work himself.",
+       "करवाया means “got done by others”."
+      ],
+      [
+       "He got others to do some of his work.",
+       "सारा means “all”."
+      ],
+      [
+       "Others got him to do all their work.",
+       "उसने is the one who had it done, by दूसरों से."
       ]
      ],
      "why": "करवाना is a causative, “to get done”, and the people who do the work take से, as in दूसरों से. With ने the verb agrees with काम, which is masculine — करवाया."
@@ -2221,6 +2777,18 @@
       [
        "The child stopped crying and went to sleep.",
        "रोते रोते is “while crying”: he was still crying."
+      ],
+      [
+       "The child laughed himself to sleep.",
+       "रोते means “crying”."
+      ],
+      [
+       "The child cried and then woke up.",
+       "सो गया means “fell asleep”."
+      ],
+      [
+       "The child kept crying and wouldn't sleep.",
+       "सो गया means he did fall asleep."
       ]
      ],
      "why": "A repeated imperfective participle in -े shows an action running alongside the main verb, as in रोते रोते “crying all the while”. सोना takes no ने, so सो गया agrees with बच्चा."
@@ -2240,6 +2808,18 @@
       [
        "The door was shut.",
        "खुला is “open”."
+      ],
+      [
+       "The door was broken.",
+       "खुला means “open”."
+      ],
+      [
+       "The window was open.",
+       "दरवाज़ा means “door”."
+      ],
+      [
+       "The door is open.",
+       "था is past: “was”."
       ]
      ],
      "why": "हुआ after खुला stresses a state, so खुला हुआ था is “was open” rather than the act of opening. खुला agrees with दरवाज़ा, which is masculine."
@@ -2259,6 +2839,18 @@
       [
        "Mother sold vegetables at the market.",
        "मँगवाना is “to order, have fetched”."
+      ],
+      [
+       "Mother had fruit fetched from the market.",
+       "सब्ज़ी means “vegetables”."
+      ],
+      [
+       "Mother had vegetables fetched from the garden.",
+       "बाज़ार means “market”."
+      ],
+      [
+       "Mother fetched vegetables from the market herself.",
+       "मँगवाई means she had them fetched."
       ]
      ],
      "why": "मँगवाना is a causative, “to have something fetched or ordered”. With ने the verb agrees with सब्ज़ी, which is feminine — मँगवाई."
@@ -2284,6 +2876,18 @@
       [
        "It turns the phrase into a question",
        "हुई confirms the state: “a burned car”."
+      ],
+      [
+       "It makes the phrase plural",
+       "हुई agrees with गाड़ी. It stresses the completed state."
+      ],
+      [
+       "It puts the phrase in the past",
+       "हुई stresses the completed state, whatever the tense."
+      ],
+      [
+       "It shows respect",
+       "हुई stresses the completed state."
       ]
      ],
      "why": "Used as an adjective, a participle (imperfective बीतता, perfective बीता) agrees with its noun. हुआ, agreeing too, can be added to stress an ongoing or a completed state (रोती हुई लड़की, टूटा हुआ प्याला)."
@@ -2301,6 +2905,18 @@
       [
        "-ा, like the perfective",
        "As an adverb the book's form is invariable -े."
+      ],
+      [
+       "-ों, like an oblique plural",
+       "Used as an adverb, the participle ends in -े and never changes."
+      ],
+      [
+       "-ो, like a vocative",
+       "Used as an adverb, the participle ends in -े and never changes."
+      ],
+      [
+       "-ना, like an infinitive",
+       "Used as an adverb, the participle ends in -े and never changes."
       ]
      ],
      "why": "Used as an adverb, the participle (+ हुए) has the invariable -े ending (हँसते हुए, पकड़े हुए, लिए हुए)."
@@ -2318,6 +2934,18 @@
       [
        "without",
        "“Without” is बिना + perfective participle in -े."
+      ],
+      [
+       "until",
+       "आते ही means “as soon as one comes”."
+      ],
+      [
+       "because",
+       "आते ही means “as soon as one comes”."
+      ],
+      [
+       "even though",
+       "आते ही means “as soon as one comes”."
       ]
      ],
      "why": "Imperfective participle in -े + ही means “as soon as”. With two different subjects, the participle may be “possessed” with का (माँ के आते ही)."
@@ -2335,6 +2963,18 @@
       [
        "the infinitive + से",
        "That isn't how time since is shown in this unit."
+      ],
+      [
+       "the future tense",
+       "Hindi uses the perfective participle, with the time as subject: उसे गए हुए एक साल हो गया."
+      ],
+      [
+       "the conjunctive participle (जाकर)",
+       "Hindi uses the perfective participle: उसे गए हुए एक साल हो गया."
+      ],
+      [
+       "the subjunctive",
+       "Hindi uses the perfective participle: उसे गए हुए एक साल हो गया."
       ]
      ],
      "why": "Time since a completed event: perfective participle (+ हुए) with the time as subject (उसे गए दो घंटे हो गए). Time since a current situation began: imperfective participle + हुए (यहाँ रहते हुए दो साल हुए)."
@@ -2352,6 +2992,18 @@
       [
        "a lengthened first syllable",
        "That makes some transitives, such as मारना from मरना."
+      ],
+      [
+       "-वा- after -ना",
+       "-वा- comes before -ना: बनवाना."
+      ],
+      [
+       "-ता- before -ना",
+       "Causatives contain -वा-: बनवाना, लिखवाना."
+      ],
+      [
+       "-या- before -ना",
+       "Causatives contain -वा-: बनवाना, लिखवाना."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -2369,6 +3021,18 @@
       [
        "nobody: it's a request",
        "लिखवाई is a past act: the letter was written."
+      ],
+      [
+       "both of us together",
+       "भाई से marks the brother as the one made to write."
+      ],
+      [
+       "someone else, not named",
+       "भाई से names him: the brother wrote it."
+      ],
+      [
+       "my brother's friend",
+       "भाई से marks the brother himself as the one who wrote."
       ]
      ],
      "why": "Causative verbs in -वा- mean “to get something done (by someone)”: बनवाना, लिखवाना, करवाना. The person who does the work takes से."
@@ -2386,6 +3050,18 @@
       [
        "I didn't get up when he tried to wake me",
        "वह is the one who didn't get up."
+      ],
+      [
+       "He got up as soon as I lifted him",
+       "नहीं उठा means “didn't get up”."
+      ],
+      [
+       "I lifted him, so he got up",
+       "नहीं उठा means “didn't get up”, and भी means “even though”."
+      ],
+      [
+       "He tried to lift me, but I didn't get up",
+       "मेरे उठाए means “my trying to get him up”."
       ]
      ],
      "why": "Participles can be “possessed” like nouns: माँ का बनाया खाना “food made by Mother”, आपके रहते “while you're here”. A possessed transitive with an intransitive shows a failed attempt (मेरे उठाए भी वह नहीं उठा)."
@@ -2406,6 +3082,7 @@
  },
  "distractors": {
   "टूटाई": "ṭūṭāī",
+  "गिरों": "girõ",
   "हुआए": "huāe",
   "सोवाया": "sovāyā",
   "उड़ावा": "uṛāvā",
@@ -2415,5 +3092,41 @@
   "कटावा": "kaṭāvā",
   "पहुँचतेते": "pahũctete",
   "चलतेते": "caltete"
+ },
+ "untaught": {
+  "टूटता": "ṭūṭtā",
+  "बैठती": "baiṭhtī",
+  "बैठीं": "baiṭhī̃",
+  "गिराए": "girāe",
+  "गिराना": "girānā",
+  "बनता": "bantā",
+  "खड़ीं": "khaṛī̃",
+  "लिखकर": "likhkar",
+  "बचीं": "bacī̃",
+  "बचे": "bace",
+  "पूछकर": "pūchkar",
+  "पूछते": "pūchte",
+  "सोचकर": "sockar",
+  "रहकर": "rahkar",
+  "उठाते": "uṭhāte",
+  "उठाकर": "uṭhākar",
+  "पहुँचवाना": "pahũcvānā",
+  "बचाए": "bacāe",
+  "बचवाया": "bacvāyā",
+  "सुलाया": "sulāyā",
+  "सुलाकर": "sulākar",
+  "खिलाए": "khilāe",
+  "खिलवाया": "khilvāyā",
+  "दिखाईं": "dikhāī̃",
+  "दिखवाई": "dikhvāī",
+  "उड़ाते": "uṛāte",
+  "लदा": "ladā",
+  "लादा": "lādā",
+  "लदते": "ladte",
+  "लिखवाईं": "likhvāī̃",
+  "लिखवाती": "likhvātī",
+  "धुले": "dhule",
+  "धुलवाती": "dhulvātī",
+  "कटवाओ": "kaṭvāo"
  }
 }

@@ -25,6 +25,7 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 | `vocab` | `[{ hi, en, c, g? }]`. `c`: `n` noun, `a` adjective, `p` pronoun, `v` verb, `x` other. `g`: `m`/`f`, required for nouns. Drives the generated word, listening and matching lessons. |
 | `gloss` | `{ hindiWord: "note" }` for words with no English counterpart in alignments (क्या, जी, को…). |
 | `distractors` | `{ form: romanisation }` for wrong-choice forms that are not taught words, including deliberately wrong forms such as लड़काएँ. `writeUnit` fills it with every `fake` form the authoring script declares, used in an item or not. |
+| `untaught` | `{ form: romanisation }` for real forms that appear only in wrong choices and their explanations before the book teaches them (a future or oblique form in an early unit, say). Filled by `writeUnit` from the script's `later` forms and from forms later units teach. Unlike `distractors`, these never pad tile banks. |
 | `lessons` | `[{ id, title, desc, skill, items: [...] }]`. Lesson ids `words`, `listen`, `match`, `test`, `mistakes` are reserved (generated). |
 | `test` | `{ vocab: 5, lessonId: n, ... }`: how many items the unit test draws from each lesson. |
 
@@ -41,7 +42,7 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 - `q` question text; `hi` Hindi prompt shown large (optional, `___` marks a gap); `audio: true` shows a play button for `hi`.
 - `say`: the full Hindi sentence, read aloud after answering and used for the word-by-word panel.
 - `en`: English with alignment marks for `say`. `word[i]` ties a word to Hindi word `i` (0-based, punctuation not counted), `{two words}[i]` ties a phrase, `word[i+j]` ties one English word to two Hindi words. Every Hindi word in `say` must be aligned or glossed.
-- `a`: right answer. `wrong`: `[choice, explanation]` pairs, at least two. The explanation is shown when that choice is picked, followed by `why` (unless already contained in it).
+- `a`: right answer. `wrong`: `[choice, explanation]` pairs, five of them, strongest first: Standard shows the answer and the first three, Hard the first five. The explanation is shown when that choice is picked, followed by `why` (unless already contained in it). An item with fewer than five plausible wrong choices sets `few: true` (via `writeUnit`'s `few` list) and shows them all on Hard.
 - `why` (required on every fixed item, mc and tiles): the rule that makes the right answer right. Shown alone after a right answer and after the wrong-choice explanation otherwise. The app shows each sentence as its own bullet, so every sentence must stand alone and end with a full stop (a short English lead-in such as “Not a word.” stays with the next sentence). Write “masculine”/“feminine” in full: the app colours them.
 
 ### Item: tap the tiles (`"t": "tiles"`)
