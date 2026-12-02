@@ -50,7 +50,7 @@ These are the places a framework would turn into settings in one language config
 | Parts of speech `n a p v x` | Schema, `vocabItem` (choices of the same type) | Generic enough. Some languages may want more (classifiers, particles). |
 | Romanisation shown under every word, the translit toggle | `TR`, `tr()`, `hiHTML`, `app.translit` | Optional per language. Useful for non-Latin scripts, pointless for Spanish. Some scripts would show a reading instead (furigana, pinyin). |
 | "Hindi tutor" in the LLM prompt | `askPrompt` | Language name from the config. |
-| Mascot: Moti the peachick (मोती), a nod to India | `src/moti.js`, `src/moti.css` | The drawing code is generic. The character, its name and the cultural nod would change. |
+| Mascot: Motu the peachick (मोटू), a nod to India | `src/motu.js`, `src/motu.css` | The drawing code is generic. The character, its name and the cultural nod would change. |
 
 ## 3. Rewrite for each language
 

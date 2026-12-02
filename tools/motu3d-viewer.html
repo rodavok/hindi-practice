@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Moti 3D</title>
+<title>Motu 3D</title>
 <style>
   :root { --bg: #ecebf2; --fg: #2b2840; --btn: #ffffff; }
   @media (prefers-color-scheme: dark) { :root { --bg: #1d1b29; --fg: #e8e6f3; --btn: #2c2a3b; } }
@@ -21,7 +21,7 @@
 </script>
 </head>
 <body>
-<div id="info">moti.glb</div>
+<div id="info">motu.glb</div>
 <div id="ui">
   <button data-v="front">Front</button><button data-v="three">¾</button><button data-v="side">Side</button>
   <button data-v="back">Back</button><button data-v="spin">Spin</button>
@@ -32,7 +32,7 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 
 /* WebGL if there is any; otherwise (some sandboxed browsers) a 2D-canvas painter's-algorithm fallback
-   that still loads the same moti.glb through GLTFLoader */
+   that still loads the same motu.glb through GLTFLoader */
 let renderer;
 try { renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true }); }
 catch (e) { renderer = soft(); }
@@ -103,12 +103,12 @@ window.view = v => { spin = v === "spin"; if (views[v]) camera.position.set(...v
 document.querySelectorAll("button").forEach(b => b.onclick = () => view(b.dataset.v));
 view("three");
 
-new GLTFLoader().load("moti.glb", g => {
+new GLTFLoader().load("motu.glb", g => {
   scene.add(g.scene);
   let tris = 0; g.scene.traverse(o => { if (o.isMesh) tris += o.geometry.attributes.position.count / 3; });
-  document.getElementById("info").textContent = `moti.glb · ${tris} triangles`;
-  window.motiLoaded = tris;
-}, undefined, e => { document.getElementById("info").textContent = "Couldn't load moti.glb: " + e.message; console.error(e); });
+  document.getElementById("info").textContent = `motu.glb · ${tris} triangles`;
+  window.motuLoaded = tris;
+}, undefined, e => { document.getElementById("info").textContent = "Couldn't load motu.glb: " + e.message; console.error(e); });
 
 function resize(){ renderer.setSize(innerWidth, innerHeight); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); }
 addEventListener("resize", resize); resize();

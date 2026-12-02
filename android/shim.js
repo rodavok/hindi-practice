@@ -7,7 +7,7 @@
    - "Save backup file" goes to the system's save dialog;
    - the back button steps back through word pages, lessons and units before closing the app;
    - practice reminders: a Reminders row under the daily goal, the progress the reminders go by (sent after
-     every save) and Moti's pictures for them, drawn here from the same SVG as in the app (Reminders.java). */
+     every save) and Motu's pictures for them, drawn here from the same SVG as in the app (Reminders.java). */
 (() => {
   const A = window.HindiAndroid;
   if (!A) return;
@@ -91,13 +91,13 @@
   save = function(){ const r = save0.apply(this, arguments); try { pushProgress(); } catch (e) {} return r; };
   try { pushProgress(); } catch (e) {}
 
-  // Moti for notifications: a small square (the icon beside the text) and a wide picture (shown expanded)
+  // Motu for notifications: a small square (the icon beside the text) and a wide picture (shown expanded)
   const ART_CSS = ".m-open,.m-waves{display:none}.m-qb{fill:#fff;stroke:#dad7e2;stroke-width:1.5}" +
     ".m-q{fill:#7a4fd6;font:700 24px sans-serif}.m-z{fill:#7a4fd6;font:700 18px sans-serif}.m-z2{font-size:24px}";
   const drawArt = async (mood, W, H, mh, paint) => {
-    motiDefs();
-    const defs = document.querySelector("#moti-defs defs").innerHTML;
-    const svg = motiSVG(mood, {h: mh}).replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ')
+    motuDefs();
+    const defs = document.querySelector("#motu-defs defs").innerHTML;
+    const svg = motuSVG(mood, {h: mh}).replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ')
       .replace(/^(<svg[^>]*>)/, `$1<style>${ART_CSS}</style><defs>${defs}</defs>`);
     const img = new Image();
     img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
@@ -114,13 +114,13 @@
     g.addColorStop(0, "#ffe9c4"); g.addColorStop(0.5, "#ffd9e4"); g.addColorStop(1, "#e7dcff");
     x.fillStyle = g; x.fillRect(0, 0, W, H);
   };
-  window.hpMotiArt = async () => {
+  window.hpMotuArt = async () => {
     for (const mood of ["judge"]){
       A.saveArt("icon-" + mood, await drawArt(mood, 256, 256, 200, softBg));
       A.saveArt("big-" + mood, await drawArt(mood, 1024, 512, 440, softBg));
     }
   };
-  setTimeout(() => window.hpMotiArt().catch(() => {}), 1500);
+  setTimeout(() => window.hpMotuArt().catch(() => {}), 1500);
 
   // the Reminders row, under the daily goal on the home page
   document.head.insertAdjacentHTML("beforeend", `<style>

@@ -45,7 +45,7 @@ const body = v => { const {_t, ...b} = v; return JSON.stringify(b); };
 const seen = {}; // key -> body last stored, so save() writes only what changed
 /* app-wide settings and the game layer (src/fun.js): XP earned per day, badges with the time they were earned, daily goal,
    sound effects; and the pearl shop (src/rewards.js): owned {item id: [time, pearls paid]} and look, the choices in use */
-const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, reasons:false, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level] || LEVELS[a.level].gone) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", moti:"blue", accent:"violet", voice:""}, a.look); return a; };
+const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, reasons:false, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level] || LEVELS[a.level].gone) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", motu:"blue", accent:"violet", voice:""}, a.look); return a; };
 let app = appDefaults(load(APPKEY));
 const glossNew = !(load(APPKEY) || {}).gloss; // saved progress from before the glossary: src/start.js backfills it
 if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (u1.translit != null) app.translit = u1.translit; if (LEVELS[u1.level] && !LEVELS[u1.level].gone) app.level = u1.level; } }
@@ -242,8 +242,8 @@ function speakSource(text){
 /* hooks (optional, used by speakDraw in src/draw.js): start() when the sound begins, end(ms heard), fail() */
 function speak(text, hooks){
   text = text.replace(/___/g, "").replace(/[।]/g, "").trim();
-  // Moti's beak opens for this reading (src/moti.js); end or fail closes it unless a newer reading has begun
-  const h = hooks || {}, n = motiTalk(true), call = (f, ...a) => { if (f !== "start") motiTalk(false, n); try { if (h[f]) h[f](...a); } catch (e) {} };
+  // Motu's beak opens for this reading (src/motu.js); end or fail closes it unless a newer reading has begun
+  const h = hooks || {}, n = motuTalk(true), call = (f, ...a) => { if (f !== "start") motuTalk(false, n); try { if (h[f]) h[f](...a); } catch (e) {} };
   try {
     if (AUDIO[text]) {
       const a = new Audio(AUDIO[text]);
@@ -798,7 +798,7 @@ function finish(ok, chosen){
   barTo(100 * (run.i + 1) / run.items.length);
   const right = it.t === "tiles" ? it.ans.join(" ") : it.a;
   foot.hidden = false; foot.className = "foot " + (ok ? "good" : "bad");
-  fb.innerHTML = `${motiSVG(ok ? "right" : "wrong", {h:50, crop:true, cls:"m-fb"})}<div class="fbt"><strong>${ok ? praiseHTML(gain) : "Not quite"}${gainHTML(gain)}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}</div>`;
+  fb.innerHTML = `${motuSVG(ok ? "right" : "wrong", {h:50, crop:true, cls:"m-fb"})}<div class="fbt"><strong>${ok ? praiseHTML(gain) : "Not quite"}${gainHTML(gain)}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}</div>`;
   const detail = () => {
     const al = alignFor(it), snd = it.t !== "match" ? soundsHTML(it) : "";
     if (it.t !== "match" && (al || why.length || !ok || snd)){

@@ -1,8 +1,8 @@
 "use strict";
-/* Moti's Hindi greetings on the home page (a streak reward, src/rewards.js). Each line opens at unit u and
+/* Motu's Hindi greetings on the home page (a streak reward, src/rewards.js). Each line opens at unit u and
    may use only forms the ledger has taught by then: tools/validate.js checks every word. Lines never assume
-   the learner's gender (no कैसे हैं, no -ते/-ती हैं about आप), and Moti's own lines use invariant words
-   (ठीक, ख़ुश) so Moti needs no gender either. if: "yesterday" shows a line only after a day with practice. */
+   the learner's gender (no कैसे हैं, no -ते/-ती हैं about आप), and Motu's own lines use invariant words
+   (ठीक, ख़ुश) so Motu needs no gender either. if: "yesterday" shows a line only after a day with practice. */
 module.exports = [
   {u:1, hi:"नमस्ते!", en:"Hello!"},
   {u:1, hi:"नमस्ते जी!", en:"Hello! (politely)"},
@@ -18,7 +18,6 @@ module.exports = [
   {u:6, hi:"हिन्दी सीखना मुश्किल नहीं है।", en:"Learning Hindi isn't hard."},
   {u:6, hi:"आज बहुत अच्छा दिन है।", en:"Today is a very good day."},
   {u:6, hi:"आज कुछ नया सीखना है।", en:"There's something new to learn today."},
-  {u:7, hi:"मैं मोती हूँ!", en:"I'm Moti! मोती means “pearl”."},
   {u:10, hi:"हिन्दी बोलिए!", en:"Speak Hindi!"},
   {u:11, hi:"कल आपने बहुत अच्छा काम किया!", en:"You did very good work yesterday!", if:"yesterday"},
   {u:11, hi:"आपने मुझे बहुत ख़ुश किया!", en:"You've made me very happy!"},

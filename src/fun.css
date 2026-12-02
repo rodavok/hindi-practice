@@ -128,7 +128,7 @@
   .runbar.done{animation:fx-barflash .5s ease-out 2}
   .runbar.done i{animation:fx-pop .5s ease-out}
   .endflash{animation:fx-pop .5s cubic-bezier(.2,1.6,.4,1) both}
-  .endflash .moti{animation:m-in .45s cubic-bezier(.2,1.6,.4,1) both,m-hop .5s .45s ease-out}
+  .endflash .motu{animation:m-in .45s cubic-bezier(.2,1.6,.4,1) both,m-hop .5s .45s ease-out}
   .hist .hline{stroke-dasharray:1;stroke-dashoffset:1;animation:fx-draw .9s .2s ease-out forwards}
   .hist .hdot{animation:fx-rise .4s ease-out both;animation-delay:.9s}
 }

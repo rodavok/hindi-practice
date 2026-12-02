@@ -1,10 +1,10 @@
-/* Writes art/moti3d/moti.glb (+ moti-palette.png): Moti (मोती), the peachick from src/moti.js, as a
+/* Writes art/motu3d/motu.glb (+ motu-palette.png): Motu (मोटू), the peachick from src/motu.js, as a
    low-poly, flat-shaded 3D model in the "hello" pose (fan up, eyes open, beak shut). One mesh, one
    material, one tiny 4×4 palette texture (one texel per colour, NEAREST sampling, UVs at texel centres),
-   colours taken from the fallback hexes in src/moti.js. No dependencies.
-   Also writes a preview copy and viewer to dist/moti3d/ (served by the `dist` launch config).
-   Run: node tools/moti3d.js
-   Coordinates: SVG units / 100, y up, feet on y = 0, Moti faces +z. */
+   colours taken from the fallback hexes in src/motu.js. No dependencies.
+   Also writes a preview copy and viewer to dist/motu3d/ (served by the `dist` launch config).
+   Run: node tools/motu3d.js
+   Coordinates: SVG units / 100, y up, feet on y = 0, Motu faces +z. */
 const fs = require("fs"), path = require("path"), zlib = require("zlib");
 const ROOT = path.join(__dirname, "..");
 
@@ -212,12 +212,12 @@ views.forEach((b, i) => { bvs.push({buffer: 0, byteOffset: off, byteLength: b.le
 const P32 = new Float32Array(P), count = P.length / 3;   // bounds from the stored float32 values
 const mn = [0, 1, 2].map(k => Math.min(...P32.filter((_, i) => i % 3 === k))), mx = [0, 1, 2].map(k => Math.max(...P32.filter((_, i) => i % 3 === k)));
 const gltf = {
-  asset: {version: "2.0", generator: "tools/moti3d.js"},
-  scene: 0, scenes: [{nodes: [0]}], nodes: [{name: "Moti", mesh: 0}],
-  meshes: [{name: "Moti", primitives: [{attributes: {POSITION: 0, NORMAL: 1, TEXCOORD_0: 2}, material: 0, mode: 4}]}],
-  materials: [{name: "moti-palette", doubleSided: true,
+  asset: {version: "2.0", generator: "tools/motu3d.js"},
+  scene: 0, scenes: [{nodes: [0]}], nodes: [{name: "Motu", mesh: 0}],
+  meshes: [{name: "Motu", primitives: [{attributes: {POSITION: 0, NORMAL: 1, TEXCOORD_0: 2}, material: 0, mode: 4}]}],
+  materials: [{name: "motu-palette", doubleSided: true,
     pbrMetallicRoughness: {baseColorTexture: {index: 0}, metallicFactor: 0, roughnessFactor: 1}}],
-  textures: [{sampler: 0, source: 0}], images: [{name: "moti-palette", bufferView: 3, mimeType: "image/png"}],
+  textures: [{sampler: 0, source: 0}], images: [{name: "motu-palette", bufferView: 3, mimeType: "image/png"}],
   samplers: [{magFilter: 9728, minFilter: 9728, wrapS: 33071, wrapT: 33071}],
   accessors: [
     {bufferView: 0, componentType: 5126, count, type: "VEC3", min: mn, max: mx},
@@ -230,10 +230,10 @@ const head = Buffer.alloc(12); head.write("glTF", 0); head.writeUInt32LE(2, 4); 
 const ch = (len, type) => { const b = Buffer.alloc(8); b.writeUInt32LE(len, 0); b.write(type, 4); return b; };
 const glb = Buffer.concat([head, ch(json.length, "JSON"), json, ch(bin.length, "BIN\0"), bin]);
 
-const out = path.join(ROOT, "art", "moti3d"), prev = path.join(ROOT, "dist", "moti3d");
+const out = path.join(ROOT, "art", "motu3d"), prev = path.join(ROOT, "dist", "motu3d");
 fs.mkdirSync(out, {recursive: true}); fs.mkdirSync(prev, {recursive: true});
-fs.writeFileSync(path.join(out, "moti.glb"), glb);
-fs.writeFileSync(path.join(out, "moti-palette.png"), pal);
-fs.writeFileSync(path.join(prev, "moti.glb"), glb);
-fs.copyFileSync(path.join(__dirname, "moti3d-viewer.html"), path.join(prev, "index.html"));
-console.log(`moti.glb: ${count / 3} triangles, ${glb.length} bytes, ${TEX}×${TEX} texture; bounds ${mn.map(v => v.toFixed(2))} → ${mx.map(v => v.toFixed(2))}; ${flips} faces re-wound outward`);
+fs.writeFileSync(path.join(out, "motu.glb"), glb);
+fs.writeFileSync(path.join(out, "motu-palette.png"), pal);
+fs.writeFileSync(path.join(prev, "motu.glb"), glb);
+fs.copyFileSync(path.join(__dirname, "motu3d-viewer.html"), path.join(prev, "index.html"));
+console.log(`motu.glb: ${count / 3} triangles, ${glb.length} bytes, ${TEX}×${TEX} texture; bounds ${mn.map(v => v.toFixed(2))} → ${mx.map(v => v.toFixed(2))}; ${flips} faces re-wound outward`);

@@ -2,7 +2,7 @@
 /* Start-up, run last so every script above (engine, drawing, word pages) is fully defined first. */
 if ("speechSynthesis" in window){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 soundDefs();
-motiDefs();
+motuDefs();
 applyLook();
 genderWatch();
 if (glossNew) glBackfill();

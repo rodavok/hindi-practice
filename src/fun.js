@@ -124,7 +124,7 @@ function funAnswer(it, ok){
   if (chip){ chip.outerHTML = comboChip(true); }
   const firstGoal = !app.badges.goal; // the Goal getter badge says it the first time
   checkBadges({answered:true});
-  if (!firstGoal && !goalBefore && xpOn(today()) >= goalXP()) setTimeout(() => { toast(`<span class="ti">${motiSVG("wow", {h:50})}</span><span><b>Daily goal reached!</b><small>${goalXP()} XP today. Every extra answer still counts.</small></span>`); sfx("badge"); }, 450);
+  if (!firstGoal && !goalBefore && xpOn(today()) >= goalXP()) setTimeout(() => { toast(`<span class="ti">${motuSVG("wow", {h:50})}</span><span><b>Daily goal reached!</b><small>${goalXP()} XP today. Every extra answer still counts.</small></span>`); sfx("badge"); }, 450);
   return {ok, xp, bonus, combo:run.combo, milestone};
 }
 function comboChip(bump){
@@ -155,11 +155,11 @@ function funResults(pct, n, newPearls){
   const a = funSnapshot(), earned = run.xp + bonus, g = goalXP(), lv = levelOf(a.total);
   const goalHit = b.today < g && a.today >= g, lvUp = a.level > b.level, stUp = a.streak > b.streak;
   const big = pct >= PASS || goalHit || lvUp || !!newPearls;
-  // Moti's face follows the score alone (the confetti also celebrates a goal or a level)
+  // Motu's face follows the score alone (the confetti also celebrates a goal or a level)
   const [mood, say] = pct === 100 ? ["wow", "Perfect! Every single one."] : pct >= PASS ? ["right", "Nicely done!"]
     : pct >= 50 ? ["hello", "Getting there. One more go?"] : ["wrong", "That was a tricky one. Look over the misses with me."];
   const html = `<div class="funres${big ? " fbig" : ""}">
-    <div class="mhead m-res">${motiSVG(mood, {h:mood === "wow" ? 124 : 100})}<p class="bubble">${esc(say)}</p></div>
+    <div class="mhead m-res">${motuSVG(mood, {h:mood === "wow" ? 124 : 100})}<p class="bubble">${esc(say)}</p></div>
     <div class="earned"><span class="xpn" data-to="${earned}">${fxCalm() ? earned : 0}</span><span>XP earned</span></div>
     <div class="fparts">${parts.filter(p => p[1]).map(([k, v]) => `<span>${esc(k)} <b>+${v}</b></span>`).join("")}${run.bestCombo >= 3 ? `<span>Best combo <b>🔥 ${run.bestCombo}</b></span>` : ""}</div>
     <div class="frow">
@@ -200,7 +200,7 @@ function lessonDone(then){
     const b = bar.getBoundingClientRect();
     confetti(60, {x:b.right - 6, y:b.top + b.height / 2, spread:7, life:1300});
   }
-  root.insertAdjacentHTML("beforeend", `<div class="endflash" aria-live="polite">${motiSVG("right", {h:96})}<b>Lesson complete!</b></div>`);
+  root.insertAdjacentHTML("beforeend", `<div class="endflash" aria-live="polite">${motuSVG("right", {h:96})}<b>Lesson complete!</b></div>`);
   setTimeout(() => { root.classList.remove("ending"); if (run === r && view === "run") then(); }, 1300);
 }
 
@@ -248,10 +248,10 @@ function heroHTML(){
   const days = [...Array(7)].map((_, i) => d0 - 6 + i), wd = d => new Date(d * 86400000).toLocaleDateString(undefined, {weekday:"narrow", timeZone:"UTC"});
   const msg = t ? (t >= g ? "Goal done for today. Anything more is a bonus." : `${g - t} XP to today's goal.`)
     : st ? `${keptNow.length ? `Ghee kept your diya lit while you were away. ` : ""}Practise today to keep your ${st}-day streak.` : "Answer a question to start a streak.";
-  // Moti: asleep until today's first answer (awake for someone who has never practised), happy once the goal is met
+  // Motu: asleep until today's first answer (awake for someone who has never practised), happy once the goal is met
   const mood = !t && xpTotal() ? "rest" : t >= g ? "right" : "hello";
   return `<section class="hero">
-    <div class="mhead">${motiSVG(mood, {h:84})}<p class="bubble">${greetHTML()}${esc(msg)}</p></div>
+    <div class="mhead">${motuSVG(mood, {h:84})}<p class="bubble">${greetHTML()}${esc(msg)}</p></div>
     <div class="frow">
       <div class="fstat"><span class="flame">${diyaSVG(t > 0, 34)}</span><b>${st}</b><small>day streak</small>${gheeRow(sc.ghee)}</div>
       ${ringHTML(t, g, "XP today")}
