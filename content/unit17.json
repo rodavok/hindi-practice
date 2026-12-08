@@ -11,7 +11,8 @@
   "comp": "Compound verbs",
   "reg": "Formal and everyday words",
   "usage": "Rules and usage",
-  "meaning": "Reading sentences"
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
  },
  "vocab": [
   {
@@ -2746,17 +2747,273 @@
      "why": "हालाँकि “although” opens the first clause, and फिर भी or तो भी “even so” the second. Formal Hindi uses यद्यपि … तथापि."
     }
    ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "bus",
+     "q": "What happened on the bus last night?",
+     "a": "Some robbers forced their way in and robbed all the passengers",
+     "wrong": [
+      [
+       "Some robbers forced their way in and robbed only the narrator",
+       "सब यात्रियों को लूट लिया — they robbed all the passengers."
+      ],
+      [
+       "Some passengers robbed the driver",
+       "The robbers were डाकू who came in from outside, and they robbed the यात्री."
+      ],
+      [
+       "Some robbers forced their way in but took nothing",
+       "लूट लिया means “robbed”, so they did take things."
+      ],
+      [
+       "Some robbers forced their way in this morning",
+       "कल रात means “last night”."
+      ],
+      [
+       "Some robbers stopped the bus outside, but couldn't get in",
+       "बस में घुस आए — they forced their way into the bus."
+      ]
+     ],
+     "why": "घुस आना is “to force one's way in”. लूट लेना is a compound verb: लेना shows the robbers did it for their own gain.",
+     "say": "कल रात कुछ डाकू हमारी बस में घुस आए । उन्होंने सब यात्रियों को लूट लिया ।",
+     "en": "{Last night}[0+1] some[2] robbers[3] {forced their way}[7+8] into[6] our[4] bus[5]. They[9] robbed[13+14] all[10] the passengers[11+12]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "bus",
+     "q": "What happened to the man who tried to stop the robbers?",
+     "a": "They smashed his watch",
+     "wrong": [
+      [
+       "They took his watch",
+       "तोड़ डाली means “smashed”, not “took”."
+      ],
+      [
+       "He stopped them, and they ran away",
+       "लेकिन shows his attempt failed: रोकने की कोशिश की is only “tried to stop”."
+      ],
+      [
+       "He smashed one robber's watch",
+       "डाकुओं ने उसकी घड़ी तोड़ डाली — the robbers smashed his watch."
+      ],
+      [
+       "He smashed his own watch",
+       "डाकुओं ने shows the robbers did the smashing."
+      ],
+      [
+       "Nobody tried to stop them",
+       "एक आदमी ने उन्हें रोकने की कोशिश की — one man tried."
+      ]
+     ],
+     "why": "की कोशिश करना is “to try to”, with the oblique infinitive रोकने before की. डालना after तोड़ makes the act violent and final.",
+     "say": "एक आदमी ने उन्हें रोकने की कोशिश की, लेकिन डाकुओं ने उसकी घड़ी तोड़ डाली ।",
+     "en": "A[0] man[1+2] tried[5+6+7] to stop[4] them[3], but[8] the robbers[9+10] smashed[13+14] his[11] watch[12]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "bus",
+     "q": "What does the narrator say about what he lost?",
+     "a": "He didn't have much money, but they still took his valuable watch",
+     "wrong": [
+      [
+       "He had a lot of money, and they took it all",
+       "मेरे पास ज़्यादा पैसे नहीं थे — he didn't have much money."
+      ],
+      [
+       "He didn't have much money, so they took nothing from him",
+       "फिर भी … ले ली — even so, they took something."
+      ],
+      [
+       "He didn't have much money, and they smashed his watch",
+       "ले ली means “took”. Smashing was what happened to the other man's watch."
+      ],
+      [
+       "He didn't have much money, but they took his cheap watch",
+       "क़ीमती means “valuable”."
+      ],
+      [
+       "He gave the robbers his watch himself, to save his money",
+       "उन्होंने … ले ली — the robbers took it."
+      ]
+     ],
+     "why": "हालाँकि … फिर भी is “although … even so”. मेरे पास … नहीं थे is “I didn't have”.",
+     "say": "हालाँकि मेरे पास ज़्यादा पैसे नहीं थे, फिर भी उन्होंने मेरी क़ीमती घड़ी ले ली ।",
+     "en": "Although[0] I {didn't have}[1+2+5+6] much[3] money[4], {even so}[7+8] they[9] took[13+14] my[10] valuable[11] watch[12]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "bus",
+     "q": "What does the narrator wish, and what has he decided?",
+     "a": "That he had come by the morning train, and he will never travel at night again",
+     "wrong": [
+      [
+       "That he had come by the night bus, and he will never travel at night again",
+       "He did come by the night bus. रात की बस के बजाय means “instead of the night bus”."
+      ],
+      [
+       "That he had come by the morning bus, and he will never travel at night again",
+       "सुबह की रेलगाड़ी is the morning train."
+      ],
+      [
+       "That he had come by the morning train, and from now on he will travel only at night",
+       "कभी … नहीं means “never”: कभी रात को सफ़र नहीं करूँगा."
+      ],
+      [
+       "That he had stayed at home, and he will never travel again",
+       "सुबह की रेलगाड़ी से आता — he wishes he had come by train. Only night travel is ruled out, रात को."
+      ],
+      [
+       "That the robbers had come by train, and he will never travel at night again",
+       "अगर मैं … आता is about himself, मैं."
+      ]
+     ],
+     "why": "अगर … आता, तो … नहीं होता is a past conditional: “if I had come, this would not have happened”. The imperfective participle with no है or था carries it.",
+     "say": "अगर मैं रात की बस के बजाय सुबह की रेलगाड़ी से आता, तो यह सब नहीं होता । अब मैं कभी रात को सफ़र नहीं करूँगा ।",
+     "en": "If[0] I[1] {had come}[11] by[10] the morning[7+8] train[9] {instead of}[5+6] the night[2+3] bus[4], {all this}[13+14] {would not have happened}[15+16]. Now[17] I[18] {will never travel}[19+22+23+24] {at night}[20+21]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "wedding",
+     "q": "What was the wedding like?",
+     "a": "It was very hot, but everyone still danced a lot",
+     "wrong": [
+      [
+       "It was very hot, so nobody danced",
+       "फिर भी … ख़ूब नाचे — even so, they danced a lot."
+      ],
+      [
+       "It was cold, but everyone danced a lot",
+       "बहुत गर्मी थी — it was very hot."
+      ],
+      [
+       "It was very hot, and only the bride danced",
+       "सब लोग … नाचे — everyone danced."
+      ],
+      [
+       "It was very hot, and everyone danced a lot, because it was the narrator's brother's wedding",
+       "मेरी बहिन की शादी — it was his sister's wedding."
+      ],
+      [
+       "It was very hot, and everyone danced a lot, but that was years ago",
+       "पिछले महीने means “last month”."
+      ]
+     ],
+     "why": "हालाँकि … फिर भी is “although … even so”. ख़ूब is “a lot, heartily”.",
+     "say": "पिछले महीने मेरी बहिन की शादी हुई । हालाँकि बहुत गर्मी थी, फिर भी सब लोग ख़ूब नाचे ।",
+     "en": "{Last month}[0+1] my[2] sister[3] {got married}[4+5+6]. Although[7] {it was}[10] very[8] hot[9], {even so}[11+12] everyone[13+14] danced[16] {a lot}[15]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "wedding",
+     "q": "Why did the sister burst into tears?",
+     "a": "The food was late, and her uncle angrily blurted out some nonsense",
+     "wrong": [
+      [
+       "Because the food was bad",
+       "खाना देर से आया — the food was late, not bad."
+      ],
+      [
+       "Because her uncle said something kind",
+       "गुस्से में … ऊल-जलूल — he spoke in anger, and talked nonsense."
+      ],
+      [
+       "Because the narrator blurted out some nonsense",
+       "मेरे चाचा … कह बैठे — it was the uncle."
+      ],
+      [
+       "Because the food never came",
+       "खाना देर से आया — it came, but late."
+      ],
+      [
+       "Because it was too hot",
+       "यह सुनकर — she cried on hearing what was said."
+      ]
+     ],
+     "why": "कह बैठना is “to blurt out”: बैठना after a stem marks something done rashly. रो पड़ना is “to burst into tears”, sudden, with पड़ना.",
+     "say": "खाना देर से आया, और मेरे चाचा गुस्से में कुछ ऊल-जलूल कह बैठे । यह सुनकर मेरी बहिन रो पड़ी ।",
+     "en": "The food[0] came[3] late[1+2], and[4] my[5] uncle[6] {blurted out}[11+12] some[9] nonsense[10] {in anger}[7+8]. Hearing[14] this[13], my[15] sister[16] {burst into tears}[17+18]."
+    },
+    {
+     "id": "rd:6",
+     "t": "mc",
+     "p": "wedding",
+     "q": "How did it end?",
+     "a": "The uncle apologised, the sister burst out laughing, and everything was all right",
+     "wrong": [
+      [
+       "The sister apologised, and the uncle burst out laughing",
+       "It is the other way round: चाचा ने माफ़ी माँगी, and वह, the sister, laughed."
+      ],
+      [
+       "The uncle apologised, but the sister went on crying",
+       "हँस पड़ी means “burst out laughing”."
+      ],
+      [
+       "The uncle left without a word",
+       "चाचा ने माफ़ी माँगी — he apologised."
+      ],
+      [
+       "Nobody apologised, and things stayed bad",
+       "सब ठीक हो गया — everything turned out all right."
+      ],
+      [
+       "The narrator apologised for his uncle",
+       "चाचा ने shows the uncle apologised himself."
+      ]
+     ],
+     "why": "जब … तो is “when … then”. हँस पड़ना is “to burst out laughing”, and ठीक हो गया is “became all right”.",
+     "say": "लेकिन जब चाचा ने माफ़ी माँगी, तो वह हँस पड़ी और सब ठीक हो गया ।",
+     "en": "But[0] when[1] the uncle[2+3] apologised[4+5], she[7] {burst out laughing}[8+9] and[10] everything[11] {became all right}[12+13+14]."
+    }
+   ]
   }
  ],
  "test": {
   "vocab": 4,
-  "cond": 4,
+  "cond": 2,
   "alth": 2,
-  "comp": 4,
+  "comp": 3,
   "reg": 3,
   "build": 2,
   "meaning": 2,
-  "usage": 1
+  "usage": 1,
+  "read": 3
+ },
+ "passages": {
+  "bus": {
+   "title": "The night bus",
+   "hi": [
+    "कल रात कुछ डाकू हमारी बस में घुस आए ।",
+    "उन्होंने सब यात्रियों को लूट लिया ।",
+    "एक आदमी ने उन्हें रोकने की कोशिश की, लेकिन डाकुओं ने उसकी घड़ी तोड़ डाली ।",
+    "हालाँकि मेरे पास ज़्यादा पैसे नहीं थे, फिर भी उन्होंने मेरी क़ीमती घड़ी ले ली ।",
+    "अगर मैं रात की बस के बजाय सुबह की रेलगाड़ी से आता, तो यह सब नहीं होता ।",
+    "अब मैं कभी रात को सफ़र नहीं करूँगा ।"
+   ]
+  },
+  "wedding": {
+   "title": "My sister's wedding",
+   "hi": [
+    "पिछले महीने मेरी बहिन की शादी हुई ।",
+    "हालाँकि बहुत गर्मी थी, फिर भी सब लोग ख़ूब नाचे ।",
+    "खाना देर से आया, और मेरे चाचा गुस्से में कुछ ऊल-जलूल कह बैठे ।",
+    "यह सुनकर मेरी बहिन रो पड़ी ।",
+    "लेकिन जब चाचा ने माफ़ी माँगी, तो वह हँस पड़ी और सब ठीक हो गया ।"
+   ]
+  }
  },
  "distractors": {
   "होतेगा": "hotegā",

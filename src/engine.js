@@ -31,6 +31,17 @@ function tr(s){
 }
 const hiHTML = s => `<span><span class="hi" lang="hi">${esc(s)}</span>${tr(s) ? `<span class="tr"> ${esc(tr(s))}</span>` : ""}</span>`;
 const show1 = s => isHi(s) ? hiHTML(s) : esc(s);
+/* an item's say on a passage is one or two of its whole lines joined by a space, in passage order: their indexes, or null */
+const passLines = (pass, say) => {
+  if (!say) return [];
+  for (let i = 0; i < pass.hi.length; i++){
+    if (pass.hi[i] === say) return [i];
+    for (let j = i + 1; j < pass.hi.length; j++) if (pass.hi[i] + " " + pass.hi[j] === say) return [i, j];
+  }
+  return null;
+};
+/* a reading passage (unit.passages): its sentences with romanisation, shown above each question about it */
+const passageHTML = it => it.pass ? `<div class="passage"><div class="phead"><h3>${esc(it.pass.title || "Read")}</h3>${hasAudio() ? `<button class="spk" id="pspk" aria-label="Hear the passage">${SPK}</button>` : ""}</div>${it.pass.hi.map((l, i) => `<p class="pline" data-line="${i}"><span class="hi" lang="hi">${esc(l)}</span><span class="tr">${esc(tr(l))}</span></p>`).join("")}</div>` : "";
 function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 const sample = (a, n) => shuffle(a).slice(0, n);
 const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
@@ -45,10 +56,13 @@ const body = v => { const {_t, ...b} = v; return JSON.stringify(b); };
 const seen = {}; // key -> body last stored, so save() writes only what changed
 /* app-wide settings and the game layer (src/fun.js): XP earned per day, badges with the time they were earned, daily goal,
    sound effects; and the pearl shop (src/rewards.js): owned {item id: [time, pearls paid]} and look, the choices in use */
-const appDefaults = v => { const a = Object.assign({translit:true, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, reasons:false, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level] || LEVELS[a.level].gone) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", motu:"blue", accent:"violet", voice:""}, a.look); return a; };
+const appDefaults = v => { const a = Object.assign({translit:false, trv:1, level:1, unlockAll:false, reviewDay:null, reviewBest:null, xpDays:{}, badges:{}, gloss:{}, goal:100, sfx:true, reasons:false, owned:{}, look:{}}, v || {}); if (!LEVELS[a.level] || LEVELS[a.level].gone) a.level = 1; a.xpDays = a.xpDays || {}; a.badges = a.badges || {}; a.gloss = a.gloss || {}; a.owned = a.owned || {}; a.look = Object.assign({confetti:"classic", motu:"blue", accent:"violet", voice:""}, a.look); return a; };
 let app = appDefaults(load(APPKEY));
+/* romanisation is off by default: saved state from before that (no trv) is switched off once; the question page has a
+   per-question peek (below) for when the learner is really stuck */
+{ const sv = load(APPKEY); if (sv && sv.trv == null) app.translit = false; }
 const glossNew = !(load(APPKEY) || {}).gloss; // saved progress from before the glossary: src/start.js backfills it
-if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (u1.translit != null) app.translit = u1.translit; if (LEVELS[u1.level] && !LEVELS[u1.level].gone) app.level = u1.level; } }
+if (!load(APPKEY)){ const u1 = load(PFX + "unit1"); if (u1){ if (LEVELS[u1.level] && !LEVELS[u1.level].gone) app.level = u1.level; } }
 seen[APPKEY] = body(app);
 const ustate = {};
 function ust(u){
@@ -276,6 +290,7 @@ function prepare(u){
     const it = Object.assign({}, raw, {skill: raw.skill || l.skill, _u: u, _lesson: l.id});
     it.wrongMap = Object.fromEntries((raw.wrong || []).map(([c, e]) => [c, e]));
     if (it.t === "mc") it.opts = [it.a, ...(raw.wrong || []).map(x => x[0])];
+    if (raw.p && u.passages && u.passages[raw.p]){ it.pass = u.passages[raw.p]; it.evi = passLines(it.pass, raw.say) || []; }
     if (it.t === "tiles") { it.extra = (raw.wrong || []).map(x => x[0]); it.alt = raw.alt || []; }
     u._items[it.id] = it;
   }));
@@ -283,18 +298,27 @@ function prepare(u){
      invalid words), so a padding tile can never complete a second correct sentence. */
   u._tilepool = Object.keys(u.distractors || {}).filter(w => !/\s/.test(w));
   const ids = lid => Object.values(u._items).filter(i => i._lesson === lid);
+  /* questions on a reading passage stay together, in the order written, and show the passage each time */
+  const byPassage = list => { const g = {}; list.forEach(i => (g[i.p || i.id] = g[i.p || i.id] || []).push(i)); return Object.values(g); };
+  const lessonItems = list => list.some(i => i.pass) ? shuffle(byPassage(list)).flat() : shuffle(list);
+  const testBlocks = (list, n) => { // [[item], …], or one block per passage so its questions stay together in the test
+    if (!list.some(i => i.pass)) return sample(list, n).map(i => [i]);
+    const out = []; let left = n;
+    shuffle(byPassage(list)).forEach(g => { if (left > 0){ out.push(g.slice(0, left)); left -= g.length; } });
+    return out;
+  };
   const V = u._V;
   const testSpec = u.test || {vocab:5};
   u._lessons = [
     {id:"words", title:"Words: read and choose", desc:"Hindi to English and back", n:14, make:() => sample(V, 14).map((w, i) => vocabItem(u, w, i % 2 ? "e2h" : "h2e"))},
     {id:"listen", title:"Words: listen and choose", desc:"Hear a word, pick its meaning", n:10, needsAudio:true, make:() => sample(V, 10).map(w => vocabItem(u, w, "listen"))},
     {id:"match", title:"Match pairs", desc:"Words and their meanings", n:3, unit:"rounds", make:() => [0, 1, 2].map(n => matchItem(u, n))},
-    ...u.lessons.map(l => ({id:l.id, title:l.title, desc:l.desc, n:l.items.length, make:() => shuffle(ids(l.id))})),
+    ...u.lessons.map(l => ({id:l.id, title:l.title, desc:l.desc, n:l.items.length, make:() => lessonItems(ids(l.id))})),
     {id:"test", title:"Unit test", desc:`A mix of everything. ${PASS}% to pass`, test:true,
       n:Object.values(testSpec).reduce((a, b) => a + b, 0),
       make:() => shuffle(Object.entries(testSpec).flatMap(([k, n]) => k === "vocab"
-        ? sample(V, n).map((w, i) => vocabItem(u, w, hasAudio() && i < 2 ? "listen" : i % 2 ? "e2h" : "h2e"))
-        : sample(ids(k), n)))}
+        ? sample(V, n).map((w, i) => [vocabItem(u, w, hasAudio() && i < 2 ? "listen" : i % 2 ? "e2h" : "h2e")])
+        : testBlocks(ids(k), n))).flat()}
   ];
   u._ready = true; return u;
 }
@@ -309,6 +333,11 @@ function vocabItem(u, w, mode){ // mode: h2e, e2h, listen
   if (mode === "h2e") return {...base, id:`v:${w.hi}:h2e`, t:"mc", skill:"vocab", q:"What does this mean?", hi:w.hi, audio:true, opts:[w.en, ...ds.map(d => d.en)], a:w.en};
   if (mode === "e2h") return {...base, id:`v:${w.hi}:e2h`, t:"mc", skill:"vocab", q:`Which word means “${w.en}”?`, opts:[w.hi, ...ds.map(d => d.hi)], a:w.hi, say:w.hi};
   return {...base, id:`v:${w.hi}:listen`, t:"listen", skill:"listen", q:"Listen. What did you hear?", sayNow:w.hi, opts:[w.en, ...ds.map(d => d.en)], a:w.en, reveal:w.hi};
+}
+/* "Can't listen now": the same word as a silent read-and-choose item, with no speaker button and no sound of its own */
+function quietItem(it){
+  const w = it._u._V.find(x => x.hi === it.word);
+  return w ? {...vocabItem(it._u, w, "h2e"), audio:false, quiet:true} : null;
 }
 function matchItem(u, n){ const ws = sample(u._V, L().pairs); return {id:`m:${n}`, t:"match", skill:"vocab", q:"Match each word to its meaning", pairs:ws.map(w => [w.hi, w.en]), nosave:true, _u:u}; }
 function itemById(u, id){
@@ -495,7 +524,7 @@ function askPrompt(it, chosen){
   return `You are a patient Hindi tutor. A beginner got a practice question wrong. They have only studied: ${scope}.
 Explain in at most five short sentences why their answer is wrong and why the right answer is right. Name the specific rule. Give a romanisation after each Hindi word. Do not use grammar beyond what they have studied. Plain text only, no lists or headings.
 
-Question: ${it.q}${it.t === "tiles" ? `\nEnglish sentence: ${plainEn(it.en)}` : ""}${it.hi ? `\nHindi shown: ${it.hi}` : ""}${it.reveal ? `\nWord played aloud: ${it.reveal}` : ""}
+${it.pass ? `Passage:\n${it.pass.hi.join("\n")}\n` : ""}Question: ${it.q}${it.t === "tiles" ? `\nEnglish sentence: ${plainEn(it.en)}` : ""}${it.hi ? `\nHindi shown: ${it.hi}` : ""}${it.reveal ? `\nWord played aloud: ${it.reveal}` : ""}
 ${it.opts ? `Choices: ${(it._opts || it.opts).join(" | ")}` : `Word tiles offered: ${[...it.ans, ...it.extra].join(" | ")}`}
 Learner's answer: ${mine}
 Right answer: ${right}${it.why ? `\nRule note: ${it.why}` : ""}`;
@@ -521,6 +550,9 @@ const askHTML = () => askClaude ? `<button class="askbtn">Ask Claude to explain 
 const root = document.getElementById("app"), foot = document.getElementById("foot"), fb = document.getElementById("fb"), footbtns = document.getElementById("footbtns");
 let view = "home", run = null, cur = null, setFrom = null, homeY = 0;
 /* home and its sections (Daily review, Units, Rewards, Settings) plus a unit's page: everything but a run and its results */
+/* romanisation shown or hidden on every page; "peek" shows it on this question only (button in the question header) */
+const trClass = () => { document.body.classList.toggle("notr", !app.translit); document.body.classList.remove("peek"); };
+const trPeek = on => { document.body.classList.toggle("peek", on); const b = document.getElementById("trpeek"); if (b){ b.setAttribute("aria-pressed", on); b.title = on ? "Hide romanisation" : "Show romanisation (only if you're stuck)"; } };
 const SECTIONS = ["review", "units", "rewards", "settings"];
 const onMenu = () => view === "home" || view === "unit" || SECTIONS.includes(view);
 /* redraw the current page in place: same scroll, same <details> open or shut */
@@ -578,7 +610,7 @@ const tglHTML = (id, on, icon, name, desc) => `<button class="tgl" id="${id}" ro
 function settingsHTML(){
   const lv = L();
   return `<div class="setlist">
-      ${tglHTML("trbtn", app.translit, "ā", "Romanised hints", "Romanisation under the Hindi")}
+      ${tglHTML("trbtn", app.translit, "ā", "Always show romanisation", "Off: you can still peek at it with the ā button while answering")}
       ${tglHTML("sfxbtn", app.sfx, ICON.note, "Sound effects", "Chimes for right and wrong answers")}
       ${tglHTML("rqbtn", app.reasons, "?", "Reason check", "After each answer, pick the reasons it is right or wrong before the explanation opens")}
       <span class="astat${hasAudio() ? "" : " off"}">${hasAudio() ? ICON.spk : ICON.mute}${hasAudio() ? "Audio: " + audioSource() : "No audio"}</span>
@@ -594,7 +626,7 @@ function settingsHTML(){
   <h2>Progress</h2>
   <p class="note" id="syncnote">${esc(sync.label())}</p>
   ${backupHTML()}
-  <p class="note keys">Keys: 1 to 6 choose, Enter checks.</p>`;
+  <p class="note keys">Keys: 1 to 6 choose, Enter checks, R shows romanisation while answering.</p>`;
 }
 function wireSettings(){
   document.getElementById("trbtn").onclick = () => { app.translit = !app.translit; save(); rerender(); };
@@ -629,7 +661,7 @@ const SECTION_T = {review:"Daily review", units:"Units", rewards:"Rewards", sett
 function section(name){
   if (name === "settings" && view === "unit") setFrom = cur; else if (name !== "settings") setFrom = null;
   view = name; run = null; if (name !== "settings") cur = null; foot.hidden = true; applyLook();
-  document.body.classList.toggle("notr", !app.translit);
+  trClass();
   const body = name === "review" ? reviewHTML() : name === "units" ? unitsHTML() : name === "rewards" ? rewardsHTML() : settingsHTML();
   root.innerHTML = `<button class="navbtn" id="back">${ICON.back}${setFrom ? `Unit ${setFrom.n}` : "Home"}</button>
   <header class="top"><h1>${SECTION_T[name]}</h1></header>
@@ -647,7 +679,7 @@ const goSection = name => { if (view === "home") homeY = scrollY; section(name);
 
 function home(){
   view = "home"; run = null; cur = null; setFrom = null; foot.hidden = true; applyLook();
-  document.body.classList.toggle("notr", !app.translit);
+  trClass();
   const rp = reviewPool(), r = reviewSub(rp), lv = L();
   const passedN = UNITS.filter(passed).length, openN = UNITS.filter(unlocked).length;
   const nb = BADGES.filter(b => app.badges[b.id]).length, best = streakNow().best, np = PERKS.filter(p => best >= p.days).length;
@@ -672,7 +704,7 @@ function startReview(){ const items = reviewItems(); if (items.length) begin({id
 
 function unitView(u){
   view = "unit"; run = null; cur = u; setFrom = null; foot.hidden = true;
-  document.body.classList.toggle("notr", !app.translit);
+  trClass();
   const s = ust(u), missed = Object.keys(s.missed).filter(id => itemById(u, id));
   const sk = Object.keys(u._skills).filter(k => s.skills[k]);
   root.innerHTML = `
@@ -710,12 +742,13 @@ const leave = () => { root.classList.remove("ending"); const u = run && run.u; i
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false; run.rq = null;
-  const head = `<div class="runhead"><button class="navbtn" id="quit">${ICON.close}Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>`;
+  const head = `<div class="runhead"><button class="navbtn" id="quit">${ICON.close}Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}${app.translit ? "" : `<button class="x trpeek" id="trpeek" type="button" aria-pressed="false" aria-label="Show romanisation" title="Show romanisation (only if you're stuck)"><span aria-hidden="true">ā</span></button>`}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>${it.quiet ? `<p class="note quiet">No problem. Here is a quiet one instead, with nothing to hear.</p>` : ""}`;
   let body = "";
   if (it.t === "mc" || it.t === "listen"){
     // fixed items list their wrong choices strongest first: Standard shows the first three, Hard the first five
     it._opts = shuffle(it.opts.slice(0, L().opts));
-    if (it.t === "listen") body += `<div class="prompt" style="justify-content:center"><button class="spk big-spk" id="spk" aria-label="Play the word again">${SPK}</button></div>`;
+    if (it.t === "listen") body += `<div class="prompt" style="justify-content:center"><button class="spk big-spk" id="spk" aria-label="Play the word again">${SPK}</button></div><div style="display:flex;justify-content:center;margin:-4px 0 14px"><button class="navbtn" id="nolisten" type="button">${ICON.mute}Can't listen now</button></div>`;
+    else if (it.pass) body += passageHTML(it);
     else if (it.hi) body += `<div class="prompt"><div class="txt"><div class="big" lang="hi">${esc(it.hi)}</div><div class="tr">${esc(tr(it.hi))}</div></div>${it.audio && hasAudio() ? `<button class="spk" id="spk" aria-label="Hear it">${SPK}</button>` : ""}</div>`;
     body += `<div class="opts">${it._opts.map((o, k) => `<button class="opt" data-k="${k}"><kbd>${k + 1}</kbd>${isHi(o) ? hiHTML(o) : `<span>${esc(o)}</span>`}</button>`).join("")}</div>`;
   } else if (it.t === "tiles"){
@@ -728,9 +761,20 @@ function show(){
     body += `<div class="match">${A.map((h, k) => `<button class="opt" data-side="l" data-v="${esc(h)}">${hiHTML(h)}</button><button class="opt" data-side="r" data-v="${esc(B[k])}"><span>${esc(B[k])}</span></button>`).join("")}</div>`;
   }
   root.innerHTML = head + body;
+  trClass();
   document.getElementById("quit").onclick = leave;
+  const trb = document.getElementById("trpeek");
+  if (trb) trb.onclick = () => trPeek(!document.body.classList.contains("peek"));
   const spk = document.getElementById("spk");
   if (spk) spk.onclick = () => speakDraw(it.sayNow || it.hi);
+  const pspk = document.getElementById("pspk");
+  if (pspk) pspk.onclick = () => speak(it.pass.hi.join(" "));
+  const nl = document.getElementById("nolisten");
+  if (nl) nl.onclick = () => {
+    const q = quietItem(it); if (!q) return;
+    try { if ("speechSynthesis" in window) speechSynthesis.cancel(); } catch (e) {}
+    run.items[run.i] = q; show();
+  };
   if (it.t === "listen") speak(it.sayNow);
   if (it.t === "mc" || it.t === "listen") root.querySelectorAll(".opt").forEach(b => b.onclick = () => pick(+b.dataset.k));
   if (it.t === "tiles") drawTiles();
@@ -775,6 +819,7 @@ function check(){
     if (run.sel == null) return;
     const chosen = it._opts[run.sel];
     root.querySelectorAll(".opts .opt").forEach(b => { const o = it._opts[+b.dataset.k]; b.disabled = true; if (o === it.a) b.classList.add("right"); else if (+b.dataset.k === run.sel) b.classList.add("wrong"); });
+    if (it.pass) it.evi.forEach(i => { const ln = root.querySelector(`.pline[data-line="${i}"]`); if (ln) ln.classList.add("ev"); });
     if (it.say) speakDraw(it.say);
     finish(chosen === it.a, chosen);
   } else if (it.t === "tiles"){
@@ -797,6 +842,7 @@ function finish(ok, chosen){
   save();
   barTo(100 * (run.i + 1) / run.items.length);
   const right = it.t === "tiles" ? it.ans.join(" ") : it.a;
+  if (!app.translit) trPeek(true); // answered: the explanation shows the romanisation
   foot.hidden = false; foot.className = "foot " + (ok ? "good" : "bad");
   fb.innerHTML = `${motuSVG(ok ? "right" : "wrong", {h:50, crop:true, cls:"m-fb"})}<div class="fbt"><strong>${ok ? praiseHTML(gain) : "Not quite"}${gainHTML(gain)}</strong>${!ok && right ? `Right answer: ${showLink(right)}` : ""}${it.reveal ? ` The word was ${hiLink(it.reveal)}.` : ""}${it.t === "match" && !ok ? esc(why) : ""}</div>`;
   const detail = () => {
@@ -822,7 +868,7 @@ function next(){
 }
 
 function results(){
-  view = "results"; foot.hidden = true;
+  view = "results"; foot.hidden = true; trClass();
   const n = run.items.length, pct = Math.round(100 * run.right / n), l = run.lesson, u = run.u;
   const newPearls = u && u._lessons.includes(l) ? pearlsFor(l, ust(u).best[l.id], pct) : 0; // the lesson's first 100% (src/rewards.js)
   if (l.id === "review"){ app.reviewDay = today(); app.reviewBest = Math.max(app.reviewDay === today() && app.reviewBest != null ? app.reviewBest : 0, pct); }
@@ -841,7 +887,7 @@ function results(){
   const row = ({it, chosen, why, ex}) => {
     if (it.t === "match") return `<li>Match round: ${it.pairs.map(p => `${hiHTML(p[0])} = ${esc(p[1])}`).join(", ")}<span class="note">${esc(why)}</span></li>`;
     const mine = it.t === "tiles" ? chosen.join(" ") : chosen, right = it.t === "tiles" ? it.ans.join(" ") : it.a;
-    return `<li><span>${it.t === "tiles" ? esc(plainEn(it.en)) : qText(it.q)}${it.hi ? ` ${hiHTML(it.hi)}` : ""}${it.reveal ? ` ${hiHTML(it.reveal)}` : ""}</span>
+    return `<li><span>${it.t === "tiles" ? esc(plainEn(it.en)) : qText(it.q)}${it.pass ? ` <span class="note">(${esc(it.pass.title || "passage")})</span>` : ""}${it.hi ? ` ${hiHTML(it.hi)}` : ""}${it.reveal ? ` ${hiHTML(it.reveal)}` : ""}</span>
       <div class="cmp"><span class="yours"><b>You chose</b>${show1(mine)}</span><span class="right"><b>Right answer</b>${showLink(right)}</span></div>
       ${whyHTML(ex, it, chosen)}${askHTML()}</li>`;
   };
@@ -868,6 +914,7 @@ document.addEventListener("keydown", e => {
     else if (e.key === "Enter"){ run.rq.check(); e.preventDefault(); }
     return;
   }
+  if ((e.key === "r" || e.key === "R") && !e.ctrlKey && !e.metaKey && !e.altKey && !run.done && document.getElementById("trpeek")){ trPeek(!document.body.classList.contains("peek")); e.preventDefault(); return; }
   if (/^[1-6]$/.test(e.key) && (it.t === "mc" || it.t === "listen") && !run.done && +e.key <= it._opts.length){ pick(+e.key - 1); e.preventDefault(); }
   else if (e.key === "Enter"){ const go = document.getElementById("go"); if (go && !go.disabled && document.activeElement !== go){ go.click(); e.preventDefault(); } }
 });

@@ -10,7 +10,8 @@
   "plural": "Plurals",
   "adj": "Adjective agreement",
   "build": "Sentence building",
-  "usage": "Usage and word order"
+  "usage": "Usage and word order",
+  "read": "Reading passages"
  },
  "vocab": [
   {
@@ -2084,15 +2085,267 @@
      "why": "नहीं negates what comes before it here. The first हूँ has been dropped, which is allowed after नहीं."
     }
    ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "people",
+     "q": "Which of the two men is very old?",
+     "a": "This man here, the German",
+     "wrong": [
+      [
+       "That man there, the Russian",
+       "रूसी आदमी बूढ़ा नहीं है says the Russian is not old."
+      ],
+      [
+       "That man there, the German",
+       "वह आदमी रूसी है says the man over there is the Russian."
+      ],
+      [
+       "This man here, the Russian",
+       "यह आदमी जर्मन है says the man here is the German."
+      ],
+      [
+       "Both men",
+       "नहीं makes the second half negative, so the Russian is not old."
+      ],
+      [
+       "Neither man",
+       "जर्मन आदमी बहुत बूढ़ा है says the German is very old."
+      ]
+     ],
+     "why": "यह points to someone near and वह to someone further off. यह आदमी is the German, and the second sentence calls him बहुत बूढ़ा, “very old”.",
+     "say": "यह आदमी जर्मन है और वह आदमी रूसी है । जर्मन आदमी बहुत बूढ़ा है, लेकिन रूसी आदमी बूढ़ा नहीं है ।",
+     "en": "This[0] man[1] is[3] German[2] and[4] that[5] man[6] is[8] Russian[7]. The German[9] man[10] is[13] very[11] old[12], but[14] the Russian[15] man[16] is[19] not[18] old[17]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "people",
+     "q": "What are the two girls like?",
+     "a": "Japanese, one very small and the other quite big",
+     "wrong": [
+      [
+       "Japanese, and both very small",
+       "दूसरी लड़की काफ़ी बड़ी है says the other girl is quite big."
+      ],
+      [
+       "Japanese, and both quite big",
+       "एक लड़की बहुत छोटी है says one girl is very small."
+      ],
+      [
+       "Russian, one very small and the other quite big",
+       "रूसी is the man. The girls are जापानी, “Japanese”."
+      ],
+      [
+       "German, one very small and the other quite big",
+       "जर्मन is the old man. The girls are जापानी, “Japanese”."
+      ],
+      [
+       "Japanese, one quite small and the other very big",
+       "बहुत goes with छोटी and काफ़ी with बड़ी — one is very small, and the other only quite big."
+      ]
+     ],
+     "why": "दूसरी means “other” and agrees with लड़की, which is feminine. छोटी and बड़ी are the feminine forms of छोटा and बड़ा.",
+     "say": "ये दो लड़कियाँ जापानी हैं । एक लड़की बहुत छोटी है, लेकिन दूसरी लड़की काफ़ी बड़ी है ।",
+     "en": "These[0] two[1] girls[2] are[4] Japanese[3]. One[5] girl[6] is[9] very[7] small[8], but[10] the other[11] girl[12] is[15] quite[13] big[14]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "people",
+     "q": "What are the boys?",
+     "a": "English, and both very good",
+     "wrong": [
+      [
+       "American, and both very good",
+       "नहीं goes with अमरीकन — वे लड़के अमरीकन नहीं हैं, “those boys are not American”."
+      ],
+      [
+       "English, but not very good",
+       "There is no नहीं in दोनों लड़के बहुत अच्छे हैं, “both boys are very good”."
+      ],
+      [
+       "One American and one English",
+       "The whole sentence is about both boys: they are not American, they are अँग्रेज़."
+      ],
+      [
+       "Japanese, and both very good",
+       "जापानी is said of the girls. The boys are अँग्रेज़, “English”."
+      ],
+      [
+       "English, and only one is good",
+       "दोनों means “both”: दोनों लड़के बहुत अच्छे हैं."
+      ]
+     ],
+     "why": "The sentence first says what the boys are not, अमरीकन नहीं, then what they are, अँग्रेज़. दोनों means “both”.",
+     "say": "वे लड़के अमरीकन नहीं हैं, अँग्रेज़ हैं । दोनों लड़के बहुत अच्छे हैं ।",
+     "en": "Those[0] boys[1] are[4] not[3] American[2], they are[6] English[5]. Both[7] boys[8] are[11] very[9] good[10]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "house",
+     "q": "What is the house like?",
+     "a": "Old, but very clean",
+     "wrong": [
+      [
+       "New and very clean",
+       "पुराना means “old”: यह मकान पुराना है."
+      ],
+      [
+       "Old and not clean",
+       "There is no नहीं — बहुत साफ़ है, “is very clean”."
+      ],
+      [
+       "New, but not clean",
+       "पुराना means “old”, and बहुत साफ़ means “very clean”."
+      ],
+      [
+       "Old, and not very clean",
+       "बहुत साफ़ है means “is very clean”, with no नहीं."
+      ],
+      [
+       "Very old and very dirty",
+       "लेकिन बहुत साफ़ है — “but it is very clean”."
+      ]
+     ],
+     "why": "पुराना means “old” and साफ़ means “clean”. लेकिन, “but”, sets the two against each other.",
+     "say": "यह मकान पुराना है, लेकिन बहुत साफ़ है ।",
+     "en": "This[0] house[1] is[3] old[2], but[4] {it is}[7] very[5] clean[6]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "house",
+     "q": "How many of the rooms are small?",
+     "a": "Two",
+     "wrong": [
+      [
+       "Three",
+       "There are three rooms in all, but one of them, एक कमरा, is बहुत बड़ा, “very big”."
+      ],
+      [
+       "One",
+       "एक कमरा is the one that is बहुत बड़ा. दूसरे दो कमरे, “the other two rooms”, are छोटे."
+      ],
+      [
+       "None",
+       "दूसरे दो कमरे छोटे हैं — two rooms are small."
+      ],
+      [
+       "Four",
+       "यहाँ तीन कमरे हैं — there are only three rooms."
+      ]
+     ],
+     "why": "तीन कमरे is “three rooms”. One is बड़ा, and दूसरे दो कमरे, “the other two rooms”, are छोटे, “small”.",
+     "say": "यहाँ तीन कमरे हैं । एक कमरा बहुत बड़ा और हवादार है, लेकिन दूसरे दो कमरे छोटे हैं ।",
+     "en": "Here[0] {there are}[3] three[1] rooms[2]. One[4] room[5] is[10] very[6] big[7] and[8] airy[9], but[11] the other[12] two[13] rooms[14] are[16] small[15].",
+     "few": true
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "house",
+     "q": "Which room is empty?",
+     "a": "The big one",
+     "wrong": [
+      [
+       "The small ones",
+       "नहीं makes it negative: छोटे कमरे ख़ाली नहीं हैं, “the small rooms are not empty”."
+      ],
+      [
+       "All three",
+       "The small rooms are not empty: छोटे कमरे ख़ाली नहीं हैं."
+      ],
+      [
+       "None of them",
+       "बड़ा कमरा ख़ाली है — the big room is empty."
+      ],
+      [
+       "One of the small ones",
+       "छोटे कमरे ख़ाली नहीं हैं is about both small rooms."
+      ]
+     ],
+     "why": "ख़ाली means “empty”. The big room is empty, and नहीं makes the next sentence about the small rooms negative.",
+     "say": "बड़ा कमरा ख़ाली है । छोटे कमरे ख़ाली नहीं हैं ।",
+     "en": "The big[0] room[1] is[3] empty[2]. The small[4] rooms[5] are[8] not[7] empty[6].",
+     "few": true
+    },
+    {
+     "id": "rd:6",
+     "t": "mc",
+     "p": "house",
+     "q": "What is said about the fans?",
+     "a": "They are old, but they work",
+     "wrong": [
+      [
+       "They are new, and they work",
+       "पुराने means “old”: पंखे पुराने हैं."
+      ],
+      [
+       "They are old, and they don't work",
+       "There is no नहीं — ठीक हैं means “are all right”."
+      ],
+      [
+       "They are red",
+       "लाल, “red”, is the door: दरवाज़ा लाल है."
+      ],
+      [
+       "They are white",
+       "सफ़ेद, “white”, is said of the cupboards: अलमारियाँ सफ़ेद हैं."
+      ],
+      [
+       "They are new, but they don't work",
+       "पंखे पुराने हैं, लेकिन ठीक हैं — they are old, but all right."
+      ]
+     ],
+     "why": "पुराने is the plural of पुराना, to agree with पंखे. ठीक means “all right, working”.",
+     "say": "पंखे पुराने हैं, लेकिन ठीक हैं । दरवाज़ा लाल है और अलमारियाँ सफ़ेद हैं ।",
+     "en": "The fans[0] are[2] old[1], but[3] {they are}[5] {all right}[4]. The door[6] is[8] red[7] and[9] the cupboards[10] are[12] white[11]."
+    }
+   ]
   }
  ],
  "test": {
   "vocab": 5,
-  "be": 4,
+  "be": 2,
   "plural": 3,
-  "adj": 4,
+  "adj": 3,
   "build": 3,
-  "usage": 3
+  "usage": 3,
+  "read": 3
+ },
+ "passages": {
+  "people": {
+   "title": "Who is who?",
+   "hi": [
+    "यह आदमी जर्मन है और वह आदमी रूसी है ।",
+    "जर्मन आदमी बहुत बूढ़ा है, लेकिन रूसी आदमी बूढ़ा नहीं है ।",
+    "ये दो लड़कियाँ जापानी हैं ।",
+    "एक लड़की बहुत छोटी है, लेकिन दूसरी लड़की काफ़ी बड़ी है ।",
+    "वे लड़के अमरीकन नहीं हैं, अँग्रेज़ हैं ।",
+    "दोनों लड़के बहुत अच्छे हैं ।"
+   ]
+  },
+  "house": {
+   "title": "An old house",
+   "hi": [
+    "यह मकान पुराना है, लेकिन बहुत साफ़ है ।",
+    "यहाँ तीन कमरे हैं ।",
+    "एक कमरा बहुत बड़ा और हवादार है, लेकिन दूसरे दो कमरे छोटे हैं ।",
+    "बड़ा कमरा ख़ाली है ।",
+    "छोटे कमरे ख़ाली नहीं हैं ।",
+    "पंखे पुराने हैं, लेकिन ठीक हैं ।",
+    "दरवाज़ा लाल है और अलमारियाँ सफ़ेद हैं ।"
+   ]
+  }
  },
  "distractors": {
   "लड़काएँ": "laṛkāẽ",

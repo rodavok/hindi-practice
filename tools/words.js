@@ -319,7 +319,7 @@ function build(){
     // an item's rule note counts only if it names this word or one of its forms (the word, not just the item's answer)
     const mention = [], seenWhy = new Set();
     items.forEach(x => {
-      if (!x.it.why || seenWhy.has(x.it.why)) return;
+      if (!x.it.why || x.it.p || seenWhy.has(x.it.why)) return; // reading-passage notes are about the story, not the word
       if (mention.some(m => m.it.why.includes(x.it.why) || x.it.why.includes(m.it.why))) return; // one note repeating another
       if (multi ? x.it.why.includes(hi) : [...x.whyT].some(t => forms.has(t))){ mention.push(x); seenWhy.add(x.it.why); }
     });

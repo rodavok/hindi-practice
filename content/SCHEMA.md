@@ -56,6 +56,25 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 
 - `ans` the tiles in order; `why` as for multiple choice; `alt` other accepted answers: other orders, or a correct shorter sentence using only some of the tiles; `wrong` the extra tiles with the explanation shown if the learner uses one. Hard level pads the bank with the unit's `distractors` forms (single words only), explained as “not a correct form here”. Never put a real word that could fit a tile sentence into `distractors`.
 
+### Item: question on a reading passage (`"t": "mc"` with `"p"`)
+
+```json
+"passages": { "sisters": { "title": "Two sisters", "hi": ["सीता और कमला बहिनें हैं ।", "…", "अब सीता वाराणसी में है और कमला दिल्ली में ।", "कमला पहले लंदन में थी ।", "…"] } },
+{ "id": "rd:6", "t": "mc", "p": "sisters", "q": "Where are the two sisters now?",
+  "say": "अब सीता वाराणसी में है और कमला दिल्ली में । कमला पहले लंदन में थी ।",
+  "en": "Now[0] Sita[1] is[4] in[3] Varanasi[2] and[5] Kamla[6] in[8] Delhi[7]. Kamla[9] was[13] in[12] London[11] before[10].",
+  "a": "Sita is in Varanasi and Kamla is in Delhi", "wrong": [["Sita is in Varanasi and Kamla is in London", "…"]], "why": "…" }
+```
+
+- `unit.passages[id]`: `title` (English) and `hi`, the passage as an array of sentences (each shown on its own line with its romanisation, and a play button for the whole passage). Every word must be taught by the unit. A passage no question uses is an error.
+- An item with `p` is an ordinary multiple-choice item that shows the passage above its question. It works everywhere other items do (review, mistakes, retry, the unit test) because the passage is looked up from the item.
+- `q` is English with English choices, so no distractor forms are needed. Questions ask about the people and the situation: who did what, why, where each person is now, which statement is true of someone, who is older (direction of से), what कभी … नहीं or a लेकिन/तो contrast says. Most need two lines put together. Avoid questions that translating one word answers.
+- `say` (optional, with `en` aligned like any sentence) is the evidence: one whole sentence of the passage, or two joined by a space in passage order (they need not be next to each other). After the answer those lines are highlighted, read aloud and shown word by word. Nothing else of the passage is translated, so keep it to the lines the answer needs.
+- Wrong choices must be contradicted by a line of the passage, which the explanation names, not merely absent from it, so there are never two defensible answers. Typical ones swap two people, reverse a comparison, drop a नहीं, or take a fact from the wrong time (पहले, कल, आज, अब). For “why” questions the reason must be stated (क्योंकि, कि). Items with fewer than five such choices set `few`.
+- No explanation or evidence line may give away a later question's answer. The unit test may take only a passage's first three questions, so those must stand alone.
+- Lessons keep a passage's questions together (passages in random order, questions in the order written). The unit test takes a whole passage's questions together.
+- Authored in `content/authoring/unitNN.read.js` (`passages`, `items` built with `ask(id, passage, q, a, wrong, why, {say, en, few})` from `tools/author.js`, optional `forms`, `fake`, `later`, `more`, `few`, `test`). `evFor(passages)` from the same file returns `ev(passage, [lineA, lineB], enA, enB)`, which joins the lines into `say` and shifts each `en` part's marks (written with the word positions of its own line) into one `en`: spread it into `ask`'s last argument. Every unit uses `test: 3`. `writeUnit` adds the passages, a `read` lesson (“Read and answer”, skill “Reading passages”) and a `read` entry in `test` (default 2 places, taken from the largest lessons so the test keeps its size).
+
 ## Word endings
 
 `content/endings.json` lists the endings an explanation, question, choice, lesson description or scope may name, as Hindi with a hyphen (`-े`, `-ियाँ`, `-वा-`). The tokenizer leaves them out of the ledger checks; the validator checks each one is listed. The app draws them in sound colours (from `content/glyphs.json`) and adds the romanisation from the file, even with romanised hints off.

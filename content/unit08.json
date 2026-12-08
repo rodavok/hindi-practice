@@ -13,7 +13,8 @@
   "manner": "Adverbs of manner and place",
   "date": "Dates and years",
   "usage": "Rules and usage",
-  "meaning": "Reading sentences"
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
  },
  "vocab": [
   {
@@ -3163,19 +3164,276 @@
      "audio": true
     }
    ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "saturday",
+     "q": "What are the parents doing?",
+     "a": "Father is reading the paper in the garden, Mother is cooking in the kitchen",
+     "wrong": [
+      [
+       "Mother is reading the paper in the garden, Father is cooking in the kitchen",
+       "It is the other way round: पिता जी … अख़बार पढ़ रहे हैं, and माँ … सब्ज़ी बना रही हैं."
+      ],
+      [
+       "Father is reading the paper in the kitchen, Mother is cooking in the garden",
+       "The places are swapped: पिता जी बग़ीचे में, माँ रसोईघर में."
+      ],
+      [
+       "Both are in the garden",
+       "माँ रसोईघर में … बना रही हैं — Mother is in the kitchen."
+      ],
+      [
+       "Father is writing a story in the garden",
+       "पढ़ रहे हैं means “is reading”, and what he reads is अख़बार, “the paper”."
+      ],
+      [
+       "Both are still asleep",
+       "पढ़ रहे हैं and बना रही हैं — both are busy. The one asleep is the little sister."
+      ]
+     ],
+     "why": "पढ़ रहे हैं and बना रही हैं are the present continuous, “is reading”, “is making”. सब्ज़ी बनाना is “to cook vegetables”.",
+     "say": "पिता जी बग़ीचे में अख़बार पढ़ रहे हैं । माँ रसोईघर में सब्ज़ी बना रही हैं ।",
+     "en": "Father[0+1] {is reading}[5+6+7] the paper[4] in[3] the garden[2]. Mother[8] {is cooking}[11+12+13+14] in[10] the kitchen[9]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "saturday",
+     "q": "Which of these is true of the narrator's sister?",
+     "a": "She is the younger one, and she is asleep because she has a fever",
+     "wrong": [
+      [
+       "She is the older one, and she is asleep because she has a fever",
+       "छोटी बहिन means “younger sister”."
+      ],
+      [
+       "She is the younger one, and she is out in the garden",
+       "अभी सो रही है — she is asleep now."
+      ],
+      [
+       "She is the younger one, and she is asleep because it is Saturday",
+       "The reason comes after क्योंकि — उस को बुख़ार है, “she has a fever”."
+      ],
+      [
+       "She is the younger one, and she is awake but ill",
+       "सो रही है means “is sleeping”."
+      ],
+      [
+       "She is the younger one, and she is helping Mother in the kitchen",
+       "मेरी छोटी बहिन अभी सो रही है — she is asleep."
+      ]
+     ],
+     "why": "सो रही है is “is sleeping”, feminine for the sister. With an illness the person takes को — उस को बुख़ार है.",
+     "say": "मेरी छोटी बहिन अभी सो रही है, क्योंकि उस को बुख़ार है ।",
+     "en": "My[0] younger[1] sister[2] {is sleeping}[4+5+6] now[3], because[7] she[8+9] has[11] a fever[10]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "saturday",
+     "q": "What does the narrator's brother have, and what is he doing with it?",
+     "a": "A new bicycle, which he is riding in the lane",
+     "wrong": [
+      [
+       "An old bicycle, which he is riding in the lane",
+       "नई means “new”: नई साइकिल."
+      ],
+      [
+       "A new car, which he is driving in the lane",
+       "साइकिल means “bicycle”."
+      ],
+      [
+       "A new bicycle, which he is riding in the garden",
+       "गली means “lane”. The garden is where Father is reading."
+      ],
+      [
+       "A new bicycle, which his sister is riding",
+       "वह … चला रहा है is masculine, so the brother is riding it. The sister is asleep."
+      ],
+      [
+       "A new bicycle, which he is cleaning in the lane",
+       "चला रहा है means “is riding”, not cleaning."
+      ]
+     ],
+     "why": "X के पास is “X has” for things one carries or uses. चलाना means “to ride, drive”, and उसे is the bicycle.",
+     "say": "मेरे भाई के पास नई साइकिल है और वह गली में उसे चला रहा है ।",
+     "en": "My[0] brother[1] has[2+3+6] a new[4] bicycle[5] and[7] he[8] {is riding}[12+13+14] it[11] in[10] the lane[9]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "saturday",
+     "q": "What is the narrator doing, and where?",
+     "a": "Writing this story in his room",
+     "wrong": [
+      [
+       "Reading the paper in his room",
+       "Father is the one reading अख़बार. The narrator says यह कहानी लिख रहा हूँ."
+      ],
+      [
+       "Writing a letter in his room",
+       "कहानी means “story”: यह कहानी."
+      ],
+      [
+       "Writing this story in the garden",
+       "अपने कमरे में means “in my own room”."
+      ],
+      [
+       "Sleeping in his room",
+       "It is the little sister who is asleep. The narrator लिख रहा है, “is writing”."
+      ],
+      [
+       "Riding his bicycle in the lane",
+       "That is मेरे भाई, “my brother”."
+      ]
+     ],
+     "why": "लिख रहा हूँ is “am writing”, masculine for the narrator. अपने means “my own” and agrees with कमरे.",
+     "say": "मैं अपने कमरे में यह कहानी लिख रहा हूँ ।",
+     "en": "I[0] {am writing}[6+7+8] this[4] story[5] in[3] my[1] room[2]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "sita",
+     "q": "How many brothers and sisters does Sita have?",
+     "a": "Two sisters and one brother",
+     "wrong": [
+      [
+       "One sister and two brothers",
+       "दो बहिनें is “two sisters” and एक भाई “one brother”."
+      ],
+      [
+       "Two sisters and no brother",
+       "और एक भाई है — “and one brother”."
+      ],
+      [
+       "Three sisters",
+       "दो बहिनें means “two sisters”."
+      ],
+      [
+       "Two brothers",
+       "There is only एक भाई, “one brother”."
+      ],
+      [
+       "One sister and one brother",
+       "बहिनें is the plural: दो बहिनें, “two sisters”."
+      ]
+     ],
+     "why": "With relatives “have” is X का, की, के — सीता की agrees with बहिनें, which is feminine. The verb agrees with the nearer item, एक भाई, so it is है.",
+     "say": "सीता की दो बहिनें और एक भाई है ।",
+     "en": "Sita[0+1] has[7] two[2] sisters[3] and[4] one[5] brother[6]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "sita",
+     "q": "How are Mohan and Sita different?",
+     "a": "Mohan has money but no time, Sita has time but no money",
+     "wrong": [
+      [
+       "Mohan has time but no money, Sita has money but no time",
+       "It is the other way round: मोहन के पास बहुत पैसे हैं, and सीता के पास बहुत समय है."
+      ],
+      [
+       "Both have a lot of money",
+       "सीता के पास … पैसे नहीं हैं — Sita has no money."
+      ],
+      [
+       "Both have a lot of time",
+       "उसके पास बिलकुल समय नहीं है — Mohan has no time at all."
+      ],
+      [
+       "Mohan has time and money, Sita has neither",
+       "Mohan has बिलकुल समय नहीं, “no time at all”, and Sita has बहुत समय."
+      ],
+      [
+       "Mohan has money and time, Sita has only time",
+       "उसके पास बिलकुल समय नहीं है — Mohan has no time."
+      ]
+     ],
+     "why": "X के पास is “X has” for money and time. लेकिन sets each person's riches against what they lack.",
+     "say": "मोहन के पास बहुत पैसे हैं, लेकिन उसके पास बिलकुल समय नहीं है । सीता के पास बहुत समय है, लेकिन पैसे नहीं हैं ।",
+     "en": "Mohan[0] has[1+2+5] a lot of[3] money[4], but[6] he[7] has[8+12] no[11] time[10] {at all}[9]. Sita[13] has[14+15+18] a lot of[16] time[17], but[19] {she has}[22] no[21] money[20]."
+    },
+    {
+     "id": "rd:6",
+     "t": "mc",
+     "p": "sita",
+     "q": "What is happening on 5 June?",
+     "a": "It is Sita's birthday, and Mohan is going to Agra with her",
+     "wrong": [
+      [
+       "It is Mohan's birthday, and Sita is going to Agra with him",
+       "सीता का जन्मदिन means “Sita's birthday”."
+      ],
+      [
+       "It is Sita's birthday, and she is going to Agra alone",
+       "मोहन सीता के साथ … जा रहा है — Mohan is going with her."
+      ],
+      [
+       "It is Sita's birthday, and Mohan is working at the hospital",
+       "उस दिन, “that day”, मोहन … आगरा जा रहा है — he is going to Agra."
+      ],
+      [
+       "It was Sita's birthday last month",
+       "अगले महीने means “next month”, not last month, which would be पिछले महीने."
+      ],
+      [
+       "It is Sita's birthday, and Mohan is going to Agra without her",
+       "के साथ means “with”: सीता के साथ."
+      ]
+     ],
+     "why": "अगले महीने is “next month”, with no postposition. जा रहा है is the continuous used for a planned journey.",
+     "say": "अगले महीने पाँच जून को सीता का जन्मदिन है । उस दिन मोहन सीता के साथ आगरा जा रहा है ।",
+     "en": "{Next month}[0+1] on[4] {5 June}[2+3] {it is}[8] Sita's[5+6] birthday[7]. {That day}[9+10] Mohan[11] {is going}[16+17+18] to Agra[15] with[13+14] Sita[12]."
+    }
+   ]
   }
  ],
  "test": {
   "vocab": 4,
-  "cont": 3,
+  "cont": 2,
   "past": 2,
-  "have": 3,
+  "have": 2,
   "adv": 2,
   "manner": 2,
   "date": 1,
-  "build": 3,
+  "build": 2,
   "meaning": 1,
-  "usage": 1
+  "usage": 1,
+  "read": 3
+ },
+ "passages": {
+  "saturday": {
+   "title": "Saturday morning",
+   "hi": [
+    "आज शनिवार है ।",
+    "पिता जी बग़ीचे में अख़बार पढ़ रहे हैं ।",
+    "माँ रसोईघर में सब्ज़ी बना रही हैं ।",
+    "मेरी छोटी बहिन अभी सो रही है, क्योंकि उस को बुख़ार है ।",
+    "मेरे भाई के पास नई साइकिल है और वह गली में उसे चला रहा है ।",
+    "मैं अपने कमरे में यह कहानी लिख रहा हूँ ।"
+   ]
+  },
+  "sita": {
+   "title": "Sita's birthday",
+   "hi": [
+    "सीता की दो बहिनें और एक भाई है ।",
+    "उसका भाई मोहन अस्पताल में डाक्टर है ।",
+    "मोहन के पास बहुत पैसे हैं, लेकिन उसके पास बिलकुल समय नहीं है ।",
+    "सीता के पास बहुत समय है, लेकिन पैसे नहीं हैं ।",
+    "अगले महीने पाँच जून को सीता का जन्मदिन है ।",
+    "उस दिन मोहन सीता के साथ आगरा जा रहा है ।"
+   ]
+  }
  },
  "distractors": {
   "रहीं": "rahī̃",

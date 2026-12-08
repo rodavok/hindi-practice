@@ -83,6 +83,14 @@ for (const u of units){
   for (const t of Object.keys(dis)) if (!dis[t]) err(u, "distractors", `“${t}” has no romanisation`);
   for (const t of Object.keys(unt)) { if (!unt[t]) err(u, "untaught", `“${t}” has no romanisation`); if (taught.has(t)) err(u, "untaught", `“${t}” is already taught`); }
 
+  // Reading passages: every sentence taught and romanised; every passage used; every question's passage exists
+  const passages = u.passages || {}, usedPass = new Set();
+  for (const [pid, p] of Object.entries(passages)){
+    const w = `passage ${pid}`;
+    if (!Array.isArray(p.hi) || !p.hi.length) { err(u, w, "passage needs hi: an array of sentences"); continue; }
+    if (!p.title) err(u, w, "passage needs a title");
+    checkTr(w, p.title); p.hi.forEach(l => { checkTr(w, l); checkTaught(w, l); });
+  }
   const ids = new Set(), lessonIds = new Set();
   let count = 0;
   for (const l of u.lessons || []){
@@ -103,6 +111,16 @@ for (const u of units){
       });
       [it.q, it.why].forEach(s => checkTr(w, s));
       if (!it.why || !String(it.why).trim()) err(u, w, "no why (the rule shown after any answer)");
+      if (it.p != null){
+        usedPass.add(it.p);
+        if (it.t !== "mc") err(u, w, "only multiple-choice items can have a passage");
+        if (!passages[it.p]) err(u, w, `passage “${it.p}” does not exist`);
+        else if (it.say){ // the same test as passLines in src/engine.js
+          const hi = passages[it.p].hi;
+          if (!hi.some((l, i) => l === it.say || hi.slice(i + 1).some(m => l + " " + m === it.say)))
+            err(u, w, "say must be one whole sentence of the passage, or two joined by a space in passage order (the lines highlighted after the answer)");
+        }
+      }
       if (it.t === "mc"){
         if (it.a == null) err(u, w, "no answer");
         const opts = [it.a, ...wrong.map(x => x[0])];
@@ -129,6 +147,7 @@ for (const u of units){
       } else err(u, w, `unknown item type “${it.t}”`);
     }
   }
+  for (const pid of Object.keys(passages)) if (!usedPass.has(pid)) err(u, `passage ${pid}`, "no question uses this passage");
   for (const k of Object.keys(u.test || {})) if (k !== "vocab" && !lessonIds.has(k)) err(u, "test", `test draws from unknown lesson “${k}”`);
   const vocabItems = (u.vocab || []).length;
   console.log(`unit${u.n}: ${count} fixed items in ${(u.lessons || []).length} lessons, ${vocabItems} vocabulary words`);

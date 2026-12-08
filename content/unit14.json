@@ -12,7 +12,8 @@
   "begin": "Begin to, let",
   "rel": "Relatives 3–6",
   "usage": "Rules and usage",
-  "meaning": "Reading sentences"
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
  },
  "vocab": [
   {
@@ -3129,18 +3130,228 @@
      "why": "Hindi often has two verbs where English has one: intransitive टूटना “break (by itself)” and transitive तोड़ना “break (something)”. बनना, बिकना and धुलना are the intransitive partners of बनाना, बेचना and धोना."
     }
    ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "pond",
+     "q": "What was the pond like before, and what was it used for?",
+     "a": "Its water was very clean, and the village's clothes were washed there",
+     "wrong": [
+      [
+       "Its water was dirty, and the village's clothes were washed there",
+       "साफ़ means “clean”: पानी बहुत साफ़ था."
+      ],
+      [
+       "Its water was clean, but nobody washed clothes there",
+       "सब कपड़े वहीं धोए जाते थे — all the clothes were washed there."
+      ],
+      [
+       "It was new, and the village's clothes were washed there",
+       "पुराना means “old”: एक पुराना तालाब."
+      ],
+      [
+       "Its water was clean, and only a few clothes were washed there",
+       "सब कपड़े means “all the clothes”."
+      ],
+      [
+       "Its water was clean, and it was outside the village",
+       "गाँव के बीच में means “in the middle of the village”."
+      ]
+     ],
+     "why": "धोए जाते थे is the passive in the past habitual, “used to be washed”. वहीं is वहाँ with ही, “right there”.",
+     "say": "हमारे गाँव के बीच में एक पुराना तालाब है । पहले उसका पानी बहुत साफ़ था, और गाँव के सब कपड़े वहीं धोए जाते थे ।",
+     "en": "In[4] the middle[3] of[2] our[0] village[1] {there is}[8] an[5] old[6] pond[7]. Before[9] its[10] water[11] was[14] very[12] clean[13], and[15] all[18] the clothes[19] of[17] the village[16] {used to be washed}[21+22+23] {right there}[20]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "pond",
+     "q": "What changed last year, and what has happened since?",
+     "a": "A bridge was built, and since then many people come and the water is getting dirty",
+     "wrong": [
+      [
+       "A bridge was built, and since then fewer people come",
+       "बहुत-से लोग आने लगे हैं — many people have started coming."
+      ],
+      [
+       "A new pond was dug, and the water is getting dirty",
+       "पुल means “bridge”: एक नया पुल बनाया गया."
+      ],
+      [
+       "A bridge was built, and since then the water is getting cleaner",
+       "गंदा means “dirty”: पानी गंदा होने लगा है."
+      ],
+      [
+       "The old bridge was broken, and people stopped coming",
+       "एक नया पुल बनाया गया — a new bridge was built, and people started coming."
+      ],
+      [
+       "A bridge was built ten years ago",
+       "पिछले साल means “last year”."
+      ]
+     ],
+     "why": "बनाया गया is the passive, “was built”. आने लगे हैं and होने लगा है are the oblique infinitive with लगना, “have begun to”.",
+     "say": "पिछले साल तालाब के पास एक नया पुल बनाया गया । तब से वहाँ बहुत-से लोग आने लगे हैं, और पानी गंदा होने लगा है ।",
+     "en": "{Last year}[0+1] a[5] new[6] bridge[7] {was built}[8+9] near[3+4] the pond[2]. {Since then}[10+11] {a great many}[13] people[14] {have begun}[16+17] to come[15] there[12], and[18] the water[19] {has begun}[22+23] to get[21] dirty[20]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "pond",
+     "q": "What do the old people of the village say?",
+     "a": "The more people come, the dirtier the water will get",
+     "wrong": [
+      [
+       "The more people come, the cleaner the water will get",
+       "गंदा means “dirty”: पानी उतना ही गंदा होगा."
+      ],
+      [
+       "The fewer people come, the dirtier the water will get",
+       "जितने ज़्यादा लोग means “the more people”."
+      ],
+      [
+       "The young people say the water will get dirtier",
+       "बूढ़े लोग means “old people”."
+      ]
+     ],
+     "why": "जितना … उतना is “the more … the more”. ही after उतना stresses it.",
+     "say": "गाँव के बूढ़े लोग कहते हैं कि जितने ज़्यादा लोग आएँगे, पानी उतना ही गंदा होगा ।",
+     "en": "The old[2] people[3] of[1] the village[0] say[4+5] that[6] the more[7+8] people[9] come[10], the[12] dirtier[13+14] the water[11] {will get}[15].",
+     "few": true
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "teacher",
+     "q": "Which of these is true of the new teacher?",
+     "a": "Nobody else teaches as he does, and he lets the class sing Hindi songs",
+     "wrong": [
+      [
+       "He teaches just like everyone else, and he lets the class sing Hindi songs",
+       "वैसा कोई और नहीं पढ़ाता — nobody else teaches that way."
+      ],
+      [
+       "Nobody else teaches as he does, but he never lets the class sing",
+       "गाने देते हैं means “lets sing”, with no नहीं."
+      ],
+      [
+       "Nobody else teaches as he does, and he sings Hindi songs to the class",
+       "हमें … गाने देते हैं — he lets us sing. The singers are the children."
+      ],
+      [
+       "He is a new student, and he sings Hindi songs",
+       "अध्यापक means “teacher”."
+      ],
+      [
+       "Nobody else teaches as he does, and he lets the class sing English songs",
+       "हिन्दी के गीत are Hindi songs."
+      ]
+     ],
+     "why": "जैसा … वैसा is “as … so”: the way he teaches, nobody else does. The oblique infinitive with देना means “to let”: गाने देते हैं, “lets sing”.",
+     "say": "वे जैसा पढ़ाते हैं, वैसा कोई और नहीं पढ़ाता । वे हमें क्लास में हिन्दी के गीत गाने देते हैं ।",
+     "en": "{The way}[1] he[0] teaches[2+3], nobody[5+7] else[6] teaches[8] {like that}[4]. He[9] lets[17+18] us[10] sing[16] Hindi[13+14] songs[15] in[12] class[11]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "teacher",
+     "q": "What happened on the first day?",
+     "a": "He told a joke, and all the children began to laugh",
+     "wrong": [
+      [
+       "He told a joke, but nobody laughed",
+       "सब बच्चे हँसने लगे — all the children began to laugh."
+      ],
+      [
+       "A child told a joke, and the teacher laughed",
+       "उन्होंने एक मज़ाक़ सुनाया — the teacher told it."
+      ],
+      [
+       "He sang a song, and the children laughed",
+       "मज़ाक़ means “joke”."
+      ],
+      [
+       "He told a joke, and the children began to cry",
+       "हँसने लगे means “began to laugh”."
+      ],
+      [
+       "He told a joke, and only a few children laughed",
+       "सब बच्चे means “all the children”."
+      ]
+     ],
+     "why": "जब … तब is “when … then”. हँसने लगे is “began to laugh”, and takes no ने.",
+     "say": "पहले दिन जब उन्होंने एक मज़ाक़ सुनाया, तब सब बच्चे हँसने लगे ।",
+     "en": "{On the first}[0] day[1], when[2] he[3] told[6] a[4] joke[5], then[7] all[8] the children[9] {began to}[11] laugh[10]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "teacher",
+     "q": "How does he treat the children who misbehave?",
+     "a": "He scolds them as well",
+     "wrong": [
+      [
+       "He never scolds anyone",
+       "डाँटते भी हैं means “scolds as well”."
+      ],
+      [
+       "He scolds the well-behaved children",
+       "जो बच्चे शरारत करते हैं are the naughty ones."
+      ],
+      [
+       "The naughty children scold him",
+       "उन्हें वे डाँटते हैं — he, वे, scolds them, उन्हें."
+      ]
+     ],
+     "why": "जो बच्चे …, उन्हें … is “the children who …, them …”. भी adds the scolding to the fun.",
+     "say": "लेकिन जो बच्चे शरारत करते हैं, उन्हें वे डाँटते भी हैं ।",
+     "en": "But[0] the children[2] who[1] misbehave[3+4+5], them[6] he[7] scolds[8+10] too[9].",
+     "few": true
+    }
+   ]
   }
  ],
  "test": {
   "vocab": 4,
-  "passive": 3,
-  "passko": 3,
+  "passive": 2,
+  "passko": 2,
   "trans": 2,
-  "begin": 3,
+  "begin": 2,
   "rel": 3,
   "build": 2,
   "meaning": 1,
-  "usage": 1
+  "usage": 1,
+  "read": 3
+ },
+ "passages": {
+  "pond": {
+   "title": "The village pond",
+   "hi": [
+    "हमारे गाँव के बीच में एक पुराना तालाब है ।",
+    "पहले उसका पानी बहुत साफ़ था, और गाँव के सब कपड़े वहीं धोए जाते थे ।",
+    "पिछले साल तालाब के पास एक नया पुल बनाया गया ।",
+    "तब से वहाँ बहुत-से लोग आने लगे हैं, और पानी गंदा होने लगा है ।",
+    "अब वहाँ कपड़े नहीं धोए जाते ।",
+    "गाँव के बूढ़े लोग कहते हैं कि जितने ज़्यादा लोग आएँगे, पानी उतना ही गंदा होगा ।"
+   ]
+  },
+  "teacher": {
+   "title": "The new teacher",
+   "hi": [
+    "हमारे स्कूल में एक नए अध्यापक आए हैं ।",
+    "वे जैसा पढ़ाते हैं, वैसा कोई और नहीं पढ़ाता ।",
+    "वे हमें क्लास में हिन्दी के गीत गाने देते हैं ।",
+    "पहले दिन जब उन्होंने एक मज़ाक़ सुनाया, तब सब बच्चे हँसने लगे ।",
+    "लेकिन जो बच्चे शरारत करते हैं, उन्हें वे डाँटते भी हैं ।"
+   ]
+  }
  },
  "distractors": {
   "बोलया": "bolyā",
@@ -3173,7 +3384,6 @@
   "भौंको": "bhaũko",
   "लगेंगी": "lagẽgī",
   "लगतीं": "lagtī̃",
-  "करेगी": "karegī",
   "पढ़ें": "paṛhẽ",
   "खेलो": "khelo",
   "खेला": "khelā",

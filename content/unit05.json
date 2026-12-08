@@ -12,7 +12,8 @@
   "ka": "Possession with का",
   "ko": "को with objects",
   "usage": "Rules and usage",
-  "meaning": "Reading sentences"
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
  },
  "vocab": [
   {
@@ -2939,19 +2940,266 @@
      "why": "कौनसा, कौनसी, कौनसे “which?” agree with their noun."
     }
    ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "note",
+     "q": "Where are Mother and Papa today?",
+     "a": "Mother is at the office, Papa at the market",
+     "wrong": [
+      [
+       "Mother is at the market, Papa at the office",
+       "It is the other way round: मैं दफ़्तर में हूँ is the mother writing, and पापा बाज़ार में हैं."
+      ],
+      [
+       "Both are at the office",
+       "पापा बाज़ार में हैं — Papa is at the market."
+      ],
+      [
+       "Both are at home",
+       "मैं दफ़्तर में हूँ और पापा बाज़ार में हैं — both are out."
+      ],
+      [
+       "Mother is at home, Papa at the market",
+       "The writer says मैं दफ़्तर में हूँ, “I am at the office”."
+      ],
+      [
+       "Both are at the market",
+       "The writer, the mother, says मैं दफ़्तर में हूँ."
+      ]
+     ],
+     "why": "The note is written by the mother to her son, बेटा. मैं is the mother and पापा is his father.",
+     "say": "बेटा, आज मैं दफ़्तर में हूँ और पापा बाज़ार में हैं ।",
+     "en": "Son[0], today[1] I[2] am[5] at[4] the office[3] and[6] Papa[7] is[10] at[9] the market[8]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "note",
+     "q": "What should the son give the dog?",
+     "a": "Food, but no milk",
+     "wrong": [
+      [
+       "Milk, but no food",
+       "It is the other way round: खाना खिलाओ, “feed it”, and उसे दूध मत दो, “don't give it milk”."
+      ],
+      [
+       "Milk and food",
+       "मत makes the command negative: उसे दूध मत दो, “don't give it milk”."
+      ],
+      [
+       "Nothing at all",
+       "कुत्ते को खाना खिलाओ — “feed the dog”."
+      ],
+      [
+       "Only milk",
+       "Milk is for दादी, “grandmother”. The dog gets खाना, “food”, and उसे दूध मत दो."
+      ],
+      [
+       "Grandmother's milk",
+       "दादी को दूध दो is about grandmother. For the dog, उसे दूध मत दो."
+      ]
+     ],
+     "why": "को marks who gets something: दादी को, कुत्ते को. मत before the verb makes a command negative: दूध मत दो, “don't give milk”.",
+     "say": "दादी को दूध दो । कुत्ते को खाना खिलाओ, लेकिन उसे दूध मत दो ।",
+     "en": "Give[3] Grandmother[0+1] milk[2]. Feed[6+7] the dog[4+5], but[8] {don't}[11] give[12] it[9] milk[10]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "note",
+     "q": "Where are the key and the money?",
+     "a": "The key is on the table, the money in Mother's cupboard",
+     "wrong": [
+      [
+       "The key is in the cupboard, the money on the table",
+       "It is the other way round: मेरी चाबी मेज़ पर है, and पैसे मेरी अलमारी में हैं."
+      ],
+      [
+       "Both are on the table",
+       "पैसे मेरी अलमारी में हैं — the money is in the cupboard."
+      ],
+      [
+       "Both are in the cupboard",
+       "मेरी चाबी मेज़ पर है — the key is on the table."
+      ],
+      [
+       "The key is on the table, the money with the dhobi",
+       "The money is for the dhobi tonight, but now पैसे मेरी अलमारी में हैं."
+      ],
+      [
+       "The key is on the table, the money in Papa's cupboard",
+       "मेरी अलमारी is “my cupboard”, the mother's, since she is writing."
+      ]
+     ],
+     "why": "मेरी agrees with चाबी and अलमारी, which are feminine, and means the writer's, the mother's. पर is “on” and में “in”.",
+     "say": "मेरी चाबी मेज़ पर है । पैसे मेरी अलमारी में हैं ।",
+     "en": "My[0] key[1] is[4] on[3] the table[2]. The money[5] is[9] in[8] my[6] cupboard[7]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "note",
+     "q": "What must the son not do?",
+     "a": "Touch Papa's cigarettes",
+     "wrong": [
+      [
+       "Give Grandmother milk",
+       "दादी को दूध दो is a command to do it, with no मत."
+      ],
+      [
+       "Feed the dog",
+       "कुत्ते को खाना खिलाओ is a command to do it, with no मत."
+      ],
+      [
+       "Pay the dhobi",
+       "रात को धोबी को पैसे देना is a command to do it, for tonight."
+      ]
+     ],
+     "why": "मत छूना is a negative command: “don't touch”. The infinitive छूना used as a command is a request for later, and पापा की agrees with सिग्रेट, which is feminine.",
+     "say": "और पापा की सिग्रेट मत छूना !",
+     "en": "And[0] {don't}[4] touch[5] Papa's[1+2] cigarettes[3]!",
+     "few": true
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "sharma",
+     "q": "Whose is the black car?",
+     "a": "Mr Sharma's son's",
+     "wrong": [
+      [
+       "Mr Sharma's",
+       "लाल गाड़ी उनकी है — Mr Sharma's car is the red one."
+      ],
+      [
+       "Mr Sharma's daughter's",
+       "काली गाड़ी उनके बेटे की है — बेटा means “son”, not daughter."
+      ],
+      [
+       "Sangita's",
+       "काली गाड़ी उनके बेटे की है, “his son's”."
+      ],
+      [
+       "Raj's",
+       "काली गाड़ी उनके बेटे की है, “his son's”."
+      ],
+      [
+       "Both Mr Sharma's and his son's",
+       "लेकिन sets the two cars apart: the red one is his, the black one his son's."
+      ]
+     ],
+     "why": "In उनके बेटे की, बेटा is oblique, बेटे, before की. की agrees with गाड़ी, which is feminine.",
+     "say": "लाल गाड़ी उनकी है, लेकिन काली गाड़ी उनके बेटे की है ।",
+     "en": "The red[0] car[1] is[3] his[2], but[4] the black[5] car[6] is[10] his[7] son's[8+9]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "sharma",
+     "q": "Who is Sangita?",
+     "a": "Mr Sharma's daughter, who owns the white dog",
+     "wrong": [
+      [
+       "Mr Sharma's daughter, who owns the black car",
+       "The black car is the son's: काली गाड़ी उनके बेटे की है."
+      ],
+      [
+       "Mr Sharma's wife, who owns the white dog",
+       "उनकी बेटी means “his daughter”."
+      ],
+      [
+       "Mr Sharma's son's daughter",
+       "उनकी बेटी is Mr Sharma's own daughter."
+      ],
+      [
+       "Mr Sharma's daughter, who owns the red car",
+       "लाल गाड़ी उनकी है — the red car is Mr Sharma's."
+      ],
+      [
+       "The servant, who owns the white dog",
+       "उनकी बेटी का नाम संगीता है — she is the daughter."
+      ]
+     ],
+     "why": "उनकी बेटी का नाम संगीता है means “his daughter's name is Sangita”. In सफ़ेद कुत्ता संगीता का है, का agrees with कुत्ता.",
+     "say": "उनकी बेटी का नाम संगीता है । सफ़ेद कुत्ता संगीता का है ।",
+     "en": "His[0] daughter's[1+2] name[3] is[5] Sangita[4]. The white[6] dog[7] is[10] Sangita's[8+9]."
+    },
+    {
+     "id": "rd:6",
+     "t": "mc",
+     "p": "sharma",
+     "q": "Who is Raj?",
+     "a": "Mr Sharma's servant",
+     "wrong": [
+      [
+       "Mr Sharma's son",
+       "नौकर means “servant”: शर्मा जी के नौकर का नाम राज है."
+      ],
+      [
+       "The owner of the black car",
+       "The black car is उनके बेटे की, “his son's”, not the servant's."
+      ],
+      [
+       "The owner of the big house",
+       "यह बड़ा मकान श्री शर्मा का है — the house is Mr Sharma's."
+      ],
+      [
+       "The owner of the white dog",
+       "सफ़ेद कुत्ता संगीता का है — the dog is Sangita's."
+      ]
+     ],
+     "why": "शर्मा जी के नौकर का नाम is “Mr Sharma's servant's name”. के is used because नौकर is followed by का, and the second का agrees with नाम.",
+     "say": "शर्मा जी के नौकर का नाम राज है ।",
+     "en": "{Mr Sharma's}[0+1+2] servant's[3+4] name[5] is[7] Raj[6].",
+     "few": true
+    }
+   ]
   }
  ],
  "test": {
   "vocab": 4,
   "verb": 1,
-  "cmd": 3,
+  "cmd": 2,
   "irr": 2,
   "neg": 2,
-  "ka": 3,
+  "ka": 2,
   "ko": 2,
-  "build": 3,
+  "build": 2,
   "meaning": 1,
-  "usage": 1
+  "usage": 1,
+  "read": 3
+ },
+ "passages": {
+  "note": {
+   "title": "A note on the table",
+   "hi": [
+    "बेटा, आज मैं दफ़्तर में हूँ और पापा बाज़ार में हैं ।",
+    "दादी को दूध दो ।",
+    "कुत्ते को खाना खिलाओ, लेकिन उसे दूध मत दो ।",
+    "मेरी चाबी मेज़ पर है ।",
+    "रात को धोबी को पैसे देना ।",
+    "पैसे मेरी अलमारी में हैं ।",
+    "और पापा की सिग्रेट मत छूना !"
+   ]
+  },
+  "sharma": {
+   "title": "Whose is it?",
+   "hi": [
+    "यह बड़ा मकान श्री शर्मा का है ।",
+    "लाल गाड़ी उनकी है, लेकिन काली गाड़ी उनके बेटे की है ।",
+    "उनकी बेटी का नाम संगीता है ।",
+    "सफ़ेद कुत्ता संगीता का है ।",
+    "शर्मा जी के नौकर का नाम राज है ।"
+   ]
+  }
  },
  "distractors": {
   "लि": "li",
@@ -2985,7 +3233,6 @@
   "लिखिएगा": "likhiegā",
   "पीजिएगा": "pījiegā",
   "किसके": "kiske",
-  "उनकी": "unkī",
   "नौकरो": "naukro",
   "धोइए": "dhoie",
   "बैठा": "baiṭhā"

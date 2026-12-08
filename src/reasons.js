@@ -17,13 +17,13 @@ function rqHeads(s){
   rqWords(s).forEach(w => { o.add(w); ((WP_OF && WP_OF[w]) || []).forEach(h => o.add(h)); });
   return o;
 }
-const rqText = it => [it.q, it.hi, it.say, it.a, (it.ans || []).join(" "), (it.extra || []).join(" "), it.why, it.order, ...(it.wrong || []).flat()].filter(Boolean).join(" ");
+const rqText = it => [it.q, it.hi, ...(it.pass ? it.pass.hi : []), it.say, it.a, (it.ans || []).join(" "), (it.extra || []).join(" "), it.why, it.order, ...(it.wrong || []).flat()].filter(Boolean).join(" ");
 const rqSplit = ps => [...new Set(ps.flatMap(sentences))];
 /* every usable wrong-option sentence of a unit, with the lesson it comes from and its headwords */
 function rqPool(u){
   if (u._rq) return u._rq;
   const out = new Map();
-  Object.values(u._items).forEach(o => rqSplit([o.why, o.order, ...(o.wrong || []).map(w => w[1])].filter(Boolean)).forEach(s => {
+  Object.values(u._items).filter(o => !o.pass).forEach(o => rqSplit([o.why, o.order, ...(o.wrong || []).map(w => w[1])].filter(Boolean)).forEach(s => {
     if (!out.has(s) && !RQ_CONTEXT.test(s) && !RQ_GENERAL.test(s) && rqWords(s).length) out.set(s, {s, l: o._lesson, h: rqHeads(s)});
   }));
   return (u._rq = [...out.values()]);

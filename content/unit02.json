@@ -10,7 +10,8 @@
   "agree": "Agreement",
   "plural": "Plurals",
   "usage": "Usage and conventions",
-  "meaning": "Reading sentences"
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
  },
  "vocab": [
   {
@@ -2491,16 +2492,240 @@
      "why": "जी after a name is polite and cordial, about as formal as आप."
     }
    ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "sharma",
+     "q": "What is Mr Sharma like?",
+     "a": "Very strict, but not a bad man",
+     "wrong": [
+      [
+       "Very strict, and a bad man",
+       "नहीं goes with बुरे — बुरे नहीं हैं, “are not bad”."
+      ],
+      [
+       "Not strict at all",
+       "बहुत सख़्त हैं means “are very strict”."
+      ],
+      [
+       "Not strict, and not bad",
+       "There is no नहीं with सख़्त — वे बहुत सख़्त हैं."
+      ],
+      [
+       "Kind, and never angry",
+       "The next sentence says आज वे बहुत नाराज़ हैं, “today he is very angry”."
+      ],
+      [
+       "Very strict, and a student",
+       "श्री शर्मा अध्यापक हैं — he is a teacher."
+      ]
+     ],
+     "why": "सख़्त means “strict” and बुरा “bad”. वे and the plural हैं are used for Mr Sharma out of respect, so बुरा becomes बुरे.",
+     "say": "श्री शर्मा अध्यापक हैं । वे बहुत सख़्त हैं, लेकिन बुरे नहीं हैं ।",
+     "en": "Mr[0] Sharma[1] is[3] a teacher[2]. He[4] is[7] very[5] strict[6], but[8] {he is}[11] not[10] bad[9]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "sharma",
+     "q": "Why is Mr Sharma angry today?",
+     "a": "Rishi and Kamla are not here",
+     "wrong": [
+      [
+       "The weather is bad",
+       "The reason comes after क्योंकि, “because”: ऋषि और कमला यहाँ नहीं हैं."
+      ],
+      [
+       "Rishi and Kamla are here",
+       "नहीं makes it negative: यहाँ नहीं हैं, “are not here”."
+      ],
+      [
+       "Only Kamla is not here",
+       "ऋषि और कमला means “Rishi and Kamla”: neither of them is here."
+      ],
+      [
+       "He is a bad man",
+       "वे … बुरे नहीं हैं — he is not a bad man. The reason comes after क्योंकि."
+      ],
+      [
+       "He is ill",
+       "वे बहुत नाराज़ हैं says he is angry, and क्योंकि gives the reason: two students are missing."
+      ]
+     ],
+     "why": "क्योंकि means “because” and gives the reason. यहाँ नहीं हैं means “are not here”, with the plural for two people.",
+     "say": "आज वे बहुत नाराज़ हैं, क्योंकि ऋषि और कमला यहाँ नहीं हैं ।",
+     "en": "Today[0] he[1] is[4] very[2] angry[3], because[5] Rishi[6] and[7] Kamla[8] are[11] not[10] here[9]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "sharma",
+     "q": "Which of these is true?",
+     "a": "Rishi is ill, and Kamla isn't, but she is worried",
+     "wrong": [
+      [
+       "Kamla is ill, and Rishi isn't, but he is worried",
+       "It is the other way round: ऋषि बीमार है, and कमला बीमार नहीं है."
+      ],
+      [
+       "Both of them are ill",
+       "कमला बीमार नहीं है — Kamla is not ill."
+      ],
+      [
+       "Neither of them is ill",
+       "ऋषि बीमार है — Rishi is ill."
+      ],
+      [
+       "Rishi is ill, and Kamla is happy",
+       "परेशान means “worried”: लेकिन वह परेशान है."
+      ],
+      [
+       "Kamla is ill and worried",
+       "नहीं makes it negative: कमला बीमार नहीं है."
+      ]
+     ],
+     "why": "बीमार means “ill” and परेशान “worried, troubled”. लेकिन turns from what Kamla is not to what she is.",
+     "say": "ऋषि बीमार है । कमला बीमार नहीं है, लेकिन वह परेशान है ।",
+     "en": "Rishi[0] is[2] ill[1]. Kamla[3] is[6] not[5] ill[4], but[7] she[8] is[10] worried[9]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "pratap",
+     "q": "What do Pratap and Sangita look like?",
+     "a": "Pratap is short and fat, Sangita tall and thin",
+     "wrong": [
+      [
+       "Pratap is tall and thin, Sangita short and fat",
+       "It is the other way round: प्रताप छोटा और मोटा है."
+      ],
+      [
+       "Both are tall and thin",
+       "प्रताप छोटा और मोटा है — Pratap is short and fat."
+      ],
+      [
+       "Both are short and fat",
+       "लेकिन turns to Sangita, who is लंबी और पतली, “tall and thin”."
+      ],
+      [
+       "Pratap is short and thin, Sangita tall and fat",
+       "मोटा means “fat” and goes with Pratap. पतली, “thin”, goes with Sangita."
+      ],
+      [
+       "Pratap is tall and fat, Sangita short and thin",
+       "छोटा means “short” and goes with Pratap. लंबी, “tall”, goes with Sangita."
+      ]
+     ],
+     "why": "The endings show who is meant: छोटा and मोटा are masculine, for Pratap, and लंबी and पतली are feminine, for Sangita.",
+     "say": "प्रताप छोटा और मोटा है, लेकिन संगीता लंबी और पतली है ।",
+     "en": "Pratap[0] is[4] short[1] and[2] fat[3], but[5] Sangita[6] is[10] tall[7] and[8] thin[9]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "pratap",
+     "q": "What do Pratap and Sangita have in common?",
+     "a": "Both are students",
+     "wrong": [
+      [
+       "Both are teachers",
+       "छात्र and छात्रा mean “student”, a man and a woman."
+      ],
+      [
+       "Both are tall",
+       "प्रताप छोटा … है — Pratap is short."
+      ],
+      [
+       "Only Pratap is a student",
+       "भी means “too”: संगीता भी छात्रा है, “Sangita is a student too”."
+      ],
+      [
+       "Both are fat",
+       "संगीता … पतली है — Sangita is thin."
+      ],
+      [
+       "Only Sangita is a student",
+       "प्रताप छात्र है — Pratap is a student as well."
+      ]
+     ],
+     "why": "छात्र is a male student and छात्रा a female one. भी after संगीता means “Sangita too”.",
+     "say": "प्रताप छात्र है और संगीता भी छात्रा है ।",
+     "en": "Pratap[0] is[2] a student[1] and[3] Sangita[4] is[7] a student[6] too[5]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "pratap",
+     "q": "How are they today?",
+     "a": "Sangita is ill, and Pratap is worried because of it",
+     "wrong": [
+      [
+       "Pratap is ill, and Sangita is worried because of it",
+       "It is the other way round: संगीता … बीमार है, and प्रताप भी परेशान है."
+      ],
+      [
+       "Both are ill",
+       "Pratap is परेशान, “worried”, क्योंकि संगीता बीमार है, “because Sangita is ill”."
+      ],
+      [
+       "Sangita is ill, but Pratap is happy",
+       "प्रताप भी परेशान है — Pratap is worried too."
+      ],
+      [
+       "Both are happy",
+       "आज संगीता ख़ुश नहीं है — today Sangita is not happy."
+      ],
+      [
+       "Sangita is worried, but she isn't ill",
+       "There is no नहीं with बीमार — क्योंकि वह बीमार है, “because she is ill”."
+      ]
+     ],
+     "why": "Each sentence gives its reason after क्योंकि, “because”. भी after प्रताप means Pratap is unhappy too.",
+     "say": "आज संगीता ख़ुश नहीं है, क्योंकि वह बीमार है । प्रताप भी परेशान है, क्योंकि संगीता बीमार है ।",
+     "en": "Today[0] Sangita[1] is[4] not[3] happy[2], because[5] she[6] is[8] ill[7]. Pratap[9] is[12] worried[11] too[10], because[13] Sangita[14] is[16] ill[15]."
+    }
+   ]
   }
  ],
  "test": {
   "vocab": 5,
-  "ask": 4,
-  "agree": 4,
+  "ask": 2,
+  "agree": 3,
   "plural": 2,
   "build": 3,
   "meaning": 2,
-  "usage": 3
+  "usage": 3,
+  "read": 3
+ },
+ "passages": {
+  "sharma": {
+   "title": "An angry teacher",
+   "hi": [
+    "श्री शर्मा अध्यापक हैं ।",
+    "वे बहुत सख़्त हैं, लेकिन बुरे नहीं हैं ।",
+    "आज वे बहुत नाराज़ हैं, क्योंकि ऋषि और कमला यहाँ नहीं हैं ।",
+    "ऋषि बीमार है ।",
+    "कमला बीमार नहीं है, लेकिन वह परेशान है ।",
+    "आज मौसम भी बहुत ख़राब है ।"
+   ]
+  },
+  "pratap": {
+   "title": "Pratap and Sangita",
+   "hi": [
+    "प्रताप और संगीता भाई और बहिन हैं ।",
+    "प्रताप छोटा और मोटा है, लेकिन संगीता लंबी और पतली है ।",
+    "प्रताप छात्र है और संगीता भी छात्रा है ।",
+    "आज संगीता ख़ुश नहीं है, क्योंकि वह बीमार है ।",
+    "प्रताप भी परेशान है, क्योंकि संगीता बीमार है ।"
+   ]
+  }
  },
  "distractors": {
   "ख़ुशी": "khuśī",

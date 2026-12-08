@@ -11,7 +11,8 @@
   "adj": "Oblique adjectives and possessives",
   "pron": "Oblique pronouns",
   "usage": "Rules and word order",
-  "meaning": "Reading sentences"
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
  },
  "vocab": [
   {
@@ -2806,18 +2807,243 @@
      "why": "The noun takes the oblique plural -ों; an adjective not ending in -ा stays the same."
     }
    ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "home",
+     "q": "What is the narrator's home like?",
+     "a": "Small but airy, with two rooms and a kitchen",
+     "wrong": [
+      [
+       "Big and airy, with two rooms and a kitchen",
+       "छोटा means “small”: मेरा घर छोटा है."
+      ],
+      [
+       "Small and stuffy, with two rooms and a kitchen",
+       "हवादार means “airy”: बहुत हवादार है."
+      ],
+      [
+       "Small but airy, with three rooms",
+       "दो कमरे is “two rooms”, and the third space is एक रसोईघर, “a kitchen”."
+      ],
+      [
+       "Small but airy, with two rooms and no kitchen",
+       "घर में … एक रसोईघर है — there is a kitchen."
+      ],
+      [
+       "Big and stuffy, with one room",
+       "मेरा घर छोटा है, लेकिन बहुत हवादार है, and it has दो कमरे, “two rooms”."
+      ]
+     ],
+     "why": "घर में … है is “in the house there is …”: the place comes first. With two things the verb agrees with the nearer one, एक रसोईघर, so it is है.",
+     "say": "मेरा घर छोटा है, लेकिन बहुत हवादार है । घर में दो कमरे और एक रसोईघर है ।",
+     "en": "My[0] home[1] is[3] small[2], but[4] {it is}[7] very[5] airy[6]. In[9] the house[8] {there are}[15] two[10] rooms[11] and[12] a[13] kitchen[14]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "home",
+     "q": "What is in the cupboard?",
+     "a": "Only clothes",
+     "wrong": [
+      [
+       "Clothes and books",
+       "सिर्फ़ means “only”: अलमारी में सिर्फ़ कपड़े हैं."
+      ],
+      [
+       "Books and glasses",
+       "अलमारी में सिर्फ़ कपड़े हैं — only clothes are in the cupboard."
+      ],
+      [
+       "Nothing at all",
+       "कपड़े हैं — there are clothes in it."
+      ],
+      [
+       "The bed",
+       "पलंग, “bed”, stands beside the cupboard in the big room, not in it. अलमारी में सिर्फ़ कपड़े हैं."
+      ],
+      [
+       "Clothes and a chair",
+       "सिर्फ़ कपड़े means “only clothes”."
+      ]
+     ],
+     "why": "अलमारी में means “in the cupboard”, and सिर्फ़ means “only”.",
+     "say": "अलमारी में सिर्फ़ कपड़े हैं ।",
+     "en": "In[1] the cupboard[0] {there are}[4] only[2] clothes[3]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "home",
+     "q": "Where are the narrator's glasses?",
+     "a": "In the small room, on the table",
+     "wrong": [
+      [
+       "In the big room, on the bed",
+       "The big room has the पलंग, “bed”. चश्मा is मेज़ पर, “on the table”."
+      ],
+      [
+       "In the big room, on the table",
+       "मेज़, “table”, is in the small room: छोटे कमरे में एक मेज़ … है."
+      ],
+      [
+       "In the kitchen",
+       "रसोईघर is where his wife is. चश्मा is मेज़ पर, “on the table”."
+      ],
+      [
+       "In the small room, on a chair",
+       "पर follows मेज़ — मेज़ पर … मेरा चश्मा है, “on the table”."
+      ],
+      [
+       "In the cupboard",
+       "अलमारी में सिर्फ़ कपड़े हैं — only clothes."
+      ]
+     ],
+     "why": "Two sentences together give the answer: the glasses are on the table, and the table is in the small room. छोटे is the oblique of छोटा, because कमरे is followed by में.",
+     "say": "छोटे कमरे में एक मेज़ और दो कुरसियाँ हैं । मेज़ पर मेरी किताबें और मेरा चश्मा है ।",
+     "en": "In[2] the small[0] room[1] {there are}[8] a[3] table[4] and[5] two[6] chairs[7]. On[10] the table[9] {there are}[16] my[11] books[12] and[13] my[14] glasses[15]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "village",
+     "q": "Where is the narrator's husband?",
+     "a": "In a small village in India",
+     "wrong": [
+      [
+       "In London",
+       "लेकिन sets the two apart: मेरे पति भारत में हैं, लेकिन मैं लंदन में हूँ."
+      ],
+      [
+       "In a big city in India",
+       "छोटे गाँव में means “in a small village”."
+      ],
+      [
+       "In a small village near London",
+       "मेरे पति भारत में हैं — her husband is in India."
+      ],
+      [
+       "In India, in a big house",
+       "The sentence after says एक छोटे गाँव में, “in a small village”."
+      ],
+      [
+       "In a small house in London",
+       "मेरे पति भारत में हैं — he is in India."
+      ]
+     ],
+     "why": "मेरे agrees with पति, who is spoken of with respect in the plural, so हैं and वे. छोटे is oblique because गाँव is followed by में.",
+     "say": "मेरे पति भारत में हैं, लेकिन मैं लंदन में हूँ । वे एक छोटे गाँव में हैं ।",
+     "en": "My[0] husband[1] is[4] in[3] India[2], but[5] I[6] am[9] in[8] London[7]. He[10] is[15] in[14] a[11] small[12] village[13]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "village",
+     "q": "What is the village like?",
+     "a": "It has only four houses, but the people there are very happy",
+     "wrong": [
+      [
+       "It has a lot of houses, and the people are happy",
+       "सिर्फ़ चार घर means “only four houses”."
+      ],
+      [
+       "It has only four houses, and the people are unhappy",
+       "There is no नहीं — लोग बहुत ख़ुश हैं, “the people are very happy”."
+      ],
+      [
+       "It is a very big city",
+       "बहुत बड़ा शहर is London. The village has सिर्फ़ चार घर, “only four houses”."
+      ],
+      [
+       "It has four houses and a great many people",
+       "बहुत-सारे लोग, “a great many people”, are in London."
+      ],
+      [
+       "It has four houses, and nobody lives there",
+       "वहाँ लोग बहुत ख़ुश हैं — there are people, and they are very happy."
+      ]
+     ],
+     "why": "सिर्फ़ means “only”. वहाँ, “there”, is the village.",
+     "say": "गाँव में सिर्फ़ चार घर हैं, लेकिन वहाँ लोग बहुत ख़ुश हैं ।",
+     "en": "In[1] the village[0] {there are}[5] only[2] four[3] houses[4], but[6] there[7] the people[8] are[11] very[9] happy[10]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "village",
+     "q": "Who is in London?",
+     "a": "The narrator and her children",
+     "wrong": [
+      [
+       "Only the narrator",
+       "भी means “too”: मेरे बच्चे भी यहाँ … हैं, “my children are here too”."
+      ],
+      [
+       "Only the children",
+       "मैं लंदन में हूँ — the narrator is in London as well."
+      ],
+      [
+       "The narrator, her husband and her children",
+       "मेरे पति भारत में हैं — her husband is in India."
+      ],
+      [
+       "Her husband and her children",
+       "Her husband is भारत में, “in India”."
+      ],
+      [
+       "Nobody from her family",
+       "मेरे बच्चे भी यहाँ लंदन में हैं — her children are in London."
+      ]
+     ],
+     "why": "भी after बच्चे means “the children too”, as well as the narrator. यहाँ, “here”, is where the narrator is.",
+     "say": "मेरे पति भारत में हैं, लेकिन मैं लंदन में हूँ । मेरे बच्चे भी यहाँ लंदन में हैं ।",
+     "en": "My[0] husband[1] is[4] in[3] India[2], but[5] I[6] am[9] in[8] London[7]. My[10] children[11] are[16] here[13] in[15] London[14] too[12]."
+    }
+   ]
   }
  ],
  "test": {
   "vocab": 4,
-  "post": 3,
-  "obl": 3,
+  "post": 2,
+  "obl": 2,
   "oforms": 2,
-  "adj": 3,
+  "adj": 2,
   "pron": 2,
   "build": 3,
   "meaning": 1,
-  "usage": 1
+  "usage": 1,
+  "read": 3
+ },
+ "passages": {
+  "home": {
+   "title": "My home",
+   "hi": [
+    "मेरा घर छोटा है, लेकिन बहुत हवादार है ।",
+    "घर में दो कमरे और एक रसोईघर है ।",
+    "बड़े कमरे में मेरा पलंग और एक अलमारी है ।",
+    "अलमारी में सिर्फ़ कपड़े हैं ।",
+    "छोटे कमरे में एक मेज़ और दो कुरसियाँ हैं ।",
+    "मेज़ पर मेरी किताबें और मेरा चश्मा है ।",
+    "मेरी पत्नी अभी रसोईघर में है ।"
+   ]
+  },
+  "village": {
+   "title": "Far from home",
+   "hi": [
+    "मेरे पति भारत में हैं, लेकिन मैं लंदन में हूँ ।",
+    "वे एक छोटे गाँव में हैं ।",
+    "गाँव में सिर्फ़ चार घर हैं, लेकिन वहाँ लोग बहुत ख़ुश हैं ।",
+    "लंदन बहुत बड़ा शहर है और यहाँ बहुत-सारे लोग हैं ।",
+    "मेरे बच्चे भी यहाँ लंदन में हैं ।"
+   ]
+  }
  },
  "distractors": {
   "कमरें": "kamrẽ",

@@ -127,15 +127,27 @@ header.uhead h1{min-width:0}
 .runhead{display:flex;align-items:center;gap:12px}
 .runhead .bar{flex:1;height:10px;border-radius:5px}
 .x{border:0;background:none;font-size:15px;color:var(--muted);padding:4px 6px;text-decoration:underline}
+.trpeek{flex:none;width:34px;height:34px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--muted);text-decoration:none;font:italic 600 17px/1 var(--body)}
+.trpeek[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 .count{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
 .q{font-size:18px;font-weight:600;margin:0;text-wrap:balance}
 .prompt{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;gap:14px;align-items:center}
 .prompt .txt{flex:1;min-width:0}
 .big{font-family:var(--display);font-size:32px;line-height:1.35;overflow-wrap:anywhere}
 .tr{font-style:italic;color:var(--muted);font-size:15px;overflow-wrap:anywhere}
-body.notr .tr{display:none}
+body.notr:not(.peek) .tr{display:none}
 .spk{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--paper);display:grid;place-items:center}
 .spk svg{width:22px;height:22px;fill:var(--ink)}
+/* reading passage above its questions */
+.passage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px 6px}
+.passage .phead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.passage h3{margin:0;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.passage .spk{width:38px;height:38px}
+.passage .pline{margin:0 0 12px;padding:2px 8px;border-left:3px solid transparent;border-radius:4px}
+.passage .pline .hi{display:block;font-family:var(--display);font-size:22px;line-height:1.45;overflow-wrap:anywhere}
+.passage .pline .tr{display:block;font-size:14px}
+.passage .pline.ev{border-left-color:var(--info);background:var(--info-bg)}
+@media (max-width:460px){.passage .pline .hi{font-size:20px}}
 .spk.big-spk{width:76px;height:76px;background:var(--btn);border-color:var(--btn)}
 .spk.big-spk svg{width:34px;height:34px;fill:var(--btn-ink)}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -247,7 +259,7 @@ body.notr .tr{display:none}
 .sndr .i{text-decoration:underline dotted;text-underline-offset:4px}
 .sndr .s{color:var(--muted)}
 /* word endings in explanations (-े -e): the romanisation stays with hints off; a lone vowel sign sits on a muted dotted circle */
-body.notr .tr.tre{display:inline}
+body.notr:not(.peek) .tr.tre{display:inline}
 .he{white-space:nowrap}
 .he .hy{color:var(--muted)}
 .he .hi{font-size:1.45em}

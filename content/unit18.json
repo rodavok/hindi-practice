@@ -12,7 +12,8 @@
   "trans": "Transitive pairs",
   "caus": "Causatives",
   "usage": "Rules and usage",
-  "meaning": "Reading sentences"
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
  },
  "vocab": [
   {
@@ -3067,18 +3068,275 @@
      "why": "Participles can be “possessed” like nouns: माँ का बनाया खाना “food made by Mother”, आपके रहते “while you're here”. A possessed transitive with an intransitive shows a failed attempt (मेरे उठाए भी वह नहीं उठा)."
     }
    ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "tailor",
+     "q": "What did the sister need, and what did she find at the tailor's?",
+     "a": "She needed a new salwar kameez made for her wedding, and the shop was shut",
+     "wrong": [
+      [
+       "She needed to sew a new salwar kameez herself, and the shop was shut",
+       "सिलवानी is a causative in -वा-: she needed to have it sewn, by a tailor."
+      ],
+      [
+       "She needed a new salwar kameez made for a friend's wedding, and the shop was shut",
+       "अपनी शादी के लिए — for her own wedding."
+      ],
+      [
+       "She needed a new salwar kameez made for her wedding, and the tailor was too busy",
+       "दर्ज़ी की दुकान बंद थी — the shop was shut."
+      ],
+      [
+       "She needed her old salwar kameez mended, and the shop was shut",
+       "एक नई सलवार क़मीज़ — a new one."
+      ],
+      [
+       "She needed a new salwar kameez made for her wedding, and the tailor made it at once",
+       "लेकिन … दुकान बंद थी — the shop was shut."
+      ]
+     ],
+     "why": "को … सिलवानी थी is “had to have sewn”: the infinitive agrees with क़मीज़, feminine. सिलवानी is from सिलवाना, “to have sewn”.",
+     "say": "मेरी बहिन को अपनी शादी के लिए एक नई सलवार क़मीज़ सिलवानी थी । वह दर्ज़ी के पास गई, लेकिन दर्ज़ी की दुकान बंद थी ।",
+     "en": "My[0] sister[1+2] {had to}[12] have[11] a[7] new[8] {salwar kameez}[9+10] made for[5+6] her[3] wedding[4]. She[13] went[17] to[15+16] the tailor[14], but[18] the tailor's[19+20] shop[21] was[23] shut[22]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "tailor",
+     "q": "What did the old man outside the shop say?",
+     "a": "That the tailor was ill and had been lying in bed at home for a week",
+     "wrong": [
+      [
+       "That he himself was the tailor, and he was ill",
+       "उसने बताया कि दर्ज़ी बीमार है — he spoke about the tailor, someone else."
+      ],
+      [
+       "That the tailor had gone to another town",
+       "घर पर लेटा हुआ है — the tailor was lying at home."
+      ],
+      [
+       "That the tailor had been ill for a month",
+       "एक हफ़्ते से means “for a week”."
+      ],
+      [
+       "That the tailor was at home, but quite well",
+       "दर्ज़ी बीमार है — the tailor was ill."
+      ],
+      [
+       "That the tailor was ill and was sitting outside the shop",
+       "It was the old man who was बैठा हुआ outside. The tailor was लेटा हुआ at home."
+      ]
+     ],
+     "why": "बैठा हुआ and लेटा हुआ are participles with हुआ, showing a state: “seated”, “lying down”. एक हफ़्ते से is “for a week”, up to now.",
+     "say": "दुकान के बाहर एक बूढ़ा आदमी बैठा हुआ था । उसने बताया कि दर्ज़ी बीमार है और एक हफ़्ते से घर पर लेटा हुआ है ।",
+     "en": "An[3] old[4] man[5] {was sitting}[6+7+8] outside[1+2] the shop[0]. He[9] said[10] that[11] the tailor[12] was[14] ill[13] and[15] {had been lying}[21+22+23] at[20] home[19] for[18] a[16] week[17]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "tailor",
+     "q": "What did the sister do then?",
+     "a": "Without thinking, she had the kameez made by her friend's tailor",
+     "wrong": [
+      [
+       "After thinking it over carefully, she had the kameez made by her friend's tailor",
+       "बिना सोचे means “without thinking”."
+      ],
+      [
+       "Without thinking, she sewed the kameez herself",
+       "सिलवाई is causative: she had it sewn, दर्ज़ी से, by a tailor."
+      ],
+      [
+       "Without thinking, she had the kameez made by her friend",
+       "सहेली के दर्ज़ी से — by her friend's tailor."
+      ],
+      [
+       "She waited a week for her own tailor",
+       "सहेली के दर्ज़ी से … सिलवाई — she went to another tailor."
+      ],
+      [
+       "Without thinking, she had the kameez made by the old man",
+       "सहेली के दर्ज़ी से — it was her friend's tailor."
+      ]
+     ],
+     "why": "बिना with the oblique -े form of the verb stem, बिना सोचे, is “without thinking”. With a causative, the person who does the work takes से — दर्ज़ी से.",
+     "say": "मेरी बहिन ने बिना सोचे अपनी सहेली के दर्ज़ी से क़मीज़ सिलवाई ।",
+     "en": "Without[3] thinking[4], my[0] sister[1+2] had[11] the kameez[10] made by[9] her[5] friend's[6+7] tailor[8]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "tailor",
+     "q": "What did she find, and when?",
+     "a": "As soon as she got home, she saw that the kameez was very loose",
+     "wrong": [
+      [
+       "As soon as she got home, she saw that the kameez was very tight",
+       "ढीली means “loose”."
+      ],
+      [
+       "A few days later, she saw that the kameez was very loose",
+       "पहुँचते ही means “as soon as she arrived”."
+      ],
+      [
+       "While still at the shop, she saw that the kameez was very loose",
+       "घर पहुँचते ही — it was on getting home."
+      ],
+      [
+       "As soon as she got home, she saw that the kameez fitted well",
+       "लेकिन … बहुत ढीली है — it was very loose."
+      ],
+      [
+       "As soon as she got home, she saw that the salwar was very loose",
+       "It was the क़मीज़ that was loose."
+      ]
+     ],
+     "why": "-ते ही is “as soon as”: पहुँचते ही, “as soon as she reached”. ढीली is feminine, agreeing with क़मीज़.",
+     "say": "लेकिन घर पहुँचते ही उसने देखा कि क़मीज़ बहुत ढीली है ।",
+     "en": "But[0] {as soon as she reached}[2+3] home[1], she[4] saw[5] that[6] the kameez[7] was[10] very[8] loose[9]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "river",
+     "q": "Where was the narrator, and what did he see?",
+     "a": "Strolling by the river in the evening, he saw a child drowning",
+     "wrong": [
+      [
+       "Strolling by the river in the evening, he saw a child swimming happily",
+       "डूबता हुआ बच्चा is a drowning child."
+      ],
+      [
+       "Strolling by the river in the morning, he saw a child drowning",
+       "शाम को means “in the evening”."
+      ],
+      [
+       "Swimming in the river in the evening, he saw a child drowning",
+       "टहल रहा था — he was strolling, on the bank, किनारे."
+      ],
+      [
+       "Strolling by the river in the evening, he saw a child who had already drowned",
+       "डूबता हुआ, with -ता, is still going under, not over and done."
+      ],
+      [
+       "Strolling by the river in the evening, he saw a woman drowning",
+       "एक डूबता हुआ बच्चा — it was a child."
+      ]
+     ],
+     "why": "डूबता हुआ is the imperfective participle with हुआ, used as an adjective: “drowning”, still going on. नदी के किनारे is “on the bank of the river”.",
+     "say": "शाम को मैं नदी के किनारे टहल रहा था । मैंने पानी में एक डूबता हुआ बच्चा देखा ।",
+     "en": "{In the evening}[0+1] I[2] {was strolling}[6+7+8] {along the bank of}[4+5] the river[3]. I[9] saw[16] a[12] drowning[13+14] child[15] in[11] the water[10]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "river",
+     "q": "What did the narrator do, and how was the child?",
+     "a": "He ran into the water and pulled the child out, and the child was frightened and crying",
+     "wrong": [
+      [
+       "He shouted for help from the bank, and the child was frightened and crying",
+       "मैं दौड़कर पानी में गया — he ran into the water himself."
+      ],
+      [
+       "He ran into the water and pulled the child out, and the child was laughing",
+       "रो रहा था means “was crying”."
+      ],
+      [
+       "He ran into the water and pulled the child out, and the child was quite calm",
+       "डरा हुआ था — the child was frightened."
+      ],
+      [
+       "Someone else pulled the child out, and the child was frightened and crying",
+       "मैंने बच्चे को बाहर निकाला — the narrator did."
+      ],
+      [
+       "He ran into the water, but couldn't get the child out",
+       "बच्चे को बाहर निकाला — he got the child out."
+      ]
+     ],
+     "why": "डरा हुआ is the perfective participle with हुआ — “frightened”, a state. निकालना is “to take out”, and it is transitive, so the child takes को.",
+     "say": "मैं दौड़कर पानी में गया और मैंने बच्चे को बाहर निकाला । बच्चा डरा हुआ था और रो रहा था ।",
+     "en": "I[0] ran[1+4] into[3] the water[2] and[5] pulled[6+10] the child[7+8] out[9]. The child[11] was[14] frightened[12+13] and[15] {was crying}[16+17+18]."
+    },
+    {
+     "id": "rd:6",
+     "t": "mc",
+     "p": "river",
+     "q": "What did the child's mother do?",
+     "a": "She stood on the bank shouting, and as soon as she saw the child she began to laugh and cry",
+     "wrong": [
+      [
+       "She jumped into the water, and as soon as she saw the child she began to laugh and cry",
+       "किनारे पर खड़ी थी — she was standing on the bank."
+      ],
+      [
+       "She stood quietly on the bank, and as soon as she saw the child she began to laugh and cry",
+       "चिल्ला रही थी — she was shouting."
+      ],
+      [
+       "She stood on the bank shouting, and as soon as she saw the child she began to laugh",
+       "हँसने और रोने लगी — both laughing and crying."
+      ],
+      [
+       "She stood on the bank shouting, and long after she saw the child she began to laugh and cry",
+       "देखते ही means “as soon as she saw”."
+      ],
+      [
+       "She was at home, and as soon as she saw the child she began to laugh and cry",
+       "किनारे पर खड़ी थी — she was there, on the bank."
+      ]
+     ],
+     "why": "-ते ही is “as soon as”. लगना after the oblique infinitive, हँसने और रोने लगी, is “began to”.",
+     "say": "उसकी माँ किनारे पर खड़ी थी और चिल्ला रही थी । बच्चे को देखते ही वह हँसने और रोने लगी ।",
+     "en": "His[0] mother[1] {was standing}[4+5] on[3] the bank[2] and[6] {was shouting}[7+8+9]. {As soon as}[13] she[14] saw[12] the child[10+11], she began[18] to laugh[15] and[16] cry[17]."
+    }
+   ]
   }
  ],
  "test": {
   "vocab": 4,
-  "part": 3,
-  "adv": 3,
+  "part": 2,
+  "adv": 2,
   "since": 2,
-  "trans": 3,
+  "trans": 2,
   "caus": 3,
   "build": 2,
   "meaning": 1,
-  "usage": 1
+  "usage": 1,
+  "read": 3
+ },
+ "passages": {
+  "tailor": {
+   "title": "The tailor",
+   "hi": [
+    "मेरी बहिन को अपनी शादी के लिए एक नई सलवार क़मीज़ सिलवानी थी ।",
+    "वह दर्ज़ी के पास गई, लेकिन दर्ज़ी की दुकान बंद थी ।",
+    "दुकान के बाहर एक बूढ़ा आदमी बैठा हुआ था ।",
+    "उसने बताया कि दर्ज़ी बीमार है और एक हफ़्ते से घर पर लेटा हुआ है ।",
+    "मेरी बहिन ने बिना सोचे अपनी सहेली के दर्ज़ी से क़मीज़ सिलवाई ।",
+    "लेकिन घर पहुँचते ही उसने देखा कि क़मीज़ बहुत ढीली है ।"
+   ]
+  },
+  "river": {
+   "title": "By the river",
+   "hi": [
+    "शाम को मैं नदी के किनारे टहल रहा था ।",
+    "मैंने पानी में एक डूबता हुआ बच्चा देखा ।",
+    "मैं दौड़कर पानी में गया और मैंने बच्चे को बाहर निकाला ।",
+    "बच्चा डरा हुआ था और रो रहा था ।",
+    "उसकी माँ किनारे पर खड़ी थी और चिल्ला रही थी ।",
+    "बच्चे को देखते ही वह हँसने और रोने लगी ।"
+   ]
+  }
  },
  "distractors": {
   "टूटाई": "ṭūṭāī",
@@ -3107,7 +3365,6 @@
   "पूछकर": "pūchkar",
   "पूछते": "pūchte",
   "सोचकर": "sockar",
-  "रहकर": "rahkar",
   "उठाते": "uṭhāte",
   "उठाकर": "uṭhākar",
   "पहुँचवाना": "pahũcvānā",
