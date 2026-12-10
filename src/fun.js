@@ -236,7 +236,7 @@ function nextUp(){
   if (rp.done.length && app.reviewDay !== today() && rp.missed.length + rp.due.length) return {label:"Daily review", sub:`${rp.missed.length + rp.due.length} due`, go:startReview};
   const u = UNITS.find(x => unlocked(x) && !passed(x));
   if (u){
-    const s = ust(u), l = u._lessons.find(x => !x.test && !(x.needsAudio && !hasAudio()) && (s.best[x.id] || 0) < PASS) || u._lessons.find(x => x.test);
+    const s = ust(u), l = u._lessons.find(x => !x.test && !(x.needsAudio && !hasAudio()) && (lessonBest(u, x) || 0) < PASS) || u._lessons.find(x => x.test);
     return {label:l.title, sub:`Unit ${u.n}${l.test ? "" : ` · lesson ${u._lessons.indexOf(l) + 1}`}`, go:() => start(u, l.id)};
   }
   if (rp.done.length) return {label:"Daily review", sub:"a short mixed set", go:startReview};

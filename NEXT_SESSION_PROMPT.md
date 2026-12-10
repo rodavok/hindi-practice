@@ -18,3 +18,5 @@ Continue the Hindi practice app. Read `CLAUDE.md` first, including "Lessons from
 - `tools/glyphs.js` has no visarga (ः) rule, so दुःख was left out of Unit 18. Adding it would let the word back in.
 - Audio: propose one free, local, Hindi-capable TTS option, preferably Piper, before installing anything. Only `spd-say` is on the machine now. The build already embeds clips from `audio/unitNN/manifest.json`.
 - The local "Explain more" server for `/api/explain`, which reads the API key from an env var and never puts it in the page.
+- The Devanagari script and sound system (book pp. xxi–xxxiv): no alphabet, vowel-sign, consonant-chart or conjunct lessons exist yet. Details in `PROGRESS.md`, “Known issues and not yet done”.
+- Appendixes 1–7 (book pp. 257–264): numbers to 100, money, calendar, kinship, body and health, letterwriting, verb-tense summary. Many of their words are not in the ledger. Details in `PROGRESS.md`.

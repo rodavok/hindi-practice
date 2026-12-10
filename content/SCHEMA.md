@@ -22,7 +22,7 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 | `id`, `n` | `"unit2"`, `2`. `id` is also the localStorage key suffix (`hindi-practice:unit2`). |
 | `title`, `titleHi`, `scope`, `pages` | Display title, a Hindi subtitle, one-line scope (also sent to the LLM helper), book pages read. |
 | `skills` | `{ key: label }` for the item skills used in this unit. `vocab`, `listen` and `build` exist already. |
-| `vocab` | `[{ hi, en, c, g? }]`. `c`: `n` noun, `a` adjective, `p` pronoun, `v` verb, `x` other. `g`: `m`/`f`, required for nouns. Drives the generated word, listening and matching lessons. |
+| `vocab` | `[{ hi, en, c, g? }]`. `c`: `n` noun, `a` adjective, `p` pronoun, `v` verb, `x` other. `g`: `m`/`f`, required for nouns. Drives the generated word, listening and matching lessons, and the unit's “x of y words answered correctly” grade (see CLAUDE.md, word tracking). |
 | `gloss` | `{ hindiWord: "note" }` for words with no English counterpart in alignments (क्या, जी, को…). |
 | `distractors` | `{ form: romanisation }` for wrong-choice forms that are not taught words, including deliberately wrong forms such as लड़काएँ. `writeUnit` fills it with every `fake` form the authoring script declares, used in an item or not. |
 | `untaught` | `{ form: romanisation }` for real forms that appear only in wrong choices and their explanations before the book teaches them (a future or oblique form in an early unit, say). Filled by `writeUnit` from the script's `later` forms and from forms later units teach. Unlike `distractors`, these never pad tile banks. |

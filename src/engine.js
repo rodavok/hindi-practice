@@ -71,7 +71,20 @@ function ust(u){
 }
 /* a unit's progress: best score, missed items, skill counts, review boxes, and hist {lesson id: [[time, %, level], …]}, the last HIST_N runs */
 const HIST_N = 30;
-function unitDefaults(v){ const s = Object.assign({best:{}, missed:{}, skills:{}, srs:{}, hist:{}}, v || {}); s.srs = s.srs || {}; s.hist = s.hist || {}; return s; }
+function unitDefaults(v){
+  const s = Object.assign({best:{}, missed:{}, skills:{}, srs:{}, hist:{}}, v || {}); s.srs = s.srs || {}; s.hist = s.hist || {};
+  if (!s.wd){ // progress from before word tracking: a word answered in a vocabulary lesson has been seen, and is known if its last answer was right
+    s.wd = {};
+    for (const id in s.srs){ const m = id.match(/^v:(.+):(h2e|e2h|listen)$/); if (m){ const w = s.wd[m[1]] = s.wd[m[1]] || [0, 0]; w[0]++; if (s.srs[id][0] > 0) w[1]++; } }
+  }
+  return s;
+}
+/* wd {Hindi word: [times answered, times right]}: a word is seen once answered and known once answered right. Two copies keep the higher counts. */
+function mergeWd(a, b){
+  const out = {};
+  [...new Set([...Object.keys(a || {}), ...Object.keys(b || {})])].forEach(k => { const x = (a || {})[k] || [0, 0], y = (b || {})[k] || [0, 0]; out[k] = [Math.max(x[0], y[0]), Math.max(x[1], y[1])]; });
+  return out;
+}
 /* score histories from two copies: every run either has, by time */
 function mergeHist(a, b){
   const out = {};
@@ -127,6 +140,7 @@ const sync = (() => {
       out.best = Object.assign({}, local.best, remote.best);
       for (const id in local.best) out.best[id] = Math.max(local.best[id] || 0, (remote.best || {})[id] || 0);
       out.hist = mergeHist(local.hist, remote.hist);
+      out.wd = mergeWd(local.wd, remote.wd);
     }
     out._t = Math.max(lt, rt);
     return out;
@@ -194,7 +208,7 @@ function restoreBackup(text){
     else {
       const local = ust(UNITS.find(u => PFX + u.id === k)), best = Object.assign({}, local.best, imp.best);
       for (const id in local.best) best[id] = Math.max(local.best[id] || 0, (imp.best || {})[id] || 0);
-      ustate[k.slice(PFX.length)] = unitDefaults(Object.assign({}, imp, {best, hist: mergeHist(local.hist, imp.hist)}));
+      ustate[k.slice(PFX.length)] = unitDefaults(Object.assign({}, imp, {best, hist: mergeHist(local.hist, imp.hist), wd: mergeWd(local.wd, imp.wd)}));
     }
     const v = getKey(k); v._t = now; seen[k] = body(v); store(k, v); sync.dirty(k); n++;
   });
@@ -310,9 +324,9 @@ function prepare(u){
   const V = u._V;
   const testSpec = u.test || {vocab:5};
   u._lessons = [
-    {id:"words", title:"Words: read and choose", desc:"Hindi to English and back", n:14, make:() => sample(V, 14).map((w, i) => vocabItem(u, w, i % 2 ? "e2h" : "h2e"))},
-    {id:"listen", title:"Words: listen and choose", desc:"Hear a word, pick its meaning", n:10, needsAudio:true, make:() => sample(V, 10).map(w => vocabItem(u, w, "listen"))},
-    {id:"match", title:"Match pairs", desc:"Words and their meanings", n:3, unit:"rounds", make:() => [0, 1, 2].map(n => matchItem(u, n))},
+    {id:"words", title:"Words: read and choose", desc:"Hindi to English and back", n:14, vocab:true, make:() => pickWords(u, 14).map((w, i) => vocabItem(u, w, i % 2 ? "e2h" : "h2e"))},
+    {id:"listen", title:"Words: listen and choose", desc:"Hear a word, pick its meaning", n:10, needsAudio:true, vocab:true, make:() => pickWords(u, 10).map(w => vocabItem(u, w, "listen"))},
+    {id:"match", title:"Match pairs", desc:"Words and their meanings", n:3, unit:"rounds", vocab:true, make:() => { const k = L().pairs, ws = pickWords(u, 3 * k); return [0, 1, 2].map(n => matchItem(u, n, ws.slice(n * k, (n + 1) * k))); }},
     ...u.lessons.map(l => ({id:l.id, title:l.title, desc:l.desc, n:l.items.length, make:() => lessonItems(ids(l.id))})),
     {id:"test", title:"Unit test", desc:`A mix of everything. ${PASS}% to pass`, test:true,
       n:Object.values(testSpec).reduce((a, b) => a + b, 0),
@@ -324,8 +338,23 @@ function prepare(u){
 }
 UNITS.forEach(prepare);
 
-function vocabItem(u, w, mode){ // mode: h2e, e2h, listen
-  const need = L().opts - 1, V = u._V;
+/* the words a vocabulary lesson serves: words not yet answered first, then the rest, each group in random order; the batch is then shuffled */
+function pickWords(u, n){
+  const wd = ust(u).wd, fresh = [], rest = [];
+  u._V.forEach(w => (wd[w.hi] && wd[w.hi][0] ? rest : fresh).push(w));
+  return shuffle(shuffle(fresh).concat(shuffle(rest)).slice(0, n));
+}
+/* seen, known and total words of a unit; pct is the share of the unit's words answered right at least once, which is the grade of its vocabulary lessons */
+function vocabStat(u){
+  const wd = ust(u).wd; let seen = 0, known = 0;
+  u._V.forEach(w => { const x = wd[w.hi]; if (x && x[0]) seen++; if (x && x[1]) known++; });
+  const total = u._V.length;
+  return {seen, known, total, pct: total ? Math.round(100 * known / total) : 0};
+}
+const lessonBest = (u, l) => { if (!l.vocab) return ust(u).best[l.id]; const v = vocabStat(u); return v.seen ? v.pct : null; };
+const noteWord = (u, hi, ok) => { const wd = ust(u).wd, w = wd[hi] = wd[hi] || [0, 0]; w[0]++; if (ok) w[1]++; };
+function vocabItem(u, w, mode, extra){ // mode: h2e, e2h, listen; extra: words of other units that may also be wrong choices
+  const need = L().opts - 1, V = extra ? (() => { const en = new Set(u._V.map(x => x.en)); return u._V.concat(extra.filter(x => !en.has(x.en) && en.add(x.en))); })() : u._V;
   const pool = V.filter(o => o.hi !== w.hi && o.en !== w.en);
   const same = pool.filter(o => o.c === w.c);
   const ds = sample(same.length >= need ? same : pool, need);
@@ -339,7 +368,7 @@ function quietItem(it){
   const w = it._u._V.find(x => x.hi === it.word);
   return w ? {...vocabItem(it._u, w, "h2e"), audio:false, quiet:true} : null;
 }
-function matchItem(u, n){ const ws = sample(u._V, L().pairs); return {id:`m:${n}`, t:"match", skill:"vocab", q:"Match each word to its meaning", pairs:ws.map(w => [w.hi, w.en]), nosave:true, _u:u}; }
+function matchItem(u, n, ws, owners){ ws = ws || sample(u._V, L().pairs); return {id:`m:${n}`, t:"match", skill:"vocab", q:"Match each word to its meaning", pairs:ws.map(w => [w.hi, w.en]), owners:owners || ws.map(() => u), nosave:true, _u:u}; }
 function itemById(u, id){
   if (u._items[id]) return u._items[id];
   const m = id.match(/^v:(.+):(h2e|e2h|listen)$/);
@@ -352,6 +381,7 @@ const passed = u => (ust(u).best.test || 0) >= PASS;
 const unlocked = u => app.unlockAll || u.n === UNITS[0].n || passed(UNITS[UNITS.indexOf(u) - 1]);
 const INTERVALS = [1, 2, 4, 8, 16, 32];
 function record(it, ok){
+  if (it.kind === "vocab" && it.word && it._u) noteWord(it._u, it.word, ok);
   if (it.nosave) return;
   const s = ust(it._u);
   if (ok) delete s.missed[it.id]; else s.missed[it.id] = 1;
@@ -553,7 +583,7 @@ let view = "home", run = null, cur = null, setFrom = null, homeY = 0;
 /* romanisation shown or hidden on every page; "peek" shows it on this question only (button in the question header) */
 const trClass = () => { document.body.classList.toggle("notr", !app.translit); document.body.classList.remove("peek"); };
 const trPeek = on => { document.body.classList.toggle("peek", on); const b = document.getElementById("trpeek"); if (b){ b.setAttribute("aria-pressed", on); b.title = on ? "Hide romanisation" : "Show romanisation (only if you're stuck)"; } };
-const SECTIONS = ["review", "units", "rewards", "settings"];
+const SECTIONS = ["review", "units", "words", "rewards", "settings"];
 const onMenu = () => view === "home" || view === "unit" || SECTIONS.includes(view);
 /* redraw the current page in place: same scroll, same <details> open or shut */
 function rerender(){
@@ -645,7 +675,7 @@ function reviewSub(rp){
 function unitsHTML(){
   return `<div class="lessons">
     ${UNITS.map(u => { const s = ust(u), open = unlocked(u), tb = s.best.test;
-      const doneL = u._lessons.filter(l => !l.test && (s.best[l.id] || 0) >= PASS).length, totL = u._lessons.filter(l => !l.test).length;
+      const doneL = u._lessons.filter(l => !l.test && (lessonBest(u, l) || 0) >= PASS).length, totL = u._lessons.filter(l => !l.test).length;
       return `<button class="lesson unit" data-u="${u.id}" ${open ? "" : "disabled"}>${unitIcon(u)}<span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; }).join("")}
   </div>`;
 }
@@ -657,12 +687,12 @@ function reviewHTML(){
   ${perkOn("modes") ? "" : `<p class="note">Review rounds (listening, sentences and a grand mix) open here as a streak reward.</p>`}`;
 }
 function rewardsHTML(){ return `${perksHTML()}${sofarHTML()}${shopHTML()}${badgesHTML()}`; }
-const SECTION_T = {review:"Daily review", units:"Units", rewards:"Rewards", settings:"Settings"};
+const SECTION_T = {review:"Daily review", units:"Units", words:"Word review", rewards:"Rewards", settings:"Settings"};
 function section(name){
   if (name === "settings" && view === "unit") setFrom = cur; else if (name !== "settings") setFrom = null;
   view = name; run = null; if (name !== "settings") cur = null; foot.hidden = true; applyLook();
   trClass();
-  const body = name === "review" ? reviewHTML() : name === "units" ? unitsHTML() : name === "rewards" ? rewardsHTML() : settingsHTML();
+  const body = name === "review" ? reviewHTML() : name === "units" ? unitsHTML() : name === "words" ? wordsHTML() : name === "rewards" ? rewardsHTML() : settingsHTML();
   root.innerHTML = `<button class="navbtn" id="back">${ICON.back}${setFrom ? `Unit ${setFrom.n}` : "Home"}</button>
   <header class="top"><h1>${SECTION_T[name]}</h1></header>
   ${name !== "settings" ? audioWarnHTML() : ""}
@@ -671,6 +701,7 @@ function section(name){
   if (name === "settings") wireSettings();
   if (name === "units") root.querySelectorAll("[data-u]").forEach(b => b.onclick = () => { unitView(UNITS.find(u => u.id === b.dataset.u)); scrollTo(0, 0); });
   if (name === "rewards") root.querySelectorAll("details.badges:not(.sofar)").forEach(d => { d.open = true; });
+  if (name === "words") root.querySelectorAll("[data-wr]").forEach(b => b.onclick = () => startWordReview(b.dataset.wr));
   const rv = root.querySelector("[data-review]");
   if (rv) rv.onclick = startReview;
   wireRewards();
@@ -692,6 +723,7 @@ function home(){
   <nav class="hnav" aria-label="Sections">
     ${tile(`data-go="review"`, "↻", "Daily review", rp.done.length ? esc(r.text) : "Opens when you pass a unit test", rp.done.length && r.nrev && !r.doneToday ? " due" : "")}
     ${tile(`data-go="units"`, `<span lang="hi">क</span>`, "Units", `${openN} open · ${passedN} of ${UNITS.length} tests passed`)}
+    ${tile(`data-go="words"`, `<span lang="hi">श</span>`, "Word review", esc(wordsSub()))}
     ${tile(`data-go="rewards"`, pearlSVG(26), "Rewards", `${np} of ${PERKS.length} streak rewards · ${pearls()} pearls · ${nb} of ${BADGES.length} badges`)}
     ${glTerms().length ? tile(`data-gl="*"`, "📖", "Glossary", `${glCount().n} of ${glCount().of} unlocked`) : ""}
     ${tile(`data-go="settings"`, ICON.gear, "Settings", `${esc(LEVELS[app.level].name)} level · backup and restore`, " set")}
@@ -701,6 +733,41 @@ function home(){
   wireRewards();
 }
 function startReview(){ const items = reviewItems(); if (items.length) begin({id:"review", title:"Daily review"}, items); }
+
+function vocabCardHTML(u){
+  const v = vocabStat(u);
+  return `<h2>Word progress</h2><div class="skills"><div class="skill"><span><b>Words answered correctly</b><em>${v.known} of ${v.total} · ${v.pct}%</em></span><div class="bar"><i style="width:${v.pct}%"></i></div></div></div>
+  <p class="note">${v.seen ? `${v.seen} of ${v.total} words seen${v.seen > v.known ? `, ${v.seen - v.known} not yet answered right` : ""}. ` : ""}The three word lessons share this count and are graded by it. They serve words you haven't seen first, then any word.</p>`;
+}
+/* Word review: every word seen so far, from every unit */
+const WR = [
+  {id:"wr-words", title:"Words: read and choose", desc:"Hindi to English and back", n:14},
+  {id:"wr-listen", title:"Words: listen and choose", desc:"Hear a word, pick its meaning", n:10, needsAudio:true},
+  {id:"wr-match", title:"Match pairs", desc:"Words and their meanings", n:3, unit:"rounds"}
+];
+const WR_MIN = 4;
+function seenWords(){ return UNITS.flatMap(u => { const wd = ust(u).wd; return u._V.filter(w => wd[w.hi] && wd[w.hi][0]).map(w => ({w, u, right: wd[w.hi][1]})); }); }
+const wordsSub = () => { const n = seenWords().length; return n >= WR_MIN ? `${n} words seen so far, from every unit` : "Opens once you have answered a few words"; };
+function wordsHTML(){
+  const all = seenWords(), tot = UNITS.reduce((a, u) => a + u._V.length, 0);
+  if (all.length < WR_MIN) return `<p class="note">Word review opens once you have answered a few word questions in any unit. It then draws on every word you have seen, from all units.</p>`;
+  const right = all.filter(x => x.right).length, nu = new Set(all.map(x => x.u.id)).size;
+  return `<p class="note">Every word you have seen so far, from every unit. Words you haven't answered right yet come first, then any word.</p>
+  <div class="skills"><div class="skill"><span><b>Words seen</b><em>${all.length} of ${tot} · ${right} answered correctly · ${nu} ${nu === 1 ? "unit" : "units"}</em></span><div class="bar"><i style="width:${Math.round(100 * all.length / tot)}%"></i></div></div></div>
+  <div class="lessons">${WR.map((l, i) => `<button class="lesson" data-wr="${l.id}" ${l.needsAudio && !hasAudio() ? "disabled" : ""}><span class="n">${i + 1}</span><span><b>${esc(l.title)}</b><small>${esc(l.desc)} · ${l.n} ${l.unit || "questions"}</small></span></button>`).join("")}</div>`;
+}
+function startWordReview(id){
+  const l = WR.find(x => x.id === id), all = seenWords(); if (!l || all.length < WR_MIN) return;
+  /* words not yet answered right come first (random within each group) */
+  const order = shuffle(all.filter(x => !x.right)).concat(shuffle(all.filter(x => x.right))), seenHi = new Set();
+  const uniq = order.filter(x => !seenHi.has(x.w.hi) && !seenHi.has(x.w.en) && seenHi.add(x.w.hi) && seenHi.add(x.w.en)); // one entry per Hindi word and per English meaning, so a match round never has two identical answers
+  const pick = n => shuffle(uniq.slice(0, n)), others = u => all.filter(x => x.u !== u).map(x => x.w);
+  let items;
+  if (id === "wr-words") items = pick(l.n).map((x, i) => vocabItem(x.u, x.w, i % 2 ? "e2h" : "h2e", others(x.u)));
+  else if (id === "wr-listen") items = pick(l.n).map(x => vocabItem(x.u, x.w, "listen", others(x.u)));
+  else { const k = L().pairs, ws = pick(3 * k); items = [0, 1, 2].map(n => ws.slice(n * k, (n + 1) * k)).filter(c => c.length >= 2).map((c, n) => matchItem(c[0].u, n, c.map(x => x.w), c.map(x => x.u))); }
+  if (items.length) begin({id, title:"Word review: " + l.title.replace(/^Words: /, "")}, items);
+}
 
 function unitView(u){
   view = "unit"; run = null; cur = u; setFrom = null; foot.hidden = true;
@@ -715,10 +782,11 @@ function unitView(u){
   ${audioWarnHTML()}
   <p class="note">${qText(u.scope)}.</p>
   ${sk.length ? `<h2>Strengths and gaps</h2><div class="skills">${sk.map(k => { const x = s.skills[k], p = Math.round(100 * x.c / x.n); return `<div class="skill"><span><b>${esc(u._skills[k])}</b><em>${p}% of ${x.n}</em></span><div class="bar"><i style="width:${p}%"></i></div></div>`; }).join("")}</div>` : ""}
+  ${vocabCardHTML(u)}
   <h2>Lessons</h2>
   <div class="lessons">
-    ${u._lessons.map((l, i) => { const b = s.best[l.id]; const off = l.needsAudio && !hasAudio();
-      return `<button class="lesson${l.test ? " test" : ""}" data-l="${l.id}" ${off ? "disabled" : ""}><span class="n">${l.test ? "★" : i + 1}</span><span><b>${l.title.split(/\s+/).some(isHi) ? `<span class="hi" lang="hi">${esc(l.title)}</span>` : esc(l.title)}</b><small>${qText(l.desc)} · ${l.n} ${l.unit || "questions"}</small></span>${b == null ? `<span class="score">New</span>` : b === 100 ? `<span class="score gold">★ 100%</span>` : `<span class="score${b >= PASS ? " ok" : ""}">Best ${b}%</span>`}</button>`; }).join("")}
+    ${u._lessons.map((l, i) => { const b = lessonBest(u, l), vs = l.vocab ? vocabStat(u) : null; const off = l.needsAudio && !hasAudio();
+      return `<button class="lesson${l.test ? " test" : ""}" data-l="${l.id}" ${off ? "disabled" : ""}><span class="n">${l.test ? "★" : i + 1}</span><span><b>${l.title.split(/\s+/).some(isHi) ? `<span class="hi" lang="hi">${esc(l.title)}</span>` : esc(l.title)}</b><small>${qText(l.desc)} · ${l.n} ${l.unit || "questions"}</small></span>${b == null ? `<span class="score">New</span>` : vs ? `<span class="score${b === 100 ? " gold" : b >= PASS ? " ok" : ""}">${b === 100 ? "★ " : ""}${vs.known}/${vs.total} · ${b}%</span>` : b === 100 ? `<span class="score gold">★ 100%</span>` : `<span class="score${b >= PASS ? " ok" : ""}">Best ${b}%</span>`}</button>`; }).join("")}
     ${missed.length ? `<button class="lesson" data-l="mistakes"><span class="n">↺</span><span><b>Practise your mistakes</b><small>Questions you got wrong last time</small></span><span class="score">${missed.length} left</span></button>` : ""}
   </div>
   ${wordListHTML(u)}
@@ -738,7 +806,7 @@ function begin(lesson, items, u){
   run = {lesson, items, i:0, right:0, wrong:[], u:u || null, combo:0, bestCombo:0, xp:0, newBadges:[], before:funSnapshot()};
   view = "run"; show();
 }
-const leave = () => { root.classList.remove("ending"); const u = run && run.u; if (u) unitView(u); else section(run && /^(review|mode-)/.test(run.lesson.id) ? "review" : "units"); scrollTo(0, 0); };
+const leave = () => { root.classList.remove("ending"); const u = run && run.u; if (u) unitView(u); else section(run && /^wr-/.test(run.lesson.id) ? "words" : /^(review|mode-)/.test(run.lesson.id) ? "review" : "units"); scrollTo(0, 0); };
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false; run.rq = null;
@@ -756,7 +824,7 @@ function show(){
     it._bank = shuffle([...it.ans, ...it.extra.slice(0, n), ...more]).map((w, k) => ({w, k})); run.sel = [];
     body += `<div class="prompt"><div class="txt"><div style="font-size:22px;font-weight:600">${esc(plainEn(it.en))}</div></div></div><div class="slot" id="slot" aria-label="Your sentence"></div><div class="bank" id="bank"></div>`;
   } else if (it.t === "match"){
-    run.m = {left:null, done:0, errs:0};
+    run.m = {left:null, done:0, errs:0, bad:new Set()};
     const A = shuffle(it.pairs.map(p => p[0])), B = shuffle(it.pairs.map(p => p[1]));
     body += `<div class="match">${A.map((h, k) => `<button class="opt" data-side="l" data-v="${esc(h)}">${hiHTML(h)}</button><button class="opt" data-side="r" data-v="${esc(B[k])}"><span>${esc(B[k])}</span></button>`).join("")}</div>`;
   }
@@ -808,8 +876,8 @@ function matchClick(b){
   if (!m.left) return;
   const ok = it.pairs.some(p => p[0] === m.left.dataset.v && p[1] === b.dataset.v);
   if (ok){ [m.left, b].forEach(x => { x.classList.remove("sel"); x.classList.add("done"); x.disabled = true; }); m.left = null; m.done++;
-    if (m.done === it.pairs.length) finish(m.errs === 0, null);
-  } else { m.errs++; b.classList.add("wrong"); setTimeout(() => b.classList.remove("wrong"), 500); }
+    if (m.done === it.pairs.length){ it.pairs.forEach((p, k) => noteWord(it.owners[k], p[0], !m.bad.has(p[0]))); finish(m.errs === 0, null); }
+  } else { m.errs++; m.bad.add(m.left.dataset.v); b.classList.add("wrong"); setTimeout(() => b.classList.remove("wrong"), 500); }
 }
 
 function check(){
@@ -870,11 +938,12 @@ function next(){
 function results(){
   view = "results"; foot.hidden = true; trClass();
   const n = run.items.length, pct = Math.round(100 * run.right / n), l = run.lesson, u = run.u;
-  const newPearls = u && u._lessons.includes(l) ? pearlsFor(l, ust(u).best[l.id], pct) : 0; // the lesson's first 100% (src/rewards.js)
+  const vs = u && l.vocab ? vocabStat(u) : null, grade = vs ? vs.pct : pct; // a vocabulary lesson is graded by the share of the unit's words answered right
+  const newPearls = u && u._lessons.includes(l) ? pearlsFor(l, ust(u).best[l.id], grade) : 0; // the lesson's first 100% (src/rewards.js)
   if (l.id === "review"){ app.reviewDay = today(); app.reviewBest = Math.max(app.reviewDay === today() && app.reviewBest != null ? app.reviewBest : 0, pct); }
   else if (u && l.id !== "mistakes" && l.id !== "retry"){
     const s = ust(u), h = s.hist[l.id] = s.hist[l.id] || [];
-    s.best[l.id] = Math.max(s.best[l.id] || 0, pct);
+    s.best[l.id] = Math.max(s.best[l.id] || 0, grade);
     h.push([Date.now(), pct, app.level]); if (h.length > HIST_N) h.splice(0, h.length - HIST_N);
   }
   const fun = funResults(pct, n, newPearls);
@@ -894,7 +963,7 @@ function results(){
   root.innerHTML = `
   <h2>${esc(l.title)}</h2>
   ${fun.html}
-  <div class="result"><div class="pct">${pct}%</div><div>${run.right} of ${n} correct. ${verdict}</div>${weak ? `<div class="note">Missed by area: ${esc(weak)}</div>` : ""}</div>
+  <div class="result"><div class="pct">${grade}%</div><div>${vs ? `${vs.known} of ${vs.total} words in this unit answered correctly. This run: ${run.right} of ${n}. ${verdict}` : `${run.right} of ${n} correct. ${verdict}`}</div>${weak ? `<div class="note">Missed by area: ${esc(weak)}</div>` : ""}</div>
   ${u && l.id !== "mistakes" && l.id !== "retry" ? histHTML(ust(u).hist[l.id]) : ""}
   <div class="row">${run.wrong.some(w => !w.it.nosave) ? `<button class="go" id="again">Retry the ones I missed</button>` : ""}<button class="go alt" id="back">${u ? "Back to lessons" : "Back to units"}</button></div>
   ${run.wrong.length ? `<h2>Review</h2><ul class="missed">${run.wrong.map(row).join("")}</ul>` : ""}`;
