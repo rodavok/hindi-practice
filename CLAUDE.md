@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Hindi practice app
 
 A personal, Duolingo-style practice app for Snell & Weightman, *Complete Hindi* (2016). Private study only.
