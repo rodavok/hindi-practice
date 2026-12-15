@@ -3,6 +3,12 @@
    Item schema: see content/SCHEMA.md. Behaviour follows pilot/index.html. */
 const DATA = window.HINDI;
 const UNITS = DATA.units.slice().sort((a, b) => a.n - b.n);
+/* Appendix units (the book's appendixes, Units 19 and up, "Appendix A" …) are open from the start. Their sentences keep to
+   the grammar of Units 1 to u.base plus what the appendix itself teaches, so they never move the "taught so far" line. */
+const MAIN = UNITS.filter(u => !u.appendix), APPX = UNITS.filter(u => u.appendix);
+const isAppxN = n => APPX.some(u => u.n === n);
+const uName = u => u.appendix ? `Appendix ${u.appendix}` : `Unit ${u.n}`;
+const uNameN = n => { const u = UNITS.find(x => x.n === n); return u ? uName(u) : `Unit ${n}`; };
 const TR = {};
 Object.keys(DATA.ledger).forEach(k => Object.assign(TR, DATA.ledger[k].forms));
 /* word endings named in explanations, written -े or -वा-: the core and its romanisation (content/endings.json) */
@@ -378,7 +384,7 @@ function itemById(u, id){
 
 /* ---- unlocking and spaced review ---- */
 const passed = u => (ust(u).best.test || 0) >= PASS;
-const unlocked = u => app.unlockAll || u.n === UNITS[0].n || passed(UNITS[UNITS.indexOf(u) - 1]);
+const unlocked = u => app.unlockAll || u.appendix || u.n === MAIN[0].n || passed(MAIN[MAIN.indexOf(u) - 1]);
 const INTERVALS = [1, 2, 4, 8, 16, 32];
 function record(it, ok){
   if (it.kind === "vocab" && it.word && it._u) noteWord(it._u, it.word, ok);
@@ -550,7 +556,7 @@ function soundsHTML(it){
 /* ---- "Explain more": the hosted page's sample hook, else the local helper (tools/explain-server) ---- */
 function askPrompt(it, chosen){
   const right = it.t === "tiles" ? it.ans.join(" ") : it.a, mine = it.t === "tiles" ? chosen.join(" ") : chosen;
-  const scope = UNITS.filter(u => u.n <= it._u.n).map(u => `Unit ${u.n}: ${u.scope}`).join("; ");
+  const scope = UNITS.filter(u => u === it._u || (!u.appendix && u.n <= (it._u.appendix ? it._u.base : it._u.n))).map(u => `${uName(u)}: ${u.scope}`).join("; ");
   return `You are a patient Hindi tutor. A beginner got a practice question wrong. They have only studied: ${scope}.
 Explain in at most five short sentences why their answer is wrong and why the right answer is right. Name the specific rule. Give a romanisation after each Hindi word. Do not use grammar beyond what they have studied. Plain text only, no lists or headings.
 
@@ -630,11 +636,16 @@ const UICON = {
   15:`<path d="M3 20.5h4.5V16h4.5v-4.5h4.5V7H21"/><path d="M4 12.5l6.5-6.5"/><path d="M6.5 6h4v4"/>`,
   16:`<path d="M7.5 3l3.2 6.8M16.5 3l-3.2 6.8M7.5 3h9"/><circle cx="12" cy="15" r="5.8"/><path fill="currentColor" stroke-width="1" d="M12 12.2l.7 1.9 2 .05-1.6 1.2.6 1.95L12 16.15l-1.7 1.15.6-1.95-1.6-1.2 2-.05z"/>`,
   17:`<path d="M12 3v18M9 21h6"/><path d="M12 5h6.5l2 2-2 2H12"/><path d="M12 11H5.5l-2 2 2 2H12"/>`,
-  18:`<path d="M12 20s-7.5-4.6-8.8-9.4C2.4 7.6 4.3 4.5 7.4 4.5c2 0 3.5 1.1 4.6 2.8 1.1-1.7 2.6-2.8 4.6-2.8 3.1 0 5 3.1 4.2 6.1C19.5 15.4 12 20 12 20z"/>`
+  18:`<path d="M12 20s-7.5-4.6-8.8-9.4C2.4 7.6 4.3 4.5 7.4 4.5c2 0 3.5 1.1 4.6 2.8 1.1-1.7 2.6-2.8 4.6-2.8 3.1 0 5 3.1 4.2 6.1C19.5 15.4 12 20 12 20z"/>`,
+  /* appendixes: numbers, calendar, family, body */
+  19:`<path d="M9.5 3.5L7.5 20.5M16.5 3.5l-2 17M4 8.5h16.5M3.5 15.5H20"/>`,
+  20:`<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M7.5 13.5h2M11 13.5h2M14.5 13.5h2M7.5 17h2M11 17h2"/>`,
+  21:`<circle cx="12" cy="5.5" r="2.3"/><circle cx="5.5" cy="17" r="2.3"/><circle cx="18.5" cy="17" r="2.3"/><path d="M12 7.8v4.2M5.5 14.7V12h13v2.7"/>`,
+  22:`<path d="M3 12h4l2-4.5 3.5 9 2.5-6 1.5 1.5H21"/>`
 };
 const unitIcon = (u, cls = "") => UICON[u.n]
-  ? `<span class="uicon${cls}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${UICON[u.n]}</svg>${cls ? "" : `<em>${u.n}</em>`}</span>`
-  : `<span class="n">${u.n}</span>`;
+  ? `<span class="uicon${cls}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${UICON[u.n]}</svg>${cls ? "" : `<em>${u.appendix || u.n}</em>`}</span>`
+  : `<span class="n">${u.appendix || u.n}</span>`;
 const audioWarnHTML = () => hasAudio() ? "" : `<div class="warn">No Hindi voice is available here, so words will not be read aloud and the listening lessons are off. Opening this page in Google Chrome usually fixes that.</div>`;
 const tglHTML = (id, on, icon, name, desc) => `<button class="tgl" id="${id}" role="switch" aria-checked="${on}"><i class="ti">${icon}</i><span class="tl">${name}<small>${desc}</small></span><b class="sw" aria-hidden="true"></b></button>`;
 function settingsHTML(){
@@ -673,11 +684,13 @@ function reviewSub(rp){
   return {nrev, doneToday, text: nrev ? `${nrev} ${nrev === 1 ? "item is" : "items are"} due` : doneToday ? `Done today · ${app.reviewBest}%` : "Nothing due. A short mixed set"};
 }
 function unitsHTML(){
-  return `<div class="lessons">
-    ${UNITS.map(u => { const s = ust(u), open = unlocked(u), tb = s.best.test;
+  return `<div class="lessons">${MAIN.map(unitRowHTML).join("")}</div>
+  ${APPX.length ? `<h2>Appendix</h2><p class="note">Numbers, the calendar, family and the body, from the book's appendixes. Open from the start, with sentences that use the grammar of Units 1 to ${Math.max(...APPX.map(u => u.base))}.</p><div class="lessons">${APPX.map(unitRowHTML).join("")}</div>` : ""}`;
+}
+function unitRowHTML(u){
+  return [u].map(u => { const s = ust(u), open = unlocked(u), tb = s.best.test;
       const doneL = u._lessons.filter(l => !l.test && (lessonBest(u, l) || 0) >= PASS).length, totL = u._lessons.filter(l => !l.test).length;
-      return `<button class="lesson unit" data-u="${u.id}" ${open ? "" : "disabled"}>${unitIcon(u)}<span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; }).join("")}
-  </div>`;
+      return `<button class="lesson unit" data-u="${u.id}" ${open ? "" : "disabled"}>${unitIcon(u)}<span><b>${esc(u.title)}</b> <span class="hi" lang="hi" style="color:var(--muted)">${esc(u.titleHi)}</span><small>${esc(u.scope)}</small><div class="bar" style="margin-top:6px"><i style="width:${Math.round(100 * doneL / totL)}%"></i></div><small>${doneL} of ${totL} lessons at ${PASS}%+</small></span>${!open ? `<span class="score">Locked</span>` : tb == null ? `<span class="score">Test: new</span>` : `<span class="score${tb >= PASS ? " ok" : ""}">Test ${tb}%</span>`}</button>`; })[0];
 }
 function reviewHTML(){
   const rp = reviewPool(), r = reviewSub(rp);
@@ -693,7 +706,7 @@ function section(name){
   view = name; run = null; if (name !== "settings") cur = null; foot.hidden = true; applyLook();
   trClass();
   const body = name === "review" ? reviewHTML() : name === "units" ? unitsHTML() : name === "words" ? wordsHTML() : name === "rewards" ? rewardsHTML() : settingsHTML();
-  root.innerHTML = `<button class="navbtn" id="back">${ICON.back}${setFrom ? `Unit ${setFrom.n}` : "Home"}</button>
+  root.innerHTML = `<button class="navbtn" id="back">${ICON.back}${setFrom ? uName(setFrom) : "Home"}</button>
   <header class="top"><h1>${SECTION_T[name]}</h1></header>
   ${name !== "settings" ? audioWarnHTML() : ""}
   ${body}`;
@@ -777,7 +790,7 @@ function unitView(u){
   root.innerHTML = `
   <div class="navrow"><button class="navbtn" id="back">${ICON.back}All units</button><button class="navbtn" id="setbtn" aria-label="Settings">${ICON.gear}Settings</button></div>
   <header class="top uhead">
-    ${UICON[u.n] ? unitIcon(u, " big") : ""}<h1>Unit ${u.n}: ${esc(u.title)}<span class="hi" lang="hi">${esc(u.titleHi)}</span></h1>
+    ${UICON[u.n] ? unitIcon(u, " big") : ""}<h1>${uName(u)}: ${esc(u.title)}<span class="hi" lang="hi">${esc(u.titleHi)}</span></h1>
   </header>
   ${audioWarnHTML()}
   <p class="note">${qText(u.scope)}.</p>
@@ -810,7 +823,7 @@ const leave = () => { root.classList.remove("ending"); const u = run && run.u; i
 
 function show(){
   const it = run.items[run.i]; run.sel = null; run.done = false; run.rq = null;
-  const head = `<div class="runhead"><button class="navbtn" id="quit">${ICON.close}Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}${app.translit ? "" : `<button class="x trpeek" id="trpeek" type="button" aria-pressed="false" aria-label="Show romanisation" title="Show romanisation (only if you're stuck)"><span aria-hidden="true">ā</span></button>`}</div>${!run.u ? `<p class="note">Unit ${it._u.n}</p>` : ""}<p class="q">${qText(it.q || "")}</p>${it.quiet ? `<p class="note quiet">No problem. Here is a quiet one instead, with nothing to hear.</p>` : ""}`;
+  const head = `<div class="runhead"><button class="navbtn" id="quit">${ICON.close}Quit</button><div class="bar runbar"><i style="width:${100 * run.i / run.items.length}%"></i></div><span class="count">${run.i + 1} / ${run.items.length}</span>${comboChip()}${app.translit ? "" : `<button class="x trpeek" id="trpeek" type="button" aria-pressed="false" aria-label="Show romanisation" title="Show romanisation (only if you're stuck)"><span aria-hidden="true">ā</span></button>`}</div>${!run.u ? `<p class="note">${uName(it._u)}</p>` : ""}<p class="q">${qText(it.q || "")}</p>${it.quiet ? `<p class="note quiet">No problem. Here is a quiet one instead, with nothing to hear.</p>` : ""}`;
   let body = "";
   if (it.t === "mc" || it.t === "listen"){
     // fixed items list their wrong choices strongest first: Standard shows the first three, Hard the first five
@@ -948,7 +961,7 @@ function results(){
   }
   const fun = funResults(pct, n, newPearls);
   save();
-  const nextU = u && l.test && pct >= PASS ? UNITS[UNITS.indexOf(u) + 1] : null;
+  const nextU = u && !u.appendix && l.test && pct >= PASS ? MAIN[MAIN.indexOf(u) + 1] : null;
   const verdict = l.test ? (pct >= PASS ? `Passed.${nextU ? ` Unit ${nextU.n} is open.` : ""}` : "Not yet. Work through the missed items below, then try again.") : pct === 100 ? "Clean run." : pct >= PASS ? "Solid. A few to review." : "Worth another pass.";
   const by = {}; run.wrong.forEach(w => by[w.it.skill] = (by[w.it.skill] || 0) + 1);
   const label = k => (run.wrong.find(w => w.it.skill === k).it._u._skills[k]) || k;

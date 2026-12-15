@@ -6,22 +6,27 @@
    The stack holds words, and rules as "§" + rule id.
    Only what belongs to an open unit is shown. Declared with var/function so the engine can call in at any time. ---- */
 var WX = DATA.words || null;
-var WP_FU = null, WP_OF = null, WP_GRP = null;
+var WP_FU = null, WP_OF = null, WP_GRP = null, WP_AX = null;
 var wpStack = [], wpHist = false, wpLastFocus = null;
 
 function wpIndex(){
   if (WP_FU) return;
   WP_FU = {}; Object.keys(DATA.ledger).sort((a, b) => a - b).forEach(k => Object.keys(DATA.ledger[k].forms).forEach(f => { if (WP_FU[f] == null) WP_FU[f] = +k; }));
+  /* forms an appendix teaches (its own ledger forms and the earlier units' forms it lists in teaches): open from the start */
+  WP_AX = new Set(); APPX.forEach(u => { Object.keys((DATA.ledger[u.n] || {}).forms || {}).forEach(f => WP_AX.add(f)); (u.teaches || []).forEach(f => WP_AX.add(f)); });
   WP_OF = {};
   if (WX) for (const [h, e] of Object.entries(WX.heads)) (e.f || []).forEach(([f]) => (WP_OF[f] = WP_OF[f] || []).push(h));
   WP_GRP = [];
   if (WX) Object.values(WX.kinds).forEach(([g]) => { if (!WP_GRP.includes(g)) WP_GRP.push(g); });
 }
-function wpMax(){ return (() => { const open = UNITS.filter(unlocked); return open.length ? open[open.length - 1].n : UNITS[0].n; })(); }
+/* the last open unit of the book's main sequence; appendix units are open besides (wpOpenU) */
+function wpMax(){ return (() => { const open = MAIN.filter(unlocked); return open.length ? open[open.length - 1].n : MAIN[0].n; })(); }
+const wpOpenU = (n, max) => n <= max || isAppxN(n);
+const wpFormOpen = (f, max) => WP_FU[f] != null && (wpOpenU(WP_FU[f], max) || WP_AX.has(f));
 function wpClean(s){ return String(s).replace(/[।?!,.…“”"'()]/g, "").trim(); }
 function wpHead(h){ return WX && WX.heads[h]; }
 function wpHeadUnit(h){ const e = wpHead(h); if (!e) return null; return e.s.length ? Math.min(...e.s.map(s => s[0])) : WP_FU[h] ?? (h.split(/\s+/).every(t => WP_FU[t] != null) ? Math.max(...h.split(/\s+/).map(t => WP_FU[t])) : null); }
-const wpHeadVisible = (h, max) => { const u = wpHeadUnit(h); return u != null && u <= max; };
+const wpHeadVisible = (h, max) => { const e = wpHead(h); if (e && e.s.length) return e.s.some(s => wpOpenU(s[0], max)); const u = wpHeadUnit(h); return u != null && (wpOpenU(u, max) || WP_AX.has(h)); };
 /* can this form open a page? (a taught form with something to show, never a distractor) */
 function wpKnown(form){
   if (!WX) return false;
@@ -29,7 +34,7 @@ function wpKnown(form){
   const f = wpClean(form), max = wpMax();
   if (!f || !isHi(f)) return false;
   if (wpHead(f)) return wpHeadVisible(f, max);
-  return (WP_OF[f] || []).some(h => wpHeadVisible(h, max)) && WP_FU[f] != null && WP_FU[f] <= max;
+  return (WP_OF[f] || []).some(h => wpHeadVisible(h, max)) && wpFormOpen(f, max);
 }
 function wpAttr(form){ return wpKnown(form) ? ` data-wp="${esc(wpClean(form))}" role="button" tabindex="0"` : ""; }
 /* Hindi text that opens its word page when it is a single taught form */
@@ -38,8 +43,8 @@ function showLink(s){ return isHi(s) ? hiLink(s) : esc(s); }
 function wpIsOpen(){ return wpStack.length > 0; }
 /* rules: open from their unit; each word is listed from the later of the rule's unit and its own */
 function wpRule(id){ return WX && WX.rules && WX.rules[id]; }
-function wpRuleVisible(id, max){ const r = wpRule(id); return !!r && r.u <= max; }
-function wpRuleMembers(r, max){ return r.m.filter(([hw, u]) => u <= max && wpHeadVisible(hw, max)); }
+function wpRuleVisible(id, max){ const r = wpRule(id); return !!r && wpOpenU(r.u, max); }
+function wpRuleMembers(r, max){ return r.m.filter(([hw, u]) => wpOpenU(u, max) && wpHeadVisible(hw, max)); }
 const wpIsRule = key => key && key[0] === "§";
 
 const WP_C = {n: "noun", a: "adjective", p: "pronoun", v: "verb", x: ""};
@@ -109,13 +114,13 @@ function wpShow(html, label){
   return sh;
 }
 const wpChip = (hw, sub) => `<button class="wchip" data-wp="${esc(hw)}"><span class="hi" lang="hi">${esc(hw)}</span><span class="tr">${esc(wpRom(hw))}</span>${sub ? `<small>${qText(sub)}</small>` : ""}</button>`;
-const wpFirstEn = (hw, max) => { const x = wpHead(hw); const s = x && x.s.filter(s => s[0] <= max)[0]; return s ? s[3] : ""; };
+const wpFirstEn = (hw, max) => { const x = wpHead(hw); const s = x && x.s.filter(s => wpOpenU(s[0], max))[0]; return s ? s[3] : ""; };
 /* a word's forms of the kinds a rule is about, in the rule's order */
 function wpRuleForms(r, hw, max){
   const kinds = WX.kinds, ks = (r.k || []).filter(k => kinds[k] && kinds[k][2] <= max);
   const out = [];
   ks.forEach(k => ((wpHead(hw) || {}).f || []).forEach(([f, fk, irr]) => {
-    if (WP_FU[f] != null && WP_FU[f] <= max && fk.split(" ").includes(k) && !out.some(x => x.f === f)) out.push({f, k, irr});
+    if (wpFormOpen(f, max) && fk.split(" ").includes(k) && !out.some(x => x.f === f)) out.push({f, k, irr});
   }));
   return out.some(x => x.irr) ? out.filter(x => x.irr) : out; // where some are irregular, those are what the rule is about
 }
@@ -144,9 +149,9 @@ function wpRender(fresh){
     html += `<p class="wfrom"><span class="wform" data-play="${esc(w)}" role="button" tabindex="0"><span class="hi" lang="hi" data-draw>${esc(w)}</span> <span class="tr">${esc(wpRom(w))}</span></span> is ${ks.length ? `the ${qText(kindText(ks))}` : "a form"} of <b class="hi" lang="hi">${esc(h)}</b>.</p>`;
   }
   // meanings
-  const senses = e.s.filter(s => s[0] <= max);
-  if (senses.length) html += `<section><h3>Meaning</h3><ul class="wsenses">${senses.map(([u, c, g, en]) => `<li><span>${esc(en)}</span><small>${esc([wpSense(c, g), `Unit ${u}`].filter(Boolean).join(" · "))}</small></li>`).join("")}</ul></section>`;
-  else html += `<section><p class="note">${GLOSS[h] ? esc(`${h} ${GLOSS[h]}.`) : `Not in a vocabulary list. First taught in Unit ${wpHeadUnit(h)}.`}</p></section>`;
+  const senses = e.s.filter(s => wpOpenU(s[0], max));
+  if (senses.length) html += `<section><h3>Meaning</h3><ul class="wsenses">${senses.map(([u, c, g, en]) => `<li><span>${esc(en)}</span><small>${esc([wpSense(c, g), uNameN(u)].filter(Boolean).join(" · "))}</small></li>`).join("")}</ul></section>`;
+  else html += `<section><p class="note">${GLOSS[h] ? esc(`${h} ${GLOSS[h]}.`) : `Not in a vocabulary list. First taught in ${uNameN(wpHeadUnit(h))}.`}</p></section>`;
   if (senses.length && GLOSS[h]) html += `<p class="note">${esc(`${h} ${GLOSS[h]}.`)}</p>`;
 
   // root: stem, parts, same-root words
@@ -160,32 +165,32 @@ function wpRender(fresh){
   if (rootRows.length) html += `<section><h3>Root</h3>${rootRows.join("")}</section>`;
 
   // forms, grouped by construction, in the order the book teaches them
-  const forms = (e.f || []).filter(([f]) => WP_FU[f] != null && WP_FU[f] <= max);
+  const forms = (e.f || []).filter(([f]) => wpFormOpen(f, max));
   const groups = {};
   forms.forEach(([f, ks, irr]) => ks.split(" ").filter(kindOK).forEach(k => { const g = kinds[k][0]; (groups[g] = groups[g] || []).push({f, k, irr, u: Math.max(kinds[k][2], WP_FU[f])}); }));
   const gU = g => Math.min(...groups[g].map(x => x.u)); // the unit a group was first met for this word
   const gk = Object.keys(groups).sort((a, b) => gU(a) - gU(b) || WP_GRP.indexOf(a) - WP_GRP.indexOf(b));
-  if (gk.length) html += `<section><h3>Forms</h3><p class="note">Tap a form to hear it.</p>${gk.map(g => `<div class="wgroup"><h4>${qText(g)} <small>Unit ${gU(g)}</small></h4><div class="wforms">${groups[g].map(({f, k, irr}) =>
+  if (gk.length) html += `<section><h3>Forms</h3><p class="note">Tap a form to hear it.</p>${gk.map(g => `<div class="wgroup"><h4>${qText(g)} <small>${uNameN(gU(g))}</small></h4><div class="wforms">${groups[g].map(({f, k, irr}) =>
     `<button class="wform${f === w ? " here" : ""}" data-play="${esc(f)}"><span class="hi" lang="hi" data-draw>${esc(f)}</span><span class="tr">${esc(wpRom(f))}</span><small>${qText(kinds[k][1])}${irr ? ` · <em>irregular</em>` : ""}</small></button>`).join("")}</div></div>`).join("")}</section>`;
 
   // rules: rule pages that list this word, hand notes, then the rule notes of items about this word
   const rls = (e.rl || []).map(id => [id, wpRule(id)]).filter(([id, r]) => wpRuleVisible(id, max) && wpRuleMembers(r, max).some(m => m[0] === h));
-  const notes = (e.n || []).filter(([u]) => u <= max).map(([u, t]) => [u, t]);
-  (e.w || []).forEach(([u, id]) => { const U = UNITS.find(x => x.n === u); const it = U && u <= max && U._items[id]; if (it && it.why && !notes.some(n => n[1] === it.why)) notes.push([u, it.why]); });
+  const notes = (e.n || []).filter(([u]) => wpOpenU(u, max)).map(([u, t]) => [u, t]);
+  (e.w || []).forEach(([u, id]) => { const U = UNITS.find(x => x.n === u); const it = U && wpOpenU(u, max) && U._items[id]; if (it && it.why && !notes.some(n => n[1] === it.why)) notes.push([u, it.why]); });
   if (rls.length || notes.length) html += `<section><h3>Rules for this word</h3>${rls.length ? `<div class="wrules">${rls.map(([id, r]) => {
     const m = r.m.find(x => x[0] === h), fs = wpRuleForms(r, h, max);
     const sub = m[2] ? esc(m[2]) : fs.length ? fs.map(x => `<span class="hi" lang="hi">${esc(x.f)}</span>`).join(", ") : "";
-    return `<button class="wrule" data-rule="${esc(id)}"><span class="wrule-t"><b>${esc(r.t)}</b>${sub ? `<small>${sub}</small>` : ""}</span><span class="wrule-go" aria-hidden="true">›</span></button>`; }).join("")}</div>` : ""}${notes.length ? `<ul class="wnotes">${notes.slice(0, 6).map(([u, t]) => `<li>${richText(t)} <small>Unit ${u}</small></li>`).join("")}</ul>` : ""}</section>`;
+    return `<button class="wrule" data-rule="${esc(id)}"><span class="wrule-t"><b>${esc(r.t)}</b>${sub ? `<small>${sub}</small>` : ""}</span><span class="wrule-go" aria-hidden="true">›</span></button>`; }).join("")}</div>` : ""}${notes.length ? `<ul class="wnotes">${notes.slice(0, 6).map(([u, t]) => `<li>${richText(t)} <small>${uNameN(u)}</small></li>`).join("")}</ul>` : ""}</section>`;
 
   // sentences already met: items answered before, or anything from a passed unit
   const ex = [];
   (e.x || []).forEach(([u, id]) => {
-    const U = UNITS.find(x => x.n === u); if (!U || u > max) return;
+    const U = UNITS.find(x => x.n === u); if (!U || !wpOpenU(u, max)) return;
     const it = U._items[id]; if (!it || !(passed(U) || ust(U).srs[id])) return;
     const hi = it.t === "tiles" ? it.ans.join(" ") : it.say;
     if (hi && it.en) ex.push({u, hi, en: plainEn(it.en)});
   });
-  if (ex.length) html += `<section><h3>In sentences you've met</h3><ul class="wex">${ex.slice(0, 3).map((x, i) => `<li><div class="wexline"><button class="spk" data-ex="${i}" aria-label="Hear the sentence">${SPK}</button><span class="wexhi">${words(x.hi).map(t => `<span class="wtok"${wpAttr(t)}><span class="hi" lang="hi">${esc(t)}</span></span>`).join(" ")}</span></div><div class="wexen">${esc(x.en)} <small>Unit ${x.u}</small></div></li>`).join("")}</ul></section>`;
+  if (ex.length) html += `<section><h3>In sentences you've met</h3><ul class="wex">${ex.slice(0, 3).map((x, i) => `<li><div class="wexline"><button class="spk" data-ex="${i}" aria-label="Hear the sentence">${SPK}</button><span class="wexhi">${words(x.hi).map(t => `<span class="wtok"${wpAttr(t)}><span class="hi" lang="hi">${esc(t)}</span></span>`).join(" ")}</span></div><div class="wexen">${esc(x.en)} <small>${uNameN(x.u)}</small></div></li>`).join("")}</ul></section>`;
 
   // related words
   const RL = {opp: "Opposite", syn: "Similar meaning", pair: "", in: "Used in"};
@@ -211,11 +216,11 @@ function wpRender(fresh){
 function wpRenderRule(id, max){
   const r = wpRule(id);
   if (!r) return wpTo(wpStack.length - 1);
-  const list = xs => `<ul class="wnotes">${xs.filter(([u]) => u <= max).map(([u, t]) => `<li>${richText(t)}${u > r.u ? ` <small>Unit ${u}</small>` : ""}</li>`).join("")}</ul>`;
+  const list = xs => `<ul class="wnotes">${xs.filter(([u]) => wpOpenU(u, max)).map(([u, t]) => `<li>${richText(t)}${u > r.u ? ` <small>${uNameN(u)}</small>` : ""}</li>`).join("")}</ul>`;
   let html = `${wpBarHTML("Rule")}<div class="wbody">`;
-  html += `<section class="rhero"><h2>${esc(r.t)}</h2><small>Unit ${r.u}</small></section>`;
+  html += `<section class="rhero"><h2>${esc(r.t)}</h2><small>${uNameN(r.u)}</small></section>`;
   html += `<section><h3>The rule</h3>${list(r.b)}</section>`;
-  if (r.y && r.y.some(([u]) => u <= max)) html += `<section><h3>Why</h3>${list(r.y)}</section>`;
+  if (r.y && r.y.some(([u]) => wpOpenU(u, max))) html += `<section><h3>Why</h3>${list(r.y)}</section>`;
   const ms = wpRuleMembers(r, max);
   if (ms.length){
     const withForms = ms.map(([hw, , note]) => ({hw, note, fs: wpRuleForms(r, hw, max)}));
@@ -244,7 +249,7 @@ function ruleListHTML(u){
   const rs = Object.entries(WX.rules).filter(([id, r]) => wpRuleVisible(id, max) && (r.u === u.n || [...r.b, ...(r.y || [])].some(([n]) => n === u.n)));
   if (!rs.length) return "";
   return `<details class="backup wordlist"><summary>Rules in this unit (${rs.length})</summary><p class="note">Special rules and cases, each with the words it covers.</p><div class="wrules">${rs.map(([id, r]) =>
-    `<button class="wrule" data-rule="${esc(id)}"><span class="wrule-t"><b>${esc(r.t)}</b><small>${r.u === u.n ? "" : `From Unit ${r.u}, more in this unit · `}${wpRuleMembers(r, max).length} words</small></span><span class="wrule-go" aria-hidden="true">›</span></button>`).join("")}</div></details>`;
+    `<button class="wrule" data-rule="${esc(id)}"><span class="wrule-t"><b>${esc(r.t)}</b><small>${r.u === u.n ? "" : `From ${uNameN(r.u)}, more in this unit · `}${wpRuleMembers(r, max).length} words</small></span><span class="wrule-go" aria-hidden="true">›</span></button>`).join("")}</div></details>`;
 }
 
 /* one listener for every word and rule link, wherever it is drawn (drawing rewrites the text inside, so no per-element handlers) */

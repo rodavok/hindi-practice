@@ -52,15 +52,17 @@ for (const u of units) Object.assign(allTr, u.distractors || {}, u.untaught || {
 }
 for (const u of units){
   if (only && u.n !== only) continue;
-  const taught = new Set();
-  for (const k of Object.keys(ledger)) if (+k <= u.n) Object.keys(ledger[k].forms).forEach(f => taught.add(f));
+  // a unit may use what Units 1 to n teach; an appendix unit (open from the start) what Units 1 to its base teach, its own forms and its teaches list
+  const taught = new Set(u.appendix ? u.teaches || [] : []), upTo = u.appendix ? u.base : u.n;
+  if (u.appendix && !(u.base >= 1)) err(u, "base", "an appendix unit needs base, the last main unit its grammar uses");
+  for (const k of Object.keys(ledger)) if (+k <= upTo || +k === u.n) Object.keys(ledger[k].forms).forEach(f => taught.add(f));
   if (!ledger[String(u.n)]) err(u, "ledger", "no ledger entry for this unit");
   const dis = u.distractors || {};
-  const gloss = Object.assign({}, ...units.filter(x => x.n <= u.n).map(x => x.gloss || {}));
+  const gloss = Object.assign({}, ...units.filter(x => x === u || (!x.appendix && x.n <= upTo)).map(x => x.gloss || {}));
   const hasTr = t => allTr[t] != null && allTr[t] !== "";
   const checkTr = (where, s) => { if (!s) return; hiTokens(s).forEach(t => { if (!hasTr(t)) err(u, where, `no romanisation for “${t}”`); });
     endingTokens(s).forEach(t => { if (ENDINGS[endingCore(t)] == null) err(u, where, `ending “${t}” is not in content/endings.json`); }); };
-  const checkTaught = (where, s) => s && hiTokens(s).forEach(t => { if (!taught.has(t)) err(u, where, `“${t}” is not in the ledger for unit ${u.n} or earlier`); });
+  const checkTaught = (where, s) => s && hiTokens(s).forEach(t => { if (!taught.has(t)) err(u, where, u.appendix ? `“${t}” is neither in the ledger for units 1–${u.base} nor taught by this appendix` : `“${t}” is not in the ledger for unit ${u.n} or earlier`); });
   const unt = u.untaught || {};
   const checkWrongForm = (where, s) => s && hiTokens(s).forEach(t => { if (!taught.has(t) && !(t in dis) && !(t in unt)) err(u, where, `wrong choice “${t}” is neither taught nor declared in distractors or untaught`); });
   const checkAlign = (where, en, hiSentence) => {

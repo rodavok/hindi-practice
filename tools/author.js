@@ -66,10 +66,15 @@ function writeUnit(n, unit, {forms, fake = {}, later = {}, more = {}, few = []})
   }
   const ledgerPath = path.join(ROOT, "content/ledger.json");
   const ledger = loadLedger();
-  const earlier = new Set(), laterTr = {};
-  Object.keys(ledger).filter(k => +k < n).forEach(k => Object.keys(ledger[k].forms).forEach(f => earlier.add(f)));
-  Object.keys(ledger).filter(k => +k > n).forEach(k => Object.assign(laterTr, ledger[k].forms));
-  const used = {}, distractors = {}, untaught = {}, problems = [];
+  // An appendix unit (unit.appendix, open from the start) builds on Units 1 to unit.base only. A declared form that already
+  // has a home in another ledger entry (a later main unit, another appendix) is taught here too: it goes in unit.teaches.
+  const ax = !!unit.appendix, upTo = ax ? unit.base : n - 1;
+  if (ax && !(unit.base >= 1)) { console.error(`unit${n}: an appendix unit needs base, the last main unit its grammar uses`); process.exit(1); }
+  const earlier = new Set(), laterTr = {}, elsewhere = new Set();
+  Object.keys(ledger).filter(k => +k <= upTo).forEach(k => Object.keys(ledger[k].forms).forEach(f => earlier.add(f)));
+  Object.keys(ledger).filter(k => +k > upTo && +k !== n).forEach(k => Object.assign(laterTr, ledger[k].forms));
+  if (ax) Object.keys(laterTr).forEach(f => elsewhere.add(f));
+  const used = {}, distractors = {}, untaught = {}, teaches = {}, problems = [];
   const byId = {}; unit.lessons.forEach(l => l.items.forEach(it => byId[it.id] = it));
   for (const [id, add] of Object.entries(more)){
     const it = byId[id];
@@ -79,7 +84,7 @@ function writeUnit(n, unit, {forms, fake = {}, later = {}, more = {}, few = []})
   few.forEach(id => { if (byId[id]) byId[id].few = true; else problems.push(`few: no item “${id}”`); });
   const take = (s, where, wrongOnly) => hiTokens(s || "").forEach(t => {
     if (earlier.has(t)) return;
-    if (forms[t] != null) { used[t] = forms[t]; return; }
+    if (forms[t] != null) { if (elsewhere.has(t)) teaches[t] = 1; else used[t] = forms[t]; return; }
     if (fake[t] != null) { if (!wrongOnly) problems.push(`${where}: “${t}” is a distractor form but appears outside a wrong choice/explanation`); distractors[t] = fake[t]; return; }
     const lt = later[t] ?? laterTr[t];
     if (lt != null) { if (!wrongOnly) problems.push(`${where}: “${t}” is not taught yet but appears outside a wrong choice/explanation`); untaught[t] = lt; return; }
@@ -101,6 +106,7 @@ function writeUnit(n, unit, {forms, fake = {}, later = {}, more = {}, few = []})
   Object.keys(fake).forEach(t => { if (!earlier.has(t) && forms[t] == null) distractors[t] = fake[t]; });
   unit.distractors = distractors;
   if (Object.keys(untaught).length) unit.untaught = untaught; else delete unit.untaught;
+  if (ax) unit.teaches = Object.keys(teaches).sort(); else delete unit.teaches;
   const prev = ledger[String(n)] || {};
   ledger[String(n)] = {forms: used, grammar: unit._grammar || prev.grammar || []};
   delete unit._grammar;
@@ -109,10 +115,10 @@ function writeUnit(n, unit, {forms, fake = {}, later = {}, more = {}, few = []})
   fs.writeFileSync(ledgerPath, JSON.stringify(ordered, null, 1) + "\n");
   const file = path.join(ROOT, `content/unit${String(n).padStart(2, "0")}.json`);
   fs.writeFileSync(file, JSON.stringify(unit, null, 1) + "\n");
-  const unusedForms = Object.keys(forms).filter(f => !used[f] && !earlier.has(f));
+  const unusedForms = Object.keys(forms).filter(f => !used[f] && !earlier.has(f) && !teaches[f]);
   const count = unit.lessons.reduce((a, l) => a + l.items.length, 0);
   const short = unit.lessons.flatMap(l => l.items).filter(it => it.t === "mc" && it.wrong.length < 5 && !it.few).map(it => it.id);
-  console.log(`unit${n}: ${count} items, ${Object.keys(used).length} new ledger forms, ${Object.keys(distractors).length} distractors, ${Object.keys(untaught).length} untaught wrong-only forms` +
+  console.log(`unit${n}: ${count} items, ${Object.keys(used).length} new ledger forms, ${ax ? `${Object.keys(teaches).length} taught from other units, ` : ""}${Object.keys(distractors).length} distractors, ${Object.keys(untaught).length} untaught wrong-only forms` +
     (short.length ? `\n  mc items with fewer than 5 wrong choices: ${short.join(" ")}` : "") + (unusedForms.length ? `\n  declared but unused: ${unusedForms.join(" ")}` : ""));
 }
 

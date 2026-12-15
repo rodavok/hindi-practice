@@ -1,0 +1,1948 @@
+{
+ "id": "unit21",
+ "n": 21,
+ "appendix": "C",
+ "base": 5,
+ "title": "Family and relatives",
+ "titleHi": "मेरा परिवार",
+ "scope": "Appendix 4: kinship terms from the book's family tree, seen by a married man — the father's side (दादा, दादी, ताऊ, चाचा, बुआ and their spouses), the mother's side (नाना, नानी, मामा, मौसी and their spouses), brothers- and sisters-in-law (भाभी, बहनोई, साला, साली, सलहज, साढ़ू, ससुर, सास), cousins (चचेरा, ममेरा, सगा), the next generations (भतीजा, भाँजा, बहू, दामाद, पोता, नाता)",
+ "pages": "book 260 (Appendix 4)",
+ "skills": {
+  "father": "Father's side",
+  "mother": "Mother's side",
+  "siblings": "Brothers, sisters, cousins",
+  "inlaws": "In-laws",
+  "younger": "The next generations",
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
+ },
+ "vocab": [
+  {
+   "hi": "दादा",
+   "en": "grandfather (father's father)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "दादी",
+   "en": "grandmother (father's mother)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "नाना",
+   "en": "grandfather (mother's father)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "नानी",
+   "en": "grandmother (mother's mother)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "ताऊ",
+   "en": "uncle (father's elder brother)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "ताई",
+   "en": "aunt (wife of ताऊ)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "चाचा",
+   "en": "uncle (father's younger brother)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "चाची",
+   "en": "aunt (wife of चाचा)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "बुआ",
+   "en": "aunt (father's sister)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "फूफा",
+   "en": "uncle (husband of बुआ)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "मामा",
+   "en": "uncle (mother's brother)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "मामी",
+   "en": "aunt (wife of मामा)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "मौसी",
+   "en": "aunt (mother's sister)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "मौसा",
+   "en": "uncle (husband of मौसी)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "पिता",
+   "en": "father",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "माता",
+   "en": "mother",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "ससुर",
+   "en": "father-in-law",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "सास",
+   "en": "mother-in-law",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "भाभी",
+   "en": "brother's wife",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "बहनोई",
+   "en": "sister's husband",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "साला",
+   "en": "wife's brother",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "सलहज",
+   "en": "wife of a wife's brother",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "साली",
+   "en": "wife's sister",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "साढ़ू",
+   "en": "husband of a wife's sister",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "भतीजा",
+   "en": "nephew (brother's son)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "भतीजी",
+   "en": "niece (brother's daughter)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "भाँजा",
+   "en": "nephew (sister's son)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "भाँजी",
+   "en": "niece (sister's daughter)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "बहू",
+   "en": "daughter-in-law",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "दामाद",
+   "en": "son-in-law",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "पोता",
+   "en": "grandson (son's son)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "पोती",
+   "en": "granddaughter (son's daughter)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "नाता",
+   "en": "grandson (daughter's son)",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "नातिन",
+   "en": "granddaughter (daughter's daughter)",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "चचेरा",
+   "en": "cousin (through the father's brother)",
+   "c": "a"
+  },
+  {
+   "hi": "ममेरा",
+   "en": "cousin (through the mother's brother)",
+   "c": "a"
+  },
+  {
+   "hi": "सगा",
+   "en": "real, full (brother or sister)",
+   "c": "a"
+  },
+  {
+   "hi": "स्वयं",
+   "en": "oneself",
+   "c": "p"
+  }
+ ],
+ "gloss": {},
+ "lessons": [
+  {
+   "id": "father",
+   "title": "दादा, ताऊ, चाचा, बुआ",
+   "desc": "The father's side",
+   "skill": "father",
+   "items": [
+    {
+     "id": "fa:0",
+     "t": "mc",
+     "q": "Fill the gap: “My father's younger brother is my uncle.”",
+     "hi": "मेरे पिता जी के छोटे भाई मेरे ___ हैं ।",
+     "say": "मेरे पिता जी के छोटे भाई मेरे चाचा हैं ।",
+     "en": "My[0] father's[1+3] younger[4] brother[5] is[8] my[6] uncle[7].",
+     "a": "चाचा",
+     "wrong": [
+      [
+       "ताऊ",
+       "ताऊ is the father's elder brother."
+      ],
+      [
+       "मामा",
+       "मामा is the mother's brother."
+      ],
+      [
+       "फूफा",
+       "फूफा is the husband of the father's sister."
+      ],
+      [
+       "मौसा",
+       "मौसा is the husband of the mother's sister."
+      ],
+      [
+       "ससुर",
+       "ससुर is a wife's or husband's father."
+      ]
+     ],
+     "why": "On the father's side, his elder brother is ताऊ, his younger brother चाचा and his sister बुआ. Their husbands and wives are ताई, चाची and फूफा. An older relative is spoken of with respect, so the verb is the plural हैं."
+    },
+    {
+     "id": "fa:1",
+     "t": "mc",
+     "q": "Fill the gap: “My father's elder brother is my uncle.”",
+     "hi": "मेरे पिता जी के बड़े भाई मेरे ___ हैं ।",
+     "say": "मेरे पिता जी के बड़े भाई मेरे ताऊ हैं ।",
+     "en": "My[0] father's[1+3] elder[4] brother[5] is[8] my[6] uncle[7].",
+     "a": "ताऊ",
+     "wrong": [
+      [
+       "चाचा",
+       "चाचा is the father's younger brother."
+      ],
+      [
+       "मामा",
+       "मामा is the mother's brother."
+      ],
+      [
+       "दादा",
+       "दादा is the father's father."
+      ],
+      [
+       "फूफा",
+       "फूफा is the husband of the father's sister."
+      ],
+      [
+       "मौसा",
+       "मौसा is the husband of the mother's sister."
+      ]
+     ],
+     "why": "On the father's side, his elder brother is ताऊ, his younger brother चाचा and his sister बुआ. Their husbands and wives are ताई, चाची and फूफा."
+    },
+    {
+     "id": "fa:2",
+     "t": "mc",
+     "q": "Fill the gap: “My father's sister is my aunt.”",
+     "hi": "मेरे पिता जी की बहिन मेरी ___ हैं ।",
+     "say": "मेरे पिता जी की बहिन मेरी बुआ हैं ।",
+     "en": "My[0] father's[1+3] sister[4] is[7] my[5] aunt[6].",
+     "a": "बुआ",
+     "wrong": [
+      [
+       "मौसी",
+       "मौसी is the mother's sister."
+      ],
+      [
+       "चाची",
+       "चाची is the wife of the father's younger brother."
+      ],
+      [
+       "ताई",
+       "ताई is the wife of the father's elder brother."
+      ],
+      [
+       "मामी",
+       "मामी is the wife of the mother's brother."
+      ],
+      [
+       "सास",
+       "सास is a wife's or husband's mother."
+      ]
+     ],
+     "why": "On the father's side, his elder brother is ताऊ, his younger brother चाचा and his sister बुआ. Their husbands and wives are ताई, चाची and फूफा."
+    },
+    {
+     "id": "fa:3",
+     "t": "mc",
+     "q": "Fill the gap: “My father's sister's husband is my uncle.”",
+     "hi": "मेरी बुआ के पति मेरे ___ हैं ।",
+     "say": "मेरी बुआ के पति मेरे फूफा हैं ।",
+     "en": "My[0] {father's sister's}[1+2] husband[3] is[6] my[4] uncle[5].",
+     "a": "फूफा",
+     "wrong": [
+      [
+       "मौसा",
+       "मौसा is the husband of the mother's sister."
+      ],
+      [
+       "चाचा",
+       "चाचा is the father's younger brother."
+      ],
+      [
+       "ताऊ",
+       "ताऊ is the father's elder brother."
+      ],
+      [
+       "मामा",
+       "मामा is the mother's brother."
+      ],
+      [
+       "ससुर",
+       "ससुर is a wife's or husband's father."
+      ]
+     ],
+     "why": "On the father's side, his elder brother is ताऊ, his younger brother चाचा and his sister बुआ. Their husbands and wives are ताई, चाची and फूफा."
+    },
+    {
+     "id": "fa:4",
+     "t": "mc",
+     "q": "Who is your ताई?",
+     "a": "Your father's elder brother's wife",
+     "wrong": [
+      [
+       "Your father's younger brother's wife",
+       "She is चाची."
+      ],
+      [
+       "Your father's sister",
+       "She is बुआ."
+      ],
+      [
+       "Your mother's brother's wife",
+       "She is मामी."
+      ],
+      [
+       "Your mother's sister",
+       "She is मौसी."
+      ],
+      [
+       "Your wife's mother",
+       "She is सास."
+      ]
+     ],
+     "why": "On the father's side, his elder brother is ताऊ, his younger brother चाचा and his sister बुआ. Their husbands and wives are ताई, चाची and फूफा."
+    },
+    {
+     "id": "fa:5",
+     "t": "mc",
+     "q": "Who are your दादा and दादी?",
+     "a": "Your father's father and mother",
+     "wrong": [
+      [
+       "Your mother's father and mother",
+       "They are नाना and नानी."
+      ],
+      [
+       "Your wife's father and mother",
+       "They are ससुर and सास."
+      ],
+      [
+       "Your father's elder brother and his wife",
+       "They are ताऊ and ताई."
+      ],
+      [
+       "Your son's son and daughter",
+       "They are पोता and पोती."
+      ],
+      [
+       "Your elder brother and his wife",
+       "They are भाई and भाभी."
+      ]
+     ],
+     "why": "दादा and दादी are the father's parents, नाना and नानी the mother's."
+    },
+    {
+     "id": "fa:6",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरी चाची दिल्ली में हैं ।",
+     "audio": true,
+     "a": "My aunt, my father's younger brother's wife, is in Delhi.",
+     "wrong": [
+      [
+       "My aunt, my mother's sister, is in Delhi.",
+       "The mother's sister is मौसी."
+      ],
+      [
+       "My aunt, my father's sister, is in Delhi.",
+       "The father's sister is बुआ."
+      ],
+      [
+       "My aunt, my mother's brother's wife, is in Delhi.",
+       "The mother's brother's wife is मामी."
+      ],
+      [
+       "My uncle, my father's younger brother, is in Delhi.",
+       "चाची is feminine. He would be चाचा."
+      ],
+      [
+       "My aunt, my father's elder brother's wife, is in Delhi.",
+       "The father's elder brother's wife is ताई."
+      ]
+     ],
+     "why": "On the father's side, his elder brother is ताऊ, his younger brother चाचा and his sister बुआ. Their husbands and wives are ताई, चाची and फूफा. An older relative is spoken of with respect, so the verb is the plural हैं."
+    }
+   ]
+  },
+  {
+   "id": "mother",
+   "title": "नाना, मामा, मौसी",
+   "desc": "The mother's side",
+   "skill": "mother",
+   "items": [
+    {
+     "id": "mo:0",
+     "t": "mc",
+     "q": "Fill the gap: “My mother's brother is my uncle.”",
+     "hi": "मेरी माँ के भाई मेरे ___ हैं ।",
+     "say": "मेरी माँ के भाई मेरे मामा हैं ।",
+     "en": "My[0] mother's[1+2] brother[3] is[6] my[4] uncle[5].",
+     "a": "मामा",
+     "wrong": [
+      [
+       "चाचा",
+       "चाचा is the father's younger brother."
+      ],
+      [
+       "ताऊ",
+       "ताऊ is the father's elder brother."
+      ],
+      [
+       "मौसा",
+       "मौसा is the husband of the mother's sister."
+      ],
+      [
+       "फूफा",
+       "फूफा is the husband of the father's sister."
+      ],
+      [
+       "नाना",
+       "नाना is the mother's father."
+      ]
+     ],
+     "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी. An older relative is spoken of with respect, so the verb is the plural हैं."
+    },
+    {
+     "id": "mo:1",
+     "t": "mc",
+     "q": "Fill the gap: “My mother's sister is my aunt.”",
+     "hi": "मेरी माँ की बहिन मेरी ___ हैं ।",
+     "say": "मेरी माँ की बहिन मेरी मौसी हैं ।",
+     "en": "My[0] mother's[1+2] sister[3] is[6] my[4] aunt[5].",
+     "a": "मौसी",
+     "wrong": [
+      [
+       "बुआ",
+       "बुआ is the father's sister."
+      ],
+      [
+       "मामी",
+       "मामी is the wife of the mother's brother."
+      ],
+      [
+       "चाची",
+       "चाची is the wife of the father's younger brother."
+      ],
+      [
+       "ताई",
+       "ताई is the wife of the father's elder brother."
+      ],
+      [
+       "नानी",
+       "नानी is the mother's mother."
+      ]
+     ],
+     "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी."
+    },
+    {
+     "id": "mo:2",
+     "t": "mc",
+     "q": "Fill the gap: “My mother's sister's husband is my uncle.”",
+     "hi": "मेरी मौसी के पति मेरे ___ हैं ।",
+     "say": "मेरी मौसी के पति मेरे मौसा हैं ।",
+     "en": "My[0] {mother's sister's}[1+2] husband[3] is[6] my[4] uncle[5].",
+     "a": "मौसा",
+     "wrong": [
+      [
+       "फूफा",
+       "फूफा is the husband of the father's sister."
+      ],
+      [
+       "मामा",
+       "मामा is the mother's brother."
+      ],
+      [
+       "चाचा",
+       "चाचा is the father's younger brother."
+      ],
+      [
+       "ताऊ",
+       "ताऊ is the father's elder brother."
+      ],
+      [
+       "ससुर",
+       "ससुर is a wife's or husband's father."
+      ]
+     ],
+     "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी."
+    },
+    {
+     "id": "mo:3",
+     "t": "mc",
+     "q": "Fill the gap: “My mother's father is my grandfather.”",
+     "hi": "मेरी माँ के पिता जी मेरे ___ हैं ।",
+     "say": "मेरी माँ के पिता जी मेरे नाना हैं ।",
+     "en": "My[0] mother's[1+2] father[3+4] is[7] my[5] grandfather[6].",
+     "a": "नाना",
+     "wrong": [
+      [
+       "दादा",
+       "दादा is the father's father."
+      ],
+      [
+       "ससुर",
+       "ससुर is a wife's or husband's father."
+      ],
+      [
+       "मामा",
+       "मामा is the mother's brother."
+      ],
+      [
+       "ताऊ",
+       "ताऊ is the father's elder brother."
+      ],
+      [
+       "चाचा",
+       "चाचा is the father's younger brother."
+      ]
+     ],
+     "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी."
+    },
+    {
+     "id": "mo:4",
+     "t": "mc",
+     "q": "Fill the gap: “My mother's brother's wife is my aunt.”",
+     "hi": "मेरे मामा की पत्नी मेरी ___ हैं ।",
+     "say": "मेरे मामा की पत्नी मेरी मामी हैं ।",
+     "en": "My[0] {mother's brother's}[1+2] wife[3] is[6] my[4] aunt[5].",
+     "a": "मामी",
+     "wrong": [
+      [
+       "मौसी",
+       "मौसी is the mother's sister."
+      ],
+      [
+       "चाची",
+       "चाची is the wife of the father's younger brother."
+      ],
+      [
+       "ताई",
+       "ताई is the wife of the father's elder brother."
+      ],
+      [
+       "बुआ",
+       "बुआ is the father's sister."
+      ],
+      [
+       "सास",
+       "सास is a wife's or husband's mother."
+      ]
+     ],
+     "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी."
+    },
+    {
+     "id": "mo:5",
+     "t": "mc",
+     "q": "Who is your नानी?",
+     "a": "Your mother's mother",
+     "wrong": [
+      [
+       "Your father's mother",
+       "She is दादी."
+      ],
+      [
+       "Your wife's mother",
+       "She is सास."
+      ],
+      [
+       "Your mother's sister",
+       "She is मौसी."
+      ],
+      [
+       "Your daughter's daughter",
+       "She is नातिन."
+      ],
+      [
+       "Your son's daughter",
+       "She is पोती."
+      ]
+     ],
+     "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी."
+    },
+    {
+     "id": "mo:6",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरे मामा मेरी माँ से बड़े हैं ।",
+     "audio": true,
+     "a": "My mother's brother is older than my mother.",
+     "wrong": [
+      [
+       "My mother is older than her brother.",
+       "से marks the one compared with, so the मामा is the older."
+      ],
+      [
+       "My father's younger brother is older than my mother.",
+       "The father's younger brother is चाचा."
+      ],
+      [
+       "My mother's sister is older than my mother.",
+       "The mother's sister is मौसी."
+      ],
+      [
+       "My mother's brother is younger than my mother.",
+       "बड़े is “bigger, older”."
+      ],
+      [
+       "My mother's father is older than my mother.",
+       "The mother's father is नाना."
+      ]
+     ],
+     "why": "मामा is the mother's brother. An older relative is spoken of with respect, so the verb is the plural हैं."
+    }
+   ]
+  },
+  {
+   "id": "siblings",
+   "title": "भाभी, चचेरा भाई",
+   "desc": "Brothers, sisters and cousins",
+   "skill": "siblings",
+   "items": [
+    {
+     "id": "sb:0",
+     "t": "mc",
+     "q": "Fill the gap: “My brother's wife is my sister-in-law.”",
+     "hi": "मेरे भाई की पत्नी मेरी ___ हैं ।",
+     "say": "मेरे भाई की पत्नी मेरी भाभी हैं ।",
+     "en": "My[0] brother's[1+2] wife[3] is[6] my[4] sister-in-law[5].",
+     "a": "भाभी",
+     "wrong": [
+      [
+       "बहू",
+       "बहू is a son's wife."
+      ],
+      [
+       "सलहज",
+       "सलहज is the wife of a wife's brother."
+      ],
+      [
+       "साली",
+       "साली is a wife's sister."
+      ],
+      [
+       "बहिन",
+       "बहिन is your own sister."
+      ],
+      [
+       "चाची",
+       "चाची is the wife of the father's younger brother."
+      ]
+     ],
+     "why": "A brother's wife is भाभी and a sister's husband बहनोई."
+    },
+    {
+     "id": "sb:1",
+     "t": "mc",
+     "q": "Fill the gap: “My sister's husband is my brother-in-law.”",
+     "hi": "मेरी बहिन के पति मेरे ___ हैं ।",
+     "say": "मेरी बहिन के पति मेरे बहनोई हैं ।",
+     "en": "My[0] sister's[1+2] husband[3] is[6] my[4] brother-in-law[5].",
+     "a": "बहनोई",
+     "wrong": [
+      [
+       "साला",
+       "साला is a wife's brother."
+      ],
+      [
+       "साढ़ू",
+       "साढ़ू is the husband of a wife's sister."
+      ],
+      [
+       "दामाद",
+       "दामाद is a daughter's husband."
+      ],
+      [
+       "भाई",
+       "भाई is your own brother."
+      ],
+      [
+       "ससुर",
+       "ससुर is a wife's or husband's father."
+      ]
+     ],
+     "why": "A brother's wife is भाभी and a sister's husband बहनोई."
+    },
+    {
+     "id": "sb:2",
+     "t": "mc",
+     "q": "Fill the gap: “My father's brother's son is my cousin.”",
+     "hi": "मेरे चाचा का बेटा मेरा ___ भाई है ।",
+     "say": "मेरे चाचा का बेटा मेरा चचेरा भाई है ।",
+     "en": "My[0] {father's brother's}[1+2] son[3] is[7] my[4] cousin[5+6].",
+     "a": "चचेरा",
+     "wrong": [
+      [
+       "ममेरा",
+       "ममेरा भाई is a cousin through the mother's brother."
+      ],
+      [
+       "सगा",
+       "सगा भाई is a real brother, with the same parents."
+      ],
+      [
+       "चचेरी",
+       "चचेरी is feminine. भाई is masculine."
+      ],
+      [
+       "चचेरे",
+       "चचेरे is plural or oblique. There is one भाई."
+      ]
+     ],
+     "why": "A cousin through the father's brother is चचेरा भाई or चचेरी बहिन, and through the mother's brother ममेरा भाई or ममेरी बहिन. A real brother or sister, with the same parents, is सगा भाई or सगी बहिन. These words agree like any -ा adjective.",
+     "few": true
+    },
+    {
+     "id": "sb:3",
+     "t": "mc",
+     "q": "Fill the gap: “My mother's brother's daughter is my cousin.”",
+     "hi": "मेरे मामा की बेटी मेरी ___ बहिन है ।",
+     "say": "मेरे मामा की बेटी मेरी ममेरी बहिन है ।",
+     "en": "My[0] {mother's brother's}[1+2] daughter[3] is[7] my[4] cousin[5+6].",
+     "a": "ममेरी",
+     "wrong": [
+      [
+       "चचेरी",
+       "चचेरी बहिन is a cousin through the father's brother."
+      ],
+      [
+       "सगी",
+       "सगी बहिन is a real sister, with the same parents."
+      ],
+      [
+       "ममेरा",
+       "ममेरा is masculine. बहिन is feminine."
+      ],
+      [
+       "ममेरे",
+       "ममेरे is masculine plural or oblique. बहिन is feminine."
+      ]
+     ],
+     "why": "A cousin through the father's brother is चचेरा भाई or चचेरी बहिन, and through the mother's brother ममेरा भाई or ममेरी बहिन. A real brother or sister, with the same parents, is सगा भाई or सगी बहिन. These words agree like any -ा adjective.",
+     "few": true
+    },
+    {
+     "id": "sb:4",
+     "t": "mc",
+     "q": "What is a सगा भाई?",
+     "a": "A real brother, with the same parents",
+     "wrong": [
+      [
+       "A cousin through the father's brother",
+       "That is चचेरा भाई."
+      ],
+      [
+       "A cousin through the mother's brother",
+       "That is ममेरा भाई."
+      ],
+      [
+       "A sister's husband",
+       "That is बहनोई."
+      ],
+      [
+       "An elder brother",
+       "That is बड़ा भाई."
+      ],
+      [
+       "A wife's brother",
+       "That is साला."
+      ]
+     ],
+     "why": "A cousin through the father's brother is चचेरा भाई or चचेरी बहिन, and through the mother's brother ममेरा भाई or ममेरी बहिन. A real brother or sister, with the same parents, is सगा भाई or सगी बहिन. These words agree like any -ा adjective."
+    },
+    {
+     "id": "sb:5",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "राज मेरा ममेरा भाई है ।",
+     "audio": true,
+     "a": "Raj is my cousin, my mother's brother's son.",
+     "wrong": [
+      [
+       "Raj is my cousin, my father's brother's son.",
+       "That would be चचेरा भाई."
+      ],
+      [
+       "Raj is my real brother.",
+       "That would be सगा भाई."
+      ],
+      [
+       "Raj is my brother-in-law.",
+       "A sister's husband is बहनोई, a wife's brother साला."
+      ],
+      [
+       "Raj is my mother's brother.",
+       "That would be मामा."
+      ],
+      [
+       "Raj is my nephew.",
+       "A nephew is भतीजा or भाँजा."
+      ]
+     ],
+     "why": "A cousin through the father's brother is चचेरा भाई or चचेरी बहिन, and through the mother's brother ममेरा भाई or ममेरी बहिन. A real brother or sister, with the same parents, is सगा भाई or सगी बहिन. These words agree like any -ा adjective."
+    }
+   ]
+  },
+  {
+   "id": "inlaws",
+   "title": "ससुर, सास, साला",
+   "desc": "A man's in-laws",
+   "skill": "inlaws",
+   "items": [
+    {
+     "id": "il:0",
+     "t": "mc",
+     "q": "Fill the gap: “My wife's father is my father-in-law.”",
+     "hi": "मेरी पत्नी के पिता जी मेरे ___ हैं ।",
+     "say": "मेरी पत्नी के पिता जी मेरे ससुर हैं ।",
+     "en": "My[0] wife's[1+2] father[3+4] is[7] my[5] father-in-law[6].",
+     "a": "ससुर",
+     "wrong": [
+      [
+       "दादा",
+       "दादा is the father's father."
+      ],
+      [
+       "नाना",
+       "नाना is the mother's father."
+      ],
+      [
+       "साला",
+       "साला is a wife's brother."
+      ],
+      [
+       "मामा",
+       "मामा is the mother's brother."
+      ],
+      [
+       "फूफा",
+       "फूफा is the husband of the father's sister."
+      ]
+     ],
+     "why": "A man's wife's parents are his ससुर and सास, her brother his साला and her sister his साली. The wife of the साला is सलहज, and the husband of the साली is साढ़ू."
+    },
+    {
+     "id": "il:1",
+     "t": "mc",
+     "q": "Fill the gap: “My wife's mother is my mother-in-law.”",
+     "hi": "मेरी पत्नी की माँ मेरी ___ हैं ।",
+     "say": "मेरी पत्नी की माँ मेरी सास हैं ।",
+     "en": "My[0] wife's[1+2] mother[3] is[6] my[4] mother-in-law[5].",
+     "a": "सास",
+     "wrong": [
+      [
+       "दादी",
+       "दादी is the father's mother."
+      ],
+      [
+       "नानी",
+       "नानी is the mother's mother."
+      ],
+      [
+       "साली",
+       "साली is a wife's sister."
+      ],
+      [
+       "मौसी",
+       "मौसी is the mother's sister."
+      ],
+      [
+       "बुआ",
+       "बुआ is the father's sister."
+      ]
+     ],
+     "why": "A man's wife's parents are his ससुर and सास, her brother his साला and her sister his साली. The wife of the साला is सलहज, and the husband of the साली is साढ़ू."
+    },
+    {
+     "id": "il:2",
+     "t": "mc",
+     "q": "Fill the gap: “My wife's brother is my brother-in-law.”",
+     "hi": "मेरी पत्नी का भाई मेरा ___ है ।",
+     "say": "मेरी पत्नी का भाई मेरा साला है ।",
+     "en": "My[0] wife's[1+2] brother[3] is[6] my[4] brother-in-law[5].",
+     "a": "साला",
+     "wrong": [
+      [
+       "बहनोई",
+       "बहनोई is a sister's husband."
+      ],
+      [
+       "साढ़ू",
+       "साढ़ू is the husband of a wife's sister."
+      ],
+      [
+       "ससुर",
+       "ससुर is a wife's father."
+      ],
+      [
+       "भतीजा",
+       "भतीजा is a brother's son."
+      ],
+      [
+       "दामाद",
+       "दामाद is a daughter's husband."
+      ]
+     ],
+     "why": "A man's wife's parents are his ससुर and सास, her brother his साला and her sister his साली. The wife of the साला is सलहज, and the husband of the साली is साढ़ू."
+    },
+    {
+     "id": "il:3",
+     "t": "mc",
+     "q": "Fill the gap: “My wife's sister is my sister-in-law.”",
+     "hi": "मेरी पत्नी की बहिन मेरी ___ है ।",
+     "say": "मेरी पत्नी की बहिन मेरी साली है ।",
+     "en": "My[0] wife's[1+2] sister[3] is[6] my[4] sister-in-law[5].",
+     "a": "साली",
+     "wrong": [
+      [
+       "सलहज",
+       "सलहज is the wife of a wife's brother."
+      ],
+      [
+       "भाभी",
+       "भाभी is a brother's wife."
+      ],
+      [
+       "सास",
+       "सास is a wife's mother."
+      ],
+      [
+       "बहू",
+       "बहू is a son's wife."
+      ],
+      [
+       "भाँजी",
+       "भाँजी is a sister's daughter."
+      ]
+     ],
+     "why": "A man's wife's parents are his ससुर and सास, her brother his साला and her sister his साली. The wife of the साला is सलहज, and the husband of the साली is साढ़ू."
+    },
+    {
+     "id": "il:4",
+     "t": "mc",
+     "q": "Who is a man's साढ़ू?",
+     "a": "His wife's sister's husband",
+     "wrong": [
+      [
+       "His wife's brother",
+       "He is साला."
+      ],
+      [
+       "His sister's husband",
+       "He is बहनोई."
+      ],
+      [
+       "His wife's brother's wife",
+       "She is सलहज."
+      ],
+      [
+       "His daughter's husband",
+       "He is दामाद."
+      ],
+      [
+       "His wife's father",
+       "He is ससुर."
+      ]
+     ],
+     "why": "A man's wife's parents are his ससुर and सास, her brother his साला and her sister his साली. The wife of the साला is सलहज, and the husband of the साली is साढ़ू."
+    },
+    {
+     "id": "il:5",
+     "t": "mc",
+     "q": "Fill the gap: “My wife's brother's wife is my sister-in-law.”",
+     "hi": "मेरे साले की पत्नी मेरी ___ है ।",
+     "say": "मेरे साले की पत्नी मेरी सलहज है ।",
+     "en": "My[0] {wife's brother's}[1+2] wife[3] is[6] my[4] sister-in-law[5].",
+     "a": "सलहज",
+     "wrong": [
+      [
+       "साली",
+       "साली is a wife's sister."
+      ],
+      [
+       "भाभी",
+       "भाभी is your own brother's wife."
+      ],
+      [
+       "सास",
+       "सास is a wife's mother."
+      ],
+      [
+       "बहू",
+       "बहू is a son's wife."
+      ],
+      [
+       "मामी",
+       "मामी is the wife of the mother's brother."
+      ]
+     ],
+     "why": "A man's wife's parents are his ससुर and सास, her brother his साला and her sister his साली. The wife of the साला is सलहज, and the husband of the साली is साढ़ू. Before की, साला takes its oblique form, साले."
+    },
+    {
+     "id": "il:6",
+     "t": "mc",
+     "q": "Why take care with the word साला?",
+     "a": "It is also used as a term of abuse",
+     "wrong": [
+      [
+       "It is very formal",
+       "साला is an everyday word."
+      ],
+      [
+       "It means a sister's husband",
+       "A sister's husband is बहनोई."
+      ],
+      [
+       "It is feminine",
+       "साला is masculine. The feminine साली is a wife's sister."
+      ],
+      [
+       "It is used only in letters",
+       "साला is an everyday word."
+      ],
+      [
+       "It is used only by women",
+       "In the book's family tree it is a man's wife's brother."
+      ]
+     ],
+     "why": "साला is a wife's brother, but it is also a common insult, so take care with it."
+    }
+   ]
+  },
+  {
+   "id": "younger",
+   "title": "भतीजा, बहू, पोता",
+   "desc": "Nephews, nieces, grandchildren",
+   "skill": "younger",
+   "items": [
+    {
+     "id": "yg:0",
+     "t": "mc",
+     "q": "Fill the gap: “My brother's son is my nephew.”",
+     "hi": "मेरे भाई का बेटा मेरा ___ है ।",
+     "say": "मेरे भाई का बेटा मेरा भतीजा है ।",
+     "en": "My[0] brother's[1+2] son[3] is[6] my[4] nephew[5].",
+     "a": "भतीजा",
+     "wrong": [
+      [
+       "भाँजा",
+       "भाँजा is a sister's son."
+      ],
+      [
+       "पोता",
+       "पोता is a son's son."
+      ],
+      [
+       "नाता",
+       "नाता is a daughter's son."
+      ],
+      [
+       "बेटा",
+       "बेटा is your own son."
+      ],
+      [
+       "दामाद",
+       "दामाद is a daughter's husband."
+      ]
+     ],
+     "why": "A brother's children are भतीजा and भतीजी, a sister's children भाँजा and भाँजी. A son's wife is बहू and a daughter's husband दामाद."
+    },
+    {
+     "id": "yg:1",
+     "t": "mc",
+     "q": "Fill the gap: “My sister's daughter is my niece.”",
+     "hi": "मेरी बहिन की बेटी मेरी ___ है ।",
+     "say": "मेरी बहिन की बेटी मेरी भाँजी है ।",
+     "en": "My[0] sister's[1+2] daughter[3] is[6] my[4] niece[5].",
+     "a": "भाँजी",
+     "wrong": [
+      [
+       "भतीजी",
+       "भतीजी is a brother's daughter."
+      ],
+      [
+       "पोती",
+       "पोती is a son's daughter."
+      ],
+      [
+       "नातिन",
+       "नातिन is a daughter's daughter."
+      ],
+      [
+       "बहू",
+       "बहू is a son's wife."
+      ],
+      [
+       "साली",
+       "साली is a wife's sister."
+      ]
+     ],
+     "why": "A brother's children are भतीजा and भतीजी, a sister's children भाँजा and भाँजी. A son's wife is बहू and a daughter's husband दामाद."
+    },
+    {
+     "id": "yg:2",
+     "t": "mc",
+     "q": "Fill the gap: “My son's wife is my daughter-in-law.”",
+     "hi": "मेरे बेटे की पत्नी मेरी ___ है ।",
+     "say": "मेरे बेटे की पत्नी मेरी बहू है ।",
+     "en": "My[0] son's[1+2] wife[3] is[6] my[4] daughter-in-law[5].",
+     "a": "बहू",
+     "wrong": [
+      [
+       "भाभी",
+       "भाभी is a brother's wife."
+      ],
+      [
+       "सलहज",
+       "सलहज is the wife of a wife's brother."
+      ],
+      [
+       "साली",
+       "साली is a wife's sister."
+      ],
+      [
+       "पोती",
+       "पोती is a son's daughter."
+      ],
+      [
+       "बेटी",
+       "बेटी is your own daughter."
+      ]
+     ],
+     "why": "A brother's children are भतीजा and भतीजी, a sister's children भाँजा and भाँजी. A son's wife is बहू and a daughter's husband दामाद. Before की, बेटा takes its oblique form, बेटे."
+    },
+    {
+     "id": "yg:3",
+     "t": "mc",
+     "q": "Fill the gap: “My daughter's husband is my son-in-law.”",
+     "hi": "मेरी बेटी के पति मेरे ___ हैं ।",
+     "say": "मेरी बेटी के पति मेरे दामाद हैं ।",
+     "en": "My[0] daughter's[1+2] husband[3] is[6] my[4] son-in-law[5].",
+     "a": "दामाद",
+     "wrong": [
+      [
+       "बहनोई",
+       "बहनोई is a sister's husband."
+      ],
+      [
+       "साला",
+       "साला is a wife's brother."
+      ],
+      [
+       "भतीजा",
+       "भतीजा is a brother's son."
+      ],
+      [
+       "ससुर",
+       "ससुर is a wife's or husband's father."
+      ],
+      [
+       "बेटा",
+       "बेटा is your own son."
+      ]
+     ],
+     "why": "A brother's children are भतीजा and भतीजी, a sister's children भाँजा and भाँजी. A son's wife is बहू and a daughter's husband दामाद. A दामाद is treated with respect, so हैं."
+    },
+    {
+     "id": "yg:4",
+     "t": "mc",
+     "q": "Fill the gap: “My son's daughter is my granddaughter.”",
+     "hi": "मेरे बेटे की बेटी मेरी ___ है ।",
+     "say": "मेरे बेटे की बेटी मेरी पोती है ।",
+     "en": "My[0] son's[1+2] daughter[3] is[6] my[4] granddaughter[5].",
+     "a": "पोती",
+     "wrong": [
+      [
+       "नातिन",
+       "नातिन is a daughter's daughter."
+      ],
+      [
+       "भतीजी",
+       "भतीजी is a brother's daughter."
+      ],
+      [
+       "भाँजी",
+       "भाँजी is a sister's daughter."
+      ],
+      [
+       "बहू",
+       "बहू is a son's wife."
+      ],
+      [
+       "पोता",
+       "पोता is masculine, a son's son."
+      ]
+     ],
+     "why": "A son's children are पोता and पोती, and a daughter's children नाता and नातिन."
+    },
+    {
+     "id": "yg:5",
+     "t": "mc",
+     "q": "Fill the gap: “My daughter's son is my grandson.”",
+     "hi": "मेरी बेटी का बेटा मेरा ___ है ।",
+     "say": "मेरी बेटी का बेटा मेरा नाता है ।",
+     "en": "My[0] daughter's[1+2] son[3] is[6] my[4] grandson[5].",
+     "a": "नाता",
+     "wrong": [
+      [
+       "पोता",
+       "पोता is a son's son."
+      ],
+      [
+       "भतीजा",
+       "भतीजा is a brother's son."
+      ],
+      [
+       "भाँजा",
+       "भाँजा is a sister's son."
+      ],
+      [
+       "दामाद",
+       "दामाद is a daughter's husband."
+      ],
+      [
+       "नातिन",
+       "नातिन is feminine, a daughter's daughter."
+      ]
+     ],
+     "why": "A son's children are पोता and पोती, and a daughter's children नाता and नातिन."
+    },
+    {
+     "id": "yg:6",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरी पोती की उम्र पाँच साल है ।",
+     "audio": true,
+     "a": "My granddaughter, my son's daughter, is five.",
+     "wrong": [
+      [
+       "My grandson, my son's son, is five.",
+       "पोती is feminine. A son's son is पोता."
+      ],
+      [
+       "My granddaughter, my daughter's daughter, is five.",
+       "A daughter's daughter is नातिन."
+      ],
+      [
+       "My niece, my brother's daughter, is five.",
+       "A brother's daughter is भतीजी."
+      ],
+      [
+       "My granddaughter, my son's daughter, is fifteen.",
+       "Fifteen is पंद्रह."
+      ],
+      [
+       "My daughter-in-law is five.",
+       "A son's wife is बहू."
+      ]
+     ],
+     "why": "A son's children are पोता and पोती, and a daughter's children नाता and नातिन."
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "title": "Build sentences",
+   "desc": "Tap the words in order",
+   "skill": "build",
+   "items": [
+    {
+     "id": "tl:0",
+     "t": "tiles",
+     "en": "Sita[0] is[4] my[1] real[2] sister[3].",
+     "ans": [
+      "सीता",
+      "मेरी",
+      "सगी",
+      "बहिन",
+      "है"
+     ],
+     "wrong": [
+      [
+       "सगा",
+       "बहिन is feminine, so सगी."
+      ],
+      [
+       "चचेरी",
+       "चचेरी बहिन is a cousin."
+      ]
+     ],
+     "alt": [
+      [
+       "मेरी",
+       "सगी",
+       "बहिन",
+       "सीता",
+       "है"
+      ]
+     ],
+     "why": "A cousin through the father's brother is चचेरा भाई or चचेरी बहिन, and through the mother's brother ममेरा भाई or ममेरी बहिन. A real brother or sister, with the same parents, is सगा भाई or सगी बहिन. These words agree like any -ा adjective."
+    },
+    {
+     "id": "tl:1",
+     "t": "tiles",
+     "en": "My[0] {mother's brother}[1] is[4] in[3] Delhi[2].",
+     "ans": [
+      "मेरे",
+      "मामा",
+      "दिल्ली",
+      "में",
+      "हैं"
+     ],
+     "wrong": [
+      [
+       "मेरी",
+       "मामा is masculine, so मेरे."
+      ],
+      [
+       "चाचा",
+       "चाचा is the father's younger brother."
+      ]
+     ],
+     "alt": [
+      [
+       "दिल्ली",
+       "में",
+       "मेरे",
+       "मामा",
+       "हैं"
+      ]
+     ],
+     "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी. An older relative is spoken of with respect, so the verb is the plural हैं."
+    },
+    {
+     "id": "tl:2",
+     "t": "tiles",
+     "en": "Raj[0] is[4] my[1] cousin[2+3], my father's brother's son.",
+     "ans": [
+      "राज",
+      "मेरा",
+      "चचेरा",
+      "भाई",
+      "है"
+     ],
+     "wrong": [
+      [
+       "ममेरा",
+       "ममेरा भाई is the son of the mother's brother."
+      ],
+      [
+       "चचेरी",
+       "भाई is masculine, so चचेरा."
+      ]
+     ],
+     "alt": [
+      [
+       "मेरा",
+       "चचेरा",
+       "भाई",
+       "राज",
+       "है"
+      ]
+     ],
+     "why": "A cousin through the father's brother is चचेरा भाई or चचेरी बहिन, and through the mother's brother ममेरा भाई or ममेरी बहिन. A real brother or sister, with the same parents, is सगा भाई or सगी बहिन. These words agree like any -ा adjective."
+    },
+    {
+     "id": "tl:3",
+     "t": "tiles",
+     "en": "My[0] daughter-in-law[1] is[4] very[2] clever[3].",
+     "ans": [
+      "मेरी",
+      "बहू",
+      "बहुत",
+      "होशियार",
+      "है"
+     ],
+     "wrong": [
+      [
+       "भाभी",
+       "भाभी is a brother's wife."
+      ],
+      [
+       "मेरा",
+       "बहू is feminine, so मेरी."
+      ]
+     ],
+     "why": "A brother's children are भतीजा and भतीजी, a sister's children भाँजा and भाँजी. A son's wife is बहू and a daughter's husband दामाद."
+    },
+    {
+     "id": "tl:4",
+     "t": "tiles",
+     "en": "{My mother's father}[0+1] and[2] mother[3+4] are[7] in[6] Varanasi[5].",
+     "ans": [
+      "नाना",
+      "जी",
+      "और",
+      "नानी",
+      "जी",
+      "वाराणसी",
+      "में",
+      "हैं"
+     ],
+     "wrong": [
+      [
+       "दादा",
+       "दादा is the father's father."
+      ],
+      [
+       "है",
+       "There are two of them, so हैं."
+      ]
+     ],
+     "alt": [
+      [
+       "नानी",
+       "जी",
+       "और",
+       "नाना",
+       "जी",
+       "वाराणसी",
+       "में",
+       "हैं"
+      ]
+     ],
+     "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी."
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "title": "What does it mean?",
+   "desc": "Read a sentence, pick the translation",
+   "skill": "meaning",
+   "items": [
+    {
+     "id": "mn:0",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "सीता मेरी भाँजी है और प्रकाश मेरा भतीजा ।",
+     "audio": true,
+     "a": "Sita is my sister's daughter and Prakash my brother's son.",
+     "wrong": [
+      [
+       "Sita is my brother's daughter and Prakash my sister's son.",
+       "भाँजी is a sister's daughter and भतीजा a brother's son."
+      ],
+      [
+       "Sita is my granddaughter and Prakash my grandson.",
+       "Grandchildren are पोती, पोता, नातिन, नाता."
+      ],
+      [
+       "Sita is my daughter-in-law and Prakash my son-in-law.",
+       "These are बहू and दामाद."
+      ],
+      [
+       "Sita is my sister and Prakash my brother.",
+       "These would be बहिन and भाई."
+      ],
+      [
+       "Sita is my sister's daughter and Prakash my sister's son.",
+       "A sister's son is भाँजा. भतीजा is a brother's son."
+      ]
+     ],
+     "why": "A brother's children are भतीजा and भतीजी, a sister's children भाँजा and भाँजी. A son's wife is बहू and a daughter's husband दामाद."
+    },
+    {
+     "id": "mn:1",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरे ससुर जी बहुत होशियार हैं ।",
+     "audio": true,
+     "a": "My father-in-law is very clever.",
+     "wrong": [
+      [
+       "My grandfather is very clever.",
+       "A grandfather is दादा or नाना."
+      ],
+      [
+       "My mother-in-law is very clever.",
+       "A mother-in-law is सास."
+      ],
+      [
+       "My uncle is very clever.",
+       "An uncle is चाचा, ताऊ, मामा, मौसा or फूफा."
+      ],
+      [
+       "My brother-in-law is very clever.",
+       "A brother-in-law is साला or बहनोई."
+      ],
+      [
+       "My son-in-law is very clever.",
+       "A son-in-law is दामाद."
+      ]
+     ],
+     "why": "A man's wife's parents are his ससुर and सास, her brother his साला and her sister his साली. The wife of the साला is सलहज, and the husband of the साली is साढ़ू. An older relative is spoken of with respect, so the verb is the plural हैं."
+    },
+    {
+     "id": "mn:2",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरी बुआ मेरे पिता जी से छोटी हैं ।",
+     "audio": true,
+     "a": "My father's sister is younger than my father.",
+     "wrong": [
+      [
+       "My father is younger than his sister.",
+       "से marks the one compared with, so the बुआ is the younger."
+      ],
+      [
+       "My mother's sister is younger than my father.",
+       "The mother's sister is मौसी."
+      ],
+      [
+       "My father's sister is older than my father.",
+       "छोटी is “smaller, younger”."
+      ],
+      [
+       "My father's younger brother is younger than my father.",
+       "बुआ is feminine, the father's sister."
+      ],
+      [
+       "My father's sister is younger than my mother.",
+       "मेरे पिता जी is “my father”."
+      ]
+     ],
+     "why": "On the father's side, his elder brother is ताऊ, his younger brother चाचा and his sister बुआ. Their husbands and wives are ताई, चाची and फूफा."
+    },
+    {
+     "id": "mn:3",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "दादी जी और नानी जी दोनों वाराणसी में हैं ।",
+     "audio": true,
+     "a": "My father's mother and my mother's mother are both in Varanasi.",
+     "wrong": [
+      [
+       "My father's father and mother are both in Varanasi.",
+       "The father's father is दादा."
+      ],
+      [
+       "My mother's mother and father are both in Varanasi.",
+       "The mother's father is नाना."
+      ],
+      [
+       "My mother-in-law and my grandmother are both in Varanasi.",
+       "A mother-in-law is सास."
+      ],
+      [
+       "My father's mother and my mother's sister are both in Varanasi.",
+       "The mother's sister is मौसी."
+      ],
+      [
+       "My father's mother and my mother's mother are both in Delhi.",
+       "वाराणसी is Varanasi."
+      ]
+     ],
+     "why": "दादी is the father's mother and नानी the mother's mother. दोनों is “both”."
+    },
+    {
+     "id": "mn:4",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरी साली का नाम कमला है ।",
+     "audio": true,
+     "a": "My wife's sister is called Kamla.",
+     "wrong": [
+      [
+       "My wife's brother's wife is called Kamla.",
+       "She would be सलहज."
+      ],
+      [
+       "My brother's wife is called Kamla.",
+       "She would be भाभी."
+      ],
+      [
+       "My wife's mother is called Kamla.",
+       "She would be सास."
+      ],
+      [
+       "My sister is called Kamla.",
+       "She would be बहिन."
+      ],
+      [
+       "My son's wife is called Kamla.",
+       "She would be बहू."
+      ]
+     ],
+     "why": "A man's wife's parents are his ससुर and सास, her brother his साला and her sister his साली. The wife of the साला is सलहज, and the husband of the साली is साढ़ू."
+    },
+    {
+     "id": "mn:5",
+     "t": "mc",
+     "q": "In the book's family tree, who is स्वयं?",
+     "a": "You yourself, the person the words are seen from",
+     "wrong": [
+      [
+       "Your wife",
+       "Your wife is पत्नी."
+      ],
+      [
+       "Your father",
+       "Your father is पिता."
+      ],
+      [
+       "Your eldest son",
+       "A son is बेटा."
+      ],
+      [
+       "Your father's father",
+       "He is दादा."
+      ]
+     ],
+     "why": "स्वयं means “oneself”. The tree names each relative as seen from स्वयं, a married man.",
+     "few": true
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "raj",
+     "q": "What is Sita to Raj?",
+     "a": "His cousin, the daughter of his father's younger brother",
+     "wrong": [
+      [
+       "His real sister",
+       "चाचा की एक बेटी है, सीता — her father is the चाचा, not Raj's father."
+      ],
+      [
+       "His cousin, the daughter of his mother's brother",
+       "Sita's father is the चाचा, the father's brother. The mother's brother is मोहन."
+      ],
+      [
+       "His cousin, the daughter of his father's elder brother",
+       "The elder brother is the ताऊ. Sita's father is the चाचा, the younger."
+      ],
+      [
+       "His aunt, his father's sister",
+       "Sita is the daughter of the चाचा, a generation younger."
+      ],
+      [
+       "His niece, his brother's daughter",
+       "Sita's father is Raj's चाचा, not Raj's brother."
+      ]
+     ],
+     "why": "Sita is the daughter of Raj's चाचा, his father's younger brother, so she is his चचेरी बहिन.",
+     "say": "बड़े भाई राज के ताऊ हैं और छोटे भाई उसके चाचा । चाचा की एक बेटी है, सीता ।",
+     "en": "The elder[0] brother[1] is[5] Raj's[2+3] uncle[4], and[6] the younger[7] brother[8] his[9] uncle[10]. The uncle[11] has[12+15] a[13] daughter[14], Sita[16]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "raj",
+     "q": "Who is Mohan to Raj, and how old is he compared with Raj's mother?",
+     "a": "Raj's मामा, ten years younger than her",
+     "wrong": [
+      [
+       "Raj's चाचा, ten years younger than her",
+       "मोहन is राज की माँ का भाई, the mother's brother, a मामा."
+      ],
+      [
+       "Raj's मामा, ten years older than her",
+       "छोटे is “younger”."
+      ],
+      [
+       "Raj's मौसा, ten years younger than her",
+       "मौसा is the husband of the mother's sister. Mohan is the mother's brother."
+      ],
+      [
+       "Raj's मामा, two years younger than her",
+       "दस is ten."
+      ],
+      [
+       "Raj's ताऊ, ten years older than her",
+       "The ताऊ is the father's elder brother. Mohan is the mother's brother."
+      ]
+     ],
+     "why": "Mohan is Raj's mother's brother, his मामा. से marks the one compared with, and छोटे is “younger”.",
+     "say": "राज की माँ का एक भाई है, मोहन । मोहन राज की माँ से दस साल छोटे हैं ।",
+     "en": "Raj's[0+1] mother[2] has[3+6] a[4] brother[5], Mohan[7]. Mohan[8] is[16] ten[13] years[14] younger[15] than[12] Raj's[9+10] mother[11]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "raj",
+     "q": "Which of Raj's father's two brothers is the elder?",
+     "a": "ताऊ",
+     "wrong": [
+      [
+       "चाचा",
+       "बड़े भाई राज के ताऊ हैं — the elder is the ताऊ."
+      ],
+      [
+       "मोहन",
+       "मोहन is the brother of Raj's mother, not his father."
+      ]
+     ],
+     "why": "बड़े भाई, the elder brother, is Raj's ताऊ, and छोटे भाई, the younger, his चाचा.",
+     "say": "बड़े भाई राज के ताऊ हैं और छोटे भाई उसके चाचा ।",
+     "en": "The elder[0] brother[1] is[5] Raj's[2+3] uncle[4], and[6] the younger[7] brother[8] his[9] uncle[10].",
+     "few": true
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "photo",
+     "q": "What is the wife's brother to the narrator, and is he older or younger?",
+     "a": "His साला, younger than him",
+     "wrong": [
+      [
+       "His बहनोई, younger than him",
+       "बहनोई is a sister's husband. A wife's brother is साला."
+      ],
+      [
+       "His साला, older than him",
+       "मुझ से छोटा — he is younger than the narrator."
+      ],
+      [
+       "His साढ़ू, younger than him",
+       "साढ़ू is the husband of a wife's sister."
+      ],
+      [
+       "His ससुर, older than him",
+       "The ससुर is the wife's father, also in the photo."
+      ],
+      [
+       "His भाई, younger than him",
+       "He is the wife's brother, not the narrator's own."
+      ]
+     ],
+     "why": "A man's wife's brother is his साला. मुझ से छोटा is “younger than me”.",
+     "say": "मेरी पत्नी का भाई मुझ से छोटा है, लेकिन बहुत होशियार है ।",
+     "en": "My[0] wife's[1+2] brother[3] is[7] younger[6] than[5] me[4], but[8] he is[11] very[9] clever[10]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "photo",
+     "q": "What is Kamla to the narrator?",
+     "a": "His सलहज, his wife's brother's wife",
+     "wrong": [
+      [
+       "His साली, his wife's sister",
+       "उसकी पत्नी, कमला — she is the brother's wife."
+      ],
+      [
+       "His सास, his wife's mother",
+       "The सास is in the photo too, but Kamla is the brother's wife."
+      ],
+      [
+       "His भाभी, his own brother's wife",
+       "The brother in the photo is the wife's brother."
+      ],
+      [
+       "His पत्नी, his wife",
+       "उसकी पत्नी — Kamla is the brother's wife."
+      ],
+      [
+       "His बहू, his son's wife",
+       "उसकी पत्नी — Kamla is the brother's wife."
+      ]
+     ],
+     "why": "Kamla is उसकी पत्नी, the wife of the narrator's साला, so she is his सलहज.",
+     "say": "मेरी पत्नी का भाई मुझ से छोटा है, लेकिन बहुत होशियार है । उसकी पत्नी, कमला, भी तस्वीर में है ।",
+     "en": "My[0] wife's[1+2] brother[3] is[7] younger[6] than[5] me[4], but[8] he is[11] very[9] clever[10]. His[12] wife[13], Kamla[14], is[18] in[17] the photo[16] too[15]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "photo",
+     "q": "What is Prakash to the narrator's wife?",
+     "a": "Her nephew, her brother's son",
+     "wrong": [
+      [
+       "Her son",
+       "Prakash is कमला का बेटा, and Kamla is the brother's wife."
+      ],
+      [
+       "Her brother",
+       "Her brother is in the photo as उसका भाई. Prakash is Kamla's son."
+      ],
+      [
+       "Her nephew, her sister's son",
+       "Kamla is the wife of her brother, not her sister."
+      ],
+      [
+       "Her grandson",
+       "Prakash is the son of her brother's wife, one generation down."
+      ],
+      [
+       "Her father",
+       "Her father is the ससुर in the photo."
+      ]
+     ],
+     "why": "Prakash is Kamla's son, and Kamla is the wife of the narrator's wife's brother, so Prakash is her भतीजा.",
+     "say": "उसकी पत्नी, कमला, भी तस्वीर में है । कमला के बेटे का नाम प्रकाश है ।",
+     "en": "His[0] wife[1], Kamla[2], is[6] in[5] the photo[4] too[3]. Kamla's[7+8] son's[9+10] name[11] is[13] Prakash[12]."
+    }
+   ]
+  }
+ ],
+ "test": {
+  "vocab": 5,
+  "father": 2,
+  "mother": 2,
+  "siblings": 3,
+  "inlaws": 3,
+  "younger": 3,
+  "build": 2,
+  "meaning": 3,
+  "read": 2
+ },
+ "passages": {
+  "raj": {
+   "title": "Raj's uncles",
+   "hi": [
+    "राज के पिता जी के दो भाई हैं ।",
+    "बड़े भाई राज के ताऊ हैं और छोटे भाई उसके चाचा ।",
+    "चाचा की एक बेटी है, सीता ।",
+    "राज की माँ का एक भाई है, मोहन ।",
+    "मोहन राज की माँ से दस साल छोटे हैं ।",
+    "राज को मोहन बहुत पसंद हैं ।"
+   ]
+  },
+  "photo": {
+   "title": "A family photo",
+   "hi": [
+    "यह मेरी पत्नी के परिवार की तस्वीर है ।",
+    "तस्वीर में मेरी सास और मेरे ससुर हैं ।",
+    "उनके दो बच्चे हैं, मेरी पत्नी और उसका भाई ।",
+    "मेरी पत्नी का भाई मुझ से छोटा है, लेकिन बहुत होशियार है ।",
+    "उसकी पत्नी, कमला, भी तस्वीर में है ।",
+    "कमला के बेटे का नाम प्रकाश है ।"
+   ]
+  }
+ },
+ "distractors": {
+  "मामाएँ": "māmāẽ",
+  "चाचाएँ": "cācāẽ",
+  "भतीजाएँ": "bhatījāẽ",
+  "सासा": "sāsā",
+  "ससुरें": "sasurẽ",
+  "नानीयाँ": "nānīyā̃",
+  "पोतीयाँ": "potīyā̃",
+  "सगाओं": "sagāõ",
+  "दामादा": "dāmādā",
+  "बहूएँ": "bahūẽ",
+  "सलहजा": "salhajā"
+ },
+ "untaught": {
+  "पंद्रह": "pandrah"
+ },
+ "teaches": [
+  "दादा",
+  "भतीजा",
+  "भाभी",
+  "स्वयं"
+ ]
+}

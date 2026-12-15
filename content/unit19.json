@@ -1,0 +1,2993 @@
+{
+ "id": "unit19",
+ "n": 19,
+ "appendix": "A",
+ "base": 5,
+ "title": "Numbers and money",
+ "titleHi": "सौ, हज़ार, लाख",
+ "scope": "Appendixes 1–2: numbers 0–100 (the unit before the ten from 21 to 99, “one less” numbers before each ten, नवासी and निन्यानवे), hundreds with no “and”, हज़ार, लाख, करोड़ and Indian comma groups, प्रतिशत, बटे, दर्जन; डेढ़, ढाई, सवा, साढ़े, पौने; prices with का (पचास रुपये की), कितने का ?, दाम, रुपये and पैसे",
+ "pages": "book 257–258 (Appendixes 1–2)",
+ "skills": {
+  "teens": "11 to 20",
+  "tens": "21 to 99",
+  "big": "Hundreds, lakhs, crores",
+  "frac": "Quarters and halves",
+  "money": "Prices",
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
+ },
+ "vocab": [
+  {
+   "hi": "शून्य",
+   "en": "0 (zero)",
+   "c": "x"
+  },
+  {
+   "hi": "एक",
+   "en": "1 (one)",
+   "c": "x"
+  },
+  {
+   "hi": "दो",
+   "en": "2 (two)",
+   "c": "x"
+  },
+  {
+   "hi": "तीन",
+   "en": "3 (three)",
+   "c": "x"
+  },
+  {
+   "hi": "चार",
+   "en": "4 (four)",
+   "c": "x"
+  },
+  {
+   "hi": "पाँच",
+   "en": "5 (five)",
+   "c": "x"
+  },
+  {
+   "hi": "छह",
+   "en": "6 (six)",
+   "c": "x"
+  },
+  {
+   "hi": "सात",
+   "en": "7 (seven)",
+   "c": "x"
+  },
+  {
+   "hi": "आठ",
+   "en": "8 (eight)",
+   "c": "x"
+  },
+  {
+   "hi": "नौ",
+   "en": "9 (nine)",
+   "c": "x"
+  },
+  {
+   "hi": "दस",
+   "en": "10 (ten)",
+   "c": "x"
+  },
+  {
+   "hi": "ग्यारह",
+   "en": "11 (eleven)",
+   "c": "x"
+  },
+  {
+   "hi": "बारह",
+   "en": "12 (twelve)",
+   "c": "x"
+  },
+  {
+   "hi": "तेरह",
+   "en": "13 (thirteen)",
+   "c": "x"
+  },
+  {
+   "hi": "चौदह",
+   "en": "14 (fourteen)",
+   "c": "x"
+  },
+  {
+   "hi": "पंद्रह",
+   "en": "15 (fifteen)",
+   "c": "x"
+  },
+  {
+   "hi": "सोलह",
+   "en": "16 (sixteen)",
+   "c": "x"
+  },
+  {
+   "hi": "सत्रह",
+   "en": "17 (seventeen)",
+   "c": "x"
+  },
+  {
+   "hi": "अठारह",
+   "en": "18 (eighteen)",
+   "c": "x"
+  },
+  {
+   "hi": "उन्नीस",
+   "en": "19 (nineteen)",
+   "c": "x"
+  },
+  {
+   "hi": "बीस",
+   "en": "20 (twenty)",
+   "c": "x"
+  },
+  {
+   "hi": "इक्कीस",
+   "en": "21 (twenty-one)",
+   "c": "x"
+  },
+  {
+   "hi": "बाईस",
+   "en": "22 (twenty-two)",
+   "c": "x"
+  },
+  {
+   "hi": "तेईस",
+   "en": "23 (twenty-three)",
+   "c": "x"
+  },
+  {
+   "hi": "चौबीस",
+   "en": "24 (twenty-four)",
+   "c": "x"
+  },
+  {
+   "hi": "पच्चीस",
+   "en": "25 (twenty-five)",
+   "c": "x"
+  },
+  {
+   "hi": "छब्बीस",
+   "en": "26 (twenty-six)",
+   "c": "x"
+  },
+  {
+   "hi": "सत्ताईस",
+   "en": "27 (twenty-seven)",
+   "c": "x"
+  },
+  {
+   "hi": "अट्ठाईस",
+   "en": "28 (twenty-eight)",
+   "c": "x"
+  },
+  {
+   "hi": "उनतीस",
+   "en": "29 (twenty-nine)",
+   "c": "x"
+  },
+  {
+   "hi": "तीस",
+   "en": "30 (thirty)",
+   "c": "x"
+  },
+  {
+   "hi": "इकत्तीस",
+   "en": "31 (thirty-one)",
+   "c": "x"
+  },
+  {
+   "hi": "बत्तीस",
+   "en": "32 (thirty-two)",
+   "c": "x"
+  },
+  {
+   "hi": "तैंतीस",
+   "en": "33 (thirty-three)",
+   "c": "x"
+  },
+  {
+   "hi": "चौंतीस",
+   "en": "34 (thirty-four)",
+   "c": "x"
+  },
+  {
+   "hi": "पैंतीस",
+   "en": "35 (thirty-five)",
+   "c": "x"
+  },
+  {
+   "hi": "छत्तीस",
+   "en": "36 (thirty-six)",
+   "c": "x"
+  },
+  {
+   "hi": "सैंतीस",
+   "en": "37 (thirty-seven)",
+   "c": "x"
+  },
+  {
+   "hi": "अड़तीस",
+   "en": "38 (thirty-eight)",
+   "c": "x"
+  },
+  {
+   "hi": "उनतालीस",
+   "en": "39 (thirty-nine)",
+   "c": "x"
+  },
+  {
+   "hi": "चालीस",
+   "en": "40 (forty)",
+   "c": "x"
+  },
+  {
+   "hi": "इकतालीस",
+   "en": "41 (forty-one)",
+   "c": "x"
+  },
+  {
+   "hi": "बयालीस",
+   "en": "42 (forty-two)",
+   "c": "x"
+  },
+  {
+   "hi": "तैंतालीस",
+   "en": "43 (forty-three)",
+   "c": "x"
+  },
+  {
+   "hi": "चवालीस",
+   "en": "44 (forty-four)",
+   "c": "x"
+  },
+  {
+   "hi": "पैंतालीस",
+   "en": "45 (forty-five)",
+   "c": "x"
+  },
+  {
+   "hi": "छियालीस",
+   "en": "46 (forty-six)",
+   "c": "x"
+  },
+  {
+   "hi": "सैंतालीस",
+   "en": "47 (forty-seven)",
+   "c": "x"
+  },
+  {
+   "hi": "अड़तालीस",
+   "en": "48 (forty-eight)",
+   "c": "x"
+  },
+  {
+   "hi": "उनचास",
+   "en": "49 (forty-nine)",
+   "c": "x"
+  },
+  {
+   "hi": "पचास",
+   "en": "50 (fifty)",
+   "c": "x"
+  },
+  {
+   "hi": "इक्यावन",
+   "en": "51 (fifty-one)",
+   "c": "x"
+  },
+  {
+   "hi": "बावन",
+   "en": "52 (fifty-two)",
+   "c": "x"
+  },
+  {
+   "hi": "तिरपन",
+   "en": "53 (fifty-three)",
+   "c": "x"
+  },
+  {
+   "hi": "चौवन",
+   "en": "54 (fifty-four)",
+   "c": "x"
+  },
+  {
+   "hi": "पचपन",
+   "en": "55 (fifty-five)",
+   "c": "x"
+  },
+  {
+   "hi": "छप्पन",
+   "en": "56 (fifty-six)",
+   "c": "x"
+  },
+  {
+   "hi": "सत्तावन",
+   "en": "57 (fifty-seven)",
+   "c": "x"
+  },
+  {
+   "hi": "अट्ठावन",
+   "en": "58 (fifty-eight)",
+   "c": "x"
+  },
+  {
+   "hi": "उनसठ",
+   "en": "59 (fifty-nine)",
+   "c": "x"
+  },
+  {
+   "hi": "साठ",
+   "en": "60 (sixty)",
+   "c": "x"
+  },
+  {
+   "hi": "इकसठ",
+   "en": "61 (sixty-one)",
+   "c": "x"
+  },
+  {
+   "hi": "बासठ",
+   "en": "62 (sixty-two)",
+   "c": "x"
+  },
+  {
+   "hi": "तिरसठ",
+   "en": "63 (sixty-three)",
+   "c": "x"
+  },
+  {
+   "hi": "चौंसठ",
+   "en": "64 (sixty-four)",
+   "c": "x"
+  },
+  {
+   "hi": "पैंसठ",
+   "en": "65 (sixty-five)",
+   "c": "x"
+  },
+  {
+   "hi": "छियासठ",
+   "en": "66 (sixty-six)",
+   "c": "x"
+  },
+  {
+   "hi": "सरसठ",
+   "en": "67 (sixty-seven)",
+   "c": "x"
+  },
+  {
+   "hi": "अड़सठ",
+   "en": "68 (sixty-eight)",
+   "c": "x"
+  },
+  {
+   "hi": "उनहत्तर",
+   "en": "69 (sixty-nine)",
+   "c": "x"
+  },
+  {
+   "hi": "सत्तर",
+   "en": "70 (seventy)",
+   "c": "x"
+  },
+  {
+   "hi": "इकहत्तर",
+   "en": "71 (seventy-one)",
+   "c": "x"
+  },
+  {
+   "hi": "बहत्तर",
+   "en": "72 (seventy-two)",
+   "c": "x"
+  },
+  {
+   "hi": "तिहत्तर",
+   "en": "73 (seventy-three)",
+   "c": "x"
+  },
+  {
+   "hi": "चौहत्तर",
+   "en": "74 (seventy-four)",
+   "c": "x"
+  },
+  {
+   "hi": "पचहत्तर",
+   "en": "75 (seventy-five)",
+   "c": "x"
+  },
+  {
+   "hi": "छिहत्तर",
+   "en": "76 (seventy-six)",
+   "c": "x"
+  },
+  {
+   "hi": "सतहत्तर",
+   "en": "77 (seventy-seven)",
+   "c": "x"
+  },
+  {
+   "hi": "अठहत्तर",
+   "en": "78 (seventy-eight)",
+   "c": "x"
+  },
+  {
+   "hi": "उन्यासी",
+   "en": "79 (seventy-nine)",
+   "c": "x"
+  },
+  {
+   "hi": "अस्सी",
+   "en": "80 (eighty)",
+   "c": "x"
+  },
+  {
+   "hi": "इक्यासी",
+   "en": "81 (eighty-one)",
+   "c": "x"
+  },
+  {
+   "hi": "बयासी",
+   "en": "82 (eighty-two)",
+   "c": "x"
+  },
+  {
+   "hi": "तिरासी",
+   "en": "83 (eighty-three)",
+   "c": "x"
+  },
+  {
+   "hi": "चौरासी",
+   "en": "84 (eighty-four)",
+   "c": "x"
+  },
+  {
+   "hi": "पचासी",
+   "en": "85 (eighty-five)",
+   "c": "x"
+  },
+  {
+   "hi": "छियासी",
+   "en": "86 (eighty-six)",
+   "c": "x"
+  },
+  {
+   "hi": "सत्तासी",
+   "en": "87 (eighty-seven)",
+   "c": "x"
+  },
+  {
+   "hi": "अट्ठासी",
+   "en": "88 (eighty-eight)",
+   "c": "x"
+  },
+  {
+   "hi": "नवासी",
+   "en": "89 (eighty-nine)",
+   "c": "x"
+  },
+  {
+   "hi": "नब्बे",
+   "en": "90 (ninety)",
+   "c": "x"
+  },
+  {
+   "hi": "इक्यानवे",
+   "en": "91 (ninety-one)",
+   "c": "x"
+  },
+  {
+   "hi": "बानवे",
+   "en": "92 (ninety-two)",
+   "c": "x"
+  },
+  {
+   "hi": "तिरानवे",
+   "en": "93 (ninety-three)",
+   "c": "x"
+  },
+  {
+   "hi": "चौरानवे",
+   "en": "94 (ninety-four)",
+   "c": "x"
+  },
+  {
+   "hi": "पचानवे",
+   "en": "95 (ninety-five)",
+   "c": "x"
+  },
+  {
+   "hi": "छियानवे",
+   "en": "96 (ninety-six)",
+   "c": "x"
+  },
+  {
+   "hi": "सत्तानवे",
+   "en": "97 (ninety-seven)",
+   "c": "x"
+  },
+  {
+   "hi": "अट्ठानवे",
+   "en": "98 (ninety-eight)",
+   "c": "x"
+  },
+  {
+   "hi": "निन्यानवे",
+   "en": "99 (ninety-nine)",
+   "c": "x"
+  },
+  {
+   "hi": "सौ",
+   "en": "100 (a hundred)",
+   "c": "x"
+  },
+  {
+   "hi": "हज़ार",
+   "en": "thousand",
+   "c": "x"
+  },
+  {
+   "hi": "लाख",
+   "en": "lakh, a hundred thousand",
+   "c": "x"
+  },
+  {
+   "hi": "करोड़",
+   "en": "crore, ten million",
+   "c": "x"
+  },
+  {
+   "hi": "प्रतिशत",
+   "en": "per cent",
+   "c": "x"
+  },
+  {
+   "hi": "बटे",
+   "en": "over (in fractions and addresses)",
+   "c": "x"
+  },
+  {
+   "hi": "डेढ़",
+   "en": "one and a half",
+   "c": "x"
+  },
+  {
+   "hi": "ढाई",
+   "en": "two and a half",
+   "c": "x"
+  },
+  {
+   "hi": "सवा",
+   "en": "plus a quarter; one and a quarter",
+   "c": "x"
+  },
+  {
+   "hi": "साढ़े",
+   "en": "plus a half (from three up)",
+   "c": "x"
+  },
+  {
+   "hi": "पौने",
+   "en": "less a quarter",
+   "c": "x"
+  },
+  {
+   "hi": "आधा",
+   "en": "half",
+   "c": "a"
+  },
+  {
+   "hi": "दर्जन",
+   "en": "dozen",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "रुपया",
+   "en": "rupee",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "पैसा",
+   "en": "paisa; money",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "दाम",
+   "en": "price",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "किलो",
+   "en": "kilo",
+   "c": "n",
+   "g": "m"
+  }
+ ],
+ "gloss": {},
+ "lessons": [
+  {
+   "id": "teens",
+   "title": "ग्यारह से बीस",
+   "desc": "The numbers 11 to 20",
+   "skill": "teens",
+   "items": [
+    {
+     "id": "tn:0",
+     "t": "mc",
+     "q": "Which word is 15?",
+     "a": "पंद्रह",
+     "wrong": [
+      [
+       "पचास",
+       "पचास is 50."
+      ],
+      [
+       "पच्चीस",
+       "पच्चीस is 25."
+      ],
+      [
+       "पाँच",
+       "पाँच is 5."
+      ],
+      [
+       "सोलह",
+       "सोलह is 16."
+      ],
+      [
+       "पैंतीस",
+       "पैंतीस is 35."
+      ]
+     ],
+     "why": "पंद्रह is 15. The numbers from 11 to 20 are single words to learn one by one."
+    },
+    {
+     "id": "tn:1",
+     "t": "mc",
+     "q": "Which word is 13?",
+     "a": "तेरह",
+     "wrong": [
+      [
+       "तेईस",
+       "तेईस is 23."
+      ],
+      [
+       "तैंतीस",
+       "तैंतीस is 33."
+      ],
+      [
+       "तीन",
+       "तीन is 3."
+      ],
+      [
+       "बारह",
+       "बारह is 12."
+      ],
+      [
+       "तिरपन",
+       "तिरपन is 53."
+      ]
+     ],
+     "why": "तेरह is 13. The numbers from 11 to 20 are single words to learn one by one."
+    },
+    {
+     "id": "tn:2",
+     "t": "mc",
+     "q": "Which word is 17?",
+     "a": "सत्रह",
+     "wrong": [
+      [
+       "सत्तर",
+       "सत्तर is 70."
+      ],
+      [
+       "सत्ताईस",
+       "सत्ताईस is 27."
+      ],
+      [
+       "सात",
+       "सात is 7."
+      ],
+      [
+       "सोलह",
+       "सोलह is 16."
+      ],
+      [
+       "सैंतीस",
+       "सैंतीस is 37."
+      ]
+     ],
+     "why": "सत्रह is 17, and सत्तर is 70. The numbers from 11 to 20 are single words to learn one by one."
+    },
+    {
+     "id": "tn:3",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "18",
+     "wrong": [
+      [
+       "80",
+       "80 is अस्सी."
+      ],
+      [
+       "28",
+       "28 is अट्ठाईस."
+      ],
+      [
+       "8",
+       "8 is आठ."
+      ],
+      [
+       "38",
+       "38 is अड़तीस."
+      ],
+      [
+       "19",
+       "19 is उन्नीस."
+      ]
+     ],
+     "why": "अठारह is 18. The numbers from 11 to 20 are single words to learn one by one.",
+     "hi": "अठारह",
+     "audio": true
+    },
+    {
+     "id": "tn:4",
+     "t": "mc",
+     "q": "Which word is 19?",
+     "a": "उन्नीस",
+     "wrong": [
+      [
+       "उनतीस",
+       "उनतीस is 29."
+      ],
+      [
+       "नौ",
+       "नौ is 9."
+      ],
+      [
+       "बीस",
+       "बीस is 20."
+      ],
+      [
+       "नब्बे",
+       "नब्बे is 90."
+      ],
+      [
+       "उनचास",
+       "उनचास is 49."
+      ]
+     ],
+     "why": "उन्नीस is 19, “one less than twenty”. The numbers from 11 to 20 are single words to learn one by one."
+    },
+    {
+     "id": "tn:5",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "12",
+     "wrong": [
+      [
+       "22",
+       "22 is बाईस."
+      ],
+      [
+       "52",
+       "52 is बावन."
+      ],
+      [
+       "2",
+       "2 is दो."
+      ],
+      [
+       "62",
+       "62 is बासठ."
+      ],
+      [
+       "11",
+       "11 is ग्यारह."
+      ]
+     ],
+     "why": "बारह is 12. The numbers from 11 to 20 are single words to learn one by one.",
+     "hi": "बारह",
+     "audio": true
+    },
+    {
+     "id": "tn:6",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "14",
+     "wrong": [
+      [
+       "24",
+       "24 is चौबीस."
+      ],
+      [
+       "40",
+       "40 is चालीस."
+      ],
+      [
+       "4",
+       "4 is चार."
+      ],
+      [
+       "44",
+       "44 is चवालीस."
+      ],
+      [
+       "64",
+       "64 is चौंसठ."
+      ]
+     ],
+     "why": "चौदह is 14. The numbers from 11 to 20 are single words to learn one by one.",
+     "hi": "चौदह",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "tens",
+   "title": "पैंतालीस, उनचास",
+   "desc": "21 to 99: the unit first, “one less”",
+   "skill": "tens",
+   "items": [
+    {
+     "id": "tt:0",
+     "t": "mc",
+     "q": "Which word is 45?",
+     "a": "पैंतालीस",
+     "wrong": [
+      [
+       "पैंतीस",
+       "पैंतीस is 35."
+      ],
+      [
+       "पचपन",
+       "पचपन is 55."
+      ],
+      [
+       "पैंसठ",
+       "पैंसठ is 65."
+      ],
+      [
+       "पचास",
+       "पचास is 50."
+      ],
+      [
+       "चवालीस",
+       "चवालीस is 44."
+      ]
+     ],
+     "why": "पैंतालीस is 45: the five comes first, then the forty. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”."
+    },
+    {
+     "id": "tt:1",
+     "t": "mc",
+     "q": "Which word is 39?",
+     "a": "उनतालीस",
+     "wrong": [
+      [
+       "उनतीस",
+       "उनतीस is 29."
+      ],
+      [
+       "उनचास",
+       "उनचास is 49."
+      ],
+      [
+       "चालीस",
+       "चालीस is 40."
+      ],
+      [
+       "अड़तीस",
+       "अड़तीस is 38."
+      ],
+      [
+       "इकतालीस",
+       "इकतालीस is 41."
+      ]
+     ],
+     "why": "उनतालीस is 39, “one less than forty”. The numbers just before a ten, from 29 to 79, are said as “one less than” that ten: उनतीस, उनतालीस, उनचास, उनसठ, उनहत्तर, उन्यासी."
+    },
+    {
+     "id": "tt:2",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "67",
+     "wrong": [
+      [
+       "77",
+       "77 is सतहत्तर."
+      ],
+      [
+       "47",
+       "47 is सैंतालीस."
+      ],
+      [
+       "87",
+       "87 is सत्तासी."
+      ],
+      [
+       "57",
+       "57 is सत्तावन."
+      ],
+      [
+       "66",
+       "66 is छियासठ."
+      ]
+     ],
+     "why": "सरसठ is 67. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”.",
+     "hi": "सरसठ",
+     "audio": true
+    },
+    {
+     "id": "tt:3",
+     "t": "mc",
+     "q": "Which word is 89?",
+     "a": "नवासी",
+     "wrong": [
+      [
+       "उन्यासी",
+       "उन्यासी is 79."
+      ],
+      [
+       "निन्यानवे",
+       "निन्यानवे is 99."
+      ],
+      [
+       "अस्सी",
+       "अस्सी is 80."
+      ],
+      [
+       "उनहत्तर",
+       "उनहत्तर is 69."
+      ],
+      [
+       "नब्बे",
+       "नब्बे is 90."
+      ]
+     ],
+     "why": "नवासी is 89. Two break the pattern: 89 is नवासी and 99 is निन्यानवे."
+    },
+    {
+     "id": "tt:4",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "25",
+     "wrong": [
+      [
+       "35",
+       "35 is पैंतीस."
+      ],
+      [
+       "50",
+       "50 is पचास."
+      ],
+      [
+       "55",
+       "55 is पचपन."
+      ],
+      [
+       "15",
+       "15 is पंद्रह."
+      ],
+      [
+       "24",
+       "24 is चौबीस."
+      ]
+     ],
+     "why": "पच्चीस is 25. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”.",
+     "hi": "पच्चीस",
+     "audio": true
+    },
+    {
+     "id": "tt:5",
+     "t": "mc",
+     "q": "Which word is 72?",
+     "a": "बहत्तर",
+     "wrong": [
+      [
+       "बयासी",
+       "बयासी is 82."
+      ],
+      [
+       "बासठ",
+       "बासठ is 62."
+      ],
+      [
+       "बानवे",
+       "बानवे is 92."
+      ],
+      [
+       "बावन",
+       "बावन is 52."
+      ],
+      [
+       "बयालीस",
+       "बयालीस is 42."
+      ]
+     ],
+     "why": "बहत्तर is 72: the two comes first, then the seventy. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”."
+    },
+    {
+     "id": "tt:6",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "33",
+     "wrong": [
+      [
+       "43",
+       "43 is तैंतालीस."
+      ],
+      [
+       "53",
+       "53 is तिरपन."
+      ],
+      [
+       "63",
+       "63 is तिरसठ."
+      ],
+      [
+       "73",
+       "73 is तिहत्तर."
+      ],
+      [
+       "13",
+       "13 is तेरह."
+      ]
+     ],
+     "why": "तैंतीस is 33. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”.",
+     "hi": "तैंतीस",
+     "audio": true
+    },
+    {
+     "id": "tt:7",
+     "t": "mc",
+     "q": "Which word is 96?",
+     "a": "छियानवे",
+     "wrong": [
+      [
+       "छियासी",
+       "छियासी is 86."
+      ],
+      [
+       "छियासठ",
+       "छियासठ is 66."
+      ],
+      [
+       "छियालीस",
+       "छियालीस is 46."
+      ],
+      [
+       "छिहत्तर",
+       "छिहत्तर is 76."
+      ],
+      [
+       "छप्पन",
+       "छप्पन is 56."
+      ]
+     ],
+     "why": "छियानवे is 96: the six comes first, then the ninety. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”."
+    },
+    {
+     "id": "tt:8",
+     "t": "mc",
+     "q": "Which word is 54?",
+     "a": "चौवन",
+     "wrong": [
+      [
+       "चौंसठ",
+       "चौंसठ is 64."
+      ],
+      [
+       "चवालीस",
+       "चवालीस is 44."
+      ],
+      [
+       "चौंतीस",
+       "चौंतीस is 34."
+      ],
+      [
+       "चौरासी",
+       "चौरासी is 84."
+      ],
+      [
+       "चौबीस",
+       "चौबीस is 24."
+      ]
+     ],
+     "why": "चौवन is 54. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”."
+    },
+    {
+     "id": "tt:9",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "61",
+     "wrong": [
+      [
+       "51",
+       "51 is इक्यावन."
+      ],
+      [
+       "71",
+       "71 is इकहत्तर."
+      ],
+      [
+       "81",
+       "81 is इक्यासी."
+      ],
+      [
+       "41",
+       "41 is इकतालीस."
+      ],
+      [
+       "31",
+       "31 is इकत्तीस."
+      ]
+     ],
+     "why": "इकसठ is 61: the one comes first, then the sixty. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”.",
+     "hi": "इकसठ",
+     "audio": true
+    },
+    {
+     "id": "tt:10",
+     "t": "mc",
+     "q": "Which word is 98?",
+     "a": "अट्ठानवे",
+     "wrong": [
+      [
+       "अट्ठासी",
+       "अट्ठासी is 88."
+      ],
+      [
+       "अट्ठावन",
+       "अट्ठावन is 58."
+      ],
+      [
+       "अट्ठाईस",
+       "अट्ठाईस is 28."
+      ],
+      [
+       "अठहत्तर",
+       "अठहत्तर is 78."
+      ],
+      [
+       "अड़सठ",
+       "अड़सठ is 68."
+      ]
+     ],
+     "why": "अट्ठानवे is 98. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”."
+    },
+    {
+     "id": "tt:11",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "59",
+     "wrong": [
+      [
+       "69",
+       "69 is उनहत्तर."
+      ],
+      [
+       "49",
+       "49 is उनचास."
+      ],
+      [
+       "60",
+       "60 is साठ."
+      ],
+      [
+       "79",
+       "79 is उन्यासी."
+      ],
+      [
+       "58",
+       "58 is अट्ठावन."
+      ]
+     ],
+     "why": "उनसठ is 59, “one less than sixty”. The numbers just before a ten, from 29 to 79, are said as “one less than” that ten: उनतीस, उनतालीस, उनचास, उनसठ, उनहत्तर, उन्यासी.",
+     "hi": "उनसठ",
+     "audio": true
+    },
+    {
+     "id": "tt:12",
+     "t": "mc",
+     "q": "Which word is 99?",
+     "a": "निन्यानवे",
+     "wrong": [
+      [
+       "नवासी",
+       "नवासी is 89."
+      ],
+      [
+       "उन्यासी",
+       "उन्यासी is 79."
+      ],
+      [
+       "सौ",
+       "सौ is 100."
+      ],
+      [
+       "नब्बे",
+       "नब्बे is 90."
+      ],
+      [
+       "अट्ठानवे",
+       "अट्ठानवे is 98."
+      ]
+     ],
+     "why": "निन्यानवे is 99. Two break the pattern: 89 is नवासी and 99 is निन्यानवे."
+    },
+    {
+     "id": "tt:13",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "46",
+     "wrong": [
+      [
+       "36",
+       "36 is छत्तीस."
+      ],
+      [
+       "56",
+       "56 is छप्पन."
+      ],
+      [
+       "66",
+       "66 is छियासठ."
+      ],
+      [
+       "86",
+       "86 is छियासी."
+      ],
+      [
+       "26",
+       "26 is छब्बीस."
+      ]
+     ],
+     "why": "छियालीस is 46. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”.",
+     "hi": "छियालीस",
+     "audio": true
+    },
+    {
+     "id": "tt:14",
+     "t": "mc",
+     "q": "Which word is 83?",
+     "a": "तिरासी",
+     "wrong": [
+      [
+       "तिरानवे",
+       "तिरानवे is 93."
+      ],
+      [
+       "तिरसठ",
+       "तिरसठ is 63."
+      ],
+      [
+       "तिरपन",
+       "तिरपन is 53."
+      ],
+      [
+       "तेईस",
+       "तेईस is 23."
+      ],
+      [
+       "तिहत्तर",
+       "तिहत्तर is 73."
+      ]
+     ],
+     "why": "तिरासी is 83. From 21 to 99 the unit comes first and the ten after it, as in “five-and-forty”."
+    },
+    {
+     "id": "tt:15",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "79",
+     "wrong": [
+      [
+       "89",
+       "89 is नवासी."
+      ],
+      [
+       "69",
+       "69 is उनहत्तर."
+      ],
+      [
+       "80",
+       "80 is अस्सी."
+      ],
+      [
+       "59",
+       "59 is उनसठ."
+      ],
+      [
+       "99",
+       "99 is निन्यानवे."
+      ]
+     ],
+     "why": "उन्यासी is 79, “one less than eighty”. The numbers just before a ten, from 29 to 79, are said as “one less than” that ten: उनतीस, उनतालीस, उनचास, उनसठ, उनहत्तर, उन्यासी.",
+     "hi": "उन्यासी",
+     "audio": true
+    }
+   ]
+  },
+  {
+   "id": "big",
+   "title": "सौ, हज़ार, लाख, करोड़",
+   "desc": "Big numbers, per cent, “over”, dozen",
+   "skill": "big",
+   "items": [
+    {
+     "id": "bg:0",
+     "t": "mc",
+     "q": "How do you say 203?",
+     "a": "दो सौ तीन",
+     "wrong": [
+      [
+       "दो सौ और तीन",
+       "Hindi numbers have no और, “and”."
+      ],
+      [
+       "दो सौ तीस",
+       "तीस is 30, so this is 230."
+      ],
+      [
+       "तीन सौ दो",
+       "This is 302: the hundreds come first."
+      ],
+      [
+       "दो हज़ार तीन",
+       "हज़ार is a thousand, so this is 2,003."
+      ],
+      [
+       "दो सौ तेरह",
+       "तेरह is 13, so this is 213."
+      ]
+     ],
+     "why": "Hindi numbers have no word for “and”: the hundreds come first, then the rest, as in दो सौ तीन."
+    },
+    {
+     "id": "bg:1",
+     "t": "mc",
+     "q": "Which is 1,00,000 (a hundred thousand)?",
+     "a": "एक लाख",
+     "wrong": [
+      [
+       "दस हज़ार",
+       "दस हज़ार is 10,000."
+      ],
+      [
+       "एक करोड़",
+       "एक करोड़ is 1,00,00,000, ten million."
+      ],
+      [
+       "दस लाख",
+       "दस लाख is 10,00,000, a million."
+      ],
+      [
+       "एक हज़ार",
+       "एक हज़ार is 1,000."
+      ],
+      [
+       "सौ हज़ार",
+       "Hindi does not count in hundreds of thousands. A hundred thousand is एक लाख."
+      ]
+     ],
+     "why": "Above a thousand, Hindi counts in lakhs and crores: एक लाख is 1,00,000 (100,000) and एक करोड़ is 1,00,00,000 (ten million). The commas follow these groups."
+    },
+    {
+     "id": "bg:2",
+     "t": "mc",
+     "q": "Which is a million (10,00,000)?",
+     "a": "दस लाख",
+     "wrong": [
+      [
+       "एक लाख",
+       "एक लाख is 1,00,000, a hundred thousand."
+      ],
+      [
+       "एक करोड़",
+       "एक करोड़ is 1,00,00,000, ten million."
+      ],
+      [
+       "सौ लाख",
+       "सौ लाख, a hundred lakh, is a crore, ten million."
+      ],
+      [
+       "दस हज़ार",
+       "दस हज़ार is 10,000."
+      ],
+      [
+       "सौ हज़ार",
+       "Hindi does not count in hundreds of thousands, and a hundred thousand is एक लाख anyway."
+      ]
+     ],
+     "why": "Above a thousand, Hindi counts in lakhs and crores: एक लाख is 1,00,000 (100,000) and एक करोड़ is 1,00,00,000 (ten million). The commas follow these groups."
+    },
+    {
+     "id": "bg:3",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "1,00,00,000 (ten million)",
+     "wrong": [
+      [
+       "1,00,000 (a hundred thousand)",
+       "1,00,000 is एक लाख."
+      ],
+      [
+       "10,00,000 (a million)",
+       "10,00,000 is दस लाख."
+      ],
+      [
+       "1,000 (a thousand)",
+       "1,000 is एक हज़ार."
+      ],
+      [
+       "10,00,00,000 (a hundred million)",
+       "10,00,00,000 is दस करोड़."
+      ],
+      [
+       "10,000 (ten thousand)",
+       "10,000 is दस हज़ार."
+      ]
+     ],
+     "why": "Above a thousand, Hindi counts in lakhs and crores: एक लाख is 1,00,000 (100,000) and एक करोड़ is 1,00,00,000 (ten million). The commas follow these groups.",
+     "hi": "एक करोड़",
+     "audio": true
+    },
+    {
+     "id": "bg:4",
+     "t": "mc",
+     "q": "How is 2,50,000 said?",
+     "a": "ढाई लाख",
+     "wrong": [
+      [
+       "पच्चीस हज़ार",
+       "पच्चीस हज़ार is 25,000."
+      ],
+      [
+       "ढाई हज़ार",
+       "ढाई हज़ार is 2,500."
+      ],
+      [
+       "दो लाख पाँच",
+       "दो लाख पाँच is 2,00,005."
+      ],
+      [
+       "पच्चीस लाख",
+       "पच्चीस लाख is 25,00,000."
+      ],
+      [
+       "साढ़े दो लाख",
+       "For two and a half Hindi uses ढाई. साढ़े is used from three upwards."
+      ]
+     ],
+     "why": "2,50,000 is two and a half lakh, ढाई लाख. Above a thousand, Hindi counts in lakhs and crores: एक लाख is 1,00,000 (100,000) and एक करोड़ is 1,00,00,000 (ten million). The commas follow these groups."
+    },
+    {
+     "id": "bg:5",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "1,500",
+     "wrong": [
+      [
+       "1,250",
+       "1,250 is सवा हज़ार."
+      ],
+      [
+       "2,500",
+       "2,500 is ढाई हज़ार."
+      ],
+      [
+       "150",
+       "150 is डेढ़ सौ."
+      ],
+      [
+       "15,000",
+       "15,000 is पंद्रह हज़ार."
+      ],
+      [
+       "1,750",
+       "1,750 is पौने दो हज़ार."
+      ]
+     ],
+     "why": "डेढ़ is one and a half, so डेढ़ हज़ार is one and a half thousand, 1,500.",
+     "hi": "डेढ़ हज़ार",
+     "audio": true
+    },
+    {
+     "id": "bg:6",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "125",
+     "wrong": [
+      [
+       "150",
+       "150 is डेढ़ सौ."
+      ],
+      [
+       "175",
+       "175 is पौने दो सौ."
+      ],
+      [
+       "105",
+       "105 is एक सौ पाँच."
+      ],
+      [
+       "225",
+       "225 is सवा दो सौ."
+      ],
+      [
+       "75",
+       "75 is पचहत्तर."
+      ]
+     ],
+     "why": "सवा adds a quarter, so सवा सौ is a hundred and a quarter, 125.",
+     "hi": "सवा सौ",
+     "audio": true
+    },
+    {
+     "id": "bg:7",
+     "t": "mc",
+     "q": "Fill the gap: “There are more than ten million people in Delhi.”",
+     "hi": "दिल्ली में एक ___ से ज़्यादा लोग हैं ।",
+     "say": "दिल्ली में एक करोड़ से ज़्यादा लोग हैं ।",
+     "en": "There are[7] more[5] than[4] {ten million}[2+3] people[6] in[1] Delhi[0].",
+     "a": "करोड़",
+     "wrong": [
+      [
+       "लाख",
+       "एक लाख is only 1,00,000, a hundred thousand."
+      ],
+      [
+       "हज़ार",
+       "एक हज़ार is only a thousand."
+      ],
+      [
+       "सौ",
+       "एक सौ is a hundred."
+      ],
+      [
+       "दर्जन",
+       "एक दर्जन is a dozen."
+      ],
+      [
+       "प्रतिशत",
+       "प्रतिशत means “per cent”."
+      ]
+     ],
+     "why": "एक करोड़ is ten million. Above a thousand, Hindi counts in lakhs and crores: एक लाख is 1,00,000 (100,000) and एक करोड़ is 1,00,00,000 (ten million). The commas follow these groups."
+    },
+    {
+     "id": "bg:8",
+     "t": "mc",
+     "q": "How do you say “ten per cent of the people”?",
+     "a": "दस प्रतिशत लोग",
+     "wrong": [
+      [
+       "दस लोग प्रतिशत",
+       "प्रतिशत comes before the thing measured, like any word of quantity."
+      ],
+      [
+       "दस प्रतिशत लोगों",
+       "लोगों is the oblique form, used before a postposition."
+      ],
+      [
+       "सौ प्रतिशत लोग",
+       "सौ प्रतिशत is a hundred per cent."
+      ],
+      [
+       "दस हज़ार लोग",
+       "दस हज़ार लोग is ten thousand people."
+      ],
+      [
+       "दस बटे लोग",
+       "बटे means “over”, as in fractions and addresses."
+      ]
+     ],
+     "why": "प्रतिशत “per cent” comes before the thing measured, like any word of quantity: दस प्रतिशत लोग."
+    },
+    {
+     "id": "bg:9",
+     "t": "mc",
+     "q": "In an address, how is 12/5 read?",
+     "a": "बारह बटे पाँच",
+     "wrong": [
+      [
+       "पाँच बटे बारह",
+       "This is 5/12. The first number is read first."
+      ],
+      [
+       "बारह सौ पाँच",
+       "बारह सौ पाँच is 1,205."
+      ],
+      [
+       "बावन",
+       "बावन is 52."
+      ],
+      [
+       "बारह प्रतिशत पाँच",
+       "प्रतिशत means “per cent”."
+      ],
+      [
+       "बारह और पाँच",
+       "बारह और पाँच is “twelve and five”."
+      ]
+     ],
+     "why": "बटे means “over”. It reads fractions and addresses such as 12/5, house 12 in block 5: बारह बटे पाँच."
+    },
+    {
+     "id": "bg:10",
+     "t": "mc",
+     "q": "Fill the gap: “Please give me a dozen samosas.”",
+     "hi": "मुझे एक ___ समोसे दीजिए ।",
+     "say": "मुझे एक दर्जन समोसे दीजिए ।",
+     "en": "{Please give}[4] me[0] a[1] dozen[2] samosas[3].",
+     "a": "दर्जन",
+     "wrong": [
+      [
+       "सौ",
+       "एक सौ is a hundred."
+      ],
+      [
+       "हज़ार",
+       "एक हज़ार is a thousand."
+      ],
+      [
+       "प्रतिशत",
+       "प्रतिशत means “per cent”."
+      ],
+      [
+       "बटे",
+       "बटे means “over”, as in fractions."
+      ],
+      [
+       "लाख",
+       "एक लाख is a hundred thousand."
+      ]
+     ],
+     "why": "दर्जन “dozen” is a word of quantity: एक दर्जन समोसे, “a dozen samosas”."
+    }
+   ]
+  },
+  {
+   "id": "frac",
+   "title": "डेढ़, ढाई, साढ़े",
+   "desc": "Quarters and halves",
+   "skill": "frac",
+   "items": [
+    {
+     "id": "fr:0",
+     "t": "mc",
+     "q": "How do you say 1½?",
+     "a": "डेढ़",
+     "wrong": [
+      [
+       "साढ़े एक",
+       "One and a half and two and a half have words of their own, डेढ़ and ढाई. साढ़े is used from three upwards."
+      ],
+      [
+       "ढाई",
+       "ढाई is 2½."
+      ],
+      [
+       "सवा",
+       "सवा on its own is 1¼."
+      ],
+      [
+       "पौने दो",
+       "पौने दो is 1¾."
+      ],
+      [
+       "आधा",
+       "आधा is ½, “half”."
+      ]
+     ],
+     "why": "One and a half and two and a half have words of their own, डेढ़ and ढाई. साढ़े is used from three upwards."
+    },
+    {
+     "id": "fr:1",
+     "t": "mc",
+     "q": "How do you say 2½?",
+     "a": "ढाई",
+     "wrong": [
+      [
+       "साढ़े दो",
+       "One and a half and two and a half have words of their own, डेढ़ and ढाई. साढ़े is used from three upwards."
+      ],
+      [
+       "डेढ़",
+       "डेढ़ is 1½."
+      ],
+      [
+       "सवा दो",
+       "सवा दो is 2¼."
+      ],
+      [
+       "पौने तीन",
+       "पौने तीन is 2¾."
+      ],
+      [
+       "साढ़े तीन",
+       "साढ़े तीन is 3½."
+      ]
+     ],
+     "why": "One and a half and two and a half have words of their own, डेढ़ and ढाई. साढ़े is used from three upwards."
+    },
+    {
+     "id": "fr:2",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "4½",
+     "wrong": [
+      [
+       "4¼",
+       "4¼ is सवा चार."
+      ],
+      [
+       "3½",
+       "3½ is साढ़े तीन."
+      ],
+      [
+       "4¾",
+       "4¾ is पौने पाँच."
+      ],
+      [
+       "5½",
+       "5½ is साढ़े पाँच."
+      ],
+      [
+       "3¾",
+       "3¾ is पौने चार."
+      ]
+     ],
+     "why": "सवा adds a quarter, साढ़े adds a half and पौने takes a quarter away: सवा तीन is 3¼, साढ़े तीन 3½ and पौने तीन 2¾.",
+     "hi": "साढ़े चार",
+     "audio": true
+    },
+    {
+     "id": "fr:3",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "3¾",
+     "wrong": [
+      [
+       "4¾",
+       "पौने takes a quarter away. 4¾ is पौने पाँच."
+      ],
+      [
+       "4¼",
+       "4¼ is सवा चार."
+      ],
+      [
+       "3¼",
+       "3¼ is सवा तीन."
+      ],
+      [
+       "4½",
+       "4½ is साढ़े चार."
+      ],
+      [
+       "3½",
+       "3½ is साढ़े तीन."
+      ]
+     ],
+     "why": "सवा adds a quarter, साढ़े adds a half and पौने takes a quarter away: सवा तीन is 3¼, साढ़े तीन 3½ and पौने तीन 2¾.",
+     "hi": "पौने चार",
+     "audio": true
+    },
+    {
+     "id": "fr:4",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "5¼",
+     "wrong": [
+      [
+       "4¾",
+       "4¾ is पौने पाँच."
+      ],
+      [
+       "5½",
+       "5½ is साढ़े पाँच."
+      ],
+      [
+       "6¼",
+       "6¼ is सवा छह."
+      ],
+      [
+       "4¼",
+       "4¼ is सवा चार."
+      ],
+      [
+       "5¾",
+       "5¾ is पौने छह."
+      ]
+     ],
+     "why": "सवा adds a quarter, साढ़े adds a half and पौने takes a quarter away: सवा तीन is 3¼, साढ़े तीन 3½ and पौने तीन 2¾.",
+     "hi": "सवा पाँच",
+     "audio": true
+    },
+    {
+     "id": "fr:5",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "175",
+     "wrong": [
+      [
+       "225",
+       "225 is सवा दो सौ."
+      ],
+      [
+       "250",
+       "250 is ढाई सौ."
+      ],
+      [
+       "150",
+       "150 is डेढ़ सौ."
+      ],
+      [
+       "125",
+       "125 is सवा सौ."
+      ],
+      [
+       "275",
+       "275 is पौने तीन सौ."
+      ]
+     ],
+     "why": "पौने दो सौ is a quarter less than two hundred, 175. The fractions work with सौ, हज़ार and लाख as with small numbers.",
+     "hi": "पौने दो सौ",
+     "audio": true
+    },
+    {
+     "id": "fr:6",
+     "t": "mc",
+     "q": "Which number is this?",
+     "a": "250",
+     "wrong": [
+      [
+       "25",
+       "25 is पच्चीस."
+      ],
+      [
+       "2,500",
+       "2,500 is ढाई हज़ार."
+      ],
+      [
+       "205",
+       "205 is दो सौ पाँच."
+      ],
+      [
+       "150",
+       "150 is डेढ़ सौ."
+      ],
+      [
+       "350",
+       "350 is साढ़े तीन सौ."
+      ]
+     ],
+     "why": "ढाई सौ is two and a half hundred, 250.",
+     "hi": "ढाई सौ",
+     "audio": true
+    },
+    {
+     "id": "fr:7",
+     "t": "mc",
+     "q": "Fill the gap: “Please give me one and a half kilos of dal.”",
+     "hi": "मुझे ___ किलो दाल दीजिए ।",
+     "say": "मुझे डेढ़ किलो दाल दीजिए ।",
+     "en": "{Please give}[4] me[0] {one and a half}[1] kilos[2] of dal[3].",
+     "a": "डेढ़",
+     "wrong": [
+      [
+       "साढ़े",
+       "साढ़े needs a number after it, and is used from three upwards."
+      ],
+      [
+       "ढाई",
+       "ढाई is 2½."
+      ],
+      [
+       "सवा",
+       "सवा on its own is 1¼."
+      ],
+      [
+       "आधा",
+       "आधा किलो is half a kilo."
+      ],
+      [
+       "पौने",
+       "पौने on its own is ¾."
+      ]
+     ],
+     "why": "One and a half and two and a half have words of their own, डेढ़ and ढाई. साढ़े is used from three upwards."
+    },
+    {
+     "id": "fr:8",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "यहाँ साढ़े तीन सौ लोग हैं ।",
+     "audio": true,
+     "a": "There are 350 people here.",
+     "wrong": [
+      [
+       "There are 325 people here.",
+       "325 is सवा तीन सौ."
+      ],
+      [
+       "There are 375 people here.",
+       "375 is पौने चार सौ."
+      ],
+      [
+       "There are 303 people here.",
+       "303 is तीन सौ तीन."
+      ],
+      [
+       "There are 3,500 people here.",
+       "3,500 is साढ़े तीन हज़ार."
+      ],
+      [
+       "There are 250 people here.",
+       "250 is ढाई सौ."
+      ]
+     ],
+     "why": "साढ़े तीन सौ is three and a half hundred, 350. सवा adds a quarter, साढ़े adds a half and पौने takes a quarter away: सवा तीन is 3¼, साढ़े तीन 3½ and पौने तीन 2¾."
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "title": "कितने का है ?",
+   "desc": "Prices and comparing numbers",
+   "skill": "money",
+   "items": [
+    {
+     "id": "mo:0",
+     "t": "mc",
+     "q": "Fill the gap: “This kurta costs forty rupees.”",
+     "hi": "यह कुरता चालीस रुपये ___ है ।",
+     "say": "यह कुरता चालीस रुपये का है ।",
+     "en": "This[0] kurta[1] costs[4+5] forty[2] rupees[3].",
+     "a": "का",
+     "wrong": [
+      [
+       "की",
+       "की goes with a feminine noun. कुरता is masculine."
+      ],
+      [
+       "के",
+       "के goes with a plural or oblique noun. There is one कुरता."
+      ],
+      [
+       "को",
+       "को means “to”."
+      ],
+      [
+       "में",
+       "में means “in”."
+      ],
+      [
+       "से",
+       "से means “from”."
+      ]
+     ],
+     "why": "A price is given with का, as in पचास रुपये का, “of fifty rupees”. का, की, के agrees with the thing sold."
+    },
+    {
+     "id": "mo:1",
+     "t": "mc",
+     "q": "Fill the gap: “This book costs sixty rupees.”",
+     "hi": "यह किताब ___ रुपये की है ।",
+     "say": "यह किताब साठ रुपये की है ।",
+     "en": "This[0] book[1] costs[4+5] sixty[2] rupees[3].",
+     "a": "साठ",
+     "wrong": [
+      [
+       "सात",
+       "सात is 7."
+      ],
+      [
+       "सत्तर",
+       "सत्तर is 70."
+      ],
+      [
+       "छियासठ",
+       "छियासठ is 66."
+      ],
+      [
+       "उनसठ",
+       "उनसठ is 59."
+      ],
+      [
+       "अड़सठ",
+       "अड़सठ is 68."
+      ]
+     ],
+     "why": "साठ is 60. की agrees with किताब, feminine."
+    },
+    {
+     "id": "mo:2",
+     "t": "mc",
+     "q": "Fill the gap: “These shoes cost four hundred rupees.”",
+     "hi": "ये जूते चार सौ रुपये ___ हैं ।",
+     "say": "ये जूते चार सौ रुपये के हैं ।",
+     "en": "These[0] shoes[1] cost[5+6] {four hundred}[2+3] rupees[4].",
+     "a": "के",
+     "wrong": [
+      [
+       "का",
+       "का goes with one masculine thing. जूते is plural."
+      ],
+      [
+       "की",
+       "की goes with a feminine noun. जूता is masculine."
+      ],
+      [
+       "को",
+       "को means “to”."
+      ],
+      [
+       "में",
+       "में means “in”."
+      ],
+      [
+       "से",
+       "से means “from”."
+      ]
+     ],
+     "why": "A price is given with का, as in पचास रुपये का, “of fifty rupees”. का, की, के agrees with the thing sold."
+    },
+    {
+     "id": "mo:3",
+     "t": "mc",
+     "q": "Fill the gap: “This paan costs one rupee.”",
+     "hi": "यह पान एक ___ का है ।",
+     "say": "यह पान एक रुपये का है ।",
+     "en": "This[0] paan[1] costs[4+5] one[2] rupee[3].",
+     "a": "रुपये",
+     "wrong": [
+      [
+       "रुपया",
+       "Before का the noun takes its oblique form, so रुपया becomes रुपये, even after एक."
+      ],
+      [
+       "रुपयों",
+       "रुपयों is the oblique plural. There is only one rupee."
+      ],
+      [
+       "पैसा",
+       "पैसा is a paisa, a hundredth of a rupee, and before का it would be पैसे."
+      ],
+      [
+       "सौ",
+       "एक सौ का is “costs a hundred”."
+      ],
+      [
+       "हज़ार",
+       "एक हज़ार का is “costs a thousand”."
+      ]
+     ],
+     "why": "Before का the noun takes its oblique form, so रुपया becomes रुपये, even after एक."
+    },
+    {
+     "id": "mo:4",
+     "t": "mc",
+     "q": "How do you say Rs 42.50?",
+     "a": "बयालीस रुपये पचास पैसे",
+     "wrong": [
+      [
+       "बावन रुपये चालीस पैसे",
+       "बावन is 52 and चालीस 40, so this is Rs 52.40."
+      ],
+      [
+       "बयालीस रुपये पंद्रह पैसे",
+       "पंद्रह is 15, so this is Rs 42.15."
+      ],
+      [
+       "चौबीस रुपये पचास पैसे",
+       "चौबीस is 24, so this is Rs 24.50."
+      ],
+      [
+       "बयालीस पैसे पचास रुपये",
+       "The rupees come first, then the paise."
+      ],
+      [
+       "बयालीस रुपये पचपन पैसे",
+       "पचपन is 55, so this is Rs 42.55."
+      ]
+     ],
+     "why": "A rupee, रुपया, has a hundred paise, पैसे. Rupees come first, then paise: बयालीस रुपये पचास पैसे."
+    },
+    {
+     "id": "mo:5",
+     "t": "mc",
+     "q": "Fill the gap: “How much is this bicycle?”",
+     "hi": "यह साइकिल ___ की है ?",
+     "say": "यह साइकिल कितने की है ?",
+     "en": "{How much}[2+3] is[4] this[0] bicycle[1]?",
+     "a": "कितने",
+     "wrong": [
+      [
+       "कितनी",
+       "कितनी would agree with साइकिल. In a price, कितने stands for कितने रुपये, “how many rupees”."
+      ],
+      [
+       "कितना",
+       "In a price, कितने stands for कितने रुपये, “how many rupees”."
+      ],
+      [
+       "कौन",
+       "कौन is “who”."
+      ],
+      [
+       "क्या",
+       "क्या is “what”."
+      ],
+      [
+       "कैसी",
+       "कैसी is “what kind of”."
+      ]
+     ],
+     "why": "In a price, कितने stands for कितने रुपये, “how many rupees”: यह कितने का है ? “How much is this?”. का agrees with the thing sold."
+    },
+    {
+     "id": "mo:6",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "यह किताब कितने की है ?",
+     "audio": true,
+     "a": "How much is this book?",
+     "wrong": [
+      [
+       "How many books are there?",
+       "That would be कितनी किताबें हैं ?."
+      ],
+      [
+       "Whose book is this?",
+       "That would be यह किसकी किताब है ?."
+      ],
+      [
+       "Which book is this?",
+       "That would be यह कौनसी किताब है ?."
+      ],
+      [
+       "How big is this book?",
+       "That would be यह किताब कितनी बड़ी है ?."
+      ],
+      [
+       "How old is this book?",
+       "That would be यह किताब कितनी पुरानी है ?."
+      ]
+     ],
+     "why": "कितने की है ? asks a price. कितने stands for कितने रुपये, and की agrees with किताब."
+    },
+    {
+     "id": "mo:7",
+     "t": "mc",
+     "q": "Fill the gap: “What is the price of this kurta?”",
+     "hi": "इस कुरते का ___ क्या है ?",
+     "say": "इस कुरते का दाम क्या है ?",
+     "en": "What[4] is[5] the price[3] of[2] this[0] kurta[1]?",
+     "a": "दाम",
+     "wrong": [
+      [
+       "पैसा",
+       "पैसा is a paisa, or money."
+      ],
+      [
+       "नाम",
+       "नाम is “name”."
+      ],
+      [
+       "सवाल",
+       "सवाल is “question”."
+      ],
+      [
+       "मतलब",
+       "मतलब is “meaning”."
+      ],
+      [
+       "काम",
+       "काम is “work”."
+      ]
+     ],
+     "why": "दाम is “price”. Before का, कुरता takes its oblique form, कुरते."
+    },
+    {
+     "id": "mo:8",
+     "t": "mc",
+     "q": "Which is true?",
+     "a": "पैंसठ पचपन से ज़्यादा है ।",
+     "wrong": [
+      [
+       "पचपन पैंसठ से ज़्यादा है ।",
+       "पचपन is 55 and पैंसठ 65, so 55 is less."
+      ],
+      [
+       "पैंसठ पचपन से कम है ।",
+       "कम is “less”, but 65 is more than 55."
+      ],
+      [
+       "पैंतीस पचपन से ज़्यादा है ।",
+       "पैंतीस is 35, less than 55."
+      ],
+      [
+       "पचास साठ से ज़्यादा है ।",
+       "पचास is 50, less than 60."
+      ],
+      [
+       "नब्बे सौ से ज़्यादा है ।",
+       "नब्बे is 90, less than 100."
+      ]
+     ],
+     "why": "से marks the number compared with, and ज़्यादा is “more”: पैंसठ पचपन से ज़्यादा है, “65 is more than 55”.",
+     "say": "पैंसठ पचपन से ज़्यादा है ।",
+     "en": "Sixty-five[0] is[4] more[3] than[2] fifty-five[1]."
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "title": "Build sentences",
+   "desc": "Tap the words in order",
+   "skill": "build",
+   "items": [
+    {
+     "id": "tl:0",
+     "t": "tiles",
+     "en": "There are[5] thirty-two[3] students[4] in[2] my[0] class[1].",
+     "ans": [
+      "मेरी",
+      "क्लास",
+      "में",
+      "बत्तीस",
+      "छात्र",
+      "हैं"
+     ],
+     "wrong": [
+      [
+       "बाईस",
+       "बाईस is 22. Thirty-two is बत्तीस."
+      ],
+      [
+       "है",
+       "There are many students, so the verb is plural, हैं."
+      ]
+     ],
+     "alt": [
+      [
+       "बत्तीस",
+       "छात्र",
+       "मेरी",
+       "क्लास",
+       "में",
+       "हैं"
+      ]
+     ],
+     "why": "“There are …” is told with में and हैं, as in मेरी क्लास में बत्तीस छात्र हैं. बत्तीस is 32."
+    },
+    {
+     "id": "tl:1",
+     "t": "tiles",
+     "en": "This[0] book[1] costs[4+5] fifty[2] rupees[3].",
+     "ans": [
+      "यह",
+      "किताब",
+      "पचास",
+      "रुपये",
+      "की",
+      "है"
+     ],
+     "wrong": [
+      [
+       "का",
+       "किताब is feminine, so the price takes की."
+      ],
+      [
+       "पचपन",
+       "पचपन is 55. Fifty is पचास."
+      ]
+     ],
+     "why": "A price is given with का, as in पचास रुपये का, “of fifty rupees”. का, की, के agrees with the thing sold."
+    },
+    {
+     "id": "tl:2",
+     "t": "tiles",
+     "en": "Sita's[0+1] age[2] is[5] forty-five[3] years[4].",
+     "ans": [
+      "सीता",
+      "की",
+      "उम्र",
+      "पैंतालीस",
+      "साल",
+      "है"
+     ],
+     "wrong": [
+      [
+       "पैंतीस",
+       "पैंतीस is 35. Forty-five is पैंतालीस."
+      ],
+      [
+       "का",
+       "उम्र is feminine, so it is सीता की उम्र."
+      ]
+     ],
+     "why": "Age is told with उम्र, as in सीता की उम्र पैंतालीस साल है. पैंतालीस is 45."
+    },
+    {
+     "id": "tl:3",
+     "t": "tiles",
+     "en": "{Please give}[4] me[0] {two and a half}[1] kilos[2] of dal[3].",
+     "ans": [
+      "मुझे",
+      "ढाई",
+      "किलो",
+      "दाल",
+      "दीजिए"
+     ],
+     "wrong": [
+      [
+       "डेढ़",
+       "डेढ़ is one and a half. Two and a half is ढाई."
+      ],
+      [
+       "साढ़े",
+       "साढ़े is used from three upwards. Two and a half is ढाई."
+      ]
+     ],
+     "alt": [
+      [
+       "ढाई",
+       "किलो",
+       "दाल",
+       "मुझे",
+       "दीजिए"
+      ]
+     ],
+     "why": "One and a half and two and a half have words of their own, डेढ़ and ढाई. साढ़े is used from three upwards."
+    },
+    {
+     "id": "tl:4",
+     "t": "tiles",
+     "en": "There are[4] {a hundred and fifty}[1+2] people[3] here[0].",
+     "ans": [
+      "यहाँ",
+      "डेढ़",
+      "सौ",
+      "लोग",
+      "हैं"
+     ],
+     "wrong": [
+      [
+       "सवा",
+       "सवा सौ is 125."
+      ],
+      [
+       "है",
+       "लोग is plural, so हैं."
+      ]
+     ],
+     "alt": [
+      [
+       "डेढ़",
+       "सौ",
+       "लोग",
+       "यहाँ",
+       "हैं"
+      ]
+     ],
+     "why": "डेढ़ सौ is one and a half hundred, 150."
+    },
+    {
+     "id": "tl:5",
+     "t": "tiles",
+     "en": "Ten[0] {per cent}[1] of the people[2] are[4] ill[3].",
+     "ans": [
+      "दस",
+      "प्रतिशत",
+      "लोग",
+      "बीमार",
+      "हैं"
+     ],
+     "wrong": [
+      [
+       "लोगों",
+       "लोगों is the oblique form, used before a postposition. Here लोग is the subject."
+      ],
+      [
+       "है",
+       "The subject is लोग, plural, so हैं."
+      ]
+     ],
+     "why": "प्रतिशत “per cent” comes before the thing measured, like any word of quantity."
+    },
+    {
+     "id": "tl:6",
+     "t": "tiles",
+     "en": "{How much}[2+3] is[4] this[0] kurta[1]?",
+     "ans": [
+      "यह",
+      "कुरता",
+      "कितने",
+      "का",
+      "है"
+     ],
+     "wrong": [
+      [
+       "कितना",
+       "In a price, कितने stands for कितने रुपये, “how many rupees”."
+      ],
+      [
+       "की",
+       "कुरता is masculine, so का."
+      ]
+     ],
+     "why": "यह कितने का है ? asks a price. कितने stands for कितने रुपये, and का agrees with कुरता."
+    },
+    {
+     "id": "tl:7",
+     "t": "tiles",
+     "en": "My[0] grandmother's[1+3] age[4] is[7] seventy-eight[5] years[6].",
+     "ans": [
+      "मेरी",
+      "दादी",
+      "जी",
+      "की",
+      "उम्र",
+      "अठहत्तर",
+      "साल",
+      "है"
+     ],
+     "wrong": [
+      [
+       "अड़सठ",
+       "अड़सठ is 68. Seventy-eight is अठहत्तर."
+      ],
+      [
+       "मेरा",
+       "दादी is feminine: मेरी दादी."
+      ]
+     ],
+     "alt": [
+      [
+       "मेरी",
+       "दादी",
+       "की",
+       "उम्र",
+       "अठहत्तर",
+       "साल",
+       "है"
+      ]
+     ],
+     "why": "अठहत्तर is 78: the eight comes first, then the seventy."
+    },
+    {
+     "id": "tl:8",
+     "t": "tiles",
+     "en": "Two[0] hundred[1] {and three}[2].",
+     "ans": [
+      "दो",
+      "सौ",
+      "तीन"
+     ],
+     "wrong": [
+      [
+       "और",
+       "Hindi numbers have no और, “and”."
+      ],
+      [
+       "तीस",
+       "तीस is 30. Three is तीन."
+      ]
+     ],
+     "why": "Hindi numbers have no word for “and”: the hundreds come first, then the rest, as in दो सौ तीन."
+    },
+    {
+     "id": "tl:9",
+     "t": "tiles",
+     "en": "There are[8] more[6] than[5] {a lakh}[3+4] people[7] in[2] this[0] town[1].",
+     "ans": [
+      "इस",
+      "शहर",
+      "में",
+      "एक",
+      "लाख",
+      "से",
+      "ज़्यादा",
+      "लोग",
+      "हैं"
+     ],
+     "wrong": [
+      [
+       "हज़ार",
+       "हज़ार is a thousand. A lakh is एक लाख."
+      ],
+      [
+       "कम",
+       "कम is “less”. “More” is ज़्यादा."
+      ]
+     ],
+     "alt": [
+      [
+       "एक",
+       "लाख",
+       "से",
+       "ज़्यादा",
+       "लोग",
+       "इस",
+       "शहर",
+       "में",
+       "हैं"
+      ]
+     ],
+     "why": "से ज़्यादा is “more than”. एक लाख is 1,00,000, a hundred thousand."
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "title": "What does it mean?",
+   "desc": "Read a sentence, pick the translation",
+   "skill": "meaning",
+   "items": [
+    {
+     "id": "mn:0",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरी दादी जी की उम्र नवासी साल है ।",
+     "audio": true,
+     "a": "My grandmother is 89.",
+     "wrong": [
+      [
+       "My grandmother is 79.",
+       "79 is उन्यासी."
+      ],
+      [
+       "My grandmother is 99.",
+       "99 is निन्यानवे."
+      ],
+      [
+       "My grandmother is 69.",
+       "69 is उनहत्तर."
+      ],
+      [
+       "My grandmother is 90.",
+       "90 is नब्बे."
+      ],
+      [
+       "My grandmother is 19.",
+       "19 is उन्नीस."
+      ]
+     ],
+     "why": "नवासी is 89. Two break the pattern: 89 is नवासी and 99 is निन्यानवे."
+    },
+    {
+     "id": "mn:1",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "इस शहर में पचास लाख लोग हैं ।",
+     "audio": true,
+     "a": "This city has five million people.",
+     "wrong": [
+      [
+       "This city has fifty thousand people.",
+       "Fifty thousand is पचास हज़ार."
+      ],
+      [
+       "This city has half a million people.",
+       "Half a million is पाँच लाख."
+      ],
+      [
+       "This city has fifty million people.",
+       "Fifty million is पाँच करोड़."
+      ],
+      [
+       "This city has fifteen lakh people.",
+       "Fifteen lakh is पंद्रह लाख."
+      ],
+      [
+       "This city has five thousand people.",
+       "Five thousand is पाँच हज़ार."
+      ]
+     ],
+     "why": "पचास लाख is fifty lakh, five million. Above a thousand, Hindi counts in lakhs and crores: एक लाख is 1,00,000 (100,000) and एक करोड़ is 1,00,00,000 (ten million). The commas follow these groups."
+    },
+    {
+     "id": "mn:2",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "कमरे में सवा सौ कुरसियाँ हैं ।",
+     "audio": true,
+     "a": "There are 125 chairs in the room.",
+     "wrong": [
+      [
+       "There are 150 chairs in the room.",
+       "150 is डेढ़ सौ."
+      ],
+      [
+       "There are 175 chairs in the room.",
+       "175 is पौने दो सौ."
+      ],
+      [
+       "There are 105 chairs in the room.",
+       "105 is एक सौ पाँच."
+      ],
+      [
+       "There are 25 chairs in the room.",
+       "25 is पच्चीस."
+      ],
+      [
+       "There are 225 chairs in the room.",
+       "225 is सवा दो सौ."
+      ]
+     ],
+     "why": "सवा सौ is 125. सवा adds a quarter, साढ़े adds a half and पौने takes a quarter away: सवा तीन is 3¼, साढ़े तीन 3½ and पौने तीन 2¾."
+    },
+    {
+     "id": "mn:3",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मुझे डेढ़ दर्जन समोसे दीजिए ।",
+     "audio": true,
+     "a": "Please give me a dozen and a half samosas.",
+     "wrong": [
+      [
+       "Please give me two and a half dozen samosas.",
+       "Two and a half is ढाई."
+      ],
+      [
+       "Please give me a dozen and a quarter samosas.",
+       "“And a quarter” is सवा."
+      ],
+      [
+       "Please give me fifteen samosas.",
+       "Fifteen is पंद्रह."
+      ],
+      [
+       "Please give me a dozen samosas.",
+       "A dozen is एक दर्जन."
+      ],
+      [
+       "Please give me half a dozen samosas.",
+       "Half a dozen is आधा दर्जन."
+      ]
+     ],
+     "why": "डेढ़ is one and a half, so डेढ़ दर्जन is eighteen. दीजिए is the polite command of देना, “to give”."
+    },
+    {
+     "id": "mn:4",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "ये चप्पलें सवा सौ रुपये की हैं ।",
+     "audio": true,
+     "a": "These sandals cost Rs 125.",
+     "wrong": [
+      [
+       "These sandals cost Rs 150.",
+       "150 is डेढ़ सौ."
+      ],
+      [
+       "These sandals cost Rs 175.",
+       "175 is पौने दो सौ."
+      ],
+      [
+       "These sandals cost Rs 25.",
+       "25 is पच्चीस."
+      ],
+      [
+       "This sandal costs Rs 125.",
+       "चप्पलें is plural, and so are की and हैं."
+      ],
+      [
+       "These sandals cost Rs 1.25.",
+       "That would be एक रुपया पच्चीस पैसे."
+      ]
+     ],
+     "why": "की agrees with चप्पलें, feminine plural, and हैं is plural. सवा सौ is 125."
+    },
+    {
+     "id": "mn:5",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "चालीस पचास से कम है ।",
+     "audio": true,
+     "a": "Forty is less than fifty.",
+     "wrong": [
+      [
+       "Fifty is less than forty.",
+       "से marks the number compared with: चालीस is the smaller one."
+      ],
+      [
+       "Forty is more than fifty.",
+       "कम is “less”."
+      ],
+      [
+       "Fourteen is less than fifteen.",
+       "Fourteen is चौदह and fifteen पंद्रह."
+      ],
+      [
+       "Forty is less than sixty.",
+       "Sixty is साठ."
+      ],
+      [
+       "Four is less than five.",
+       "Four is चार and five पाँच."
+      ]
+     ],
+     "why": "से marks the number compared with, and कम is “less”."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "kurta",
+     "q": "How much more does the red kurta cost than the white one?",
+     "a": "Rs 200",
+     "wrong": [
+      [
+       "Rs 250",
+       "250, ढाई सौ, is the white kurta's own price. The red one is साढ़े चार सौ, 450."
+      ],
+      [
+       "Rs 150",
+       "That would make the red one 400, but it is साढ़े चार सौ, 450."
+      ],
+      [
+       "Rs 100",
+       "That would make the red one 350, but it is साढ़े चार सौ, 450."
+      ],
+      [
+       "Rs 225",
+       "That would make the red one 475, but it is साढ़े चार सौ, 450."
+      ],
+      [
+       "Nothing: the white one costs more",
+       "The white one is सिर्फ़ ढाई सौ, “only 250”."
+      ]
+     ],
+     "why": "साढ़े चार सौ is 450 and ढाई सौ is 250, so the red kurta costs 200 more.",
+     "say": "लाल कुरता साढ़े चार सौ रुपये का है । सफ़ेद कुरता सिर्फ़ ढाई सौ रुपये का है ।",
+     "en": "The red[0] kurta[1] costs[6+7] {four and a half hundred}[2+3+4] rupees[5]. The white[8] kurta[9] costs[14+15] only[10] {two and a half hundred}[11+12] rupees[13]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "kurta",
+     "q": "Who likes the red kurta, and what is wrong with it?",
+     "a": "Sita likes it, but it is very expensive",
+     "wrong": [
+      [
+       "Raj likes it, but it is very expensive",
+       "सीता को लाल कुरता पसंद है — it is Sita who likes it."
+      ],
+      [
+       "Sita likes it, but it is too big",
+       "महँगा is “expensive”, not “big”."
+      ],
+      [
+       "Sita likes it, but it is very cheap",
+       "महँगा is “expensive”. “Cheap” would be सस्ता."
+      ],
+      [
+       "Sita likes it, but the shop has no red kurtas",
+       "एक दुकान में लाल और सफ़ेद कुरते हैं — the shop has red ones and white ones."
+      ],
+      [
+       "Sita likes the white one, because the red one is expensive",
+       "सीता को लाल कुरता पसंद है — she likes the red one."
+      ]
+     ],
+     "why": "With पसंद the person who likes something takes को — सीता को लाल कुरता पसंद है. महँगा is “expensive”.",
+     "say": "सीता को लाल कुरता पसंद है, लेकिन वह बहुत महँगा है ।",
+     "en": "Sita[0+1] likes[4+5] the red[2] kurta[3], but[6] it[7] is[10] very[8] expensive[9]."
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "kurta",
+     "q": "Which kurta is there enough money in Raj's bag for?",
+     "a": "Only the white one",
+     "wrong": [
+      [
+       "Only the red one",
+       "The red one is साढ़े चार सौ, 450, more than the तीन सौ, 300, in the bag."
+      ],
+      [
+       "Both of them",
+       "Together they come to 700, and the bag has only तीन सौ, 300."
+      ],
+      [
+       "Neither of them",
+       "The white one is ढाई सौ, 250, less than the तीन सौ, 300, in the bag."
+      ],
+      [
+       "The red one, with 150 left over",
+       "The red one is साढ़े चार सौ, 450, more than the तीन सौ, 300, in the bag."
+      ],
+      [
+       "The white one, with 150 left over",
+       "300 less 250 leaves 50, not 150."
+      ]
+     ],
+     "why": "Raj has तीन सौ, 300. That is enough for the white kurta, ढाई सौ, 250, but not for the red one, साढ़े चार सौ, 450.",
+     "say": "सफ़ेद कुरता सिर्फ़ ढाई सौ रुपये का है । राज के थैले में सिर्फ़ तीन सौ रुपये हैं ।",
+     "en": "The white[0] kurta[1] costs[6+7] only[2] {two and a half hundred}[3+4] rupees[5]. In[11] Raj's[8+9] bag[10] there are[16] only[12] {three hundred}[13+14] rupees[15]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "village",
+     "q": "How old is the grandmother's sister?",
+     "a": "86",
+     "wrong": [
+      [
+       "78",
+       "बड़ी is “older”: she is four years older, not younger."
+      ],
+      [
+       "82",
+       "बयासी, 82, is the grandmother's own age."
+      ],
+      [
+       "84",
+       "चार is four, not two."
+      ],
+      [
+       "92",
+       "चार is four, not ten."
+      ],
+      [
+       "85",
+       "बयासी is 82, and 82 and four make 86."
+      ]
+     ],
+     "why": "The grandmother is बयासी, 82, and her sister is चार साल बड़ी, “four years older”: 86. से marks the one compared with.",
+     "say": "उनकी उम्र बयासी साल है । उनकी बहिन उन से चार साल बड़ी हैं ।",
+     "en": "Her[0] age[1] is[4] eighty-two[2] years[3]. Her[5] sister[6] is[12] four[9] years[10] older[11] than[8] her[7]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "village",
+     "q": "How has the village changed?",
+     "a": "It has half as many people as before",
+     "wrong": [
+      [
+       "It has twice as many people as before",
+       "पहले, “before”, there were पाँच सौ, 500. अब, “now”, there are ढाई सौ, 250."
+      ],
+      [
+       "It has fifty fewer people than before",
+       "500 down to 250 is 250 fewer, not fifty."
+      ],
+      [
+       "It has a hundred and fifty people now",
+       "अब … ढाई सौ लोग — there are 250 now."
+      ],
+      [
+       "It has five hundred people now",
+       "पाँच सौ, 500, was the number before, पहले."
+      ],
+      [
+       "It has grown into a big town",
+       "The grandmother's village is छोटे, “small”."
+      ]
+     ],
+     "why": "पहले गाँव में पाँच सौ लोग थे — there were 500 before. Now there are only ढाई सौ, 250, half as many.",
+     "say": "पहले गाँव में पाँच सौ लोग थे । अब वहाँ सिर्फ़ ढाई सौ लोग हैं ।",
+     "en": "Before[0], there were[6] {five hundred}[3+4] people[5] in[2] the village[1]. Now[7] there are[13] only[9] {two and a half hundred}[10+11] people[12] there[8]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "village",
+     "q": "Why are many of the village's people in Delhi now?",
+     "a": "Because there is work there",
+     "wrong": [
+      [
+       "Because the grandmother is in Delhi",
+       "The grandmother is in the village: एक छोटे गाँव में."
+      ],
+      [
+       "Because the village is very big",
+       "The village is छोटे, “small”."
+      ],
+      [
+       "Because there are five hundred people in Delhi",
+       "पाँच सौ, 500, is how many lived in the village before."
+      ]
+     ],
+     "why": "क्योंकि gives the reason: वहाँ काम है, “there is work there”.",
+     "say": "बहुत-सारे लोग अब दिल्ली में हैं, क्योंकि वहाँ काम है ।",
+     "en": "Many[0] people[1] are[5] in[4] Delhi[3] now[2], because[6] there is[9] work[8] there[7].",
+     "few": true
+    }
+   ]
+  }
+ ],
+ "test": {
+  "vocab": 5,
+  "teens": 2,
+  "tens": 2,
+  "big": 3,
+  "frac": 3,
+  "money": 3,
+  "build": 2,
+  "meaning": 3,
+  "read": 2
+ },
+ "passages": {
+  "kurta": {
+   "title": "Two kurtas",
+   "hi": [
+    "सीता और राज बाज़ार में हैं ।",
+    "एक दुकान में लाल और सफ़ेद कुरते हैं ।",
+    "लाल कुरता साढ़े चार सौ रुपये का है ।",
+    "सफ़ेद कुरता सिर्फ़ ढाई सौ रुपये का है ।",
+    "सीता को लाल कुरता पसंद है, लेकिन वह बहुत महँगा है ।",
+    "राज के थैले में सिर्फ़ तीन सौ रुपये हैं ।"
+   ]
+  },
+  "village": {
+   "title": "Grandmother's village",
+   "hi": [
+    "मेरी दादी जी एक छोटे गाँव में हैं ।",
+    "उनकी उम्र बयासी साल है ।",
+    "उनकी बहिन उन से चार साल बड़ी हैं ।",
+    "पहले गाँव में पाँच सौ लोग थे ।",
+    "अब वहाँ सिर्फ़ ढाई सौ लोग हैं ।",
+    "बहुत-सारे लोग अब दिल्ली में हैं, क्योंकि वहाँ काम है ।"
+   ]
+  }
+ },
+ "distractors": {
+  "पचतीस": "pactīs",
+  "सातीस": "sātīs",
+  "दोचास": "docās",
+  "चारसठ": "cārsaṭh",
+  "नौसी": "nausī",
+  "दसहत्तर": "dashattar",
+  "एकतीस": "ektīs",
+  "पाँचालीस": "pā̃cālīs",
+  "तीनबीस": "tīnbīs",
+  "ढाईसौ": "ḍhāīsau",
+  "साढ़ेदो": "sāṛhedo"
+ },
+ "untaught": {
+  "लोगों": "logõ",
+  "रुपयों": "rupayõ"
+ },
+ "teaches": [
+  "अठारह",
+  "आठ",
+  "आधा",
+  "इक्कीस",
+  "उन्नीस",
+  "करोड़",
+  "ग्यारह",
+  "डेढ़",
+  "ढाई",
+  "दर्जन",
+  "दाम",
+  "पच्चीस",
+  "पौने",
+  "बारह",
+  "बीस",
+  "रुपया",
+  "रुपये",
+  "लाख",
+  "सवा",
+  "साढ़े",
+  "सात",
+  "सैंतालीस",
+  "हज़ार"
+ ]
+}

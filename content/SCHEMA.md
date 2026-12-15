@@ -13,7 +13,7 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 
 - `forms`: every Hindi word form the book has taught by the end of that unit and that is not in an earlier unit's entry, with its romanisation. Inflected forms are listed separately (लड़का, लड़के, लड़कों are three entries). Proper names used in items go here too.
 - `grammar`: the grammar points the unit introduces. Items may only rely on grammar from this unit or earlier.
-- A form is usable in unit N if it appears in the ledger entry for N or any earlier unit.
+- A form is usable in unit N if it appears in the ledger entry for N or any earlier unit. In an appendix unit, the usable forms are those of units up to its `base`, its own entry and its `teaches` list.
 
 ## unitNN.json
 
@@ -28,6 +28,7 @@ One file per unit, `content/unitNN.json`, plus the cumulative `content/ledger.js
 | `untaught` | `{ form: romanisation }` for real forms that appear only in wrong choices and their explanations before the book teaches them (a future or oblique form in an early unit, say). Filled by `writeUnit` from the script's `later` forms and from forms later units teach. Unlike `distractors`, these never pad tile banks. |
 | `lessons` | `[{ id, title, desc, skill, items: [...] }]`. Lesson ids `words`, `listen`, `match`, `test`, `mistakes` are reserved (generated). |
 | `test` | `{ vocab: 5, lessonId: n, ... }`: how many items the unit test draws from each lesson. |
+| `appendix`, `base`, `teaches` | Appendix units only (units 19–22, from the book's appendixes). `appendix`: the letter shown instead of the unit number (`"A"` → “Appendix A”). `base`: the last main unit whose grammar and words the items may use (5). `teaches`: forms whose ledger entry is another unit (a later one, or another appendix) but which this unit uses and teaches. `writeUnit` fills it from the declared forms. Appendix units are always unlocked and listed apart from the units. |
 
 ### Item: multiple choice (`"t": "mc"`)
 

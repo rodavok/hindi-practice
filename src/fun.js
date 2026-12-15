@@ -78,7 +78,7 @@ const BADGES = [
   {id:"streak30", icon:"🏆", name:"Month of Hindi", desc:"A 30-day streak"},
   {id:"test", icon:"🏅", name:"Unit cleared", desc:"Pass a unit test"},
   {id:"review", icon:"🔁", name:"Fresh memory", desc:"Finish a daily review"},
-  {id:"half", icon:"🧭", name:"Halfway", desc:`Pass ${Math.ceil(UNITS.length / 2)} unit tests`},
+  {id:"half", icon:"🧭", name:"Halfway", desc:`Pass ${Math.ceil(MAIN.length / 2)} unit tests`},
   {id:"book", icon:"📚", name:"Book finished", desc:"Pass every unit test"},
   {id:"xp1k", icon:"⭐", name:"1,000 XP", desc:"Earn 1,000 XP"},
   {id:"xp5k", icon:"🌟", name:"5,000 XP", desc:"Earn 5,000 XP"},
@@ -89,12 +89,12 @@ const BADGES = [
 ];
 /* award every badge whose condition now holds; ctx carries what only the current run knows */
 function checkBadges(ctx){
-  const has = id => app.badges[id], got = [], tot = xpTotal(), st = streak(), h = new Date().getHours(), np = UNITS.filter(passed).length;
+  const has = id => app.badges[id], got = [], tot = xpTotal(), st = streak(), h = new Date().getHours(), np = MAIN.filter(passed).length;
   const cond = {
     first: ctx.finished, combo10: run && run.bestCombo >= 10, combo25: run && run.bestCombo >= 25,
     flawless: ctx.finished && ctx.pct === 100 && ctx.n >= 10, goal: xpOn(today()) >= goalXP(),
     streak3: st >= 3, streak7: st >= 7, streak30: st >= 30, test: np >= 1, review: ctx.review,
-    half: np >= Math.ceil(UNITS.length / 2), book: np === UNITS.length,
+    half: np >= Math.ceil(MAIN.length / 2), book: np === MAIN.length,
     xp1k: tot >= 1000, xp5k: tot >= 5000, xp20k: tot >= 20000, lv10: levelOf(tot).L >= 10,
     early: ctx.answered && h < 7 && h >= 4, owl: ctx.answered && (h >= 23 || h < 4)
   };
@@ -239,7 +239,7 @@ function nextUp(){
   const u = UNITS.find(x => unlocked(x) && !passed(x));
   if (u){
     const s = ust(u), l = u._lessons.find(x => !x.test && !(x.needsAudio && !hasAudio()) && (lessonBest(u, x) || 0) < PASS) || u._lessons.find(x => x.test);
-    return {label:l.title, sub:`Unit ${u.n}${l.test ? "" : ` · lesson ${u._lessons.indexOf(l) + 1}`}`, go:() => start(u, l.id)};
+    return {label:l.title, sub:`${uName(u)}${l.test ? "" : ` · lesson ${u._lessons.indexOf(l) + 1}`}`, go:() => start(u, l.id)};
   }
   if (rp.done.length) return {label:"Daily review", sub:"a short mixed set", go:startReview};
   return null;

@@ -1,0 +1,2056 @@
+{
+ "id": "unit22",
+ "n": 22,
+ "appendix": "D",
+ "base": 5,
+ "title": "Body and health",
+ "titleHi": "मेरे सिर में दर्द है",
+ "scope": "Appendix 5: parts of the body (with gender), X में दर्द है for pain with the oblique (मेरे घुटने में), illnesses with को (मुझे बुख़ार है, उसे खाँसी है), गला ख़राब है, health words (तंदुरुस्त, कमज़ोर, सेहत), patients and treatment, the doctor's advice with -इए imperatives and मत",
+ "pages": "book 261–262 (Appendix 5)",
+ "skills": {
+  "parts": "Parts of the body",
+  "pain": "Saying what hurts",
+  "ill": "Illness and health",
+  "doctor": "At the doctor's",
+  "meaning": "Reading sentences",
+  "read": "Reading passages"
+ },
+ "vocab": [
+  {
+   "hi": "ख़ून",
+   "en": "blood",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "रक्त",
+   "en": "blood",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "गरदन",
+   "en": "neck",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "गाल",
+   "en": "cheek",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "घुटना",
+   "en": "knee",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "चमड़ी",
+   "en": "skin",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "छाती",
+   "en": "chest",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "सीना",
+   "en": "chest",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "जीभ",
+   "en": "tongue",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "जोड़",
+   "en": "joint",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "टाँग",
+   "en": "leg",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "त्वचा",
+   "en": "skin",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "दाँत",
+   "en": "tooth",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "नाखून",
+   "en": "nail",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "पसीना",
+   "en": "sweat",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "पाँव",
+   "en": "foot",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "पैर",
+   "en": "foot",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "पीठ",
+   "en": "back",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "फेफड़ा",
+   "en": "lung",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "बाँह",
+   "en": "arm",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "माथा",
+   "en": "forehead",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "शरीर",
+   "en": "body",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "हड्डी",
+   "en": "bone",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "इलाज",
+   "en": "treatment, cure",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "उलटी",
+   "en": "vomiting",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "क़ै",
+   "en": "vomiting, nausea",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "कब्ज़",
+   "en": "constipation",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "कमज़ोर",
+   "en": "weak",
+   "c": "a"
+  },
+  {
+   "hi": "कमज़ोरी",
+   "en": "weakness",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "खाँसी",
+   "en": "cough",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "चेचक",
+   "en": "smallpox",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "तंदुरुस्त",
+   "en": "healthy, fit",
+   "c": "a"
+  },
+  {
+   "hi": "तंदुरुस्ती",
+   "en": "health",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "सेहत",
+   "en": "health",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "स्वास्थ्य",
+   "en": "health",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "दर्द",
+   "en": "pain",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "दस्त",
+   "en": "diarrhoea",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "मरीज़",
+   "en": "patient",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "रोगी",
+   "en": "patient",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "मलेरिया",
+   "en": "malaria",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "सुई",
+   "en": "injection, needle",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "हैज़ा",
+   "en": "cholera",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "सिर",
+   "en": "head",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "आँख",
+   "en": "eye",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "कान",
+   "en": "ear",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "नाक",
+   "en": "nose",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "मुँह",
+   "en": "mouth",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "गला",
+   "en": "throat",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "हाथ",
+   "en": "hand",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "उँगली",
+   "en": "finger",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "पेट",
+   "en": "stomach",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "दिल",
+   "en": "heart",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "चेहरा",
+   "en": "face",
+   "c": "n",
+   "g": "m"
+  },
+  {
+   "hi": "दवा",
+   "en": "medicine",
+   "c": "n",
+   "g": "f"
+  },
+  {
+   "hi": "अस्पताल",
+   "en": "hospital",
+   "c": "n",
+   "g": "m"
+  }
+ ],
+ "gloss": {},
+ "lessons": [
+  {
+   "id": "parts",
+   "title": "सिर, पीठ, घुटना",
+   "desc": "Parts of the body",
+   "skill": "parts",
+   "items": [
+    {
+     "id": "pt:0",
+     "t": "mc",
+     "q": "Which word means “knee”?",
+     "a": "घुटना",
+     "wrong": [
+      [
+       "गरदन",
+       "गरदन is the neck."
+      ],
+      [
+       "गाल",
+       "गाल is the cheek."
+      ],
+      [
+       "टाँग",
+       "टाँग is the leg."
+      ],
+      [
+       "बाँह",
+       "बाँह is the arm."
+      ],
+      [
+       "माथा",
+       "माथा is the forehead."
+      ]
+     ],
+     "why": "घुटना is the knee, masculine."
+    },
+    {
+     "id": "pt:1",
+     "t": "mc",
+     "q": "What is पीठ?",
+     "a": "the back",
+     "wrong": [
+      [
+       "the chest",
+       "The chest is छाती or सीना."
+      ],
+      [
+       "the neck",
+       "The neck is गरदन."
+      ],
+      [
+       "the stomach",
+       "The stomach is पेट."
+      ],
+      [
+       "the forehead",
+       "The forehead is माथा."
+      ],
+      [
+       "the leg",
+       "The leg is टाँग."
+      ]
+     ],
+     "why": "पीठ is the back, feminine."
+    },
+    {
+     "id": "pt:2",
+     "t": "mc",
+     "q": "Which two words both mean “chest”?",
+     "a": "छाती and सीना",
+     "wrong": [
+      [
+       "छाती and पीठ",
+       "पीठ is the back."
+      ],
+      [
+       "सीना and पसीना",
+       "पसीना is sweat."
+      ],
+      [
+       "गला and गाल",
+       "गला is the throat and गाल the cheek."
+      ],
+      [
+       "माथा and सीना",
+       "माथा is the forehead."
+      ],
+      [
+       "छाती and जीभ",
+       "जीभ is the tongue."
+      ]
+     ],
+     "why": "छाती, feminine, and सीना, masculine, both mean the chest."
+    },
+    {
+     "id": "pt:3",
+     "t": "mc",
+     "q": "Which two words both mean “foot”?",
+     "a": "पाँव and पैर",
+     "wrong": [
+      [
+       "पाँव and बाँह",
+       "बाँह is the arm."
+      ],
+      [
+       "पैर and टाँग",
+       "टाँग is the leg."
+      ],
+      [
+       "टाँग and घुटना",
+       "These are the leg and the knee."
+      ],
+      [
+       "हाथ and पैर",
+       "हाथ is the hand."
+      ],
+      [
+       "उँगली and पाँव",
+       "उँगली is a finger."
+      ]
+     ],
+     "why": "पाँव and पैर both mean the foot, and both are masculine."
+    },
+    {
+     "id": "pt:4",
+     "t": "mc",
+     "q": "How do you say “toe”?",
+     "a": "पाँव की उँगली",
+     "wrong": [
+      [
+       "हाथ की उँगली",
+       "That is a finger, “a finger of the hand”."
+      ],
+      [
+       "पाँव का उँगली",
+       "उँगली is feminine, so की."
+      ],
+      [
+       "पाँव के उँगली",
+       "उँगली is feminine, so की."
+      ],
+      [
+       "उँगली का पाँव",
+       "This is “the foot of the finger”."
+      ],
+      [
+       "पाँव की हड्डी",
+       "हड्डी is a bone."
+      ]
+     ],
+     "why": "A toe is पाँव की उँगली, “a finger of the foot”. उँगली is feminine, so की."
+    },
+    {
+     "id": "pt:5",
+     "t": "mc",
+     "q": "Which body word is feminine?",
+     "a": "गरदन",
+     "wrong": [
+      [
+       "माथा",
+       "माथा is masculine."
+      ],
+      [
+       "गाल",
+       "गाल is masculine."
+      ],
+      [
+       "घुटना",
+       "घुटना is masculine."
+      ],
+      [
+       "दाँत",
+       "दाँत is masculine."
+      ],
+      [
+       "शरीर",
+       "शरीर is masculine."
+      ]
+     ],
+     "why": "गरदन, the neck, is feminine, though it does not end in -ी."
+    },
+    {
+     "id": "pt:6",
+     "t": "mc",
+     "q": "Which body word is masculine?",
+     "a": "दाँत",
+     "wrong": [
+      [
+       "पीठ",
+       "पीठ is feminine."
+      ],
+      [
+       "जीभ",
+       "जीभ is feminine."
+      ],
+      [
+       "बाँह",
+       "बाँह is feminine."
+      ],
+      [
+       "टाँग",
+       "टाँग is feminine."
+      ],
+      [
+       "हड्डी",
+       "हड्डी is feminine."
+      ]
+     ],
+     "why": "दाँत, the tooth, is masculine. Many body words without -ा are feminine (पीठ, जीभ, बाँह, टाँग), so their gender has to be learnt."
+    },
+    {
+     "id": "pt:7",
+     "t": "mc",
+     "q": "Which two words both mean “skin”?",
+     "a": "चमड़ी and त्वचा",
+     "wrong": [
+      [
+       "चमड़ी and चेचक",
+       "चेचक is smallpox."
+      ],
+      [
+       "त्वचा and छाती",
+       "छाती is the chest."
+      ],
+      [
+       "चमड़ी and चेहरा",
+       "चेहरा is the face."
+      ],
+      [
+       "त्वचा and जीभ",
+       "जीभ is the tongue."
+      ],
+      [
+       "चमड़ी and हड्डी",
+       "हड्डी is a bone."
+      ]
+     ],
+     "why": "चमड़ी and त्वचा both mean the skin, and both are feminine."
+    },
+    {
+     "id": "pt:8",
+     "t": "mc",
+     "q": "What is ख़ून, also called रक्त?",
+     "a": "blood",
+     "wrong": [
+      [
+       "sweat",
+       "Sweat is पसीना."
+      ],
+      [
+       "bone",
+       "A bone is हड्डी."
+      ],
+      [
+       "skin",
+       "Skin is चमड़ी or त्वचा."
+      ],
+      [
+       "the lungs",
+       "A lung is फेफड़ा."
+      ],
+      [
+       "a joint",
+       "A joint is जोड़."
+      ]
+     ],
+     "why": "ख़ून and रक्त both mean blood, and both are masculine."
+    },
+    {
+     "id": "pt:9",
+     "t": "mc",
+     "q": "Which word means “lung”?",
+     "a": "फेफड़ा",
+     "wrong": [
+      [
+       "दिल",
+       "दिल is the heart."
+      ],
+      [
+       "पेट",
+       "पेट is the stomach."
+      ],
+      [
+       "शरीर",
+       "शरीर is the body."
+      ],
+      [
+       "सीना",
+       "सीना is the chest."
+      ],
+      [
+       "जोड़",
+       "जोड़ is a joint."
+      ]
+     ],
+     "why": "फेफड़ा is a lung, masculine."
+    }
+   ]
+  },
+  {
+   "id": "pain",
+   "title": "मेरे सिर में दर्द है",
+   "desc": "Saying what hurts",
+   "skill": "pain",
+   "items": [
+    {
+     "id": "pn:0",
+     "t": "mc",
+     "q": "Fill the gap: “My back hurts.”",
+     "hi": "मेरी ___ में दर्द है ।",
+     "say": "मेरी पीठ में दर्द है ।",
+     "en": "My[0] back[1] hurts[2+3+4].",
+     "a": "पीठ",
+     "wrong": [
+      [
+       "सिर",
+       "सिर is masculine, so मेरे सिर में."
+      ],
+      [
+       "पेट",
+       "पेट is masculine, so मेरे पेट में."
+      ],
+      [
+       "घुटने",
+       "घुटना is masculine, so मेरे घुटने में."
+      ],
+      [
+       "दाँत",
+       "दाँत is masculine, so मेरे दाँत में."
+      ],
+      [
+       "माथे",
+       "माथा is masculine, so मेरे माथे में."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है. पीठ is feminine, so मेरी."
+    },
+    {
+     "id": "pn:1",
+     "t": "mc",
+     "q": "Fill the gap: “My knee hurts.”",
+     "hi": "मेरे ___ में दर्द है ।",
+     "say": "मेरे घुटने में दर्द है ।",
+     "en": "My[0] knee[1] hurts[2+3+4].",
+     "a": "घुटने",
+     "wrong": [
+      [
+       "घुटना",
+       "Before में, a masculine noun in -ा changes -ा to -े, and so does मेरा — मेरे घुटने में."
+      ],
+      [
+       "घुटनी",
+       "There is no such word. The knee is घुटना."
+      ],
+      [
+       "टाँग",
+       "टाँग is the leg, and feminine, so मेरी टाँग."
+      ],
+      [
+       "पीठ",
+       "पीठ is the back, and feminine, so मेरी पीठ."
+      ],
+      [
+       "बाँह",
+       "बाँह is the arm, and feminine, so मेरी बाँह."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है. Before में, a masculine noun in -ा changes -ा to -े, and so does मेरा — मेरे घुटने में."
+    },
+    {
+     "id": "pn:2",
+     "t": "mc",
+     "q": "Fill the gap: “His head hurts.”",
+     "hi": "उसके ___ में दर्द है ।",
+     "say": "उसके सिर में दर्द है ।",
+     "en": "His[0] head[1] hurts[2+3+4].",
+     "a": "सिर",
+     "wrong": [
+      [
+       "गरदन",
+       "गरदन is feminine, so उसकी गरदन."
+      ],
+      [
+       "पीठ",
+       "पीठ is feminine, so उसकी पीठ."
+      ],
+      [
+       "जीभ",
+       "जीभ is feminine, so उसकी जीभ."
+      ],
+      [
+       "माथा",
+       "Before में, a masculine noun in -ा changes -ा to -े, and so does मेरा — मेरे घुटने में."
+      ],
+      [
+       "घुटना",
+       "Before में, a masculine noun in -ा changes -ा to -े, and so does मेरा — मेरे घुटने में."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है. सिर is masculine, so उसके before में."
+    },
+    {
+     "id": "pn:3",
+     "t": "mc",
+     "q": "Fill the gap: “My stomach hurts.”",
+     "hi": "मेरे पेट में ___ है ।",
+     "say": "मेरे पेट में दर्द है ।",
+     "en": "My[0] stomach[1] hurts[2+3+4].",
+     "a": "दर्द",
+     "wrong": [
+      [
+       "बुख़ार",
+       "बुख़ार is a fever, and a fever is not “in” the stomach. A fever is मुझे बुख़ार है."
+      ],
+      [
+       "खाँसी",
+       "खाँसी is a cough."
+      ],
+      [
+       "पसीना",
+       "पसीना is sweat."
+      ],
+      [
+       "ज़ुकाम",
+       "ज़ुकाम is a cold."
+      ],
+      [
+       "कमज़ोरी",
+       "कमज़ोरी is weakness."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है."
+    },
+    {
+     "id": "pn:4",
+     "t": "mc",
+     "q": "Fill the gap: “My back hurts.”",
+     "hi": "___ पीठ में दर्द है ।",
+     "say": "मेरी पीठ में दर्द है ।",
+     "en": "My[0] back[1] hurts[2+3+4].",
+     "a": "मेरी",
+     "wrong": [
+      [
+       "मेरा",
+       "पीठ is feminine, so मेरी."
+      ],
+      [
+       "मेरे",
+       "पीठ is feminine, so मेरी."
+      ],
+      [
+       "उसकी",
+       "उसकी is “his” or “her”."
+      ],
+      [
+       "मैं",
+       "मैं is “I”. The back is “my” back, मेरी पीठ."
+      ],
+      [
+       "आपकी",
+       "आपकी is “your”."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है. पीठ is feminine, so मेरी."
+    },
+    {
+     "id": "pn:5",
+     "t": "mc",
+     "q": "Fill the gap: “My tooth hurts.”",
+     "hi": "मेरे ___ में दर्द है ।",
+     "say": "मेरे दाँत में दर्द है ।",
+     "en": "My[0] tooth[1] hurts[2+3+4].",
+     "a": "दाँत",
+     "wrong": [
+      [
+       "जीभ",
+       "जीभ is the tongue, and feminine, so मेरी जीभ."
+      ],
+      [
+       "गरदन",
+       "गरदन is the neck, and feminine, so मेरी गरदन."
+      ],
+      [
+       "नाक",
+       "नाक is the nose, and feminine, so मेरी नाक."
+      ],
+      [
+       "गाल",
+       "गाल is the cheek."
+      ],
+      [
+       "कान",
+       "कान is the ear."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है. दाँत is masculine."
+    },
+    {
+     "id": "pn:6",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरे दोनों कानों में दर्द है ।",
+     "audio": true,
+     "a": "Both my ears hurt.",
+     "wrong": [
+      [
+       "Both my eyes hurt.",
+       "Eyes are आँखें."
+      ],
+      [
+       "My nose hurts.",
+       "The nose is नाक."
+      ],
+      [
+       "Both my hands hurt.",
+       "Hands are हाथ."
+      ],
+      [
+       "Both my knees hurt.",
+       "Knees are घुटने."
+      ],
+      [
+       "My ear hurts.",
+       "दोनों कानों is “both ears”."
+      ]
+     ],
+     "why": "कानों is the plural of कान before में. दोनों is “both”."
+    },
+    {
+     "id": "pn:7",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "उसकी आँखों में दर्द है ।",
+     "audio": true,
+     "a": "Her eyes hurt.",
+     "wrong": [
+      [
+       "Her ears hurt.",
+       "Ears are कान."
+      ],
+      [
+       "My eyes hurt.",
+       "उसकी is “her” or “his”."
+      ],
+      [
+       "Her eyes are red.",
+       "दर्द is pain."
+      ],
+      [
+       "Her teeth hurt.",
+       "Teeth are दाँत."
+      ],
+      [
+       "Her face hurts.",
+       "The face is चेहरा."
+      ]
+     ],
+     "why": "आँखों is the plural of आँख before में. उसकी agrees with आँखों, feminine."
+    },
+    {
+     "id": "pn:8",
+     "t": "mc",
+     "q": "How do you say “My stomach hurts”?",
+     "a": "मेरे पेट में दर्द है ।",
+     "wrong": [
+      [
+       "मेरा पेट में दर्द है ।",
+       "Before में, a masculine noun in -ा changes -ा to -े, and so does मेरा — मेरे घुटने में."
+      ],
+      [
+       "मेरी पेट में दर्द है ।",
+       "पेट is masculine, so मेरे."
+      ],
+      [
+       "मेरे पेट में दर्द हैं ।",
+       "There is one pain, so है."
+      ],
+      [
+       "मेरे पेट से दर्द है ।",
+       "से is “from”. Pain is “in” the stomach, में."
+      ],
+      [
+       "मेरे पेट में दर्द हूँ ।",
+       "हूँ goes with मैं. The pain is the subject, so है."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है."
+    }
+   ]
+  },
+  {
+   "id": "ill",
+   "title": "मुझे बुख़ार है",
+   "desc": "Illness and health",
+   "skill": "ill",
+   "items": [
+    {
+     "id": "il:0",
+     "t": "mc",
+     "q": "Fill the gap: “I have a cough.”",
+     "hi": "मुझे ___ है ।",
+     "say": "मुझे खाँसी है ।",
+     "en": "I have[0+2] a cough[1].",
+     "a": "खाँसी",
+     "wrong": [
+      [
+       "बुख़ार",
+       "बुख़ार is a fever."
+      ],
+      [
+       "ज़ुकाम",
+       "ज़ुकाम is a cold."
+      ],
+      [
+       "कब्ज़",
+       "कब्ज़ is constipation."
+      ],
+      [
+       "मलेरिया",
+       "मलेरिया is malaria."
+      ],
+      [
+       "हैज़ा",
+       "हैज़ा is cholera."
+      ]
+     ],
+     "why": "An illness is something the person “has”, with को — मुझे बुख़ार है, उसे खाँसी है."
+    },
+    {
+     "id": "il:1",
+     "t": "mc",
+     "q": "Fill the gap: “I have a fever.”",
+     "hi": "___ बुख़ार है ।",
+     "say": "मुझे बुख़ार है ।",
+     "en": "I have[0+2] a fever[1].",
+     "a": "मुझे",
+     "wrong": [
+      [
+       "मैं",
+       "An illness is something the person “has”, with को — मुझे बुख़ार है, उसे खाँसी है."
+      ],
+      [
+       "मेरा",
+       "मेरा is “my”. A fever is something “to me”, मुझे."
+      ],
+      [
+       "मेरी",
+       "मेरी is “my”, feminine. A fever is मुझे बुख़ार है."
+      ],
+      [
+       "उसे",
+       "उसे is “to him” or “to her”."
+      ],
+      [
+       "हमें",
+       "हमें is “to us”."
+      ]
+     ],
+     "why": "An illness is something the person “has”, with को — मुझे बुख़ार है, उसे खाँसी है."
+    },
+    {
+     "id": "il:2",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "उसे मलेरिया है ।",
+     "audio": true,
+     "a": "He has malaria.",
+     "wrong": [
+      [
+       "He has cholera.",
+       "Cholera is हैज़ा."
+      ],
+      [
+       "He has smallpox.",
+       "Smallpox is चेचक."
+      ],
+      [
+       "He has a fever.",
+       "A fever is बुख़ार."
+      ],
+      [
+       "I have malaria.",
+       "उसे is “to him” or “to her”. “I” would be मुझे."
+      ],
+      [
+       "He had malaria.",
+       "है is present, “has”."
+      ]
+     ],
+     "why": "An illness is something the person “has”, with को — मुझे बुख़ार है, उसे खाँसी है."
+    },
+    {
+     "id": "il:3",
+     "t": "mc",
+     "q": "Fill the gap: “Raj has a sore throat.”",
+     "hi": "राज का गला ___ है ।",
+     "say": "राज का गला ख़राब है ।",
+     "en": "Raj[0+1] has[4] a sore[3] throat[2].",
+     "a": "ख़राब",
+     "wrong": [
+      [
+       "कमज़ोर",
+       "कमज़ोर is “weak”."
+      ],
+      [
+       "तंदुरुस्त",
+       "तंदुरुस्त is “healthy”."
+      ],
+      [
+       "बड़ा",
+       "बड़ा is “big”."
+      ],
+      [
+       "ठंडा",
+       "ठंडा is “cold”."
+      ],
+      [
+       "लाल",
+       "लाल is “red”."
+      ]
+     ],
+     "why": "A sore throat is गला ख़राब है, “the throat is bad”."
+    },
+    {
+     "id": "il:4",
+     "t": "mc",
+     "q": "Which word means “healthy, fit”?",
+     "a": "तंदुरुस्त",
+     "wrong": [
+      [
+       "कमज़ोर",
+       "कमज़ोर is “weak”."
+      ],
+      [
+       "बीमार",
+       "बीमार is “ill”."
+      ],
+      [
+       "मरीज़",
+       "मरीज़ is a patient."
+      ],
+      [
+       "तंदुरुस्ती",
+       "तंदुरुस्ती is the noun, “health”."
+      ],
+      [
+       "ख़राब",
+       "ख़राब is “bad”."
+      ]
+     ],
+     "why": "तंदुरुस्त is “healthy”, and तंदुरुस्ती “health”."
+    },
+    {
+     "id": "il:5",
+     "t": "mc",
+     "q": "Which three words all mean “health”?",
+     "a": "तंदुरुस्ती, सेहत, स्वास्थ्य",
+     "wrong": [
+      [
+       "तंदुरुस्त, सेहत, स्वास्थ्य",
+       "तंदुरुस्त is the adjective, “healthy”."
+      ],
+      [
+       "तंदुरुस्ती, सेहत, शरीर",
+       "शरीर is the body."
+      ],
+      [
+       "कमज़ोरी, सेहत, स्वास्थ्य",
+       "कमज़ोरी is weakness."
+      ],
+      [
+       "तंदुरुस्ती, इलाज, स्वास्थ्य",
+       "इलाज is treatment."
+      ],
+      [
+       "तंदुरुस्ती, सेहत, सुई",
+       "सुई is an injection."
+      ]
+     ],
+     "why": "तंदुरुस्ती and सेहत, feminine, and स्वास्थ्य, masculine, all mean health."
+    },
+    {
+     "id": "il:6",
+     "t": "mc",
+     "q": "Fill the gap: “My mother is very weak.”",
+     "hi": "मेरी माँ बहुत ___ हैं ।",
+     "say": "मेरी माँ बहुत कमज़ोर हैं ।",
+     "en": "My[0] mother[1] is[4] very[2] weak[3].",
+     "a": "कमज़ोर",
+     "wrong": [
+      [
+       "कमज़ोरी",
+       "कमज़ोरी is the noun, “weakness”."
+      ],
+      [
+       "तंदुरुस्ती",
+       "तंदुरुस्ती is the noun, “health”."
+      ],
+      [
+       "तंदुरुस्त",
+       "तंदुरुस्त is “healthy”, the opposite."
+      ],
+      [
+       "बीमार",
+       "बीमार is “ill”."
+      ],
+      [
+       "मरीज़",
+       "मरीज़ is a patient, a noun."
+      ]
+     ],
+     "why": "कमज़ोर is “weak” and कमज़ोरी “weakness”. A mother is spoken of with respect, so हैं."
+    },
+    {
+     "id": "il:7",
+     "t": "mc",
+     "q": "What is a मरीज़ or रोगी?",
+     "a": "a patient",
+     "wrong": [
+      [
+       "a doctor",
+       "A doctor is डाक्टर."
+      ],
+      [
+       "a treatment",
+       "Treatment is इलाज."
+      ],
+      [
+       "an injection",
+       "An injection is सुई."
+      ],
+      [
+       "a hospital",
+       "A hospital is अस्पताल."
+      ],
+      [
+       "a medicine",
+       "Medicine is दवा."
+      ]
+     ],
+     "why": "मरीज़ and रोगी both mean a patient, a man or a woman."
+    },
+    {
+     "id": "il:8",
+     "t": "mc",
+     "q": "What is सुई?",
+     "a": "an injection, a needle",
+     "wrong": [
+      [
+       "a medicine",
+       "Medicine is दवा."
+      ],
+      [
+       "a treatment",
+       "Treatment is इलाज."
+      ],
+      [
+       "pain",
+       "Pain is दर्द."
+      ],
+      [
+       "a cough",
+       "A cough is खाँसी."
+      ],
+      [
+       "a bone",
+       "A bone is हड्डी."
+      ]
+     ],
+     "why": "सुई is a needle, and so an injection. It is feminine."
+    },
+    {
+     "id": "il:9",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "डाक्टर साहब, मुझे बुख़ार और खाँसी है ।",
+     "audio": true,
+     "a": "Doctor, I have a fever and a cough.",
+     "wrong": [
+      [
+       "Doctor, I have a fever and a cold.",
+       "A cold is ज़ुकाम."
+      ],
+      [
+       "Doctor, he has a fever and a cough.",
+       "मुझे is “to me”."
+      ],
+      [
+       "Doctor, I have a headache and a cough.",
+       "बुख़ार is a fever."
+      ],
+      [
+       "Doctor, I had a fever and a cough.",
+       "है is present."
+      ],
+      [
+       "Doctor, I have a fever but no cough.",
+       "और is “and”."
+      ]
+     ],
+     "why": "An illness is something the person “has”, with को — मुझे बुख़ार है, उसे खाँसी है."
+    },
+    {
+     "id": "il:10",
+     "t": "mc",
+     "q": "Which is a word for “vomiting”?",
+     "a": "उलटी",
+     "wrong": [
+      [
+       "दस्त",
+       "दस्त is diarrhoea."
+      ],
+      [
+       "कब्ज़",
+       "कब्ज़ is constipation."
+      ],
+      [
+       "खाँसी",
+       "खाँसी is a cough."
+      ],
+      [
+       "पसीना",
+       "पसीना is sweat."
+      ],
+      [
+       "हैज़ा",
+       "हैज़ा is cholera."
+      ]
+     ],
+     "why": "उलटी and क़ै both mean vomiting, and both are feminine."
+    }
+   ]
+  },
+  {
+   "id": "doctor",
+   "title": "दवा लीजिए",
+   "desc": "At the doctor's",
+   "skill": "doctor",
+   "items": [
+    {
+     "id": "dr:0",
+     "t": "mc",
+     "q": "Fill the gap: “Please take this medicine three times a day.”",
+     "hi": "यह दवा दिन में तीन बार ___ ।",
+     "say": "यह दवा दिन में तीन बार लीजिए ।",
+     "en": "{Please take}[6] this[0] medicine[1] three[4] times[5] a[3] day[2].",
+     "a": "लीजिए",
+     "wrong": [
+      [
+       "कीजिए",
+       "कीजिए is “do”."
+      ],
+      [
+       "जाइए",
+       "जाइए is “go”."
+      ],
+      [
+       "आइए",
+       "आइए is “come”."
+      ],
+      [
+       "दीजिए",
+       "दीजिए is “give”."
+      ],
+      [
+       "बैठिए",
+       "बैठिए is “sit”."
+      ]
+     ],
+     "why": "दिन में तीन बार is “three times a day”. Medicine is “taken”, दवा लीजिए."
+    },
+    {
+     "id": "dr:1",
+     "t": "mc",
+     "q": "Fill the gap: “Rest at home today.”",
+     "hi": "आज घर पर ___ कीजिए ।",
+     "say": "आज घर पर आराम कीजिए ।",
+     "en": "Rest[3+4] at[2] home[1] today[0].",
+     "a": "आराम",
+     "wrong": [
+      [
+       "दवा",
+       "दवा is medicine, which is “taken”, दवा लीजिए."
+      ],
+      [
+       "पानी",
+       "पानी is water, which is “drunk”, पानी पीजिए."
+      ],
+      [
+       "दर्द",
+       "दर्द is pain."
+      ],
+      [
+       "खाँसी",
+       "खाँसी is a cough."
+      ],
+      [
+       "काम",
+       "काम कीजिए is “work”."
+      ]
+     ],
+     "why": "आराम कीजिए is “rest”."
+    },
+    {
+     "id": "dr:2",
+     "t": "mc",
+     "q": "Fill the gap: “Drink a lot of water.”",
+     "hi": "बहुत ___ पीजिए ।",
+     "say": "बहुत पानी पीजिए ।",
+     "en": "Drink[2] a lot of[0] water[1].",
+     "a": "पानी",
+     "wrong": [
+      [
+       "खाना",
+       "खाना is food, which is “eaten”, खाइए."
+      ],
+      [
+       "दवा",
+       "दवा is medicine."
+      ],
+      [
+       "चाय",
+       "चाय is tea."
+      ],
+      [
+       "दूध",
+       "दूध is milk."
+      ],
+      [
+       "आराम",
+       "आराम कीजिए is “rest”."
+      ]
+     ],
+     "why": "पीजिए is “please drink”."
+    },
+    {
+     "id": "dr:3",
+     "t": "mc",
+     "q": "Fill the gap: “Please go to the hospital today.”",
+     "hi": "आप आज ___ जाइए ।",
+     "say": "आप आज अस्पताल जाइए ।",
+     "en": "{Please go}[0+3] to the hospital[2] today[1].",
+     "a": "अस्पताल",
+     "wrong": [
+      [
+       "दवा",
+       "दवा is medicine."
+      ],
+      [
+       "इलाज",
+       "इलाज is treatment."
+      ],
+      [
+       "मरीज़",
+       "मरीज़ is a patient."
+      ],
+      [
+       "दर्द",
+       "दर्द is pain."
+      ],
+      [
+       "सुई",
+       "सुई is an injection."
+      ]
+     ],
+     "why": "With a place, जाना needs no word for “to”: अस्पताल जाइए."
+    },
+    {
+     "id": "dr:4",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "ठंडा पानी मत पीजिए ।",
+     "audio": true,
+     "a": "Don't drink cold water.",
+     "wrong": [
+      [
+       "Drink cold water.",
+       "मत makes it “don't”."
+      ],
+      [
+       "Don't drink hot water.",
+       "ठंडा is “cold”."
+      ],
+      [
+       "Don't drink cold milk.",
+       "पानी is water."
+      ],
+      [
+       "Don't eat cold food.",
+       "पानी पीजिए is “drink water”."
+      ],
+      [
+       "Don't give cold water.",
+       "पीजिए is “drink”."
+      ]
+     ],
+     "why": "मत before the imperative makes it “don't”."
+    },
+    {
+     "id": "dr:5",
+     "t": "mc",
+     "q": "What does इलाज mean?",
+     "a": "treatment, cure",
+     "wrong": [
+      [
+       "patient",
+       "A patient is मरीज़."
+      ],
+      [
+       "medicine",
+       "Medicine is दवा."
+      ],
+      [
+       "health",
+       "Health is सेहत."
+      ],
+      [
+       "injection",
+       "An injection is सुई."
+      ],
+      [
+       "illness",
+       "बीमार is “ill”."
+      ]
+     ],
+     "why": "इलाज is treatment or a cure, masculine."
+    },
+    {
+     "id": "dr:6",
+     "t": "mc",
+     "q": "Which is a word for “sweat”?",
+     "a": "पसीना",
+     "wrong": [
+      [
+       "सीना",
+       "सीना is the chest."
+      ],
+      [
+       "ख़ून",
+       "ख़ून is blood."
+      ],
+      [
+       "पानी",
+       "पानी is water."
+      ],
+      [
+       "दस्त",
+       "दस्त is diarrhoea."
+      ],
+      [
+       "जोड़",
+       "जोड़ is a joint."
+      ]
+     ],
+     "why": "पसीना is sweat, masculine."
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "title": "Build sentences",
+   "desc": "Tap the words in order",
+   "skill": "build",
+   "items": [
+    {
+     "id": "tl:0",
+     "t": "tiles",
+     "en": "My[0] head[1] hurts[2+3+4].",
+     "ans": [
+      "मेरे",
+      "सिर",
+      "में",
+      "दर्द",
+      "है"
+     ],
+     "wrong": [
+      [
+       "मेरा",
+       "Before में, a masculine noun in -ा changes -ा to -े, and so does मेरा — मेरे घुटने में."
+      ],
+      [
+       "मेरी",
+       "सिर is masculine, so मेरे."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है."
+    },
+    {
+     "id": "tl:1",
+     "t": "tiles",
+     "en": "I have[0+2] a fever[1].",
+     "ans": [
+      "मुझे",
+      "बुख़ार",
+      "है"
+     ],
+     "wrong": [
+      [
+       "मैं",
+       "An illness is something the person “has”, with को — मुझे बुख़ार है, उसे खाँसी है."
+      ],
+      [
+       "था",
+       "था is “had”."
+      ]
+     ],
+     "why": "An illness is something the person “has”, with को — मुझे बुख़ार है, उसे खाँसी है."
+    },
+    {
+     "id": "tl:2",
+     "t": "tiles",
+     "en": "My[0] back[1] hurts[2+3+4].",
+     "ans": [
+      "मेरी",
+      "पीठ",
+      "में",
+      "दर्द",
+      "है"
+     ],
+     "wrong": [
+      [
+       "मेरे",
+       "पीठ is feminine, so मेरी."
+      ],
+      [
+       "से",
+       "Pain is “in” the back, में."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है. पीठ is feminine."
+    },
+    {
+     "id": "tl:3",
+     "t": "tiles",
+     "en": "{Please take}[2] this[0] medicine[1].",
+     "ans": [
+      "यह",
+      "दवा",
+      "लीजिए"
+     ],
+     "wrong": [
+      [
+       "कीजिए",
+       "Medicine is “taken”, दवा लीजिए."
+      ],
+      [
+       "मत",
+       "मत would make it “don't take”."
+      ]
+     ],
+     "why": "Medicine is “taken”, दवा लीजिए."
+    },
+    {
+     "id": "tl:4",
+     "t": "tiles",
+     "en": "Sita[0] is[3] very[1] weak[2].",
+     "ans": [
+      "सीता",
+      "बहुत",
+      "कमज़ोर",
+      "है"
+     ],
+     "wrong": [
+      [
+       "कमज़ोरी",
+       "कमज़ोरी is the noun, “weakness”."
+      ],
+      [
+       "हूँ",
+       "हूँ goes with मैं."
+      ]
+     ],
+     "why": "कमज़ोर is “weak”."
+    },
+    {
+     "id": "tl:5",
+     "t": "tiles",
+     "en": "Rest[3+4] at[2] home[1] today[0].",
+     "ans": [
+      "आज",
+      "घर",
+      "पर",
+      "आराम",
+      "कीजिए"
+     ],
+     "wrong": [
+      [
+       "दर्द",
+       "दर्द is pain."
+      ],
+      [
+       "जाइए",
+       "जाइए is “go”."
+      ]
+     ],
+     "alt": [
+      [
+       "घर",
+       "पर",
+       "आज",
+       "आराम",
+       "कीजिए"
+      ]
+     ],
+     "why": "आराम कीजिए is “rest”."
+    }
+   ]
+  },
+  {
+   "id": "meaning",
+   "title": "What does it mean?",
+   "desc": "Read a sentence, pick the translation",
+   "skill": "meaning",
+   "items": [
+    {
+     "id": "mn:0",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "मेरे बेटे को खाँसी और ज़ुकाम है ।",
+     "audio": true,
+     "a": "My son has a cough and a cold.",
+     "wrong": [
+      [
+       "My son has a fever and a cold.",
+       "A fever is बुख़ार."
+      ],
+      [
+       "My daughter has a cough and a cold.",
+       "बेटे is “son”."
+      ],
+      [
+       "My son has a cough but no cold.",
+       "और is “and”."
+      ],
+      [
+       "I have a cough and a cold.",
+       "मेरे बेटे को is “to my son”."
+      ],
+      [
+       "My son had a cough and a cold.",
+       "है is present."
+      ]
+     ],
+     "why": "An illness is something the person “has”, with को — मुझे बुख़ार है, उसे खाँसी है. बेटा becomes बेटे before को."
+    },
+    {
+     "id": "mn:1",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "डाक्टर साहब, मेरी गरदन में दर्द है ।",
+     "audio": true,
+     "a": "Doctor, my neck hurts.",
+     "wrong": [
+      [
+       "Doctor, my back hurts.",
+       "The back is पीठ."
+      ],
+      [
+       "Doctor, my throat hurts.",
+       "The throat is गला."
+      ],
+      [
+       "Doctor, my head hurts.",
+       "The head is सिर."
+      ],
+      [
+       "Doctor, my cheek hurts.",
+       "The cheek is गाल."
+      ],
+      [
+       "Doctor, my knee hurts.",
+       "The knee is घुटना."
+      ]
+     ],
+     "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है. गरदन is feminine, so मेरी."
+    },
+    {
+     "id": "mn:2",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "आपका चेहरा बहुत लाल है, क्या आप बीमार हैं ?",
+     "audio": true,
+     "a": "Your face is very red. Are you ill?",
+     "wrong": [
+      [
+       "Your face is very red. Are you tired?",
+       "बीमार is “ill”."
+      ],
+      [
+       "Your face is very pale. Are you ill?",
+       "लाल is “red”."
+      ],
+      [
+       "Your eyes are very red. Are you ill?",
+       "चेहरा is the face."
+      ],
+      [
+       "Your face is very red. You are ill.",
+       "क्या makes a question."
+      ],
+      [
+       "My face is very red. Am I ill?",
+       "आपका is “your”."
+      ]
+     ],
+     "why": "क्या at the start of a sentence makes a yes-no question."
+    },
+    {
+     "id": "mn:3",
+     "t": "mc",
+     "q": "What does this sentence mean?",
+     "hi": "उसके दाँत बहुत साफ़ हैं ।",
+     "audio": true,
+     "a": "His teeth are very clean.",
+     "wrong": [
+      [
+       "His tooth is very clean.",
+       "हैं is plural, so “teeth”."
+      ],
+      [
+       "His teeth are very dirty.",
+       "साफ़ is “clean”."
+      ],
+      [
+       "His nails are very clean.",
+       "Nails are नाखून."
+      ],
+      [
+       "His hands are very clean.",
+       "Hands are हाथ."
+      ],
+      [
+       "My teeth are very clean.",
+       "उसके is “his” or “her”."
+      ]
+     ],
+     "why": "दाँत is the same in the plural. उसके and हैं show there are many."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "title": "Read and answer",
+   "desc": "A short passage, then questions about it",
+   "skill": "read",
+   "items": [
+    {
+     "id": "rd:0",
+     "t": "mc",
+     "p": "raj",
+     "q": "What is wrong with Raj?",
+     "a": "A fever, a headache and a cough",
+     "wrong": [
+      [
+       "A fever, a headache and a cold",
+       "लेकिन ज़ुकाम नहीं है — he has no cold."
+      ],
+      [
+       "A cold and a cough, but no fever",
+       "उसे बुख़ार है — he has a fever."
+      ],
+      [
+       "A stomach ache and a fever",
+       "The pain is in his head, सिर में."
+      ],
+      [
+       "Only a cough",
+       "उसे बुख़ार है — he has a fever too."
+      ],
+      [
+       "A fever and a sore throat",
+       "The pain is in his head, सिर में, and he has a cough."
+      ]
+     ],
+     "why": "उसे बुख़ार है, उसके सिर में दर्द है and उसे खाँसी भी है. He has no cold, ज़ुकाम नहीं है.",
+     "say": "उसे बुख़ार है और उसके सिर में दर्द है । उसे खाँसी भी है, लेकिन ज़ुकाम नहीं है ।",
+     "en": "He has[0+2] a fever[1] and[3] his[4] head[5] hurts[6+7+8]. He has[9+12] a cough[10] too[11], but[13] he has no[15+16] cold[14]."
+    },
+    {
+     "id": "rd:1",
+     "t": "mc",
+     "p": "raj",
+     "q": "Where are Raj and the narrator today?",
+     "a": "At the hospital",
+     "wrong": [
+      [
+       "At home",
+       "आज हम अस्पताल में हैं — they are at the hospital."
+      ],
+      [
+       "At school",
+       "आज हम अस्पताल में हैं — they are at the hospital."
+      ],
+      [
+       "At the doctor's house",
+       "अस्पताल is the hospital."
+      ]
+     ],
+     "why": "आज हम अस्पताल में हैं.",
+     "say": "आज हम अस्पताल में हैं ।",
+     "en": "Today[0] we[1] are[4] at[3] the hospital[2].",
+     "few": true
+    },
+    {
+     "id": "rd:2",
+     "t": "mc",
+     "p": "raj",
+     "q": "When is Raj's medicine, and what about tomorrow?",
+     "a": "Morning and evening, and tomorrow he has the day off",
+     "wrong": [
+      [
+       "Only in the morning, and tomorrow he has the day off",
+       "सुबह और शाम को — morning and evening."
+      ],
+      [
+       "Morning and evening, and tomorrow he goes to the hospital again",
+       "कल उसकी छुट्टी है — tomorrow is a day off."
+      ],
+      [
+       "Only in the evening, and tomorrow he has the day off",
+       "सुबह और शाम को — morning and evening."
+      ],
+      [
+       "Three times a day, and tomorrow he has the day off",
+       "सुबह और शाम को is twice, morning and evening."
+      ],
+      [
+       "Morning and evening, and tomorrow the doctor comes",
+       "कल उसकी छुट्टी है — tomorrow is a day off."
+      ]
+     ],
+     "why": "राज की दवा सुबह और शाम को है, and कल उसकी छुट्टी है, tomorrow he has a day off.",
+     "say": "राज की दवा सुबह और शाम को है, और कल उसकी छुट्टी है ।",
+     "en": "Raj's[0+1] medicine[2] is[7] in the morning[3] and[4] in the evening[5+6], and[8] tomorrow[9] he has[10+12] a day off[11]."
+    },
+    {
+     "id": "rd:3",
+     "t": "mc",
+     "p": "parents",
+     "q": "What is wrong with the father?",
+     "a": "His knees hurt",
+     "wrong": [
+      [
+       "His teeth hurt",
+       "उनके दाँत अच्छे हैं — his teeth are good."
+      ],
+      [
+       "His eyes are bad",
+       "उनकी आँखें भी ठीक हैं — his eyes are fine."
+      ],
+      [
+       "He is very weak",
+       "वे बहुत तंदुरुस्त हैं — he is very healthy."
+      ],
+      [
+       "His back hurts",
+       "The pain is in his knees, घुटनों में."
+      ],
+      [
+       "Nothing at all",
+       "लेकिन उनके घुटनों में दर्द है — his knees hurt."
+      ]
+     ],
+     "why": "The father is healthy, लेकिन उनके घुटनों में दर्द है.",
+     "say": "उनके दाँत अच्छे हैं और उनकी आँखें भी ठीक हैं । लेकिन उनके घुटनों में दर्द है ।",
+     "en": "His[0] teeth[1] are[3] good[2] and[4] his[5] eyes[6] are[9] fine[8] too[7]. But[10] his[11] knees[12] hurt[13+14+15]."
+    },
+    {
+     "id": "rd:4",
+     "t": "mc",
+     "p": "parents",
+     "q": "How old are the parents?",
+     "a": "The father is seventy and the mother sixty-five",
+     "wrong": [
+      [
+       "The father is sixty-five and the mother seventy",
+       "पिता जी की उम्र सत्तर साल है — the father is seventy."
+      ],
+      [
+       "Both are seventy",
+       "माँ की उम्र पैंसठ साल है — the mother is sixty-five."
+      ],
+      [
+       "The father is seventy and the mother seventy-five",
+       "पैंसठ is sixty-five."
+      ],
+      [
+       "The father is seventy-five and the mother sixty-five",
+       "सत्तर is seventy."
+      ],
+      [
+       "The father is seventy and the mother fifty-five",
+       "पैंसठ is sixty-five."
+      ]
+     ],
+     "why": "सत्तर is 70 and पैंसठ is 65.",
+     "say": "मेरे पिता जी की उम्र सत्तर साल है । मेरी माँ की उम्र पैंसठ साल है ।",
+     "en": "My[0] father[1+2] is[7] seventy[5] years[6] old[3+4]. My[8] mother[9] is[14] sixty-five[12] years[13] old[10+11]."
+    },
+    {
+     "id": "rd:5",
+     "t": "mc",
+     "p": "parents",
+     "q": "Which of the parents is in better health?",
+     "a": "The father, though he is the older",
+     "wrong": [
+      [
+       "The mother, because she is the younger",
+       "उनकी सेहत अच्छी नहीं है — her health is not good."
+      ],
+      [
+       "The mother, though she is the older",
+       "वे पिता जी से छोटी हैं — she is younger than the father, and her health is not good."
+      ],
+      [
+       "The father, because he is the younger",
+       "पिता जी से छोटी — the mother is the younger one."
+      ],
+      [
+       "Both are in good health",
+       "उनकी सेहत अच्छी नहीं है — the mother's health is not good."
+      ],
+      [
+       "Neither is in good health",
+       "वे बहुत तंदुरुस्त हैं — the father is very healthy."
+      ]
+     ],
+     "why": "The father is very healthy, तंदुरुस्त. The mother is younger, पिता जी से छोटी, but her health is not good and she is very weak.",
+     "say": "वे बहुत तंदुरुस्त हैं । वे पिता जी से छोटी हैं, लेकिन उनकी सेहत अच्छी नहीं है ।",
+     "en": "He[0] is[3] very[1] healthy[2]. She[4] is[9] younger[8] than[7] father[5+6], but[10] her[11] health[12] is[15] not[14] good[13]."
+    }
+   ]
+  }
+ ],
+ "test": {
+  "vocab": 5,
+  "parts": 3,
+  "pain": 3,
+  "ill": 3,
+  "doctor": 2,
+  "build": 2,
+  "meaning": 2,
+  "read": 2
+ },
+ "passages": {
+  "raj": {
+   "title": "Raj is ill",
+   "hi": [
+    "मेरा बेटा राज बीमार है ।",
+    "उसे बुख़ार है और उसके सिर में दर्द है ।",
+    "उसे खाँसी भी है, लेकिन ज़ुकाम नहीं है ।",
+    "आज हम अस्पताल में हैं ।",
+    "डाक्टर साहब बहुत अच्छे हैं ।",
+    "राज की दवा सुबह और शाम को है, और कल उसकी छुट्टी है ।"
+   ]
+  },
+  "parents": {
+   "title": "My parents' health",
+   "hi": [
+    "मेरे पिता जी की उम्र सत्तर साल है ।",
+    "वे बहुत तंदुरुस्त हैं ।",
+    "उनके दाँत अच्छे हैं और उनकी आँखें भी ठीक हैं ।",
+    "लेकिन उनके घुटनों में दर्द है ।",
+    "मेरी माँ की उम्र पैंसठ साल है ।",
+    "वे पिता जी से छोटी हैं, लेकिन उनकी सेहत अच्छी नहीं है ।",
+    "वे बहुत कमज़ोर हैं ।"
+   ]
+  }
+ },
+ "distractors": {
+  "घुटनी": "ghuṭnī",
+  "सिरें": "sirẽ",
+  "पीठा": "pīṭhā",
+  "दर्दें": "dardẽ",
+  "बुख़ारी": "bukhārī",
+  "खाँसा": "khā̃sā",
+  "मेरीं": "merī̃",
+  "कमज़ोरा": "kamzorā",
+  "दवाएँं": "davāẽ̃",
+  "मुझा": "mujhā",
+  "गरदना": "gardanā"
+ },
+ "teaches": [
+  "अस्पताल",
+  "आँख",
+  "आँखें",
+  "इलाज",
+  "उँगली",
+  "कान",
+  "गला",
+  "चेहरा",
+  "छुट्टी",
+  "डाक्टर",
+  "दवा",
+  "दिन",
+  "दिल",
+  "नाक",
+  "पेट",
+  "पैंसठ",
+  "बाँह",
+  "बार",
+  "मुँह",
+  "शाम",
+  "सत्तर",
+  "सिर",
+  "हाथ"
+ ]
+}

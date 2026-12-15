@@ -98,7 +98,7 @@ function greetHTML(){
   const G = DATA.greetings || [];
   if (!G.length || !perkOn("greet")) return "";
   // only units begun, so Motu uses words you have met (not every unit "Unlock every unit" opens)
-  const max = Math.max(UNITS[0].n, ...UNITS.filter(u => Object.keys(ust(u).best).length).map(u => u.n)), pool = G.filter(g => g.u <= max && (g.if !== "yesterday" || xpOn(today() - 1) > 0));
+  const max = Math.max(MAIN[0].n, ...MAIN.filter(u => Object.keys(ust(u).best).length).map(u => u.n)), pool = G.filter(g => g.u <= max && (g.if !== "yesterday" || xpOn(today() - 1) > 0));
   if (!pool.length) return "";
   const g = pool[dayPick(pool.length, 1)];
   return `<span class="greet" data-say="${esc(g.hi)}" role="button" tabindex="0" title="Hear it">${hiHTML(g.hi)} <small class="pgloss">${esc(g.en)}</small></span>`;
@@ -109,7 +109,7 @@ function wotdHTML(){
   const max = wpMax(), hs = Object.keys(WX.heads).filter(h => !/\s/.test(h) && wpHeadVisible(h, max) && wpFirstEn(h, max)).sort();
   if (!hs.length) return "";
   const h = hs[dayPick(hs.length, 2)], u = wpHeadUnit(h);
-  return `<section class="wotd"><div class="wotd-h"><small>Word of the day</small><small>Unit ${u}</small></div>
+  return `<section class="wotd"><div class="wotd-h"><small>Word of the day</small><small>${uNameN(u)}</small></div>
     <div class="wotd-row"><button class="wotd-w" data-wp="${esc(h)}" title="Open the word page"><span class="hi" lang="hi">${hiColHTML(h)}</span><span class="tr">${esc(tr(h))}</span></button>
     <span class="wotd-en">${esc(wpFirstEn(h, max))}</span>${hasAudio() ? `<button class="spk" data-say="${esc(h)}" aria-label="Hear it">${SPK}</button>` : ""}</div></section>`;
 }
@@ -123,7 +123,7 @@ function sofarHTML(){
   const gc = glCount();
   return `<details class="badges sofar"><summary>Your Hindi so far <span class="bcount">${nw} words</span></summary>
     <div class="sofar-stats"><span><b>${nw}</b><small>words studied</small></span><span><b>${studied.length}</b><small>units begun</small></span><span><b>${UNITS.filter(passed).length}</b><small>tests passed</small></span><span><b>${gold}</b><small>lessons at 100%</small></span><span><b>${gc.n}</b><small>grammar terms met</small></span></div>
-    ${studied.filter(u => by[u.n]).map(u => `<h3>Unit ${u.n}: ${esc(u.title)} <small>${by[u.n].length} words</small></h3><div class="wchips">${by[u.n].sort((a, b) => a.localeCompare(b, "hi")).map(h => wpChip(h, wpFirstEn(h, max))).join("")}</div>`).join("")}
+    ${studied.filter(u => by[u.n]).map(u => `<h3>${uName(u)}: ${esc(u.title)} <small>${by[u.n].length} words</small></h3><div class="wchips">${by[u.n].sort((a, b) => a.localeCompare(b, "hi")).map(h => wpChip(h, wpFirstEn(h, max))).join("")}</div>`).join("")}
   </details>`;
 }
 /* review rounds (the 25-day reward): unit-less runs from completed units, like the daily review */

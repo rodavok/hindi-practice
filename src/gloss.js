@@ -17,7 +17,7 @@ function glM(){ return GLM || (GLM = glMatcher(Object.entries(GL).map(([id, t]) 
 const glTerms = () => Object.keys(GL);
 const glRules = () => Object.keys((WX && WX.rules) || {});
 const glHas = k => !!app.gloss[k];
-const glOpenTerm = id => GL[id] && GL[id].u <= wpMax(); // a term is only linked, met or opened once its unit is open
+const glOpenTerm = id => GL[id] && wpOpenU(GL[id].u, wpMax()); // a term is only linked, met or opened once its unit is open
 const glName = k => k[0] === "t" ? GL[k.slice(2)].t : WX.rules[k.slice(2)].t;
 
 /* escaped English text with the first mention of each term made a link; links go in stash, as richText does with endings */
@@ -78,15 +78,15 @@ function glRender(id, max){
   if (!t) return wpTo(wpStack.length - 1);
   const rs = (t.r || []).filter(r => wpRuleVisible(r, max) && glHas("r:" + r));
   let html = `${wpBarHTML("Glossary")}<div class="wbody">`;
-  html += `<section class="rhero"><h2>${esc(t.t)}</h2><small>First met in Unit ${t.u}</small></section>`;
+  html += `<section class="rhero"><h2>${esc(t.t)}</h2><small>First met in ${uNameN(t.u)}</small></section>`;
   GL_SELF = id;
-  html += `<section><h3>What it means</h3><ul class="wnotes">${t.d.filter(([u]) => u <= max).map(([u, s]) => `<li>${richText(s)}${u > t.u ? ` <small>Unit ${u}</small>` : ""}</li>`).join("")}</ul></section>`;
+  html += `<section><h3>What it means</h3><ul class="wnotes">${t.d.filter(([u]) => wpOpenU(u, max)).map(([u, s]) => `<li>${richText(s)}${u > t.u ? ` <small>${uNameN(u)}</small>` : ""}</li>`).join("")}</ul></section>`;
   GL_SELF = null;
   if (rs.length) html += `<section><h3>Special rules</h3><div class="wrules">${rs.map(r => glRuleBtn(r, max)).join("")}</div></section>`;
   html += `<section><button class="wchip glall" data-gl="*"><b>The whole glossary</b><small>${glCount().n} of ${glCount().of} unlocked</small></button></section></div>`;
   wpShow(html, `Glossary: ${t.t}`);
 }
-const glRuleBtn = (id, max) => { const r = WX.rules[id]; return `<button class="wrule" data-rule="${esc(id)}"><span class="wrule-t"><b>${esc(r.t)}</b><small>Unit ${r.u} · ${wpRuleMembers(r, max).length} words</small></span><span class="wrule-go" aria-hidden="true">›</span></button>`; };
+const glRuleBtn = (id, max) => { const r = WX.rules[id]; return `<button class="wrule" data-rule="${esc(id)}"><span class="wrule-t"><b>${esc(r.t)}</b><small>${uNameN(r.u)} · ${wpRuleMembers(r, max).length} words</small></span><span class="wrule-go" aria-hidden="true">›</span></button>`; };
 function glCount(){
   const keys = [...glTerms().map(id => "t:" + id), ...glRules().map(id => "r:" + id)];
   return {n: keys.filter(glHas).length, of: keys.length};
@@ -96,7 +96,7 @@ function glRenderList(max){
   const rules = glRules().filter(id => glHas("r:" + id) && wpRuleVisible(id, max)).sort((a, b) => WX.rules[a].u - WX.rules[b].u);
   const lockedT = glTerms().length - terms.length, lockedR = glRules().length - rules.length;
   let html = `${wpBarHTML("Glossary")}<div class="wbody"><section class="rhero"><h2>Glossary</h2><small>${glCount().n} of ${glCount().of} unlocked</small></section>`;
-  html += `<section><h3>Terms <small>${terms.length}</small></h3>${terms.length ? `<div class="wchips">${terms.map(id => `<button class="wchip" data-gl="${id}"><b>${esc(GL[id].t)}</b><small>Unit ${GL[id].u}</small></button>`).join("")}</div>`
+  html += `<section><h3>Terms <small>${terms.length}</small></h3>${terms.length ? `<div class="wchips">${terms.map(id => `<button class="wchip" data-gl="${id}"><b>${esc(GL[id].t)}</b><small>${uNameN(GL[id].u)}</small></button>`).join("")}</div>`
     : `<p class="note">Grammar terms such as “plural” unlock here the first time an explanation uses them.</p>`}</section>`;
   html += `<section><h3>Special rules <small>${rules.length}</small></h3>${rules.length ? `<div class="wrules">${rules.map(id => glRuleBtn(id, max)).join("")}</div>`
     : `<p class="note">Exceptions and special cases unlock here when one of their words comes up in a question.</p>`}</section>`;
