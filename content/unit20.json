@@ -1196,7 +1196,7 @@
      "id": "hc:8",
      "t": "mc",
      "q": "How does a Vikram year (संवत्) become a year of the Christian era (ईसवी सन्)?",
-     "a": "Take away 57, or 58 early in the year",
+     "a": "Take away 57",
      "wrong": [
       [
        "Add 57",
@@ -1204,22 +1204,22 @@
       ],
       [
        "Take away 7",
-       "The difference is 57 or 58 years."
+       "The difference is 57 years."
       ],
       [
        "Take away 570",
-       "The difference is 57 or 58 years."
+       "The difference is 57 years."
       ],
       [
-       "Nothing: they are the same",
-       "संवत् दो हज़ार इक्यासी is about ईसवी सन् दो हज़ार चौबीस, 2081 and 2024."
+       "Nothing — they are the same",
+       "संवत् दो हज़ार अस्सी is ईसवी सन् दो हज़ार तेईस, 2080 and 2023."
       ],
       [
-       "Add 58",
-       "Vikram years run ahead of the Christian era, so you take away."
+       "Take away 75",
+       "The difference is 57 years, not 75."
       ]
      ],
-     "why": "Vikram years, written after संवत्, are 57 years ahead of the Christian era, and 58 from the second half of पूस to the first half of फागुन."
+     "why": "Vikram years, written after संवत्, are 57 years ahead of the Christian era: संवत् दो हज़ार अस्सी is ईसवी सन् दो हज़ार तेईस."
     }
    ]
   },
@@ -2135,15 +2135,15 @@
      "wrong": [
       [
        "May and June",
-       "मई और जून are the hot months, गरम."
+       "जुलाई और अगस्त वर्षा के महीने हैं — the rains are July and August."
       ],
       [
        "December and January",
-       "दिसंबर और जनवरी are the winter, जाड़ों में."
+       "जुलाई और अगस्त वर्षा के महीने हैं — the rains are July and August."
       ],
       [
        "June and July",
-       "जून is one of the hot months."
+       "जुलाई और अगस्त वर्षा के महीने हैं — the rains are July and August."
       ],
       [
        "August and September",
@@ -2151,7 +2151,7 @@
       ],
       [
        "January and February",
-       "जनवरी is in the winter."
+       "जुलाई और अगस्त वर्षा के महीने हैं — the rains are July and August."
       ]
      ],
      "why": "वर्षा is “the rains”. जुलाई और अगस्त वर्षा के महीने हैं.",
@@ -2256,7 +2256,7 @@
   "सोमवारा": "somvārā",
   "बुधवारी": "budhvārī",
   "जनवरा": "janvarā",
-  "बजीं": "bajī̃",
+  "बज्जे": "bajje",
   "बजेकर": "bajekar",
   "जाड़ाओं": "jāṛāõ",
   "तारीख़ा": "tārīkhā",
@@ -2272,8 +2272,8 @@
  },
  "teaches": [
   "अगस्त",
+  "अस्सी",
   "आठ",
-  "इक्यासी",
   "उनचास",
   "उन्नीस",
   "गर्मियों",
@@ -2281,7 +2281,6 @@
   "ग्यारह",
   "घंटा",
   "घंटे",
-  "चौबीस",
   "चौहत्तर",
   "छत्तीस",
   "छब्बीस",
@@ -2291,6 +2290,7 @@
   "डेढ़",
   "ढाई",
   "तारीख़",
+  "तेईस",
   "तेरह",
   "दिन",
   "दोपहर",

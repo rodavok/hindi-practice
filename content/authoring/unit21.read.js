@@ -25,8 +25,8 @@ const items = [
   // ---- Raj's uncles
   ask("rd:0", "raj", "What is Sita to Raj?", "His cousin, the daughter of his father's younger brother", [
     ["His real sister", "चाचा की एक बेटी है, सीता — her father is the चाचा, not Raj's father."],
-    ["His cousin, the daughter of his mother's brother", "Sita's father is the चाचा, the father's brother. The mother's brother is मोहन."],
-    ["His cousin, the daughter of his father's elder brother", "The elder brother is the ताऊ. Sita's father is the चाचा, the younger."],
+    ["His cousin, the daughter of his mother's brother", "चाचा की एक बेटी है — Sita's father is the चाचा, the father's brother."],
+    ["His cousin, the daughter of his father's elder brother", "चाचा की एक बेटी है — Sita's father is the चाचा, not the ताऊ."],
     ["His aunt, his father's sister", "Sita is the daughter of the चाचा, a generation younger."],
     ["His niece, his brother's daughter", "Sita's father is Raj's चाचा, not Raj's brother."]
   ], "Sita is the daughter of Raj's चाचा, his father's younger brother, so she is his चचेरी बहिन.",
@@ -41,11 +41,12 @@ const items = [
   ], "Mohan is Raj's mother's brother, his मामा. से marks the one compared with, and छोटे is “younger”.",
   ev("raj", [3, 4], "Raj's[0+1] mother[2] has[3+6] a[4] brother[5], Mohan[7].", "Mohan[0] is[8] ten[5] years[6] younger[7] than[4] Raj's[1+2] mother[3].")),
 
-  ask("rd:2", "raj", "Which of Raj's father's two brothers is the elder?", "ताऊ", [
-    ["चाचा", "बड़े भाई राज के ताऊ हैं — the elder is the ताऊ."],
-    ["मोहन", "मोहन is the brother of Raj's mother, not his father."]
-  ], "बड़े भाई, the elder brother, is Raj's ताऊ, and छोटे भाई, the younger, his चाचा.",
-  Object.assign(ev("raj", [1], "The elder[0] brother[1] is[5] Raj's[2+3] uncle[4], and[6] the younger[7] brother[8] his[9] uncle[10]."), {few: true})),
+  ask("rd:2", "raj", "How many brothers does Raj's father have?", "Two", [
+    ["One", "राज के पिता जी के दो भाई हैं — he has two."],
+    ["Three", "राज के पिता जी के दो भाई हैं — he has two."],
+    ["Four", "राज के पिता जी के दो भाई हैं — he has two."]
+  ], "राज के पिता जी के दो भाई हैं. With relatives, “has” is का, के or की, agreeing with what is had.",
+  Object.assign(ev("raj", [0], "Raj's[0+1] father[2+3] has[4+7] two[5] brothers[6]."), {few: true})),
 
   // ---- A family photo
   ask("rd:3", "photo", "What is the wife's brother to the narrator, and is he older or younger?", "His साला, younger than him", [

@@ -655,7 +655,9 @@
 
 Four units from the book's appendixes, numbered 19–22 in the files (`unit19.json`…) and shown as Appendix A–D in a section of their own below the units. They are open from the start, so their sentences keep to the grammar of Units 1–5 (`base: 5`) plus the appendix's own words. Words whose ledger home is another unit (a later unit, or another appendix) are listed in the unit's `teaches` (filled in by `writeUnit` from the declared forms), and the validator and the word pages treat them as open. Appendix tests don't count toward the “half” and “book” badges, and passing one doesn't move “Next up”. Appendixes 6 (letter writing) and 7 (verb-tense summary) are not done.
 
-Browser check: every fixed item of the four units (lessons and tests) was run in the browser pane on Standard and Hard by a script that answers wrongly and reads the Why panel (no errors, no missing explanations or alignment); a sample was looked at on screen. The pane has no Hindi voice, so the Listen lessons were not run.
+Browser check: every fixed item of the four units (lessons and tests) was run in the browser pane on Standard and Hard by a script that answers wrongly and checks that the Why panel opens with no errors or broken text (alignment marks are checked by the validator). The explanations of Appendixes C and D were read through, and a sample of every unit looked at on screen. Also checked on a fresh profile: word pages for appendix words (मामा) and for words an appendix teaches early (सिर, whose sense is merged into Unit 8's in the word index, so `wpSenseOpen` opens it), and the results card after an appendix test (no “Next unit”). The home tile counts appendix tests among the 22. The pane has no Hindi voice, so the Listen lessons were not run.
+
+Item counts: Appendixes B–D have 59, 51 and 53 fixed items, below the 60–80 aimed at for a unit. Their word lists are short and closed (one family tree, one body list), and more items would mostly repeat the same contrasts. Kinship and body could take a few more sentence items if wanted.
 
 ### Appendix A (unit 19): numbers and money
 - Numbers 0–100 copied from the book's table (p. 257) at high resolution, in `content/authoring/numbers.js`, shared with Appendix B. The book's spellings: शून्य, छह, पंद्रह, अट्ठाईस, उनतीस, सरसठ, अड़सठ, उन्यासी, नवासी, निन्यानवे…
@@ -667,19 +669,20 @@ Browser check: every fixed item of the four units (lessons and tests) was run in
 - English month names: the book prints only फ़रवरी, मार्च, मई, जून, अगस्त (and gives the rule that names in -ई are feminine). I added जनवरी, अप्रैल, जुलाई, सितंबर, अक्तूबर, नवंबर, दिसंबर in the usual spellings. Worth a check against the glossary.
 - Hindu months from the wheel on p. 259. The wheel prints असाढ (no nukta) and भादो, the text भादों. I used असाढ़ and भादों.
 - Seasons from the wheel: बसंत (spring, चैत–बैसाख), ग्रीष्म, वर्षा, शरद, हेमंत, शिशिर (माघ–फागुन).
-- `hc:2` (new year from the dark fortnight of चैत) and `hc:8` (संवत् − 57, or 58 from the second half of पूस to the first half of फागुन) follow the appendix. `hc:7` राम नवमी on चैत शुक्ल 9 and जन्माष्टमी on भादों कृष्ण 8 are general knowledge, not from the book.
+- `hc:2` (new year from the dark fortnight of चैत), `hc:7` (राम नवमी on चैत शुक्ल 9, जन्माष्टमी on भादों कृष्ण 8) and `hc:8` (संवत् − 57, as in the book's examples) follow the appendix. The book dates the era from “57–58”, so 58 is never a wrong choice.
 - Not used as wrong choices because they can also be right: एक जुलाई for the first, जाड़े में and गर्मी में for the season, the ordinal dates (पंद्रहवीं), एक हज़ार नौ सौ … and बीस सौ … for years.
 - Short of five wrong choices: `mt:3` and `mt:4` (4), `hc:6` (3), `ss:2` (4), `rd:2` and `rd:5`.
 
 ### Appendix C (unit 21): kinship
 - From the family tree on p. 260, seen by a married man (स्वयं), so in-laws are the wife's family. The tree has नाता for a daughter's son (more usual is नाती), checked at high resolution, and I followed the book.
 - साला is taught with a note that it is also an insult (Unit 18 left it out as a term of abuse).
-- Short of five wrong choices: `sb:2`, `sb:3` (4: बड़ा and छोटी were dropped, since a cousin is often called बड़ा भाई or छोटी बहिन), `mn:5` (4), `rd:2` (2).
+- Short of five wrong choices: `sb:2`, `sb:3` (4: बड़ा and छोटी were dropped, since a cousin is often called बड़ा भाई or छोटी बहिन), `mn:5` (4), `rd:2` (3).
 
 ### Appendix D (unit 22): body and health
 - Vocabulary from pp. 261–262 in the book's spellings, including नाखून without a nukta (but ख़ून with one), कब्ज़, क़ै, हैज़ा, मरीज़. Left out: गर्भ, टट्टी, पेशाब, बवासीर, पचना, शीतला.
 - The patterns मेरे सिर में दर्द है and मुझे बुख़ार है are taught with other nouns. मुझे पेट में दर्द है is also common, so मुझे is never a wrong choice for the possessive in the pain items. The book's habitual forms (मुझे खाँसी आती है) are past the base grammar and were not used.
 - Short of five wrong choices: `rd:1` (3).
+- Medicine is दवा लीजिए in the items. The book's appendix gives दवा खाओ/पिओ, and the explanations say both are used. खाइए and पीजिए are never wrong choices for it.
 
 ## Five wrong choices per multiple-choice item (December 2026)
 

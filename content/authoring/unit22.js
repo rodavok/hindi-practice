@@ -69,7 +69,7 @@ const pain = [
     ["पीठ", "पीठ is the back, and feminine, so मेरी पीठ."], ["बाँह", "बाँह is the arm, and feminine, so मेरी बाँह."]], `${PAIN} ${OBL}`),
   gap("pn:2", "उसके ___ में दर्द है ।", "His[0] head[1] hurts[2+3+4].", "सिर", [
     ["गरदन", "गरदन is feminine, so उसकी गरदन."], ["पीठ", "पीठ is feminine, so उसकी पीठ."], ["जीभ", "जीभ is feminine, so उसकी जीभ."],
-    ["माथा", OBL], ["घुटना", OBL]], `${PAIN} सिर is masculine, so उसके before में.`),
+    ["माथा", "माथा is the forehead, and before में it changes -ा to -े, उसके माथे में."], ["घुटना", "घुटना is the knee, and before में it changes -ा to -े, उसके घुटने में."]], `${PAIN} सिर is masculine, so उसके before में.`),
   gap("pn:3", "मेरे पेट में ___ है ।", "My[0] stomach[1] hurts[2+3+4].", "दर्द", [
     ["बुख़ार", "बुख़ार is a fever, and a fever is not “in” the stomach. A fever is मुझे बुख़ार है."], ["खाँसी", "खाँसी is a cough."], ["पसीना", "पसीना is sweat."],
     ["ज़ुकाम", "ज़ुकाम is a cold."], ["कमज़ोरी", "कमज़ोरी is weakness."]], PAIN),
@@ -128,9 +128,9 @@ const ill = [
 const doctor = [
   gap("dr:0", "यह दवा दिन में तीन बार ___ ।", "{Please take}[6] this[0] medicine[1] three[4] times[5] a[3] day[2].", "लीजिए", [
     ["कीजिए", "कीजिए is “do”."], ["जाइए", "जाइए is “go”."], ["आइए", "आइए is “come”."], ["दीजिए", "दीजिए is “give”."], ["बैठिए", "बैठिए is “sit”."]],
-    "दिन में तीन बार is “three times a day”. Medicine is “taken”, दवा लीजिए."),
+    "दिन में तीन बार is “three times a day”. Medicine can be “taken”, दवा लीजिए, or “eaten” or “drunk”, दवा खाइए or पीजिए."),
   gap("dr:1", "आज घर पर ___ कीजिए ।", "Rest[3+4] at[2] home[1] today[0].", "आराम", [
-    ["दवा", "दवा is medicine, which is “taken”, दवा लीजिए."], ["पानी", "पानी is water, which is “drunk”, पानी पीजिए."], ["दर्द", "दर्द is pain."],
+    ["दवा", "दवा is medicine."], ["पानी", "पानी is water, which is “drunk”, पानी पीजिए."], ["दर्द", "दर्द is pain."],
     ["खाँसी", "खाँसी is a cough."], ["काम", "काम कीजिए is “work”."]], "आराम कीजिए is “rest”."),
   gap("dr:2", "बहुत ___ पीजिए ।", "Drink[2] a lot of[0] water[1].", "पानी", [
     ["खाना", "खाना is food, which is “eaten”, खाइए."], ["दवा", "दवा is medicine."], ["चाय", "चाय is tea."], ["दूध", "दूध is milk."], ["आराम", "आराम कीजिए is “rest”."]],
@@ -153,7 +153,7 @@ const build = [
   tiles("tl:0", "My[0] head[1] hurts[2+3+4].", ["मेरे","सिर","में","दर्द","है"], [["मेरा", OBL], ["मेरी", "सिर is masculine, so मेरे."]], {why: PAIN}),
   tiles("tl:1", "I have[0+2] a fever[1].", ["मुझे","बुख़ार","है"], [["मैं", ILL], ["था", "था is “had”."]], {why: ILL}),
   tiles("tl:2", "My[0] back[1] hurts[2+3+4].", ["मेरी","पीठ","में","दर्द","है"], [["मेरे", "पीठ is feminine, so मेरी."], ["से", "Pain is “in” the back, में."]], {why: `${PAIN} पीठ is feminine.`}),
-  tiles("tl:3", "{Please take}[2] this[0] medicine[1].", ["यह","दवा","लीजिए"], [["कीजिए", "Medicine is “taken”, दवा लीजिए."], ["मत", "मत would make it “don't take”."]], {why: "Medicine is “taken”, दवा लीजिए."}),
+  tiles("tl:3", "{Please take}[2] this[0] medicine[1].", ["यह","दवा","लीजिए"], [["कीजिए", "कीजिए is “do”."], ["मत", "मत would make it “don't take”."]], {why: "दवा लीजिए is “take the medicine”. दवा खाइए or पीजिए is also said."}),
   tiles("tl:4", "Sita[0] is[3] very[1] weak[2].", ["सीता","बहुत","कमज़ोर","है"], [["कमज़ोरी", "कमज़ोरी is the noun, “weakness”."], ["हूँ", "हूँ goes with मैं."]], {why: "कमज़ोर is “weak”."}),
   tiles("tl:5", "Rest[3+4] at[2] home[1] today[0].", ["आज","घर","पर","आराम","कीजिए"], [["दर्द", "दर्द is pain."], ["जाइए", "जाइए is “go”."]],
     {alt: [["घर","पर","आज","आराम","कीजिए"]], why: "आराम कीजिए is “rest”."})
@@ -205,7 +205,7 @@ const unit = {
   _grammar: [
     {id: "ax-body", title: "Parts of the body (Appendix 5) and their genders: many without -ा are feminine (पीठ, जीभ, बाँह, टाँग, गरदन, नाक); pairs छाती/सीना, पाँव/पैर, चमड़ी/त्वचा, ख़ून/रक्त; पाँव की उँगली “toe”"},
     {id: "ax-pain", title: "Pain with में — मेरे सिर में दर्द है, the possessive and an -ा noun oblique before में (मेरे घुटने में); plural oblique कानों, आँखों"},
-    {id: "ax-illness", title: "Illness with को — मुझे बुख़ार है, उसे खाँसी है; गला ख़राब है “sore throat”; health words (तंदुरुस्त, कमज़ोर, तंदुरुस्ती, सेहत, स्वास्थ्य); advice with -इए imperatives (दवा लीजिए, आराम कीजिए) and मत"}
+    {id: "ax-illness", title: "Illness with को — मुझे बुख़ार है, उसे खाँसी है; गला ख़राब है “sore throat”; health words (तंदुरुस्त, कमज़ोर, तंदुरुस्ती, सेहत, स्वास्थ्य); advice with -इए imperatives (दवा लीजिए or खाइए, आराम कीजिए) and मत"}
   ]
 };
 

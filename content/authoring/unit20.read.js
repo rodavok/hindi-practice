@@ -48,11 +48,11 @@ const items = [
 
   // ---- The year in Delhi
   ask("rd:3", "delhi", "Which months are the rains in Delhi?", "July and August", [
-    ["May and June", "मई और जून are the hot months, गरम."],
-    ["December and January", "दिसंबर और जनवरी are the winter, जाड़ों में."],
-    ["June and July", "जून is one of the hot months."],
+    ["May and June", "जुलाई और अगस्त वर्षा के महीने हैं — the rains are July and August."],
+    ["December and January", "जुलाई और अगस्त वर्षा के महीने हैं — the rains are July and August."],
+    ["June and July", "जुलाई और अगस्त वर्षा के महीने हैं — the rains are July and August."],
     ["August and September", "The rains are जुलाई और अगस्त, July and August."],
-    ["January and February", "जनवरी is in the winter."]
+    ["January and February", "जुलाई और अगस्त वर्षा के महीने हैं — the rains are July and August."]
   ], "वर्षा is “the rains”. जुलाई और अगस्त वर्षा के महीने हैं.",
   ev("delhi", [1], "July[0] and[1] August[2] are[6] the months[5] of[4] the rains[3].")),
 

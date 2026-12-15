@@ -23,10 +23,12 @@ function wpIndex(){
 function wpMax(){ return (() => { const open = MAIN.filter(unlocked); return open.length ? open[open.length - 1].n : MAIN[0].n; })(); }
 const wpOpenU = (n, max) => n <= max || isAppxN(n);
 const wpFormOpen = (f, max) => WP_FU[f] != null && (wpOpenU(WP_FU[f], max) || WP_AX.has(f));
+/* a sense is open with its unit, or always when an appendix teaches the headword (its sense there may be merged into an earlier unit's) */
+const wpSenseOpen = (h, s, max) => wpOpenU(s[0], max) || WP_AX.has(h);
 function wpClean(s){ return String(s).replace(/[।?!,.…“”"'()]/g, "").trim(); }
 function wpHead(h){ return WX && WX.heads[h]; }
 function wpHeadUnit(h){ const e = wpHead(h); if (!e) return null; return e.s.length ? Math.min(...e.s.map(s => s[0])) : WP_FU[h] ?? (h.split(/\s+/).every(t => WP_FU[t] != null) ? Math.max(...h.split(/\s+/).map(t => WP_FU[t])) : null); }
-const wpHeadVisible = (h, max) => { const e = wpHead(h); if (e && e.s.length) return e.s.some(s => wpOpenU(s[0], max)); const u = wpHeadUnit(h); return u != null && (wpOpenU(u, max) || WP_AX.has(h)); };
+const wpHeadVisible = (h, max) => { const e = wpHead(h); if (e && e.s.length) return e.s.some(s => wpSenseOpen(h, s, max)); const u = wpHeadUnit(h); return u != null && (wpOpenU(u, max) || WP_AX.has(h)); };
 /* can this form open a page? (a taught form with something to show, never a distractor) */
 function wpKnown(form){
   if (!WX) return false;
@@ -114,7 +116,7 @@ function wpShow(html, label){
   return sh;
 }
 const wpChip = (hw, sub) => `<button class="wchip" data-wp="${esc(hw)}"><span class="hi" lang="hi">${esc(hw)}</span><span class="tr">${esc(wpRom(hw))}</span>${sub ? `<small>${qText(sub)}</small>` : ""}</button>`;
-const wpFirstEn = (hw, max) => { const x = wpHead(hw); const s = x && x.s.filter(s => wpOpenU(s[0], max))[0]; return s ? s[3] : ""; };
+const wpFirstEn = (hw, max) => { const x = wpHead(hw); const s = x && x.s.filter(s => wpSenseOpen(hw, s, max))[0]; return s ? s[3] : ""; };
 /* a word's forms of the kinds a rule is about, in the rule's order */
 function wpRuleForms(r, hw, max){
   const kinds = WX.kinds, ks = (r.k || []).filter(k => kinds[k] && kinds[k][2] <= max);
@@ -149,7 +151,7 @@ function wpRender(fresh){
     html += `<p class="wfrom"><span class="wform" data-play="${esc(w)}" role="button" tabindex="0"><span class="hi" lang="hi" data-draw>${esc(w)}</span> <span class="tr">${esc(wpRom(w))}</span></span> is ${ks.length ? `the ${qText(kindText(ks))}` : "a form"} of <b class="hi" lang="hi">${esc(h)}</b>.</p>`;
   }
   // meanings
-  const senses = e.s.filter(s => wpOpenU(s[0], max));
+  const senses = e.s.filter(s => wpSenseOpen(h, s, max));
   if (senses.length) html += `<section><h3>Meaning</h3><ul class="wsenses">${senses.map(([u, c, g, en]) => `<li><span>${esc(en)}</span><small>${esc([wpSense(c, g), uNameN(u)].filter(Boolean).join(" · "))}</small></li>`).join("")}</ul></section>`;
   else html += `<section><p class="note">${GLOSS[h] ? esc(`${h} ${GLOSS[h]}.`) : `Not in a vocabulary list. First taught in ${uNameN(wpHeadUnit(h))}.`}</p></section>`;
   if (senses.length && GLOSS[h]) html += `<p class="note">${esc(`${h} ${GLOSS[h]}.`)}</p>`;

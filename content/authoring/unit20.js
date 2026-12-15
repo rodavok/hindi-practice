@@ -26,7 +26,7 @@ const forms = {
 };
 // Deliberately invalid forms (Hard level pads sentence building with these): none is a real word.
 const fake = {
-  "सोमवारा":"somvārā","बुधवारी":"budhvārī","जनवरा":"janvarā","बजीं":"bajī̃","बजेकर":"bajekar","जाड़ाओं":"jāṛāõ","तारीख़ा":"tārīkhā",
+  "सोमवारा":"somvārā","बुधवारी":"budhvārī","जनवरा":"janvarā","बज्जे":"bajje","बजेकर":"bajekar","जाड़ाओं":"jāṛāõ","तारीख़ा":"tārīkhā",
   "पहलीं":"pahlī̃","मिनटें":"minṭẽ","गर्मीयों":"garmīyõ","इतवारे":"itvāre"
 };
 const later = {"तीसरी":"tīsrī","छुट्टियों":"chuṭṭiyõ"};
@@ -126,10 +126,10 @@ const hindu = [
     ["The eighth of the dark half of भादों", "That is Krishna's birthday, जन्माष्टमी."], ["The ninth of the dark half of चैत", "राम नवमी is in the bright half, शुक्ल पक्ष."],
     ["The ninth of the bright half of भादों", "राम नवमी is in चैत, in spring."], ["The first day of the dark half of चैत", "That day is often the new year."], ["The eighth of the bright half of चैत", "नवमी is the ninth."]],
     "Many festivals are named by their day in the Hindu month. राम नवमी is on the ninth of the bright half of चैत, and जन्माष्टमी on the eighth of the dark half of भादों."),
-  mc("hc:8", "How does a Vikram year (संवत्) become a year of the Christian era (ईसवी सन्)?", "Take away 57, or 58 early in the year", [
-    ["Add 57", "Vikram years run ahead of the Christian era, so you take away."], ["Take away 7", "The difference is 57 or 58 years."], ["Take away 570", "The difference is 57 or 58 years."],
-    ["Nothing: they are the same", "संवत् दो हज़ार इक्यासी is about ईसवी सन् दो हज़ार चौबीस, 2081 and 2024."], ["Add 58", "Vikram years run ahead of the Christian era, so you take away."]],
-    "Vikram years, written after संवत्, are 57 years ahead of the Christian era, and 58 from the second half of पूस to the first half of फागुन.")
+  mc("hc:8", "How does a Vikram year (संवत्) become a year of the Christian era (ईसवी सन्)?", "Take away 57", [
+    ["Add 57", "Vikram years run ahead of the Christian era, so you take away."], ["Take away 7", "The difference is 57 years."], ["Take away 570", "The difference is 57 years."],
+    ["Nothing — they are the same", "संवत् दो हज़ार अस्सी is ईसवी सन् दो हज़ार तेईस, 2080 and 2023."], ["Take away 75", "The difference is 57 years, not 75."]],
+    "Vikram years, written after संवत्, are 57 years ahead of the Christian era: संवत् दो हज़ार अस्सी is ईसवी सन् दो हज़ार तेईस.")
 ];
 
 // ---- the time

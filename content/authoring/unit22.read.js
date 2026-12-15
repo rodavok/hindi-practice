@@ -53,10 +53,10 @@ const items = [
   ask("rd:3", "parents", "What is wrong with the father?", "His knees hurt", [
     ["His teeth hurt", "उनके दाँत अच्छे हैं — his teeth are good."],
     ["His eyes are bad", "उनकी आँखें भी ठीक हैं — his eyes are fine."],
-    ["He is very weak", "वे बहुत तंदुरुस्त हैं — he is very healthy."],
+    ["His neck hurts", "लेकिन उनके घुटनों में दर्द है — the pain is in his knees."],
     ["His back hurts", "The pain is in his knees, घुटनों में."],
     ["Nothing at all", "लेकिन उनके घुटनों में दर्द है — his knees hurt."]
-  ], "The father is healthy, लेकिन उनके घुटनों में दर्द है.",
+  ], "लेकिन उनके घुटनों में दर्द है — his knees hurt.",
   ev("parents", [2, 3], "His[0] teeth[1] are[3] good[2] and[4] his[5] eyes[6] are[9] fine[8] too[7].", "But[0] his[1] knees[2] hurt[3+4+5].")),
 
   ask("rd:4", "parents", "How old are the parents?", "The father is seventy and the mother sixty-five", [

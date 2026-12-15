@@ -738,11 +738,11 @@
       ],
       [
        "माथा",
-       "Before में, a masculine noun in -ा changes -ा to -े, and so does मेरा — मेरे घुटने में."
+       "माथा is the forehead, and before में it changes -ा to -े, उसके माथे में."
       ],
       [
        "घुटना",
-       "Before में, a masculine noun in -ा changes -ा to -े, and so does मेरा — मेरे घुटने में."
+       "घुटना is the knee, and before में it changes -ा to -े, उसके घुटने में."
       ]
      ],
      "why": "“X hurts” is X में दर्द है, “there is pain in X”: मेरे सिर में दर्द है. सिर is masculine, so उसके before में."
@@ -1315,7 +1315,7 @@
        "बैठिए is “sit”."
       ]
      ],
-     "why": "दिन में तीन बार is “three times a day”. Medicine is “taken”, दवा लीजिए."
+     "why": "दिन में तीन बार is “three times a day”. Medicine can be “taken”, दवा लीजिए, or “eaten” or “drunk”, दवा खाइए or पीजिए."
     },
     {
      "id": "dr:1",
@@ -1328,7 +1328,7 @@
      "wrong": [
       [
        "दवा",
-       "दवा is medicine, which is “taken”, दवा लीजिए."
+       "दवा is medicine."
       ],
       [
        "पानी",
@@ -1589,14 +1589,14 @@
      "wrong": [
       [
        "कीजिए",
-       "Medicine is “taken”, दवा लीजिए."
+       "कीजिए is “do”."
       ],
       [
        "मत",
        "मत would make it “don't take”."
       ]
      ],
-     "why": "Medicine is “taken”, दवा लीजिए."
+     "why": "दवा लीजिए is “take the medicine”. दवा खाइए or पीजिए is also said."
     },
     {
      "id": "tl:4",
@@ -1897,8 +1897,8 @@
        "उनकी आँखें भी ठीक हैं — his eyes are fine."
       ],
       [
-       "He is very weak",
-       "वे बहुत तंदुरुस्त हैं — he is very healthy."
+       "His neck hurts",
+       "लेकिन उनके घुटनों में दर्द है — the pain is in his knees."
       ],
       [
        "His back hurts",
@@ -1909,7 +1909,7 @@
        "लेकिन उनके घुटनों में दर्द है — his knees hurt."
       ]
      ],
-     "why": "The father is healthy, लेकिन उनके घुटनों में दर्द है.",
+     "why": "लेकिन उनके घुटनों में दर्द है — his knees hurt.",
      "say": "उनके दाँत अच्छे हैं और उनकी आँखें भी ठीक हैं । लेकिन उनके घुटनों में दर्द है ।",
      "en": "His[0] teeth[1] are[3] good[2] and[4] his[5] eyes[6] are[9] fine[8] too[7]. But[10] his[11] knees[12] hurt[13+14+15]."
     },

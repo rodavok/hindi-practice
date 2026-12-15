@@ -1503,6 +1503,26 @@
        "वाराणसी",
        "में",
        "हैं"
+      ],
+      [
+       "वाराणसी",
+       "में",
+       "नाना",
+       "जी",
+       "और",
+       "नानी",
+       "जी",
+       "हैं"
+      ],
+      [
+       "वाराणसी",
+       "में",
+       "नानी",
+       "जी",
+       "और",
+       "नाना",
+       "जी",
+       "हैं"
       ]
      ],
      "why": "On the mother's side, her brother is मामा and her sister मौसी. Their wives and husbands are मामी and मौसा. Her parents are नाना and नानी."
@@ -1717,11 +1737,11 @@
       ],
       [
        "His cousin, the daughter of his mother's brother",
-       "Sita's father is the चाचा, the father's brother. The mother's brother is मोहन."
+       "चाचा की एक बेटी है — Sita's father is the चाचा, the father's brother."
       ],
       [
        "His cousin, the daughter of his father's elder brother",
-       "The elder brother is the ताऊ. Sita's father is the चाचा, the younger."
+       "चाचा की एक बेटी है — Sita's father is the चाचा, not the ताऊ."
       ],
       [
        "His aunt, his father's sister",
@@ -1772,21 +1792,25 @@
      "id": "rd:2",
      "t": "mc",
      "p": "raj",
-     "q": "Which of Raj's father's two brothers is the elder?",
-     "a": "ताऊ",
+     "q": "How many brothers does Raj's father have?",
+     "a": "Two",
      "wrong": [
       [
-       "चाचा",
-       "बड़े भाई राज के ताऊ हैं — the elder is the ताऊ."
+       "One",
+       "राज के पिता जी के दो भाई हैं — he has two."
       ],
       [
-       "मोहन",
-       "मोहन is the brother of Raj's mother, not his father."
+       "Three",
+       "राज के पिता जी के दो भाई हैं — he has two."
+      ],
+      [
+       "Four",
+       "राज के पिता जी के दो भाई हैं — he has two."
       ]
      ],
-     "why": "बड़े भाई, the elder brother, is Raj's ताऊ, and छोटे भाई, the younger, his चाचा.",
-     "say": "बड़े भाई राज के ताऊ हैं और छोटे भाई उसके चाचा ।",
-     "en": "The elder[0] brother[1] is[5] Raj's[2+3] uncle[4], and[6] the younger[7] brother[8] his[9] uncle[10].",
+     "why": "राज के पिता जी के दो भाई हैं. With relatives, “has” is का, के or की, agreeing with what is had.",
+     "say": "राज के पिता जी के दो भाई हैं ।",
+     "en": "Raj's[0+1] father[2+3] has[4+7] two[5] brothers[6].",
      "few": true
     },
     {
