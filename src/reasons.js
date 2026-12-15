@@ -3,7 +3,7 @@
    every reason that applies. A right answer gets one question, why it is right. A wrong answer gets two, asked
    separately: why the chosen answer is wrong, then why the right one is right. The true options are the sentences the
    Why panel shows, split as there. The other options are sentences from explanations elsewhere in the same unit that
-   name none of this item's words and come from another lesson. Words are compared by headword through the word index,
+   name none of this item's words and come from another lesson, preferring ones about words of the same part of speech. Words are compared by headword through the word index,
    so जाना also rules out गया. A sentence that states a general rule could be true of any item, so it is never a wrong
    option: one with no whole Hindi word, one that names an ending (-ते), one with “every”, “always”, “never” and the like,
    one about “a …”/“an …” in general, and one that leans on its context (“That …”, “It …”). The check is not scored, Continue skips it, and the Why panel always follows. ---- */
@@ -17,6 +17,12 @@ function rqHeads(s){
   rqWords(s).forEach(w => { o.add(w); ((WP_OF && WP_OF[w]) || []).forEach(h => o.add(h)); });
   return o;
 }
+/* the parts of speech of the headwords in a set (verb, noun…), taken from the word index */
+function rqPos(H){
+  const o = new Set();
+  H.forEach(h => { const e = wpHead(h); if (e) e.s.forEach(x => x[1] && o.add(x[1])); });
+  return o;
+}
 const rqText = it => [it.q, it.hi, ...(it.pass ? it.pass.hi : []), it.say, it.a, (it.ans || []).join(" "), (it.extra || []).join(" "), it.why, it.order, ...(it.wrong || []).flat()].filter(Boolean).join(" ");
 const rqSplit = ps => [...new Set(ps.flatMap(sentences))];
 /* every usable wrong-option sentence of a unit, with the lesson it comes from and its headwords */
@@ -24,14 +30,19 @@ function rqPool(u){
   if (u._rq) return u._rq;
   const out = new Map();
   Object.values(u._items).filter(o => !o.pass).forEach(o => rqSplit([o.why, o.order, ...(o.wrong || []).map(w => w[1])].filter(Boolean)).forEach(s => {
-    if (!out.has(s) && !RQ_CONTEXT.test(s) && !RQ_GENERAL.test(s) && rqWords(s).length) out.set(s, {s, l: o._lesson, h: rqHeads(s)});
+    if (!out.has(s) && !RQ_CONTEXT.test(s) && !RQ_GENERAL.test(s) && rqWords(s).length) { const h = rqHeads(s); out.set(s, {s, l: o._lesson, h, p: rqPos(h)}); }
   }));
   return (u._rq = [...out.values()]);
 }
-/* n sentences that do not apply to this item, from the unit's other lessons (its own lesson teaches the same point) */
+/* n sentences that do not apply to this item, from the unit's other lessons (its own lesson teaches the same point).
+   They are about words of the same kind as the item's (verbs for a verb item…), so that they read as possible reasons;
+   among the closest kinds the pick is random. */
 function rqFalse(it, chosen, n){
-  const H = rqHeads(rqText(it) + " " + ansText(it, chosen || "")), own = new Set(rqSplit([rqText(it)]));
-  return sample(rqPool(it._u).filter(c => c.l !== it._lesson && !own.has(c.s) && ![...c.h].some(h => H.has(h))), n).map(c => c.s);
+  const H = rqHeads(rqText(it) + " " + ansText(it, chosen || "")), own = new Set(rqSplit([rqText(it)])), P = rqPos(H);
+  const ok = rqPool(it._u).filter(c => c.l !== it._lesson && !own.has(c.s) && ![...c.h].some(h => H.has(h)));
+  const score = c => { const k = [...c.p]; return k.length ? k.filter(x => P.has(x)).length / k.length : 0; };
+  const ranked = ok.map(c => ({c, k: score(c)})).sort((a, b) => b.k - a.k);
+  return sample(ranked.slice(0, Math.max(n * 4, 12)).map(x => x.c), n).map(c => c.s);
 }
 /* the questions for an answer: [{cls, h, t: true sentences, f: false ones}], none for generated or match items */
 function rqSteps(it, ok, chosen, ex){
